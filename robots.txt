@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaxsonbunch.github.io/retro-bowl-modded/sitemap.xml

@@ -3,9 +3,9 @@
     "checkJs": false
   },
   "include": [
-    "mod-menu.js"
+    "game/src"
   ],
   "exclude": [
-    "html5game/**/*.js"
+    "game/html5game/**/*.js"
   ]
 }

@@ -33071,7 +33071,7 @@ function _Ru(_bi, _ci) {
 			yyfplus(_Ri(_Ai(_jj(_bi, _ci, 64)._Mn, 'fname')), ' '),
 			_Ri(_Ai(_jj(_bi, _ci, 64)._Mn, 'lname'))
 		);
-		var _Tu = 100;
+		var _Tu = window.JaxMods && window.JaxMods.noRosterLimit ? 1000000 : 100;
 		if (yyfgreaterequal(_wi(_jj(_bi, _ci, 64)._Ln), _Tu)) {
 			{
 				_wm(
@@ -53560,9 +53560,9 @@ function _f81(_bi, _ci) {
 						if (
 							yyGetBool(yyfequal(_jj(_bi, _ci, _m31)._X_, _bi.id)) &&
 							(yyGetBool(yyfgreater(_bi._p51, 0)) ||
-								(window.JaxMods && window.JaxMods.autoStiffArm && yyGetBool(_bi._lT))) &&
+								(window.JaxMods && window.JaxMods.autoStiffArm && window.JaxMods.userOnOffense && yyGetBool(_bi._lT))) &&
 							(yyGetBool(!yyGetBool(global._H01)) ||
-								(window.JaxMods && window.JaxMods.autoStiffArm))
+								(window.JaxMods && window.JaxMods.autoStiffArm && window.JaxMods.userOnOffense))
 						) {
 							{
 								_J21(_bi, _ci, _Xi(_bi, _ci, 'match_StiffArm'));
@@ -82145,7 +82145,7 @@ function _q7(_bi, _ci) {
 	if (yyGetBool(_bi._lT)) {
 		_681(_bi, _ci);
 	}
-	if (window.JaxMods && window.JaxMods.autoStiffArm && yyGetBool(_bi._lT)) {
+	if (window.JaxMods && window.JaxMods.autoStiffArm && window.JaxMods.userOnOffense && yyGetBool(_bi._lT)) {
 		_bi._p51 = 2;
 	}
 	_Z71(_bi, _ci);
@@ -82158,7 +82158,7 @@ function _r7(_bi, _ci) {
 	if (yyfnotequal(_jj(_bi, _ci, _p01)._kp, 2)) {
 		return;
 	}
-	if (window.JaxMods && window.JaxMods.infiniteStamina && _bi._lT) {
+	if (window.JaxMods && window.JaxMods.infiniteStamina && window.JaxMods.userOnOffense && _bi._lT) {
 		_bi._B51 = 10;
 	}
 	_j31(_bi, _ci);
@@ -82341,6 +82341,7 @@ function _r7(_bi, _ci) {
 			if (
 				window.JaxMods &&
 				window.JaxMods.playerSpeedMult > 1 &&
+				window.JaxMods.userOnOffense &&
 				yyGetBool(yyfequal(_jj(_bi, _ci, _m31)._X_, _bi.id))
 			) {
 				_jaxSp = window.JaxMods.playerSpeedMult;
@@ -82380,7 +82381,7 @@ function _r7(_bi, _ci) {
 		}
 	}
 	if (
-		!(window.JaxMods && window.JaxMods.infiniteStamina && _bi._lT) &&
+		!(window.JaxMods && window.JaxMods.infiniteStamina && window.JaxMods.userOnOffense && _bi._lT) &&
 		!yyGetBool(_jj(_bi, _ci, 64)._fx)
 	) {
 		{

@@ -1,82 +1,13 @@
 # Contributing
 
-Contributions are welcome. Please keep changes focused, follow the existing project structure, and avoid modifying unrelated parts of the game.
+Plain ES modules and static files, no build step. Run `npm start` and open the page.
 
-## Development Setup
+- `game/src/core`: the save file and ds_map codecs, plus validation
+- `game/src/save`: reading and writing careers, slots, backups, import and export
+- `game/src/game`: the only code that touches the game's own globals. The game is minified, so `game/src/game/symbols.js` maps readable names to its short ids
+- `game/src/ui`: the menu. Every screen is a function in `game/src/ui/views` that returns an element
+- `game/assets/css/mod-menu.css`: menu styling, sized in game pixels (1rem is one pixel of the 480x270 canvas)
 
-1. Fork the repository.
-2. Clone your fork.
-3. Run `npm install` to install dependencies.
-4. Run `npm start` to start the development server.
+If you change how the menu looks, match the game: white 2 pixel borders, `#2c68ff` fill, notched corners, `#363636` shadow.
 
-## Guidelines
-
-### UI and Design
-
-The mod menu should remain consistent with the existing Retro Bowl visual style.
-
-- Keep the pixel-style typography.
-- Keep the blue panel and white borders.
-- Match the existing spacing, sizing, alignment, and proportions.
-- Avoid modern UI patterns that do not fit the game.
-- Do not replace the pixel-art style with generic web UI.
-- Do not redesign unrelated parts of the game.
-
-When modifying an existing interface, preserve its appearance unless the change specifically requires otherwise.
-
-### Code and Project Structure
-
-Keep the project organized and avoid adding unnecessary files to the repository root.
-
-- Mod-specific code should remain with the other mod files.
-- Game code and assets belong under `html5game/`.
-- Starter save data belongs under `saves/`.
-- Do not commit temporary files, editor files, build artifacts, or unrelated assets.
-- Do not duplicate existing files without a specific reason.
-- Keep changes focused and avoid unnecessary rewrites.
-
-### Save Data
-
-Changes involving saves should be handled carefully.
-
-- Preserve compatibility with existing saves whenever possible.
-- Validate imported save data before modifying it.
-- Do not overwrite unrelated save data.
-- Test changes with both existing saves and included starter saves.
-- Avoid changing the save format unless necessary.
-
-## Project Structure
-
-`index.html` — Main page and mod menu entry point  
-`mod-menu.js` — Mod menu logic and save modifications  
-`html5game/` — Game code and assets  
-`saves/` — Included starter save data
-
-If the project structure changes, update this section so that it remains accurate.
-
-## Pull Requests
-
-Before opening a pull request:
-
-- Test the changes locally.
-- Make sure existing features still work.
-- Keep the pull request focused on a specific change or feature.
-- Do not include unrelated formatting or file changes.
-- Explain what was changed and why.
-- Mention anything that could not be fully tested.
-
-For larger changes, open an issue first to discuss the approach before implementing it.
-
-## Issues
-
-Use GitHub Issues to report bugs, broken features, or problems caused by browser updates or save imports.
-
-When reporting a bug, include:
-
-- What happened
-- What you expected to happen
-- Steps to reproduce the problem
-- Browser and version
-- Whether the problem involves an existing save or an imported save
-
-Feature requests should explain what you want changed and why it would be useful to the project.
+Edits to a career write the save then reload the game, because the game keeps its save in memory.

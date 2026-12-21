@@ -6,7 +6,7 @@
     "start": "npx serve .",
     "dev": "npx serve ."
   },
-  "author": "jaxsonbunch",
+  "author": "Jaxson Bunch",
   "license": "MIT",
   "devDependencies": {
     "serve": "^14.2.4"
