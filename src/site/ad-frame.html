@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Ad</title>
+</head>
+<body style="margin:0;overflow:hidden">
+<script>
+(function () {
+  var query = new URLSearchParams(location.search);
+  var key = query.get("key");
+  var width = Number(query.get("w"));
+  var height = Number(query.get("h"));
+  if (!/^[0-9a-f]{32}$/.test(key) || !width || !height) return;
+
+  window.atOptions = { key: key, format: "iframe", height: height, width: width, params: {} };
+  var tell = "parent.postMessage('%s', location.origin)";
+  document.write(
+    '<script data-cfasync="false" src="https://bauval.org/22/' + key + '"' +
+    ' onload="' + tell.replace("%s", "script-loaded") + '"' +
+    ' onerror="' + tell.replace("%s", "script-failed") + '"><\/script>'
+  );
+  document.write('<script src="ad-frame-report.js"><\/script>');
+})();
+</script>
+</body>
+</html>

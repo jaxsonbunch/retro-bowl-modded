@@ -1,21 +1,22 @@
 # Retro Bowl Modded
 
-A fan made version of Retro Bowl with a built in mod menu.
+A fan made version of Retro Bowl with a built in mod menu, made by Jaxson Bunch.
+
+**Play it here: https://rbmod.tech**
+
+Join the Discord: https://discord.gg/yh7SQ77Snf
 > [!NOTE]
 > If you fork this repository, please consider giving it a star! It helps support the project. Thank you!
 
 ## Features
-
-- In game mod menu
-- Coaching credits editor
-- Salary cap editor
-- Fans editor
-- Roster limit control
-- Draft picks for all rounds
-- Facilities max / reset
-- Export and import saves as JSON
-- Optional starter save on first launch
-- Unlocked full version / no nag walls in the web build
+- Gameplay cheats: field goal aimbot, no tackles, no interceptions, no fumbles, no injuries, infinite QB throw range, infinite stamina, auto stiff arm, player speed, freeze clock, unlimited downs
+- Quick actions: give a touchdown, win the game
+- Players: edit name, position, age, attributes and potential, experience, morale and injuries for your roster and free agents
+- Teams: names, abbreviations and colors
+- Draft: edit prospects once your career has a draft class
+- Franchise: coaching credits, salary cap, fans, roster limit toggle, draft picks, facilities, difficulty
+- Saves: named slots, automatic backups, import, export, copy, rename and delete
+- A modded starter save you can load on first launch
 
 ## Preview
 
@@ -26,13 +27,7 @@ A fan made version of Retro Bowl with a built in mod menu.
 - Click **MOD MENU** to open the mod menu
 - **X** closes it
 - **/** hides or shows the entire mod menu
-- Apply a value, then the game reloads so changes stick
-
-## Starter save
-
-On first visit you can load `saves/starter.json`, a pre built save with high credits, salary, facilities, and roster content.
-
-
+##
 > [!WARNING]
 > **UNOFFICIAL FAN PROJECT**
 >
