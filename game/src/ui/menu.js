@@ -27,7 +27,6 @@ const VIEWS = [
 const RELOAD_DELAY_MS = 600;
 const SWALLOWED_EVENTS = ["keydown", "keyup", "keypress", "mousedown", "click"];
 
-/** Builds the menu and returns the controls main.js needs to wire up the "/" shortcut. */
 export function createMenu({ engine, gameStorage, manager, offerStarterSave }) {
   const openButton = button("MOD MENU", () => open(), { className: "" });
   openButton.id = "jax-open";
@@ -49,7 +48,6 @@ export function createMenu({ engine, gameStorage, manager, offerStarterSave }) {
     setTimeout(() => location.reload(), RELOAD_DELAY_MS);
   }
 
-  /** Runs `mutate` on a copy of the save, backs up the career, writes it, then reloads so the game picks it up. */
   async function editSave(mutate) {
     const text = gameStorage.readSave();
     if (!text) return toast("No career found. Start one in the game first.", { error: true });
@@ -98,7 +96,6 @@ export function createMenu({ engine, gameStorage, manager, offerStarterSave }) {
     document.getElementById("canvas")?.focus();
   }
 
-  /** "/" cycles: button hidden, menu open, button shown. */
   function cycle() {
     if (mode === "closed") close("hidden");
     else if (mode === "hidden") open();

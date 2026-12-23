@@ -17,7 +17,6 @@ function exitNativeFullscreen() {
   return exit.call(document);
 }
 
-/** The game cannot render smaller than its minimum size, so below that it runs at the minimum and is scaled down. */
 function keepGameLegible(frame, host) {
   const view = host.ownerDocument.defaultView;
   const fit = () => {
@@ -78,7 +77,7 @@ function openInBlankTab() {
 
   const { document: doc } = tab;
   doc.head.innerHTML = '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">';
-  doc.title = "Retro Bowl Modded";
+  doc.title = gameFrame.title || document.title;
   doc.body.style.cssText = "margin:0;background:#000;overflow:hidden";
 
   const host = doc.createElement("div");
@@ -93,7 +92,6 @@ function openInBlankTab() {
   fullscreenOnFirstTap(frame, doc);
 }
 
-/** A new tab has no user activation of its own, so fullscreen starts on the first tap inside the game. */
 function fullscreenOnFirstTap(frame, doc) {
   frame.addEventListener("load", () => {
     frame.contentWindow.addEventListener(

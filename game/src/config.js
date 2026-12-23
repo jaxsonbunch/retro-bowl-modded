@@ -12,7 +12,6 @@ export const APP = Object.freeze({
   tickerMessage: "Mod made by Jaxson Bunch and available on GitHub :)",
 });
 
-/** localStorage keys. The game's own keys come first; the rest belong to the mod menu. */
 export const STORAGE_KEYS = Object.freeze({
   gameSaves: ["RetroBowl.0.savedata.ini", "RetroBowlModded.0.savedata.ini"],
   gameOptions: ["RetroBowl.0.optiondata.dat", "RetroBowlModded.0.optiondata.dat"],
@@ -27,7 +26,6 @@ export const VAULT = Object.freeze({
   maxNameLength: 32,
 });
 
-/** Position codes used by `position` in player records, verified against the in-game roster screen. */
 export const POSITIONS = Object.freeze([
   { code: 1, abbr: "QB", name: "Quarterback", side: "offense" },
   { code: 2, abbr: "RB", name: "Running Back", side: "offense" },
@@ -72,7 +70,6 @@ export const FACILITIES = Object.freeze([
 
 export const DRAFT_PICK_KEYS = Object.freeze(["draft_picks_0", "draft_picks_1", "draft_picks_2"]);
 
-/** Labels come straight from the game's own language file (ui_Difficulty0..4). */
 export const DIFFICULTIES = Object.freeze(["Dynamic", "Easy", "Medium", "Hard", "Extreme"]);
 
 export const TEAM_COLOR_SLOTS = Object.freeze([

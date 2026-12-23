@@ -6,7 +6,6 @@ import {
 } from "./bridge.js";
 import { FN, MIN_FN, VAR } from "./symbols.js";
 
-/** Cheats that must be re-applied every frame while a match runs. */
 const FRAME_CHEATS = ["freezeClock", "unlimitedDowns", "infiniteStamina", "autoStiffArm"];
 const FRAME_INTERVAL_MS = 33;
 const PREVIOUS_KEY = `${STORAGE_KEYS.gameplayMods}:previous`;
@@ -30,17 +29,12 @@ export const CHEAT_IDS = Object.freeze([
 
 const isTrue = (flag) => flag === true || flag === 1;
 
-/** You only ever play offense, so "your team" is whoever has the ball when it is your side's possession. */
 function userHasBall() {
   const match = activeMatch();
   return match ? match[VAR.possession] === match[VAR.humanTeam] : false;
 }
 const isOffense = (player) => isTrue(player[VAR.isOffense]);
 
-/**
- * Owns the cheat switches: wraps the game's scripts once, keeps the per-frame
- * cheats running only while one of them is on, and persists the switches.
- */
 export function createGameplayEngine(storage = window.localStorage) {
   const enabled = loadEnabled(storage);
   let frameTimer = null;
@@ -66,13 +60,11 @@ export function createGameplayEngine(storage = window.localStorage) {
 
   const anyOn = () => CHEAT_IDS.some((id) => enabled[id]) || enabled.playerSpeedMult > 1;
 
-  /** Turns everything off, remembering what was on so it can be turned back on. */
   function reset() {
     if (anyOn()) {
       try {
         storage.setItem(PREVIOUS_KEY, JSON.stringify(enabled));
       } catch {
-        // Not being able to remember just means "turn on" enables everything.
       }
     }
     for (const id of CHEAT_IDS) enabled[id] = false;
@@ -82,7 +74,6 @@ export function createGameplayEngine(storage = window.localStorage) {
     syncFrameLoop();
   }
 
-  /** Brings back whatever was on before "turn all off", or turns every cheat on if nothing was saved. */
   function restore() {
     let previous = null;
     try {
@@ -93,8 +84,6 @@ export function createGameplayEngine(storage = window.localStorage) {
     for (const id of CHEAT_IDS) setEnabled(id, previous ? previous[id] === true : true);
     if (previous && Number.isFinite(previous.playerSpeedMult)) setSpeed(previous.playerSpeedMult);
   }
-
-  // ------------------------------------------------------------------ hooks
 
   function wrap(name, handler) {
     const original = window[name];
@@ -145,7 +134,6 @@ export function createGameplayEngine(storage = window.localStorage) {
     return undefined;
   }
 
-  /** The game caps throw distance with min(distance, 100); let longer throws through. */
   function withUncappedMin(original, args) {
     const nativeMin = window[MIN_FN];
     if (typeof nativeMin !== "function") return original.apply(null, args);
@@ -157,8 +145,6 @@ export function createGameplayEngine(storage = window.localStorage) {
       window[MIN_FN] = nativeMin;
     }
   }
-
-  // ------------------------------------------------------------ clock cheat
 
   const captureClock = (match) =>
     match ? { minutes: match[VAR.minutes], seconds: match[VAR.seconds] } : null;
@@ -174,8 +160,6 @@ export function createGameplayEngine(storage = window.localStorage) {
     if (match[VAR.secondsRemaining] !== undefined) match[VAR.secondsRemaining] = totalSeconds;
     if (match[VAR.lastSeconds] !== undefined) match[VAR.lastSeconds] = totalSeconds;
   }
-
-  // ------------------------------------------------------------- frame loop
 
   function syncFrameLoop() {
     const needed = FRAME_CHEATS.some((id) => enabled[id]);
@@ -260,9 +244,6 @@ export function createGameplayEngine(storage = window.localStorage) {
     stiffArmCooldown = STIFF_ARM_COOLDOWN_FRAMES;
   }
 
-  // ---------------------------------------------------------------- actions
-
-  /** Each action reports whether it ran; false means the game was not in a state to accept it. */
   const actions = {
     giveTouchdown() {
       const match = activeMatch();
@@ -300,13 +281,11 @@ export function createGameplayEngine(storage = window.localStorage) {
     },
   };
 
-  /** Rotates the home-screen ticker between the vanilla message and the mod credit. */
   function installTicker(message) {
     if (typeof window[FN.tickerMessage] !== "function") return;
     window[FN.tickerMessage] = () => message;
   }
 
-  // A few cheats, and the speed boost, are patched straight into the game bundle and read this object.
   Object.defineProperty(enabled, "userOnOffense", { enumerable: false, get: userHasBall });
   window.JaxMods = enabled;
 
@@ -334,7 +313,6 @@ function loadEnabled(storage) {
     for (const id of CHEAT_IDS) if (typeof saved[id] === "boolean") enabled[id] = saved[id];
     if (Number.isFinite(saved.playerSpeedMult)) enabled.playerSpeedMult = clamp(saved.playerSpeedMult, LIMITS.speed.min, LIMITS.speed.max);
   } catch {
-    // Unreadable saved switches fall back to everything off.
   }
   return enabled;
 }

@@ -7,10 +7,6 @@ import { loadCareer, notice } from "./career.js";
 const positionOptions = POSITIONS.map((p) => ({ label: p.abbr, value: p.code }));
 const positionLabel = (code) => POSITIONS.find((p) => p.code === code)?.abbr ?? "??";
 
-/**
- * Lists one pool of players and edits the one you pick.
- * `pools` is [{ id, label }]; one pool shows no pool switcher.
- */
 export function playerBrowser(ctx, pools, emptyMessage) {
   const root = h("div");
   const state = { pool: pools[0].id, index: null };

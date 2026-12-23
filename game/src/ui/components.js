@@ -12,7 +12,6 @@ export function textField(value, { maxLength = 64, numeric = false, wide = false
   return { element, input, get: () => input.value };
 }
 
-/** A number box with - and + buttons. The raw text is returned so the model can validate it. */
 export function stepper(value, { step = 1, min = -Infinity, max = Infinity, wide = false } = {}) {
   const field = textField(value, { numeric: true, wide, maxLength: 12 });
   const nudge = (direction) => {
@@ -24,7 +23,6 @@ export function stepper(value, { step = 1, min = -Infinity, max = Infinity, wide
   return { element, get: () => field.get(), set: (next) => (field.input.value = String(next)) };
 }
 
-/** Steps through a fixed list of options, like the game's own selectors. */
 export function chooser(options, selected) {
   let index = Math.max(0, options.findIndex((option) => option.value === selected));
   const label = h("span", { class: "label" });
@@ -38,7 +36,6 @@ export function chooser(options, selected) {
   return { element, get: () => options[index].value };
 }
 
-/** A pixel slider with a value readout on the right. */
 export function slider({ value, min, max, step, format, onInput }) {
   const readout = h("span", { class: "readout" }, format(value));
   const input = h("input", { type: "range", min, max, step, value, oninput: () => {

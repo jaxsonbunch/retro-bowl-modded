@@ -1,16 +1,13 @@
 import { STORAGE_KEYS } from "../config.js";
 
-/** Keys the game itself writes: one save file and one options file per career slot. */
 export const GAME_KEY_PATTERN = /^RetroBowl(Modded)?\.\d+\.(savedata\.ini|optiondata\.dat)$/;
 
 const MIN_SAVE_LENGTH = 50;
 
-/** Reads and writes the career data the game keeps in localStorage. */
 export function createGameStorage(storage = window.localStorage) {
   const allKeys = () => Array.from({ length: storage.length }, (_, i) => storage.key(i));
   const gameKeys = () => allKeys().filter((key) => GAME_KEY_PATTERN.test(key));
 
-  /** The save key in use: the first known key holding a real save, else any key that looks like one. */
   function activeSaveKey() {
     const known = STORAGE_KEYS.gameSaves.find((key) => (storage.getItem(key) ?? "").length > MIN_SAVE_LENGTH);
     if (known) return known;
@@ -29,12 +26,10 @@ export function createGameStorage(storage = window.localStorage) {
       storage.setItem(activeSaveKey(), text);
     },
 
-    /** Every game key and value, ready to be stored or exported. */
     snapshot() {
       return Object.fromEntries(gameKeys().map((key) => [key, storage.getItem(key)]));
     },
 
-    /** Replaces all game data with the snapshot, restoring the previous data if writing fails. */
     replaceAll(snapshot) {
       const previous = this.snapshot();
       try {

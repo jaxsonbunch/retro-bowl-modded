@@ -2,13 +2,6 @@ import { VAULT } from "../config.js";
 
 const STORE_NAME = "records";
 
-/**
- * Durable storage for named save slots and backups. IndexedDB is used because
- * a career save is ~370 KB and localStorage (~5 MB, shared with the game)
- * would only hold a handful.
- *
- * Records: { id, kind: "slot" | "backup", name, createdAt, automatic, snapshot, summary }
- */
 export function createIndexedDbVault(databaseName = VAULT.databaseName) {
   let connection = null;
 

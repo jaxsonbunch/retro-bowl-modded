@@ -4,7 +4,6 @@
   font-display: block;
 }
 
-/* 1rem is one pixel of the game's 480x270 canvas, set from the window size in game.html */
 :root {
   --blue: #2c68ff;
   --blue-press: #2354d1;
@@ -42,7 +41,6 @@ div.gm4html5_div_class { margin: 0; padding: 0; border: 0; }
 }
 #jax-root { color: #fff; }
 
-/* The shared pixel frame: white border, blue fill, notched corners, hard shadow */
 .pix { --fill: var(--blue); --edge: #fff; position: relative; isolation: isolate; color: #fff; }
 .pix::before {
   content: ""; position: absolute; inset: 0; z-index: -2;

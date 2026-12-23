@@ -10,7 +10,6 @@ function topHostname() {
   }
 }
 
-/** True when the game is running on the official site, or inside a page of the official site. */
 export function onOfficialSite() {
   return APP.officialHosts.includes(location.hostname) && APP.officialHosts.includes(topHostname());
 }

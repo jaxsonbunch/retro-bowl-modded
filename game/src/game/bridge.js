@@ -1,10 +1,5 @@
 import { DIALOG_OBJECTS, FN, GLOBAL_MASTER_BALL, OBJECT, PAUSE_FLAG, VAR } from "./symbols.js";
 
-/**
- * The only module that reads or calls game globals. Every accessor tolerates
- * the game not being ready yet and returns an empty result instead of throwing.
- */
-
 const NO_INSTANCE = -4;
 const FIELD_PLAYER_SCAN_LIMIT = 140;
 
@@ -49,7 +44,6 @@ export const activeMatch = () => matches()[0] ?? null;
 const isMatch = (match) =>
   Boolean(match) && match[VAR.minutes] !== undefined && match[VAR.seconds] !== undefined && match[VAR.down] !== undefined;
 
-/** Field players are found once by probing object ids for instances that look like players. */
 function findFieldPlayerObjectIds() {
   if (fieldPlayerObjectIds?.length) return fieldPlayerObjectIds;
   const found = [];
@@ -91,12 +85,10 @@ export function closeHubDialogs(controller) {
   for (const objectId of DIALOG_OBJECTS) window[FN.closeDialog](controller, objectId);
 }
 
-/** Sets one value inside a game ds_map (the game's own attribute storage). */
 export function setMapValue(map, key, value) {
   if (typeof window[FN.mapSet] === "function") window[FN.mapSet](map, key, value);
 }
 
-/** Calls `visit` with every player map held by the teams' rosters and staff lists. */
 export function forEachTeamMember(visit) {
   const { listSize, listGet } = FN;
   if ([listSize, listGet, FN.mapSet].some((name) => typeof window[name] !== "function")) return;

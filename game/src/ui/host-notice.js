@@ -16,7 +16,6 @@ async function officialVersionDiffers() {
 const SHOW_MS = 7000;
 const FADE_MS = 600;
 
-/** Tells players on a copy of the game where the official one lives. Nothing shows on the official site. */
 export function showUnofficialHostNotice(root) {
   if (onOfficialSite()) return;
 

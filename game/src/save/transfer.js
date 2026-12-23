@@ -6,10 +6,6 @@ import { parseSave } from "./save-model.js";
 const MAX_IMPORT_CHARACTERS = 20_000_000;
 const SAVE_KEY_PATTERN = /savedata\.ini$/;
 
-/**
- * Export files keep the original `{ "localStorage": { ... } }` shape, so files
- * from earlier versions of the menu still import and new ones still load there.
- */
 export function buildExport(snapshot) {
   return JSON.stringify({
     app: APP.name,
@@ -19,10 +15,6 @@ export function buildExport(snapshot) {
   });
 }
 
-/**
- * Turns a user-supplied file into a snapshot of game data.
- * Accepts a JSON export (old or new) or a bare save file.
- */
 export function parseImport(text) {
   if (typeof text !== "string" || !text.trim()) return fail("That file is empty");
   if (text.length > MAX_IMPORT_CHARACTERS) return fail("That file is too large to be a Retro Bowl save");

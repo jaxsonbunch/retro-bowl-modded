@@ -6,6 +6,15 @@
 <title>Retro Bowl Modded: Play Free Online With a Mod Menu</title>
 <meta name="description" content="Play Retro Bowl Modded free in your browser. Built in mod menu to max out your coaching credits, edit your roster, and import or export saves. Works on phone and pc.">
 <meta name="author" content="Jaxson Bunch">
+<meta name="keywords" content="retro bowl modded, retro bowl mod menu, retro bowl mod, retro bowl hacked, retro bowl unlimited coaching credits, retro bowl max credits, retro bowl roster editor, retro bowl save editor, retro bowl unblocked, retro bowl free, play retro bowl online, retro bowl no download, retro bowl chromebook, retro bowl github, rbmod">
+<meta name="application-name" content="Retro Bowl Modded">
+<meta name="subject" content="Retro Bowl mod menu, free in your browser">
+<meta name="rating" content="general">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark">
+<link rel="alternate" hreflang="en" href="https://rbmod.tech/">
+<link rel="alternate" hreflang="x-default" href="https://rbmod.tech/">
+<meta name="format-detection" content="telephone=no">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://rbmod.tech/">
 
@@ -24,16 +33,16 @@
 <meta name="twitter:description" content="Play Retro Bowl Modded free in your browser with a built in mod menu. Works on phone and pc, no download.">
 <meta name="twitter:image" content="https://rbmod.tech/assets/og-image.png">
 
-<meta name="theme-color" content="#142f4d">
+<meta name="theme-color" content="#1c3350">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Retro Bowl Modded">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="manifest" href="site.webmanifest">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/icons/favicon-48.png">
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/dm-sans-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
 
 <script type="application/ld+json">
 {
@@ -83,9 +92,14 @@
 </script>
 </head>
 <body>
-<header class="site-header">
-  <h1>Retro Bowl Modded</h1>
-  <p><a href="https://github.com/jaxsonbunch">by jaxson bunch</a></p>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="/">rbmod.tech</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="/" aria-current="page">Retro Bowl Modded</a>
+    </nav>
+  </div>
 </header>
 
 <div class="page">
@@ -94,34 +108,41 @@
   </aside>
 
   <main class="main">
-    <div class="stage" id="stage">
-      <iframe id="game-frame" src="game/" title="Retro Bowl Modded" allow="fullscreen; autoplay; gamepad"></iframe>
-      <button class="stage-exit" id="exit-fullscreen" type="button" aria-label="Exit fullscreen">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-      </button>
-      <p class="rotate-hint">Turn your phone sideways for a bigger game</p>
-    </div>
-
-    <div class="bar">
-      <img class="bar-icon" src="assets/icons/icon-192.png" width="58" height="58" alt="Retro Bowl Modded icon">
-      <div class="bar-text">
-        <p class="bar-title">Retro Bowl Modded</p>
-        <p class="bar-description">A fan made version of Retro Bowl with<br>a built in mod menu.</p>
+    <div class="top">
+      <div class="col">
+        <section class="player">
+          <div class="stage" id="stage">
+            <iframe id="game-frame" src="/game/" title="Retro Bowl Modded" allow="fullscreen; autoplay; gamepad"></iframe>
+            <button class="stage-exit" id="exit-fullscreen" type="button" aria-label="Exit fullscreen">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+            </button>
+            <p class="rotate-hint">Turn your phone sideways for a bigger game</p>
+          </div>
+          <div class="strip" aria-hidden="true"></div>
+          <div class="bar">
+            <div class="bar-text">
+              <h1 class="bar-title">Retro Bowl Modded</h1>
+              <p class="bar-description">A fan made version of Retro Bowl with a built in mod menu.</p>
+            </div>
+            <div class="bar-actions">
+              <button class="pill" id="fullscreen-button" type="button">
+                <svg viewBox="3 3 18 18" aria-hidden="true"><path d="M3 3h6v2H5v4H3V3zm12 0h6v6h-2V5h-4V3zM3 15h2v4h4v2H3v-6zm16 0h2v6h-6v-2h4v-4z"/></svg>
+                <span>Fullscreen</span>
+              </button>
+              <button class="pill" id="blank-button" type="button">
+                <svg viewBox="3 3 18 18" aria-hidden="true"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+                <span>Open in about:blank</span>
+              </button>
+            </div>
+          </div>
+        </section>
+        <p class="install-tip" id="install-tip" hidden>On iPhone? Tap Share, then Add to Home Screen to play it like an app.</p>
+        <p class="notice" id="notice" role="status" hidden></p>
       </div>
-      <div class="bar-actions">
-        <button class="pill" id="fullscreen-button" type="button">
-          <svg viewBox="3 3 18 18" aria-hidden="true"><path d="M3 3h6v2H5v4H3V3zm12 0h6v6h-2V5h-4V3zM3 15h2v4h4v2H3v-6zm16 0h2v6h-6v-2h4v-4z"/></svg>
-          <span>Fullscreen</span>
-        </button>
-        <button class="pill" id="blank-button" type="button">
-          <svg viewBox="3 3 18 18" aria-hidden="true"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
-          <span>Open in about:blank</span>
-        </button>
-      </div>
+      <aside class="side" data-group>
+        <div class="slot" data-size="160x600" data-min-width="1000"></div>
+      </aside>
     </div>
-
-    <p class="install-tip" id="install-tip" hidden>On iPhone? Tap Share, then Add to Home Screen to play it like an app.</p>
-    <p class="notice" id="notice" role="status" hidden></p>
 
     <div class="slot-row" data-group>
       <p class="support-note">sorry about the ads, they help support the project</p>
@@ -139,18 +160,17 @@
 </div>
 
 <footer class="site-footer">
-  <p>Retro Bowl is owned and developed by <strong>New Star Games</strong>. This is an unofficial fan made project and is not affiliated with, endorsed by, or sponsored by New Star Games.</p>
+  <p>Retro Bowl is owned by their respective rights holders. rbmod.tech is an unofficial, independently operated project and is not affiliated with, endorsed by, or sponsored by New Star Games or Apple.</p>
   <div class="footer-links">
     <a href="https://github.com/jaxsonbunch/retro-bowl-modded">github repo</a>
     <a href="https://discord.gg/yh7SQ77Snf">discord</a>
   </div>
 </footer>
-
-<script type="module" src="src/site/launcher.js"></script>
+<script type="module" src="/src/site/nav.js"></script>
+<script type="module" src="/src/site/launcher.js"></script>
 <script type="module">
-  import { startAds } from "./src/site/ads.js";
+  import { startAds } from "/src/site/ads.js";
   if (!document.documentElement.classList.contains("is-app")) startAds();
 </script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b709982455c34b3d87c7cad8bc6c6081"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b709982455c34b3d87c7cad8bc6c6081"}'></script></body>
 </html>

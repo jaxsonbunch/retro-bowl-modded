@@ -1,21 +1,9 @@
-/**
- * Retro Bowl keeps a career in one INI-style string:
- *
- *   [savegame]
- *   coach_credit="999999"
- *   roster_0="9301000..."      <- hex-encoded GameMaker map, see ds-map.js
- *
- * SaveFile edits individual values and leaves every other line untouched,
- * so unrelated career data is never disturbed.
- */
-
 const FIELD_LINE = /^([A-Za-z0-9_]+)="([^"\r\n]*)"$/;
 const SECTION_HEADER = "[savegame]";
 
 export class SaveFileError extends Error {}
 
 export class SaveFile {
-  /** @param {string[]} lines @param {string} newline */
   constructor(lines, newline) {
     this.lines = lines;
     this.newline = newline;

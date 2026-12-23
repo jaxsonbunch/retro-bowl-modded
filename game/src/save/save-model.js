@@ -11,11 +11,6 @@ import {
   TEAM_COLOR_SLOTS,
 } from "../config.js";
 
-/**
- * Player lists in a save: your roster, the free agents you can sign, and the
- * draft class. The draft class only exists in a save that has reached the
- * offseason, and its record layout could not be checked against a real one.
- */
 export const PLAYER_POOLS = Object.freeze({
   roster: { countKey: "roster", recordPrefix: "roster_" },
   freeAgents: { countKey: "storelist", recordPrefix: "storelist_" },
@@ -26,9 +21,6 @@ const REQUIRED_POOLS = ["roster", "freeAgents"];
 
 const TEAM_RECORD_PREFIX = "teamlist_";
 
-// ---------------------------------------------------------------- validation
-
-/** Parses and sanity-checks save text. Every record we edit must decode, or the save is rejected. */
 export function parseSave(text) {
   let save;
   try {
@@ -60,8 +52,6 @@ export function describeSave(text) {
   };
 }
 
-// ----------------------------------------------------------------- franchise
-
 export function readFranchise(save) {
   return {
     credits: save.getNumber("coach_credit"),
@@ -75,7 +65,6 @@ export function readFranchise(save) {
   };
 }
 
-/** Applies the supplied franchise fields. Nothing is written unless every field is valid. */
 export function writeFranchise(save, edit) {
   const checks = [];
   const field = (name, run) => {
@@ -109,8 +98,6 @@ function commit(save, checks) {
   for (const check of checks) for (const [key, value] of check.value) save.set(key, value);
   return ok(true);
 }
-
-// ------------------------------------------------------------------- players
 
 export function countRecords(save, pool) {
   const { recordPrefix } = PLAYER_POOLS[pool];
@@ -146,7 +133,6 @@ export function readPlayer(save, pool, index) {
   };
 }
 
-/** Validates the whole edit, then writes only the fields that changed. */
 export function writePlayer(save, pool, index, edit) {
   const prefix = PLAYER_POOLS[pool].recordPrefix;
   const map = loadRecord(save, prefix, index);
@@ -188,8 +174,6 @@ function validatePlayerEdit(edit) {
   }
   return ok(updates);
 }
-
-// --------------------------------------------------------------------- teams
 
 export function listTeams(save) {
   const count = save.getNumber("teamlist");
@@ -238,8 +222,6 @@ function validateAbbreviation(raw) {
   }
   return ok(text);
 }
-
-// ------------------------------------------------------------------- helpers
 
 function loadRecord(save, prefix, index) {
   const hex = save.get(`${prefix}${index}`);

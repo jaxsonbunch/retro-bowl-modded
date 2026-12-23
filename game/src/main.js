@@ -60,7 +60,6 @@ function startMenu() {
   if (!localStorage.getItem(STORAGE_KEYS.starterPrompted) && !gameStorage.readSave()) offerStarterSave();
 }
 
-/** The game defines its scripts as it boots, so keep wrapping until they all exist. */
 function keepGameHooked(engine) {
   let tickerSet = false;
   setInterval(() => {

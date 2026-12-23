@@ -1,17 +1,3 @@
-/**
- * Codec for GameMaker `ds_map_write` blobs, as stored (hex-encoded) inside
- * Retro Bowl saves for every player, team and staff record.
- *
- * Layout (all integers little-endian):
- *   magic    93 01 00 00
- *   count    u32
- *   entries  count × (key value), where each of key and value is
- *              type u32 (0 = f64 number, 1 = string)
- *              number: f64            string: length u32 + bytes
- *
- * Strings are handled as latin1 so decoding and re-encoding is byte-exact.
- */
-
 const MAGIC = [0x93, 0x01, 0x00, 0x00];
 const TYPE_NUMBER = 0;
 const TYPE_STRING = 1;
@@ -19,7 +5,6 @@ const TYPE_STRING = 1;
 export class DsMapError extends Error {}
 
 export class DsMap {
-  /** @param {Array<[string, number|string]>} entries */
   constructor(entries) {
     this.entries = entries;
   }
@@ -37,7 +22,6 @@ export class DsMap {
     return entry ? entry[1] : fallback;
   }
 
-  /** Updates a key in place, keeping its original type, or appends it. */
   set(key, value) {
     const entry = this.entries.find(([k]) => k === key);
     if (!entry) {

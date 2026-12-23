@@ -3,20 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<base href="/retro-bowl-modded/">
 <title>Page Not Found | Retro Bowl Modded</title>
 <meta name="description" content="That page does not exist. Head back and play Retro Bowl Modded free in your browser.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#142f4d">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/icons/favicon-48.png">
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/dm-sans-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<meta name="theme-color" content="#1c3350">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-<header class="site-header">
-  <h1>Retro Bowl Modded</h1>
-  <p><a href="https://github.com/jaxsonbunch">by jaxson bunch</a></p>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="/">rbmod.tech</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="/">Retro Bowl Modded</a>
+    </nav>
+  </div>
 </header>
 
 <div class="page">
@@ -28,7 +32,7 @@
     <div class="message">
       <h2>404</h2>
       <p>That page doesn't exist. The game is right where you left it.</p>
-      <a class="pill" href="./">Play Retro Bowl Modded</a>
+      <a class="pill" href="/">Play Retro Bowl Modded</a>
     </div>
 
     <div class="slot-row" data-group>
@@ -47,16 +51,16 @@
 </div>
 
 <footer class="site-footer">
-  <p>Retro Bowl is owned and developed by <strong>New Star Games</strong>. This is an unofficial fan made project and is not affiliated with, endorsed by, or sponsored by New Star Games.</p>
+  <p>Retro Bowl is owned by their respective rights holders. rbmod.tech is an unofficial, independently operated project and is not affiliated with, endorsed by, or sponsored by New Star Games or Apple.</p>
   <div class="footer-links">
     <a href="https://github.com/jaxsonbunch/retro-bowl-modded">github repo</a>
     <a href="https://discord.gg/yh7SQ77Snf">discord</a>
   </div>
 </footer>
+<script type="module" src="/src/site/nav.js"></script>
 <script type="module">
-  import { startAds } from "./src/site/ads.js";
+  import { startAds } from "/src/site/ads.js";
   startAds();
 </script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b709982455c34b3d87c7cad8bc6c6081"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b709982455c34b3d87c7cad8bc6c6081"}'></script></body>
 </html>

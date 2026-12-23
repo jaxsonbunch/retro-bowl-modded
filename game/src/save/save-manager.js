@@ -2,11 +2,6 @@ import { VAULT } from "../config.js";
 import { fail, ok, validateName } from "../core/validation.js";
 import { describeSave } from "./save-model.js";
 
-/**
- * Slots are named saves the player keeps on purpose. Backups are automatic
- * safety copies taken before anything overwrites the current career; only the
- * newest VAULT.maxBackups are kept.
- */
 export function createSaveManager({ gameStorage, vault, now = () => Date.now(), makeId = () => crypto.randomUUID() }) {
   const summarize = (snapshot) => {
     for (const [key, text] of Object.entries(snapshot)) {
@@ -40,7 +35,6 @@ export function createSaveManager({ gameStorage, vault, now = () => Date.now(), 
     return backup;
   }
 
-  /** Replaces the live career with `snapshot`, backing up the current one first. */
   async function load(snapshot, reason) {
     await createBackup(reason);
     gameStorage.replaceAll(snapshot);
@@ -61,7 +55,6 @@ export function createSaveManager({ gameStorage, vault, now = () => Date.now(), 
       return ok(await store("slot", name.value, snapshot));
     },
 
-    /** Stores an already-validated snapshot (for example from an imported file) as a new slot. */
     async addSlot(rawName, snapshot) {
       const name = validName(rawName);
       return name.ok ? ok(await store("slot", name.value, snapshot)) : name;
@@ -96,7 +89,6 @@ export function createSaveManager({ gameStorage, vault, now = () => Date.now(), 
       await vault.delete(id);
     },
 
-    /** Loads a slot or backup into the game. Returns the backup made of what it replaced. */
     async restore(id) {
       const record = await vault.get(id);
       if (!record) return fail("That save no longer exists");
@@ -104,7 +96,6 @@ export function createSaveManager({ gameStorage, vault, now = () => Date.now(), 
       return ok(record);
     },
 
-    /** Loads imported game data into the game, after backing up the current career. */
     async loadImported(snapshot) {
       try {
         await load(snapshot, "Before import");

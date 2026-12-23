@@ -1,4 +1,3 @@
-/** Tiny element builder: h("button", { class: "btn", onclick }, "Label") */
 export function h(tag, props, ...children) {
   const element = document.createElement(tag);
   for (const [name, value] of Object.entries(props ?? {})) {

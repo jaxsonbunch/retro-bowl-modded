@@ -21,11 +21,6 @@ const FAILURE_REASONS = {
   timeout: "the ad script never finished loading",
 };
 
-/**
- * A slot is only on the page while its ad is loading or showing, and it is always visible and in normal layout,
- * because ad networks refuse to serve into units that are hidden or off screen. It leaves the page again if
- * its ad fails. The CSS shows a group of slots only while one of them is loading or live.
- */
 function setState(slot, state) {
   if (state) slot.dataset.state = state;
   else delete slot.dataset.state;
@@ -44,7 +39,6 @@ async function networkIsReachable() {
   }
 }
 
-/** Resolves with how the banner ended: "rendered", "script-failed", "script-loaded" (loaded but drew nothing) or "timeout". */
 function whenFrameRenders(frame) {
   return new Promise((resolve) => {
     let scriptState = "timeout";
