@@ -365,6 +365,9 @@
   if(typeof originalSetUpPlay==='function') {
     root.gml_Script_s_set_up_play=function(cont,other,force) {
       restoreReturnTry(cont);
+      // A new snap ends any kick. The native setup clears this too late
+      // for the checks below, which would leave the offense live.
+      if(cont)cont.gmlkicking=0;
       if (root.RBC27.modifiers('gameplay.beforeSnap').apply(false,{cont:cont,other:other,force:force})) return;
       var cpuTry=simCpuTwoPoint(cont)&&Number(cont.gmldown)===6&&Number(cont.gmlkicking)===0;
       if((!simPossession(cont)&&!cpuTry) ||

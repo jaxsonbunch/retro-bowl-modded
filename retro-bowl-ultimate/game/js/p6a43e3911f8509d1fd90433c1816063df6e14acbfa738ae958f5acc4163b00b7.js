@@ -260,8 +260,12 @@
     c.gmltap_msg='';
     c.gmllast_stage=c.gmlcomm_stage;
     var undo=r ? selectLineup(c,r,true) : taggedLineup(c,'K');
+    // QB mode makes the native setup score the kick itself. A career
+    // kicker takes it live, so lift that only while the formation is built.
+    var m=C.master(), qbMode=m?m.gmlqb_mode:0;
+    if(m)m.gmlqb_mode=0;
     try { root.gml_Script_s_set_up_fieldgoal(c,other,kind); }
-    finally { if(undo)undo(); }
+    finally { if(m)m.gmlqb_mode=qbMode; if(undo)undo(); }
     if(Number(c.gmlkicking)!==kind)return false;
     // In exhibition and college modes the native setup assumes a live
     // caller. When we came from commentary, advance the new formation
@@ -376,7 +380,13 @@
   });
   RBC27.modifiers('defense.selectionPlayers').add(OWNER,function(players,ctx){
     if(!isDefense(position()))return players;
-    return players.filter(function(p){return mine(p,ctx.cont);}).slice(0,1);
+    // The candidate list only holds linebackers and defensive backs, so look
+    // through the whole defense for the career player (linemen included).
+    var field=root.GetWithArray(root.YYASSET_REF(0x6d))||[];
+    var own=field.filter(function(p){return p&&!p.gmloffense&&mine(p,ctx.cont);});
+    // Keep the normal choices if the player is not out there, so the snap
+    // can always be started.
+    return own.length?own.slice(0,1):players;
   });
   RBC27.modifiers('gameplay.phase').add(OWNER,function(enabled,ctx){
     var pos=position();if(!pos)return enabled;
