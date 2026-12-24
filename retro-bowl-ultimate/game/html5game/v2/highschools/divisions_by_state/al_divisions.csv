@@ -1,0 +1,53 @@
+division_name,state_id,league_id,conf_id
+AL 6A Region 1,1,1,196
+AL 6A Region 2,1,1,197
+AL 6A Region 3,1,1,198
+AL 6A Region 4,1,1,199
+AL 5A Region 1,1,2,200
+AL 5A Region 2,1,2,201
+AL 5A Region 3,1,2,202
+AL 5A Region 4,1,2,203
+AL 5A Region 5,1,2,204
+AL 5A Region 6,1,2,205
+AL 5A Region 7,1,2,206
+AL 5A Region 8,1,2,207
+AL 4A Region 1,1,3,208
+AL 4A Region 2,1,3,209
+AL 4A Region 3,1,3,210
+AL 4A Region 4,1,3,211
+AL 4A Region 5,1,3,212
+AL 4A Region 6,1,3,213
+AL 4A Region 7,1,3,214
+AL 4A Region 8,1,3,215
+AL 3A Region 1,1,4,216
+AL 3A Region 2,1,4,217
+AL 3A Region 3,1,4,218
+AL 3A Region 4,1,4,219
+AL 3A Region 5,1,4,220
+AL 3A Region 6,1,4,221
+AL 3A Region 7,1,4,222
+AL 3A Region 8,1,4,223
+AL 2A Region 1,1,5,224
+AL 2A Region 2,1,5,225
+AL 2A Region 3,1,5,226
+AL 2A Region 4,1,5,227
+AL 2A Region 5,1,5,228
+AL 2A Region 6,1,5,229
+AL 2A Region 7,1,5,230
+AL 2A Region 8,1,5,231
+AL 1A Region 1,1,6,232
+AL 1A Region 2,1,6,233
+AL 1A Region 3,1,6,234
+AL 1A Region 4,1,6,235
+AL 1A Region 5,1,6,236
+AL 1A Region 6,1,6,237
+AL 1A Region 7,1,6,238
+AL 1A Region 8,1,6,239
+AL AHSAA AA Region 1,1,7,3180
+AL AHSAA AA Region 2,1,7,3181
+AL AHSAA A Region 1,1,8,3182
+AL AHSAA A Region 2,1,8,3183
+AL AHSAA A Region 3,1,8,3184
+AL AHSAA A Region 4,1,8,3185
+AL AHSAA 1A Non-Region,1,6,3186
+AL AHSAA 2A Non-Region,1,5,3187

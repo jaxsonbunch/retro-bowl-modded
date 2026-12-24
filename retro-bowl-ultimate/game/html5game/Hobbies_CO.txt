@@ -1,0 +1,22 @@
+uid	Society	Unknown	Unspecified	HBU	Ivy	Military	Religious
+0	None	2	2	2	2	2	2
+1	Fishing	2	2	2	2	2	2
+2	Golf	2	2	2	2	2	2
+3	Video Games	2	2	2	2	2	2
+4	Cooking	2	2	2	2	2	2
+5	Music	2	2	2	2	2	2
+6	Reading	2	2	2	2	2	2
+7	Chess	2	2	2	2	2	2
+8	Hiking	2	2	2	2	2	2
+9	Photography	2	2	2	2	2	2
+10	Bowling	2	2	2	2	2	2
+11	Basketball	2	2	2	2	2	2
+12	Hunting	2	2	2	2	2	2
+13	Volunteering	2	2	2	2	2	2
+14	Film	2	2	2	2	2	2
+15	Cars	2	2	2	2	2	2
+16	Painting	2	2	2	2	2	2
+1000	Alpha Club	1	1	1	1	1	1
+1001	Delta House	1	1	1	1	1	1
+1002	Sigma House	1	1	1	1	1	1
+1003	Kappa Society	1	1	1	1	1	1

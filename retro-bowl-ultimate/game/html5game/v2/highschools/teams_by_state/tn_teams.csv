@@ -1,0 +1,345 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+1662,42,1,240,Dobyns-Bennett,Kingsport,Indians,DI-6A,TSSAA Region 1 (DI-6A),Maroon,Gray,#800000,#808080,TRUE
+1663,42,1,240,Jefferson County,Dandridge,Patriots,DI-6A,TSSAA Region 1 (DI-6A),Red,White,#C8102E,#FFFFFF,TRUE
+1664,42,1,240,Morristown-Hamblen High School East,Morristown,Hurricanes,DI-6A,TSSAA Region 1 (DI-6A),Orange,White,#F56600,#FFFFFF,TRUE
+1665,42,1,240,Science Hill,Johnson City,Hilltoppers,DI-6A,TSSAA Region 1 (DI-6A),Maroon,Gold,#800000,#FFD700,TRUE
+1666,42,1,240,West Ridge,Blountville,Wolves,DI-6A,TSSAA Region 1 (DI-6A),Royal Blue,Gray,#0033A0,#808080,TRUE
+1667,42,1,241,Bearden,Knoxville,Bulldogs,DI-6A,TSSAA Region 2 (DI-6A),Maroon,Gray,#800000,#808080,TRUE
+1668,42,1,241,Bradley Central,Cleveland,Bears,DI-6A,TSSAA Region 2 (DI-6A),Gold,Black,#FFD700,#000000,TRUE
+1669,42,1,241,Cleveland,Cleveland,Blue Raiders,DI-6A,TSSAA Region 2 (DI-6A),Blue,White,#003DA5,#FFFFFF,TRUE
+1670,42,1,241,Farragut,Knoxville,Admirals,DI-6A,TSSAA Region 2 (DI-6A),Navy Blue,Gray,#002D62,#808080,TRUE
+1671,42,1,241,Hardin Valley Academy,Knoxville,Hawks,DI-6A,TSSAA Region 2 (DI-6A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+1672,42,1,241,Maryville,Maryville,Rebels,DI-6A,TSSAA Region 2 (DI-6A),Red,Black,#C8102E,#000000,TRUE
+1673,42,1,241,Oak Ridge,Oak Ridge,Wildcats,DI-6A,TSSAA Region 2 (DI-6A),Cardinal,Gray,#9D2235,#808080,TRUE
+1674,42,1,242,Blackman,Murfreesboro,Blaze,DI-6A,TSSAA Region 3 (DI-6A),Navy Blue,Orange,#002D62,#F56600,TRUE
+1675,42,1,242,LaVergne,La Vergne,Wolverines,DI-6A,TSSAA Region 3 (DI-6A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+1676,42,1,242,Oakland,Murfreesboro,Patriots,DI-6A,TSSAA Region 3 (DI-6A),Red,White,#C8102E,#FFFFFF,TRUE
+1677,42,1,242,Riverdale,Murfreesboro,Warriors,DI-6A,TSSAA Region 3 (DI-6A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+1678,42,1,242,Rockvale,Rockvale,Rockets,DI-6A,TSSAA Region 3 (DI-6A),Royal Blue,Columbia Blue,#0033A0,#9BCBEB,TRUE
+1679,42,1,242,Siegel,Murfreesboro,Stars,DI-6A,TSSAA Region 3 (DI-6A),Navy Blue,Teal,#002D62,#008C95,TRUE
+1680,42,1,242,Smyrna,Smyrna,Bulldogs,DI-6A,TSSAA Region 3 (DI-6A),Purple,Gold,#582C83,#FFD700,TRUE
+1681,42,1,242,Stewarts Creek,Smyrna,Red Hawks,DI-6A,TSSAA Region 3 (DI-6A),Red,Black,#C8102E,#000000,TRUE
+1682,42,1,243,Cookeville,Cookeville,Cavaliers,DI-6A,TSSAA Region 4 (DI-6A),Red,White,#C8102E,#FFFFFF,TRUE
+1683,42,1,243,Gallatin,Gallatin,Green Wave,DI-6A,TSSAA Region 4 (DI-6A),Green,Gold,#00843D,#FFD700,TRUE
+1684,42,1,243,Green Hill,Mt. Juliet,Hawks,DI-6A,TSSAA Region 4 (DI-6A),Green,White,#00843D,#FFFFFF,TRUE
+1685,42,1,243,Lebanon,Lebanon,Blue Devils,DI-6A,TSSAA Region 4 (DI-6A),Blue,White,#003DA5,#FFFFFF,TRUE
+1686,42,1,243,Mt. Juliet,Mt. Juliet,Golden Bears,DI-6A,TSSAA Region 4 (DI-6A),Vegas Gold,Black,#C5B358,#000000,TRUE
+1687,42,1,243,Wilson Central,Lebanon,Wildcats,DI-6A,TSSAA Region 4 (DI-6A),Blue,Gold,#003DA5,#FFD700,TRUE
+1688,42,1,244,Antioch,Antioch,Bears,DI-6A,TSSAA Region 5 (DI-6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1689,42,1,244,Cane Ridge,Antioch,Ravens,DI-6A,TSSAA Region 5 (DI-6A),Purple,Black,#582C83,#000000,TRUE
+1690,42,1,244,Clarksville,Clarksville,Wildcats,DI-6A,TSSAA Region 5 (DI-6A),Purple,Gold,#582C83,#FFD700,TRUE
+1691,42,1,244,John Overton,Nashville,Bobcats,DI-6A,TSSAA Region 5 (DI-6A),Red,Black,#C8102E,#000000,TRUE
+1692,42,1,244,McGavock,Nashville,Raiders,DI-6A,TSSAA Region 5 (DI-6A),Red,White,#C8102E,#FFFFFF,TRUE
+1693,42,1,244,Rossview,Clarksville,Hawks,DI-6A,TSSAA Region 5 (DI-6A),Red,Gold,#C8102E,#FFD700,TRUE
+1694,42,1,244,West Creek,Clarksville,Coyotes,DI-6A,TSSAA Region 5 (DI-6A),Maroon,Silver,#800000,#C0C0C0,TRUE
+1695,42,1,245,Brentwood,Brentwood,Bruins,DI-6A,TSSAA Region 6 (DI-6A),Blue,Gold,#003DA5,#FFD700,TRUE
+1696,42,1,245,Coffee County Central,Manchester,Raiders,DI-6A,TSSAA Region 6 (DI-6A),Red,Black,#C8102E,#000000,TRUE
+1697,42,1,245,Franklin,Franklin,Admirals,DI-6A,TSSAA Region 6 (DI-6A),Maroon,White,#800000,#FFFFFF,TRUE
+1698,42,1,245,Independence,Thompson's Station,Eagles,DI-6A,TSSAA Region 6 (DI-6A),Navy Blue,Forest Green,#002D62,#006341,TRUE
+1699,42,1,245,Ravenwood,Brentwood,Raptors,DI-6A,TSSAA Region 6 (DI-6A),Red,Black,#C8102E,#000000,TRUE
+1700,42,1,245,Shelbyville Central,Shelbyville,Golden Eagles,DI-6A,TSSAA Region 6 (DI-6A),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+1701,42,1,245,Summit,Spring Hill,Spartans,DI-6A,TSSAA Region 6 (DI-6A),Navy Blue,Orange,#002D62,#F56600,TRUE
+1702,42,1,246,Arlington,Arlington,Tigers,DI-6A,TSSAA Region 7 (DI-6A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+1703,42,1,246,Bartlett,Bartlett,Panthers,DI-6A,TSSAA Region 7 (DI-6A),Blue,Red,#003DA5,#C8102E,TRUE
+1704,42,1,246,Collierville,Collierville,Dragons,DI-6A,TSSAA Region 7 (DI-6A),Maroon,White,#800000,#FFFFFF,TRUE
+1705,42,1,246,Cordova,Cordova,Wolves,DI-6A,TSSAA Region 7 (DI-6A),Forest Green,Black,#006341,#000000,TRUE
+1706,42,1,246,Houston,Germantown,Mustangs,DI-6A,TSSAA Region 7 (DI-6A),Black,Silver,#000000,#C0C0C0,TRUE
+1707,42,1,247,Germantown,Germantown,Red Devils,DI-6A,TSSAA Region 8 (DI-6A),Red,White,#C8102E,#FFFFFF,TRUE
+1708,42,1,247,Southwind,Memphis,Jaguars,DI-6A,TSSAA Region 8 (DI-6A),Purple,Black,#582C83,#000000,TRUE
+1709,42,1,247,White Station,Memphis,Spartans,DI-6A,TSSAA Region 8 (DI-6A),Green,Gray,#00843D,#808080,TRUE
+1710,42,1,247,Whitehaven,Memphis,Tigers,DI-6A,TSSAA Region 8 (DI-6A),Gold,Black,#FFD700,#000000,TRUE
+1711,42,2,248,Cocke County,Newport,Fighting Cocks,DI-5A,TSSAA Region 1 (DI-5A),Red,Black,#C8102E,#000000,TRUE
+1712,42,2,248,Daniel Boone,Gray,Trailblazers,DI-5A,TSSAA Region 1 (DI-5A),Scarlet,Old Gold,#CC0022,#CFB53B,TRUE
+1713,42,2,248,David Crockett,Jonesborough,Pioneers,DI-5A,TSSAA Region 1 (DI-5A),Brown,Gold,#5C4033,#FFD700,TRUE
+1714,42,2,248,Morristown-Hamblen High School West,Morristown,Trojans,DI-5A,TSSAA Region 1 (DI-5A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+1715,42,2,248,Sevier County,Sevierville,Smoky Bears,DI-5A,TSSAA Region 1 (DI-5A),Purple,White,#582C83,#FFFFFF,TRUE
+1716,42,2,248,Tennessee,Bristol,Vikings,DI-5A,TSSAA Region 1 (DI-5A),Maroon,White,#800000,#FFFFFF,TRUE
+1717,42,2,249,Campbell County,Jacksboro,Cougars,DI-5A,TSSAA Region 2 (DI-5A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+1718,42,2,249,Clinton,Clinton,Dragons,DI-5A,TSSAA Region 2 (DI-5A),Orange,Black,#F56600,#000000,TRUE
+1719,42,2,249,Karns,Knoxville,Beavers,DI-5A,TSSAA Region 2 (DI-5A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1720,42,2,249,Knoxville Central,Knoxville,Bobcats,DI-5A,TSSAA Region 2 (DI-5A),Red,Black,#C8102E,#000000,TRUE
+1721,42,2,249,Knoxville Halls,Knoxville,Red Devils,DI-5A,TSSAA Region 2 (DI-5A),Red,White,#C8102E,#FFFFFF,TRUE
+1722,42,2,249,Powell,Powell,Panthers,DI-5A,TSSAA Region 2 (DI-5A),Orange,Black,#F56600,#000000,TRUE
+1723,42,2,249,West,Knoxville,Rebels,DI-5A,TSSAA Region 2 (DI-5A),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+1724,42,2,249,William Blount,Maryville,Governors,DI-5A,TSSAA Region 2 (DI-5A),Blue,Orange,#003DA5,#F56600,TRUE
+1725,42,2,250,East Hamilton,Ooltewah,Hurricanes,DI-5A,TSSAA Region 3 (DI-5A),Kelly Green,Black,#00843D,#000000,TRUE
+1726,42,2,250,Lenoir City,Lenoir City,Panthers,DI-5A,TSSAA Region 3 (DI-5A),Orange,Black,#F56600,#000000,TRUE
+1727,42,2,250,McMinn County,Athens,Cherokees,DI-5A,TSSAA Region 3 (DI-5A),Gold,Black,#FFD700,#000000,TRUE
+1728,42,2,250,Ooltewah,Ooltewah,Owls,DI-5A,TSSAA Region 3 (DI-5A),Red,Gray,#C8102E,#808080,TRUE
+1729,42,2,250,Rhea County,Evensville,Eagles,DI-5A,TSSAA Region 3 (DI-5A),Kelly Green,Gold,#00843D,#FFD700,TRUE
+1730,42,2,250,Soddy Daisy,Soddy-Daisy,Trojans,DI-5A,TSSAA Region 3 (DI-5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+1731,42,2,250,Walker Valley,Cleveland,Mustangs,DI-5A,TSSAA Region 3 (DI-5A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+1732,42,2,251,Columbia Central,Columbia,Lions,DI-5A,TSSAA Region 4 (DI-5A),Purple,Gold,#582C83,#FFD700,TRUE
+1733,42,2,251,Franklin County,Winchester,Rebels,DI-5A,TSSAA Region 4 (DI-5A),Blue,Gray,#003DA5,#808080,TRUE
+1734,42,2,251,Lawrence County,Lawrenceburg,Wildcats,DI-5A,TSSAA Region 4 (DI-5A),Purple,Gold,#582C83,#FFD700,TRUE
+1735,42,2,251,Lincoln County,Fayetteville,Falcons,DI-5A,TSSAA Region 4 (DI-5A),Red,White,#C8102E,#FFFFFF,TRUE
+1736,42,2,251,Tullahoma,Tullahoma,Wildcats,DI-5A,TSSAA Region 4 (DI-5A),Cardinal,Black,#9D2235,#000000,TRUE
+1737,42,2,252,Centennial,Franklin,Cougars,DI-5A,TSSAA Region 5 (DI-5A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+1738,42,2,252,Hillsboro,Nashville,Burros,DI-5A,TSSAA Region 5 (DI-5A),Green,Gold,#00843D,#FFD700,TRUE
+1739,42,2,252,James Lawson,Nashville,Lightning,DI-5A,TSSAA Region 5 (DI-5A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+1740,42,2,252,Nolensville,Nolensville,Knights,DI-5A,TSSAA Region 5 (DI-5A),Royal Blue,Black,#0033A0,#000000,TRUE
+1741,42,2,252,Page,Franklin,Patriots,DI-5A,TSSAA Region 5 (DI-5A),Blue,White,#003DA5,#FFFFFF,TRUE
+1742,42,2,253,Beech Senior,Hendersonville,Buccaneers,DI-5A,TSSAA Region 6 (DI-5A),Navy Blue,Orange,#002D62,#F56600,TRUE
+1743,42,2,253,Hendersonville,Hendersonville,Commandos,DI-5A,TSSAA Region 6 (DI-5A),Gold,Black,#FFD700,#000000,TRUE
+1744,42,2,253,Hunters Lane,Nashville,Warriors,DI-5A,TSSAA Region 6 (DI-5A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+1745,42,2,253,Portland,Portland,Panthers,DI-5A,TSSAA Region 6 (DI-5A),Purple,White,#582C83,#FFFFFF,TRUE
+1746,42,2,253,Station Camp,Gallatin,Bison,DI-5A,TSSAA Region 6 (DI-5A),Maroon,Gray,#800000,#808080,TRUE
+1747,42,2,254,Dickson County,Dickson,Cougars,DI-5A,TSSAA Region 7 (DI-5A),Navy Blue,Orange,#002D62,#F56600,TRUE
+1748,42,2,254,Henry County,Paris,Patriots,DI-5A,TSSAA Region 7 (DI-5A),Red,White,#C8102E,#FFFFFF,TRUE
+1749,42,2,254,Kenwood,Clarksville,Knights,DI-5A,TSSAA Region 7 (DI-5A),Gold,Black,#FFD700,#000000,TRUE
+1750,42,2,254,Kirkwood,Clarksville,Cobras,DI-5A,TSSAA Region 7 (DI-5A),Navy Blue,Orange,#002D62,#F56600,TRUE
+1751,42,2,254,Northeast,Clarksville,Eagles,DI-5A,TSSAA Region 7 (DI-5A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+1752,42,2,254,Northwest,Clarksville,Vikings,DI-5A,TSSAA Region 7 (DI-5A),Green,Gold,#00843D,#FFD700,TRUE
+1753,42,2,255,Brighton,Brighton,Cardinals,DI-5A,TSSAA Region 8 (DI-5A),Red,White,#C8102E,#FFFFFF,TRUE
+1754,42,2,255,Kingsbury,Memphis,Falcons,DI-5A,TSSAA Region 8 (DI-5A),Maroon,White,#800000,#FFFFFF,TRUE
+1755,42,2,255,Memphis Central,Memphis,Warriors,DI-5A,TSSAA Region 8 (DI-5A),Green,Old Gold,#00843D,#CFB53B,TRUE
+1756,42,2,255,Munford,Munford,Cougars,DI-5A,TSSAA Region 8 (DI-5A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+1757,42,2,255,Overton,Memphis,Wolverines,DI-5A,TSSAA Region 8 (DI-5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1758,42,3,256,Cherokee,Rogersville,Chiefs,DI-4A,TSSAA Region 1 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1759,42,3,256,Elizabethton,Elizabethton,Fighting Cyclones,DI-4A,TSSAA Region 1 (DI-4A),Burnt Orange,Black,#BF5700,#000000,TRUE
+1760,42,3,256,Grainger,Rutledge,Grizzlies,DI-4A,TSSAA Region 1 (DI-4A),Navy Blue,Orange,#002D62,#F56600,TRUE
+1761,42,3,256,Greeneville,Greeneville,Greene Devils,DI-4A,TSSAA Region 1 (DI-4A),Green,White,#00843D,#FFFFFF,TRUE
+1762,42,3,256,Northview Academy,Kodak,Cougars,DI-4A,TSSAA Region 1 (DI-4A),Green,Gold,#00843D,#FFD700,TRUE
+1763,42,3,256,Seymour,Seymour,Eagles,DI-4A,TSSAA Region 1 (DI-4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+1764,42,3,256,Sullivan East,Bluff City,Patriots,DI-4A,TSSAA Region 1 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1765,42,3,256,Volunteer,Church Hill,Falcons,DI-4A,TSSAA Region 1 (DI-4A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+1766,42,3,257,Alcoa,Alcoa,Tornadoes,DI-4A,TSSAA Region 2 (DI-4A),Maroon,Silver,#800000,#C0C0C0,TRUE
+1767,42,3,257,Anderson County,Clinton,Mavericks,DI-4A,TSSAA Region 2 (DI-4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+1768,42,3,257,Carter,Strawberry Plains,Hornets,DI-4A,TSSAA Region 2 (DI-4A),Green,White,#00843D,#FFFFFF,TRUE
+1769,42,3,257,Fulton,Knoxville,Falcons,DI-4A,TSSAA Region 2 (DI-4A),Maroon,White,#800000,#FFFFFF,TRUE
+1770,42,3,257,Gibbs,Corryton,Eagles,DI-4A,TSSAA Region 2 (DI-4A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+1771,42,3,257,Heritage,Maryville,Mountaineers,DI-4A,TSSAA Region 2 (DI-4A),Scarlet,Columbia Blue,#CC0022,#9BCBEB,TRUE
+1772,42,3,257,South-Doyle,Knoxville,Cherokees,DI-4A,TSSAA Region 2 (DI-4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+1773,42,3,257,Union County,Maynardville,Patriots,DI-4A,TSSAA Region 2 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1774,42,3,258,East Ridge,Chattanooga,Pioneers,DI-4A,TSSAA Region 3 (DI-4A),Orange,White,#F56600,#FFFFFF,TRUE
+1775,42,3,258,Hixson,Hixson,Wildcats,DI-4A,TSSAA Region 3 (DI-4A),Gold,Black,#FFD700,#000000,TRUE
+1776,42,3,258,Loudon,Loudon,Redskins,DI-4A,TSSAA Region 3 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1777,42,3,258,Red Bank,Chattanooga,Lions,DI-4A,TSSAA Region 3 (DI-4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1778,42,3,258,Sequoyah High School - Madisonville,Madisonville,Chiefs,DI-4A,TSSAA Region 3 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1779,42,3,258,Signal Mountain,Signal Mountain,Eagles,DI-4A,TSSAA Region 3 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1780,42,3,259,DeKalb County,Smithville,Tigers,DI-4A,TSSAA Region 4 (DI-4A),Old Gold,Black,#CFB53B,#000000,TRUE
+1781,42,3,259,Livingston Academy,Livingston,Wildcats,DI-4A,TSSAA Region 4 (DI-4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1782,42,3,259,Macon County,Lafayette,Tigers,DI-4A,TSSAA Region 4 (DI-4A),Blue,White,#003DA5,#FFFFFF,TRUE
+1783,42,3,259,Stone Memorial,Crossville,Panthers,DI-4A,TSSAA Region 4 (DI-4A),Gold,Black,#FFD700,#000000,TRUE
+1784,42,3,259,Upperman,Baxter,Bees,DI-4A,TSSAA Region 4 (DI-4A),Gold,Black,#FFD700,#000000,TRUE
+1785,42,3,259,White County,Sparta,Sparta Warriors,DI-4A,TSSAA Region 4 (DI-4A),Maroon,Gray,#800000,#808080,TRUE
+1786,42,3,260,Battle Creek,Spring Hill,Grizzlies,DI-4A,TSSAA Region 5 (DI-4A),Navy Blue,Gray,#002D62,#808080,TRUE
+1787,42,3,260,Creek Wood,Charlotte,Red Hawks,DI-4A,TSSAA Region 5 (DI-4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+1788,42,3,260,Marshall County,Lewisburg,Tigers,DI-4A,TSSAA Region 5 (DI-4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1789,42,3,260,Montgomery Central,Cunningham,Indians,DI-4A,TSSAA Region 5 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1790,42,3,260,Spring Hill,Columbia,Raiders,DI-4A,TSSAA Region 5 (DI-4A),Maroon,White,#800000,#FFFFFF,TRUE
+1791,42,3,261,Greenbrier,Greenbrier,Bobcats,DI-4A,TSSAA Region 6 (DI-4A),Forest Green,White,#006341,#FFFFFF,TRUE
+1792,42,3,261,Liberty Creek,Gallatin,Wolves,DI-4A,TSSAA Region 6 (DI-4A),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+1793,42,3,261,Pearl-Cohn,Nashville,Firebirds,DI-4A,TSSAA Region 6 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1794,42,3,261,Springfield,Springfield,Yellow Jackets,DI-4A,TSSAA Region 6 (DI-4A),Gold,White,#FFD700,#FFFFFF,TRUE
+1795,42,3,261,White House,White House,Blue Devils,DI-4A,TSSAA Region 6 (DI-4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1796,42,3,262,Chester County,Henderson,Eagles,DI-4A,TSSAA Region 7 (DI-4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1797,42,3,262,Crockett County,Alamo,Cavaliers,DI-4A,TSSAA Region 7 (DI-4A),Crimson,Gray,#9E1B32,#808080,TRUE
+1798,42,3,262,Dyer County,Newbern,Choctaws,DI-4A,TSSAA Region 7 (DI-4A),Orange,White,#F56600,#FFFFFF,TRUE
+1799,42,3,262,Hardin County,Savannah,Tigers,DI-4A,TSSAA Region 7 (DI-4A),Maroon,Gray,#800000,#808080,TRUE
+1800,42,3,262,Jackson North Side,Jackson,Indians,DI-4A,TSSAA Region 7 (DI-4A),Blue,Gold,#003DA5,#FFD700,TRUE
+1801,42,3,262,Jackson South Side,Jackson,Hawks,DI-4A,TSSAA Region 7 (DI-4A),Black,White,#000000,#FFFFFF,TRUE
+1802,42,3,262,Lexington,Lexington,Tigers,DI-4A,TSSAA Region 7 (DI-4A),Red,White,#C8102E,#FFFFFF,TRUE
+1803,42,3,262,South Gibson County,Medina,Hornets,DI-4A,TSSAA Region 7 (DI-4A),Orange,Columbia Blue,#F56600,#9BCBEB,TRUE
+1804,42,3,263,Craigmont,Memphis,Chiefs,DI-4A,TSSAA Region 8 (DI-4A),Maroon,Gray,#800000,#808080,TRUE
+1805,42,3,263,Fayette-Ware Comprehensive,Somerville,Wildcats,DI-4A,TSSAA Region 8 (DI-4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1806,42,3,263,Haywood,Brownsville,Tomcats,DI-4A,TSSAA Region 8 (DI-4A),Purple,White,#582C83,#FFFFFF,TRUE
+1807,42,3,263,Kirby,Memphis,Cougars,DI-4A,TSSAA Region 8 (DI-4A),Blue,Gray,#003DA5,#808080,TRUE
+1808,42,3,263,Lakeland Preparatory School,Lakeland,Lions,DI-4A,TSSAA Region 8 (DI-4A),Navy Blue,Blue,#002D62,#003DA5,TRUE
+1809,42,3,263,Millington Central,Millington,Trojans,DI-4A,TSSAA Region 8 (DI-4A),Gold,Black,#FFD700,#000000,TRUE
+1810,42,3,263,Ridgeway,Memphis,Roadrunners,DI-4A,TSSAA Region 8 (DI-4A),Navy Blue,Orange,#002D62,#F56600,TRUE
+1811,42,4,264,Chuckey-Doak,Afton,Black Knights,DI-3A,TSSAA Region 1 (DI-3A),Gold,Black,#FFD700,#000000,TRUE
+1812,42,4,264,Claiborne,New Tazewell,Bulldogs,DI-3A,TSSAA Region 1 (DI-3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+1813,42,4,264,Gatlinburg-Pittman,Gatlinburg,Highlanders,DI-3A,TSSAA Region 1 (DI-3A),Blue,Gold,#003DA5,#FFD700,TRUE
+1814,42,4,264,Johnson County,Mountain City,Longhorns,DI-3A,TSSAA Region 1 (DI-3A),Maroon,White,#800000,#FFFFFF,TRUE
+1815,42,4,264,Pigeon Forge,Pigeon Forge,Tigers,DI-3A,TSSAA Region 1 (DI-3A),Orange,Black,#F56600,#000000,TRUE
+1816,42,4,264,Unicoi County,Erwin,Blue Devils,DI-3A,TSSAA Region 1 (DI-3A),Blue,White,#003DA5,#FFFFFF,TRUE
+1817,42,4,265,Austin-East,Knoxville,Roadrunners,DI-3A,TSSAA Region 2 (DI-3A),Scarlet,Columbia Blue,#CC0022,#9BCBEB,TRUE
+1818,42,4,265,Kingston,Kingston,Yellow Jackets,DI-3A,TSSAA Region 2 (DI-3A),Orange,Navy Blue,#F56600,#002D62,TRUE
+1819,42,4,265,McMinn Central,Englewood,Chargers,DI-3A,TSSAA Region 2 (DI-3A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+1820,42,4,265,Meigs County,Decatur,Tigers,DI-3A,TSSAA Region 2 (DI-3A),Orange,Black,#F56600,#000000,TRUE
+1821,42,4,265,Scott,Huntsville,Highlanders,DI-3A,TSSAA Region 2 (DI-3A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+1822,42,4,265,Sweetwater,Sweetwater,Wildcats,DI-3A,TSSAA Region 2 (DI-3A),Royal Blue,Old Gold,#0033A0,#CFB53B,TRUE
+1823,42,4,266,Brainerd,Chattanooga,Panthers,DI-3A,TSSAA Region 3 (DI-3A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+1824,42,4,266,Chattanooga Central,Harrison,Pounders,DI-3A,TSSAA Region 3 (DI-3A),Purple,Gold,#582C83,#FFD700,TRUE
+1825,42,4,266,Chattanooga Preparatory School,Chattanooga,Sentinels,DI-3A,TSSAA Region 3 (DI-3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+1826,42,4,266,Tyner Academy,Chattanooga,Rams,DI-3A,TSSAA Region 3 (DI-3A),Maroon,Gold,#800000,#FFD700,TRUE
+1827,42,4,267,Cascade,Bell Buckle,Champions,DI-3A,TSSAA Region 4 (DI-3A),Bright Orange,Black,#FF6900,#000000,TRUE
+1828,42,4,267,Community,Unionville,Vikings,DI-3A,TSSAA Region 4 (DI-3A),Purple,Gold,#582C83,#FFD700,TRUE
+1829,42,4,267,Forrest,Chapel Hill,Rockets,DI-3A,TSSAA Region 4 (DI-3A),Blue,White,#003DA5,#FFFFFF,TRUE
+1830,42,4,267,Giles County,Pulaski,Bobcats,DI-3A,TSSAA Region 4 (DI-3A),Gold,Black,#FFD700,#000000,TRUE
+1831,42,4,267,Sequatchie County,Dunlap,Indians,DI-3A,TSSAA Region 4 (DI-3A),Purple,Gold,#582C83,#FFD700,TRUE
+1832,42,4,267,Watertown,Watertown,Purple Tigers,DI-3A,TSSAA Region 4 (DI-3A),Purple,White,#582C83,#FFFFFF,TRUE
+1833,42,4,268,Maplewood Comprehensive,Nashville,Panthers,DI-3A,TSSAA Region 5 (DI-3A),Maroon,Silver,#800000,#C0C0C0,TRUE
+1834,42,4,268,Stratford,Nashville,Spartans,DI-3A,TSSAA Region 5 (DI-3A),Orange,Black,#F56600,#000000,TRUE
+1835,42,4,268,Westmoreland,Westmoreland,Eagles,DI-3A,TSSAA Region 5 (DI-3A),Red,White,#C8102E,#FFFFFF,TRUE
+1836,42,4,268,White House Heritage,White House,Patriots,DI-3A,TSSAA Region 5 (DI-3A),Navy Blue,Red,#002D62,#C8102E,TRUE
+1837,42,4,268,Whites Creek,Whites Creek,Cobras,DI-3A,TSSAA Region 5 (DI-3A),Navy Blue,Red,#002D62,#C8102E,TRUE
+1838,42,4,269,Camden Central,Camden,Lions,DI-3A,TSSAA Region 6 (DI-3A),Gold,Black,#FFD700,#000000,TRUE
+1839,42,4,269,Cheatham County Central,Ashland City,Cubs,DI-3A,TSSAA Region 6 (DI-3A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+1840,42,4,269,Fairview,Fairview,Yellow Jackets,DI-3A,TSSAA Region 6 (DI-3A),Yellow,Black,#FFCD00,#000000,TRUE
+1841,42,4,269,Harpeth,Kingston Springs,Indians,DI-3A,TSSAA Region 6 (DI-3A),Red,White,#C8102E,#FFFFFF,TRUE
+1842,42,4,269,Stewart County,Dover,Rebels,DI-3A,TSSAA Region 6 (DI-3A),Gold,Black,#FFD700,#000000,TRUE
+1843,42,4,269,Sycamore,Pleasant View,War Eagles,DI-3A,TSSAA Region 6 (DI-3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+1844,42,4,269,Waverly Central,Waverly,Tigers,DI-3A,TSSAA Region 6 (DI-3A),Blue,White,#003DA5,#FFFFFF,TRUE
+1845,42,4,270,Bolivar Central,Bolivar,Tigers,DI-3A,TSSAA Region 7 (DI-3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+1846,42,4,270,Covington,Covington,Chargers,DI-3A,TSSAA Region 7 (DI-3A),Purple,Gold,#582C83,#FFD700,TRUE
+1847,42,4,270,Dyersburg,Dyersburg,Trojans,DI-3A,TSSAA Region 7 (DI-3A),Gold,Black,#FFD700,#000000,TRUE
+1848,42,4,270,McNairy Central,Selmer,Bobcats,DI-3A,TSSAA Region 7 (DI-3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1849,42,4,270,Obion County Central,Troy,Rebels,DI-3A,TSSAA Region 7 (DI-3A),Red,White,#C8102E,#FFFFFF,TRUE
+1850,42,4,270,Ripley,Ripley,Tigers,DI-3A,TSSAA Region 7 (DI-3A),Purple,White,#582C83,#FFFFFF,TRUE
+1851,42,4,270,Westview,Martin,Chargers,DI-3A,TSSAA Region 7 (DI-3A),Royal Blue,Yellow Gold,#0033A0,#FFB81C,TRUE
+1852,42,4,271,Bolton,Arlington,Wildcats,DI-3A,TSSAA Region 8 (DI-3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1853,42,4,271,Frederick Douglass,Memphis,Red Devils,DI-3A,TSSAA Region 8 (DI-3A),Maroon,White,#800000,#FFFFFF,TRUE
+1854,42,4,271,Hamilton,Memphis,Wildcats,DI-3A,TSSAA Region 8 (DI-3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1855,42,4,271,Melrose,Memphis,Golden Wildcats,DI-3A,TSSAA Region 8 (DI-3A),Maroon,Old Gold,#800000,#CFB53B,TRUE
+1856,42,4,271,Memphis East,Memphis,Mustangs,DI-3A,TSSAA Region 8 (DI-3A),Cardinal,Gray,#9D2235,#808080,TRUE
+1857,42,4,271,Raleigh Egypt,Memphis,Pharaohs,DI-3A,TSSAA Region 8 (DI-3A),Red,Black,#C8102E,#000000,TRUE
+1858,42,4,271,Wooddale,Memphis,Cardinals,DI-3A,TSSAA Region 8 (DI-3A),Red,White,#C8102E,#FFFFFF,TRUE
+1859,42,5,272,Cumberland Gap,Cumberland Gap,Panthers,DI-2A,TSSAA Region 1 (DI-2A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+1860,42,5,272,Happy Valley,Elizabethton,Warriors,DI-2A,TSSAA Region 1 (DI-2A),Maroon,White,#800000,#FFFFFF,TRUE
+1861,42,5,272,South Greene,Greeneville,Rebels,DI-2A,TSSAA Region 1 (DI-2A),Maroon,Gray,#800000,#808080,TRUE
+1862,42,5,272,West Greene,Mosheim,Buffaloes,DI-2A,TSSAA Region 1 (DI-2A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+1863,42,5,273,Eagleton College and Career Academy,Maryville,Royals,DI-2A,TSSAA Region 2 (DI-2A),Royal Blue,Black,#0033A0,#000000,TRUE
+1864,42,5,273,Oneida,Oneida,Indians,DI-2A,TSSAA Region 2 (DI-2A),Orange,White,#F56600,#FFFFFF,TRUE
+1865,42,5,273,Polk County,Benton,Wildcats,DI-2A,TSSAA Region 2 (DI-2A),Red,White,#C8102E,#FFFFFF,TRUE
+1866,42,5,273,Tellico Plains,Tellico Plains,Bears,DI-2A,TSSAA Region 2 (DI-2A),Maroon,White,#800000,#FFFFFF,TRUE
+1867,42,5,274,Alvin C. York Institute,Jamestown,Dragons,DI-2A,TSSAA Region 3 (DI-2A),Purple,Gold,#582C83,#FFD700,TRUE
+1868,42,5,274,Bledsoe County,Pikeville,Warriors,DI-2A,TSSAA Region 3 (DI-2A),Gold,Blue,#FFD700,#003DA5,TRUE
+1869,42,5,274,Grundy County,Coalmont,Yellow Jackets,DI-2A,TSSAA Region 3 (DI-2A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+1870,42,5,274,Marion County,Jasper,Warriors,DI-2A,TSSAA Region 3 (DI-2A),Purple,White,#582C83,#FFFFFF,TRUE
+1871,42,5,274,Monterey,Monterey,Wildcats,DI-2A,TSSAA Region 3 (DI-2A),Purple,White,#582C83,#FFFFFF,TRUE
+1872,42,5,275,Cannon County,Woodbury,Woodbury Lions,DI-2A,TSSAA Region 4 (DI-2A),Maroon,Gold,#800000,#FFD700,TRUE
+1873,42,5,275,Gordonsville,Gordonsville,Tigers,DI-2A,TSSAA Region 4 (DI-2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1874,42,5,275,Jackson County,Gainesboro,Blue Devils,DI-2A,TSSAA Region 4 (DI-2A),Blue,White,#003DA5,#FFFFFF,TRUE
+1875,42,5,275,Smith County,Carthage,Owls,DI-2A,TSSAA Region 4 (DI-2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+1876,42,5,275,Trousdale County,Hartsville,Yellow Jackets,DI-2A,TSSAA Region 4 (DI-2A),Purple,Gold,#582C83,#FFD700,TRUE
+1877,42,5,276,Adamsville,Adamsville,Cardinals,DI-2A,TSSAA Region 5 (DI-2A),Red,White,#C8102E,#FFFFFF,TRUE
+1878,42,5,276,Decatur County Riverside,Decaturville,Panthers,DI-2A,TSSAA Region 5 (DI-2A),Blue,Gold,#003DA5,#FFD700,TRUE
+1879,42,5,276,Lewis County,Hohenwald,Panthers,DI-2A,TSSAA Region 5 (DI-2A),Gold,Black,#FFD700,#000000,TRUE
+1880,42,5,276,Loretto,Loretto,Mustangs,DI-2A,TSSAA Region 5 (DI-2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+1881,42,5,276,Mt. Pleasant,Mt. Pleasant,Tigers,DI-2A,TSSAA Region 5 (DI-2A),Scarlet,Royal Blue,#CC0022,#0033A0,TRUE
+1882,42,5,276,Scotts Hill,Reagan,Lions,DI-2A,TSSAA Region 5 (DI-2A),Gold,Black,#FFD700,#000000,TRUE
+1883,42,5,276,Summertown,Summertown,Eagles,DI-2A,TSSAA Region 5 (DI-2A),Blue,White,#003DA5,#FFFFFF,TRUE
+1884,42,5,277,East Hickman,Lyles,Eagles,DI-2A,TSSAA Region 6 (DI-2A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+1885,42,5,277,East Nashville Magnet School,Nashville,Eagles,DI-2A,TSSAA Region 6 (DI-2A),Red,Gray,#C8102E,#808080,TRUE
+1886,42,5,277,East Robertson,Cross Plains,Indians,DI-2A,TSSAA Region 6 (DI-2A),Maroon,White,#800000,#FFFFFF,TRUE
+1887,42,5,277,Hickman County,Centerville,Bulldogs,DI-2A,TSSAA Region 6 (DI-2A),Red,Black,#C8102E,#000000,TRUE
+1888,42,5,277,Houston County,Erin,Fighting Irish,DI-2A,TSSAA Region 6 (DI-2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+1889,42,5,278,Gibson County,Dyer,Pioneers,DI-2A,TSSAA Region 7 (DI-2A),Red,White,#C8102E,#FFFFFF,TRUE
+1890,42,5,278,Halls,Halls,Tigers,DI-2A,TSSAA Region 7 (DI-2A),Gold,Black,#FFD700,#000000,TRUE
+1891,42,5,278,Huntingdon,Huntingdon,Mustangs,DI-2A,TSSAA Region 7 (DI-2A),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+1892,42,5,278,Jackson Central-Merry,Jackson,Cougars,DI-2A,TSSAA Region 7 (DI-2A),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+1893,42,5,278,Milan,Milan,Bulldogs,DI-2A,TSSAA Region 7 (DI-2A),Purple,White,#582C83,#FFFFFF,TRUE
+1894,42,5,278,Peabody,Trenton,Golden Tide,DI-2A,TSSAA Region 7 (DI-2A),Gold,Black,#FFD700,#000000,TRUE
+1895,42,5,278,Union City,Union City,Golden Tornadoes,DI-2A,TSSAA Region 7 (DI-2A),Purple,Gold,#582C83,#FFD700,TRUE
+1896,42,5,279,Bluff City,Memphis,Wolves,DI-2A,TSSAA Region 8 (DI-2A),Blue,White,#003DA5,#FFFFFF,TRUE
+1897,42,5,279,Fairley,Memphis,Bulldogs,DI-2A,TSSAA Region 8 (DI-2A),Orange,Black,#F56600,#000000,TRUE
+1898,42,5,279,Hillcrest,Memphis,Vikings,DI-2A,TSSAA Region 8 (DI-2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+1899,42,5,279,Memphis Academy of Science & Engineering,Memphis,Phoenix,DI-2A,TSSAA Region 8 (DI-2A),Maroon,Black,#800000,#000000,TRUE
+1900,42,5,279,Memphis Business Academy,Memphis,Execs,DI-2A,TSSAA Region 8 (DI-2A),Gold,Black,#FFD700,#000000,TRUE
+1901,42,5,279,Mitchell,Memphis,Tigers,DI-2A,TSSAA Region 8 (DI-2A),Gold,Black,#FFD700,#000000,TRUE
+1902,42,5,279,Sheffield,Memphis,Knights,DI-2A,TSSAA Region 8 (DI-2A),Gold,Black,#FFD700,#000000,TRUE
+1903,42,5,279,Trezevant,Memphis,Bears,DI-2A,TSSAA Region 8 (DI-2A),Purple,White,#582C83,#FFFFFF,TRUE
+1904,42,6,280,Cloudland,Roan Mountain,Highlanders,DI-1A,TSSAA Region 1 (DI-1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+1905,42,6,280,Cosby,Cosby,Eagles,DI-1A,TSSAA Region 1 (DI-1A),Blue,White,#003DA5,#FFFFFF,TRUE
+1906,42,6,280,Hampton,Hampton,Bulldogs,DI-1A,TSSAA Region 1 (DI-1A),Blue,White,#003DA5,#FFFFFF,TRUE
+1907,42,6,280,Hancock County,Sneedville,Indians,DI-1A,TSSAA Region 1 (DI-1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1908,42,6,280,Jellico,Jellico,Blue Devils,DI-1A,TSSAA Region 1 (DI-1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1909,42,6,280,North Greene,Greeneville,Huskies,DI-1A,TSSAA Region 1 (DI-1A),Dark Green,Gray,#006341,#808080,TRUE
+1910,42,6,280,Sunbright,Sunbright,Tigers,DI-1A,TSSAA Region 1 (DI-1A),Blue,Gold,#003DA5,#FFD700,TRUE
+1911,42,6,280,Unaka,Elizabethton,Rangers,DI-1A,TSSAA Region 1 (DI-1A),Maroon,White,#800000,#FFFFFF,TRUE
+1912,42,6,281,Coalfield,Coalfield,Yellow Jackets,DI-1A,TSSAA Region 2 (DI-1A),Orange,Black,#F56600,#000000,TRUE
+1913,42,6,281,Greenback,Greenback,Cherokees,DI-1A,TSSAA Region 2 (DI-1A),Orange,Black,#F56600,#000000,TRUE
+1914,42,6,281,Harriman,Harriman,Blue Devils,DI-1A,TSSAA Region 2 (DI-1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1915,42,6,281,Midway,Kingston,Greenwave,DI-1A,TSSAA Region 2 (DI-1A),Green,White,#00843D,#FFFFFF,TRUE
+1916,42,6,281,Oakdale,Oakdale,Eagles,DI-1A,TSSAA Region 2 (DI-1A),Red,White,#C8102E,#FFFFFF,TRUE
+1917,42,6,281,Oliver Springs,Oliver Springs,Bobcats,DI-1A,TSSAA Region 2 (DI-1A),Purple,Gold,#582C83,#FFD700,TRUE
+1918,42,6,281,Rockwood,Rockwood,Tigers,DI-1A,TSSAA Region 2 (DI-1A),Green,White,#00843D,#FFFFFF,TRUE
+1919,42,6,281,Wartburg Central,Wartburg,Bulldogs,DI-1A,TSSAA Region 2 (DI-1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1920,42,6,282,Copper Basin,Copperhill,Cougars,DI-1A,TSSAA Region 3 (DI-1A),Red,Gray,#C8102E,#808080,TRUE
+1921,42,6,282,Lookout Valley,Chattanooga,Yellow Jackets,DI-1A,TSSAA Region 3 (DI-1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+1922,42,6,282,Sale Creek,Sale Creek,Panthers,DI-1A,TSSAA Region 3 (DI-1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1923,42,6,282,South Pittsburg,South Pittsburg,Pirates,DI-1A,TSSAA Region 3 (DI-1A),Orange,Black,#F56600,#000000,TRUE
+1924,42,6,282,Whitwell,Whitwell,Tigers,DI-1A,TSSAA Region 3 (DI-1A),Red,White,#C8102E,#FFFFFF,TRUE
+1925,42,6,283,Clay County,Celina,Bulldogs,DI-1A,TSSAA Region 4 (DI-1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+1926,42,6,283,Innovation Academy of Robertson County,Springfield,Sentinels,DI-1A,TSSAA Region 4 (DI-1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+1927,42,6,283,Jo Byrns,Cedar Hill,Red Devils,DI-1A,TSSAA Region 4 (DI-1A),Red,White,#C8102E,#FFFFFF,TRUE
+1928,42,6,283,Red Boiling Springs,Red Boiling Springs,Bulldogs,DI-1A,TSSAA Region 4 (DI-1A),Red,Gray,#C8102E,#808080,TRUE
+1929,42,6,284,Cornersville,Cornersville,Bulldogs,DI-1A,TSSAA Region 5 (DI-1A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+1930,42,6,284,Eagleville,Eagleville,Eagles,DI-1A,TSSAA Region 5 (DI-1A),Maroon,White,#800000,#FFFFFF,TRUE
+1931,42,6,284,Fayetteville,Fayetteville,Tigers,DI-1A,TSSAA Region 5 (DI-1A),Orange,Black,#F56600,#000000,TRUE
+1932,42,6,284,Huntland,Huntland,Hornets,DI-1A,TSSAA Region 5 (DI-1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1933,42,6,284,Moore County,Lynchburg,Raiders,DI-1A,TSSAA Region 5 (DI-1A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+1934,42,6,284,Richland,Lynnville,Raiders,DI-1A,TSSAA Region 5 (DI-1A),Orange,Black,#F56600,#000000,TRUE
+1935,42,6,285,Collinwood,Collinwood,Trojans,DI-1A,TSSAA Region 6 (DI-1A),Green,White,#00843D,#FFFFFF,TRUE
+1936,42,6,285,Hollow Rock-Bruceton Central,Bruceton,Tigers,DI-1A,TSSAA Region 6 (DI-1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1937,42,6,285,McEwen,McEwen,Warriors,DI-1A,TSSAA Region 6 (DI-1A),Red,White,#C8102E,#FFFFFF,TRUE
+1938,42,6,285,McKenzie,McKenzie,Rebels,DI-1A,TSSAA Region 6 (DI-1A),Red,Gray,#C8102E,#808080,TRUE
+1939,42,6,285,Perry County,Linden,Vikings,DI-1A,TSSAA Region 6 (DI-1A),Gold,Black,#FFD700,#000000,TRUE
+1940,42,6,285,Wayne County,Waynesboro,Wildcats,DI-1A,TSSAA Region 6 (DI-1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+1941,42,6,286,Dresden,Dresden,Lions,DI-1A,TSSAA Region 7 (DI-1A),Gold,Black,#FFD700,#000000,TRUE
+1942,42,6,286,Gleason,Gleason,Bulldogs,DI-1A,TSSAA Region 7 (DI-1A),Orange,Black,#F56600,#000000,TRUE
+1943,42,6,286,Greenfield,Greenfield,Yellowjackets,DI-1A,TSSAA Region 7 (DI-1A),Orange,Black,#F56600,#000000,TRUE
+1944,42,6,286,Humboldt,Humboldt,Vikings,DI-1A,TSSAA Region 7 (DI-1A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+1945,42,6,286,Lake County,Tiptonville,Falcons,DI-1A,TSSAA Region 7 (DI-1A),Green,Gold,#00843D,#FFD700,TRUE
+1946,42,6,286,South Fulton,South Fulton,Red Devils,DI-1A,TSSAA Region 7 (DI-1A),Red,White,#C8102E,#FFFFFF,TRUE
+1947,42,6,286,West Carroll,Atwood,War Eagles,DI-1A,TSSAA Region 7 (DI-1A),Maroon,Gray,#800000,#808080,TRUE
+1948,42,6,287,Booker T. Washington,Memphis,Warriors,DI-1A,TSSAA Region 8 (DI-1A),Green,Gold,#00843D,#FFD700,TRUE
+1949,42,6,287,KIPP Memphis Collegiate School,Memphis,Phoenix,DI-1A,TSSAA Region 8 (DI-1A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+1950,42,6,287,Manassas,Memphis,Tigers,DI-1A,TSSAA Region 8 (DI-1A),Gold,Blue,#FFD700,#003DA5,TRUE
+1951,42,6,287,Memphis Middle College,Memphis,Bulldogs,DI-1A,TSSAA Region 8 (DI-1A),Red,Black,#C8102E,#000000,TRUE
+1952,42,6,287,Middleton,Middleton,Tigers,DI-1A,TSSAA Region 8 (DI-1A),Orange,Black,#F56600,#000000,TRUE
+1953,42,6,287,Oakhaven,Memphis,Hawks,DI-1A,TSSAA Region 8 (DI-1A),Maroon,Gold,#800000,#FFD700,TRUE
+1954,42,6,287,Westwood,Memphis,Longhorns,DI-1A,TSSAA Region 8 (DI-1A),Columbia Blue,Scarlet,#9BCBEB,#CC0022,TRUE
+1955,42,7,288,Baylor School,Chattanooga,Red Raiders,DII-AAA,TSSAA East Region (DII-AAA),Red,Gray,#C8102E,#808080,TRUE
+1956,42,7,288,Christ Presbyterian Academy,Nashville,Lions,DII-AAA,TSSAA East Region (DII-AAA),Purple,Gold,#582C83,#FFD700,TRUE
+1957,42,7,288,Ensworth,Nashville,Tigers,DII-AAA,TSSAA East Region (DII-AAA),Orange,Black,#F56600,#000000,TRUE
+1958,42,7,288,Knoxville Catholic,Knoxville,Fighting Irish,DII-AAA,TSSAA East Region (DII-AAA),Green,Gold,#00843D,#FFD700,TRUE
+1959,42,7,288,McCallie School,Chattanooga,Blue Tornado,DII-AAA,TSSAA East Region (DII-AAA),Blue,White,#003DA5,#FFFFFF,TRUE
+1960,42,7,288,Montgomery Bell Academy,Nashville,Big Red,DII-AAA,TSSAA East Region (DII-AAA),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+1961,42,7,289,Brentwood Academy,Brentwood,Eagles,DII-AAA,TSSAA West Region (DII-AAA),Red,White,#C8102E,#FFFFFF,TRUE
+1962,42,7,289,Briarcrest Christian School,Eads,Saints,DII-AAA,TSSAA West Region (DII-AAA),Green,Gold,#00843D,#FFD700,TRUE
+1963,42,7,289,Christian Brothers,Memphis,Purple Wave,DII-AAA,TSSAA West Region (DII-AAA),Purple,Gold,#582C83,#FFD700,TRUE
+1964,42,7,289,Father Ryan,Nashville,Irish,DII-AAA,TSSAA West Region (DII-AAA),Purple,White,#582C83,#FFFFFF,TRUE
+1965,42,7,289,Lipscomb Academy,Nashville,Mustangs,DII-AAA,TSSAA West Region (DII-AAA),Purple,Gold,#582C83,#FFD700,TRUE
+1966,42,7,289,Memphis University School,Memphis,Owls,DII-AAA,TSSAA West Region (DII-AAA),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+1967,42,8,290,Boyd Buchanan,Chattanooga,Buccaneers,DII-AA,TSSAA East Region (DII-AA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1968,42,8,290,Chattanooga Christian School,Chattanooga,Chargers,DII-AA,TSSAA East Region (DII-AA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+1969,42,8,290,Christian Academy of Knoxville,Knoxville,Warriors,DII-AA,TSSAA East Region (DII-AA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1970,42,8,290,Grace Christian Academy - Knoxville,Knoxville,Rams,DII-AA,TSSAA East Region (DII-AA),Navy Blue,Gray,#002D62,#808080,TRUE
+1971,42,8,290,Lakeway Christian Academy,White Pine,Lions,DII-AA,TSSAA East Region (DII-AA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+1972,42,8,290,Notre Dame,Chattanooga,Fighting Irish,DII-AA,TSSAA East Region (DII-AA),Green,White,#00843D,#FFFFFF,TRUE
+1973,42,8,290,Silverdale Baptist Academy,Chattanooga,Seahawks,DII-AA,TSSAA East Region (DII-AA),Green,Gold,#00843D,#FFD700,TRUE
+1974,42,8,290,Webb School of Knoxville,Knoxville,Spartans,DII-AA,TSSAA East Region (DII-AA),Green,White,#00843D,#FFFFFF,TRUE
+1975,42,8,291,Battle Ground Academy,Franklin,Wildcats,DII-AA,TSSAA Middle Region (DII-AA),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+1976,42,8,291,Columbia Academy,Columbia,Bulldogs,DII-AA,TSSAA Middle Region (DII-AA),Red,Navy Blue,#C8102E,#002D62,TRUE
+1977,42,8,291,Davidson Academy,Nashville,Bears,DII-AA,TSSAA Middle Region (DII-AA),Cardinal,Black,#9D2235,#000000,TRUE
+1978,42,8,291,Franklin Road Academy,Nashville,Panthers,DII-AA,TSSAA Middle Region (DII-AA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+1979,42,8,291,Goodpasture Christian School,Madison,Cougars,DII-AA,TSSAA Middle Region (DII-AA),Blue,White,#003DA5,#FFFFFF,TRUE
+1980,42,8,291,Grace Christian Academy - Franklin,Franklin,Lions,DII-AA,TSSAA Middle Region (DII-AA),Red,Black,#C8102E,#000000,TRUE
+1981,42,8,291,Pope Saint John Paul II Preparatory School,Hendersonville,Knights,DII-AA,TSSAA Middle Region (DII-AA),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+1982,42,8,292,Evangelical Christian School,Cordova,Eagles,DII-AA,TSSAA West Region (DII-AA),Cardinal,White,#9D2235,#FFFFFF,TRUE
+1983,42,8,292,Lausanne Collegiate School,Memphis,Lynx,DII-AA,TSSAA West Region (DII-AA),Navy Blue,Maize,#002D62,#FFCB05,TRUE
+1984,42,8,292,St. Benedict at Auburndale,Cordova,Eagles,DII-AA,TSSAA West Region (DII-AA),Red,Blue,#C8102E,#003DA5,TRUE
+1985,42,8,292,St. George's Independent School,Collierville,Gryphons,DII-AA,TSSAA West Region (DII-AA),Maroon,Gold,#800000,#FFD700,TRUE
+1986,42,9,293,Concord Christian School,Knoxville,Lions,DII-A,TSSAA East Region (DII-A),Maroon,White,#800000,#FFFFFF,TRUE
+1987,42,9,293,Grace Baptist Academy,Chattanooga,Golden Eagles,DII-A,TSSAA East Region (DII-A),Maroon,Gold,#800000,#FFD700,TRUE
+1988,42,9,293,Middle Tennessee Christian School,Murfreesboro,Cougars,DII-A,TSSAA East Region (DII-A),Orange,White,#F56600,#FFFFFF,TRUE
+1989,42,9,293,Providence Academy,Johnson City,Knights,DII-A,TSSAA East Region (DII-A),Burgundy,Vegas Gold,#800020,#C5B358,TRUE
+1990,42,9,293,Providence Christian Academy,Murfreesboro,Lions,DII-A,TSSAA East Region (DII-A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+1991,42,9,294,Clarksville Academy,Clarksville,Cougars,DII-A,TSSAA Middle Region (DII-A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1992,42,9,294,Donelson Christian Academy,Nashville,Wildcats,DII-A,TSSAA Middle Region (DII-A),Blue,Gold,#003DA5,#FFD700,TRUE
+1993,42,9,294,Ezell-Harding Christian School,Antioch,Eagles,DII-A,TSSAA Middle Region (DII-A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+1994,42,9,294,Franklin Christian Academy,Franklin,Falcons,DII-A,TSSAA Middle Region (DII-A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+1995,42,9,294,Friendship Christian School,Lebanon,Commanders,DII-A,TSSAA Middle Region (DII-A),Green,White,#00843D,#FFFFFF,TRUE
+1996,42,9,294,Mt. Juliet Christian Academy,Mt. Juliet,Saints,DII-A,TSSAA Middle Region (DII-A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1997,42,9,294,Nashville Christian School,Nashville,Eagles,DII-A,TSSAA Middle Region (DII-A),Navy Blue,Orange,#002D62,#F56600,TRUE
+1998,42,9,295,Fayette Academy,Somerville,Vikings,DII-A,TSSAA West Region (DII-A),Red,White,#C8102E,#FFFFFF,TRUE
+1999,42,9,295,First Assembly Christian School,Cordova,Crusaders,DII-A,TSSAA West Region (DII-A),Green,Gold,#00843D,#FFD700,TRUE
+2000,42,9,295,Harding Academy,Memphis,Lions,DII-A,TSSAA West Region (DII-A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2001,42,9,295,Jackson Christian School,Jackson,Eagles,DII-A,TSSAA West Region (DII-A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2002,42,9,295,Tipton-Rosemark Academy,Millington,Rebels,DII-A,TSSAA West Region (DII-A),Red,White,#C8102E,#FFFFFF,TRUE
+2003,42,9,295,Trinity Christian Academy,Jackson,Lions,DII-A,TSSAA West Region (DII-A),Purple,White,#582C83,#FFFFFF,TRUE
+2004,42,9,295,University School of Jackson,Jackson,Bruins,DII-A,TSSAA West Region (DII-A),Columbia Blue,Scarlet,#9BCBEB,#CC0022,TRUE
+2005,42,10,296,Rossville Christian Academy,Rossville,Wolves,MAIS-3A,MAIS District 1 (MAIS-3A),Navy Blue,Red,#002D62,#C8102E,TRUE

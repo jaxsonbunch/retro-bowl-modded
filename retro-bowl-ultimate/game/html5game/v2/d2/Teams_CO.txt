@@ -1,0 +1,161 @@
+uid	name	tla	conference	division	active	starting	colhelmet	colshirt	colpants	coltertiary	defense	offense	wins	losses	ties	roof	rainfall	snowfall	helmet	rival	academics	type	state	reputation
+299	Bluefield State	BS	40	0	1	0	$13294b	$13294b	$13294b	$b9975b	5	4	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+300	Bowie State	BS	40	0	1	0	$010101	$010101	$010101	$eaaa00	2	2	0	0	0	0	45	0	0	-1	0	0	MD	y:1:0000
+301	Elizabeth City State	ECS	40	0	1	0	$0039a6	$0039a6	$0039a6	$ffffff	3	3	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+302	Fayetteville State	FS	40	0	1	0	$1468b2	$1468b2	$1468b2	$ffffff	4	4	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+303	Johnson C. Smith	JCS	40	0	1	0	$051c2c	$051c2c	$051c2c	$f1c400	5	2	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+304	Lincoln (PA)	LP	40	0	1	0	$001674	$001674	$001674	$ff6d00	2	3	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+305	Livingstone	L	40	0	1	0	$8db9ca	$8db9ca	$8db9ca	$010101	3	4	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+306	Shaw	S	40	0	1	0	$862633	$862633	$862633	$cc8a00	4	2	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+307	Virginia State	VS	40	0	1	0	$e35205	$e35205	$e35205	$003087	5	3	0	0	0	0	45	0	0	-1	0	0	VA	y:1:0000
+308	Virginia Union	VU	40	0	1	0	$9b2743	$9b2743	$9b2743	$8d9093	2	4	0	0	0	0	45	0	0	-1	0	0	VA	y:1:0000
+309	Winston-Salem State	WS	40	0	1	0	$c8102e	$c8102e	$c8102e	$ffffff	3	2	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+310	Charleston (WV)	CW	41	0	1	0	$992244	$992244	$992244	$ffd200	4	3	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+311	Concord	C	41	0	1	0	$74033b	$74033b	$74033b	$86949f	5	4	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+312	Fairmont State	FS	41	0	1	0	$6f313c	$6f313c	$6f313c	$ffffff	2	2	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+313	Frostburg State	FS	41	0	1	0	$ba0c2f	$ba0c2f	$ba0c2f	$010101	3	3	0	0	0	0	45	0	0	-1	0	0	MD	y:1:0000
+314	Glenville State	GS	41	0	1	0	$0051ba	$0051ba	$0051ba	$ffffff	4	4	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+315	West Liberty	WL	41	0	1	0	$000000	$000000	$000000	$ffcd32	5	2	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+316	West Virginia State	WVS	41	0	1	0	$cfab2b	$cfab2b	$cfab2b	$010101	2	3	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+317	West Virginia Wesleyan	WVW	41	0	1	0	$ff4c00	$ff4c00	$ff4c00	$010101	3	4	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+318	Wheeling	W	41	0	1	0	$e71636	$e71636	$e71636	$fcbf17	4	2	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+319	American International	AI	42	0	1	0	$000000	$000000	$000000	$ffb60f	5	3	0	0	0	0	45	35	0	-1	0	0	MA	y:1:0000
+320	Assumption	A	42	0	1	0	$004b87	$004b87	$004b87	$ffffff	2	4	0	0	0	0	45	35	0	-1	0	0	MA	y:1:0000
+321	Bentley	B	42	0	1	0	$1b5faa	$1b5faa	$1b5faa	$88898a	3	2	0	0	0	0	45	35	0	-1	0	0	MA	y:1:0000
+322	Franklin Pierce	FP	42	0	1	0	$a91938	$a91938	$a91938	$6d6e71	4	3	0	0	0	0	45	0	0	-1	0	0	NH	y:1:0000
+323	Pace	P	42	0	1	0	$002d72	$002d72	$002d72	$ffc72c	5	4	0	0	0	0	45	35	0	-1	0	0	NY	y:1:0000
+324	Post	P	42	0	1	0	$632d4f	$632d4f	$632d4f	$ff8300	2	2	0	0	0	0	45	35	0	-1	0	0	CT	y:1:0000
+325	Saint Anselm	SA	42	0	1	0	$002b5c	$002b5c	$002b5c	$ffffff	3	3	0	0	0	0	45	0	0	-1	0	0	NH	y:1:0000
+326	Southern Connecticut	SC	42	0	1	0	$001489	$001489	$001489	$485cc7	4	4	0	0	0	0	45	35	0	-1	0	0	CT	y:1:0000
+327	Bloomsburg	B	43	0	1	0	$860037	$860037	$860037	$fed356	5	2	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+328	California (PA)	CP	43	0	1	0	$da291c	$da291c	$da291c	$000000	2	3	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+329	Clarion	C	43	0	1	0	$003366	$003366	$003366	$97824a	3	4	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+330	East Stroudsburg	ES	43	0	1	0	$db0436	$db0436	$db0436	$000000	4	2	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+331	Edinboro	E	43	0	1	0	$ba1418	$ba1418	$ba1418	$808080	5	3	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+332	Gannon	G	43	0	1	0	$b20838	$b20838	$b20838	$fcb041	2	4	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+333	IUP	I	43	0	1	0	$ab2941	$ab2941	$ab2941	$e4e4e4	3	2	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+334	Kutztown	K	43	0	1	0	$6f1a31	$6f1a31	$6f1a31	$9c9b65	4	3	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+335	Lock Haven	LH	43	0	1	0	$8f001e	$8f001e	$8f001e	$ffffff	5	4	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+336	Millersville	M	43	0	1	0	$000000	$000000	$000000	$eeb111	2	2	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+337	Seton Hill	SH	43	0	1	0	$cf1141	$cf1141	$cf1141	$ffd87d	3	3	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+338	Shepherd	S	43	0	1	0	$081f3f	$081f3f	$081f3f	$c1b45e	4	4	0	0	0	0	45	35	0	-1	0	0	WV	y:1:0000
+339	Shippensburg	S	43	0	1	0	$ee3a43	$ee3a43	$ee3a43	$0d223f	5	2	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+340	Slippery Rock	SR	43	0	1	0	$016f54	$016f54	$016f54	$ffffff	2	3	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+341	West Chester	WC	43	0	1	0	$621b7b	$621b7b	$621b7b	$f9b118	3	4	0	0	0	0	45	35	0	-1	0	0	PA	y:1:0000
+342	Barton	B	44	0	1	0	$003082	$003082	$003082	$ffffff	4	2	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+343	Chowan	C	44	0	1	0	$002c5f	$002c5f	$002c5f	$ffffff	5	3	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+344	Erskine	E	44	0	1	0	$782f40	$782f40	$782f40	$b8a46a	2	4	0	0	0	0	45	0	0	-1	0	0	SC	y:1:0000
+345	Ferrum	F	44	0	1	0	$000000	$000000	$000000	$b4975a	3	2	0	0	0	0	45	0	0	-1	0	0	VA	y:1:0000
+346	North Greenville	NG	44	0	1	0	$d60036	$d60036	$d60036	$231f20	4	3	0	0	0	0	45	0	0	-1	0	0	SC	y:1:0000
+347	Shorter	S	44	0	1	0	$2f63b7	$2f63b7	$2f63b7	$ffffff	5	4	0	0	0	0	45	0	0	-1	0	0	GA	y:1:0000
+348	UNC Pembroke	UP	44	0	1	0	$000000	$000000	$000000	$947843	2	2	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+349	Anderson (SC)	AS	45	0	1	0	$010101	$010101	$010101	$8c714c	3	3	0	0	0	0	45	0	0	-1	0	0	SC	y:1:0000
+350	Carson-Newman	C	45	0	1	0	$f4731c	$f4731c	$f4731c	$0c2950	4	4	0	0	0	0	45	0	0	-1	0	0	TN	y:1:0000
+351	Catawba	C	45	0	1	0	$002969	$002969	$002969	$cf142b	5	2	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+352	Emory & Henry	EH	45	0	1	0	$002d72	$002d72	$002d72	$ffc72c	2	3	0	0	0	0	45	0	0	-1	0	0	VA	y:1:0000
+353	Lenoir-Rhyne	L	45	0	1	0	$810027	$810027	$810027	$000000	3	4	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+354	Mars Hill	MH	45	0	1	0	$222861	$222861	$222861	$eec61a	4	2	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+355	Newberry	N	45	0	1	0	$ce0e2d	$ce0e2d	$ce0e2d	$898a8d	5	3	0	0	0	0	45	0	0	-1	0	0	SC	y:1:0000
+356	Tusculum	T	45	0	1	0	$f25424	$f25424	$f25424	$000000	2	4	0	0	0	0	45	0	0	-1	0	0	TN	y:1:0000
+357	UVA Wise	UW	45	0	1	0	$cc0033	$cc0033	$cc0033	$636363	3	2	0	0	0	0	45	0	0	-1	0	0	VA	y:1:0000
+358	Wingate	W	45	0	1	0	$0a0f2d	$0a0f2d	$0a0f2d	$c5b358	4	3	0	0	0	0	45	0	0	-1	0	0	NC	y:1:0000
+359	Albany State	AS	46	0	1	0	$0039a6	$0039a6	$0039a6	$eaab00	5	4	0	0	0	0	45	0	0	-1	0	0	GA	y:1:0000
+360	Allen	A	46	0	1	0	$025399	$025399	$025399	$f3cf3e	2	2	0	0	0	0	45	0	0	-1	0	0	SC	y:1:0000
+361	Benedict	B	46	0	1	0	$800080	$800080	$800080	$ffd700	3	3	0	0	0	0	45	0	0	-1	0	0	SC	y:1:0000
+362	Central State	CS	46	0	1	0	$46132d	$46132d	$46132d	$e8c31c	4	4	0	0	0	0	45	0	0	-1	0	0	OH	y:1:0000
+363	Clark Atlanta	CA	46	0	1	0	$e91d25	$e91d25	$e91d25	$000000	5	2	0	0	0	0	45	0	0	-1	0	0	GA	y:1:0000
+364	Edward Waters	EW	46	0	1	0	$782a81	$782a81	$782a81	$ec6728	2	3	0	0	0	0	45	0	0	-1	0	0	FL	y:1:0000
+365	Fort Valley State	FVS	46	0	1	0	$205097	$205097	$205097	$eaaa00	3	4	0	0	0	0	45	0	0	-1	0	0	GA	y:1:0000
+366	Kentucky State	KS	46	0	1	0	$056839	$056839	$056839	$ffde16	4	2	0	0	0	0	45	0	0	-1	0	0	KY	y:1:0000
+367	Lane	L	46	0	1	0	$c51f33	$c51f33	$c51f33	$0c314c	5	3	0	0	0	0	45	0	0	-1	0	0	TN	y:1:0000
+368	Miles	M	46	0	1	0	$4d2165	$4d2165	$4d2165	$d8d10f	2	4	0	0	0	0	45	0	0	-1	0	0	AL	y:1:0000
+369	Morehouse	M	46	0	1	0	$8b2433	$8b2433	$8b2433	$ffffff	3	2	0	0	0	0	45	0	0	-1	0	0	GA	y:1:0000
+370	Savannah State	SS	46	0	1	0	$002395	$002395	$002395	$ff5800	4	3	0	0	0	0	45	0	0	-1	0	0	GA	y:1:0000
+371	Tuskegee	T	46	0	1	0	$a32035	$a32035	$a32035	$eba900	5	4	0	0	0	0	45	0	0	-1	0	0	AL	y:1:0000
+372	Delta State	DS	47	0	1	0	$00753e	$00753e	$00753e	$ffffff	2	2	0	0	0	0	45	0	0	-1	0	0	MS	y:1:0000
+373	Valdosta State	VS	47	0	1	0	$da1a32	$da1a32	$da1a32	$000000	3	3	0	0	0	0	45	0	0	-1	0	0	GA	y:1:0000
+374	West Alabama	WA	47	0	1	0	$a6192e	$a6192e	$a6192e	$ffffff	4	4	0	0	0	0	45	0	0	-1	0	0	AL	y:1:0000
+375	Davenport	D	48	0	1	0	$d5160c	$d5160c	$d5160c	$000000	5	2	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+376	Ferris State	FS	48	0	1	0	$ba0c2f	$ba0c2f	$ba0c2f	$fcc917	2	3	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+377	Grand Valley State	GVS	48	0	1	0	$0033a0	$0033a0	$0033a0	$000000	3	4	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+378	Michigan Tech	MT	48	0	1	0	$000000	$000000	$000000	$ffcd00	4	2	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+379	Northern Michigan	NM	48	0	1	0	$095339	$095339	$095339	$ffc425	5	3	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+380	Roosevelt	R	48	0	1	0	$008852	$008852	$008852	$414142	2	4	0	0	0	0	45	0	0	-1	0	0	IL	y:1:0000
+381	Saginaw Valley State	SVS	48	0	1	0	$ac162a	$ac162a	$ac162a	$000000	3	2	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+382	Wayne State (MI)	WSM	48	0	1	0	$008168	$008168	$008168	$d4a637	4	3	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+383	Indianapolis	I	49	0	1	0	$ab0033	$ab0033	$ab0033	$bcbcbc	5	4	0	0	0	0	45	0	0	-1	0	0	IN	y:1:0000
+384	Lincoln (MO)	LM	49	0	1	0	$182744	$182744	$182744	$ffffff	2	2	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+385	McKendree	M	49	0	1	0	$592c82	$592c82	$592c82	$ba9d17	3	3	0	0	0	0	45	0	0	-1	0	0	IL	y:1:0000
+386	Missouri S&T	MS	49	0	1	0	$124734	$124734	$124734	$d1b888	4	4	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+387	Quincy	Q	49	0	1	0	$512c1e	$512c1e	$512c1e	$ffc658	5	2	0	0	0	0	45	0	0	-1	0	0	IL	y:1:0000
+388	Southwest Baptist	SB	49	0	1	0	$4a217e	$4a217e	$4a217e	$c2c6c9	2	3	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+389	Truman State	TS	49	0	1	0	$510c76	$510c76	$510c76	$00a8e2	3	4	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+390	Upper Iowa	UI	49	0	1	0	$90c7e7	$90c7e7	$90c7e7	$001f60	4	2	0	0	0	0	45	0	0	-1	0	0	IA	y:1:0000
+391	William Jewell	WJ	49	0	1	0	$e4002b	$e4002b	$e4002b	$ffc72c	5	3	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+392	Ashland	A	50	0	1	0	$5c0f8c	$5c0f8c	$5c0f8c	$ffc72a	2	4	0	0	0	0	45	0	0	-1	0	0	OH	y:1:0000
+393	Findlay	F	50	0	1	0	$101820	$101820	$101820	$ee7624	3	2	0	0	0	0	45	0	0	-1	0	0	OH	y:1:0000
+394	Hillsdale	H	50	0	1	0	$003a70	$003a70	$003a70	$ffffff	4	3	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+395	Kentucky Wesleyan	KW	50	0	1	0	$392082	$392082	$392082	$a7a8aa	5	4	0	0	0	0	45	0	0	-1	0	0	KY	y:1:0000
+396	Lake Erie	LE	50	0	1	0	$124734	$124734	$124734	$ffffff	2	2	0	0	0	0	45	0	0	-1	0	0	OH	y:1:0000
+397	Northwood	N	50	0	1	0	$041e42	$041e42	$041e42	$9bcbeb	3	3	0	0	0	0	45	35	0	-1	0	0	MI	y:1:0000
+398	Ohio Dominican	OD	50	0	1	0	$101820	$101820	$101820	$ffc72a	4	4	0	0	0	0	45	0	0	-1	0	0	OH	y:1:0000
+399	Thomas More	TM	50	0	1	0	$003594	$003594	$003594	$8c8f91	5	2	0	0	0	0	45	0	0	-1	0	0	KY	y:1:0000
+400	Tiffin	T	50	0	1	0	$154734	$154734	$154734	$daaa00	2	3	0	0	0	0	45	0	0	-1	0	0	OH	y:1:0000
+401	Walsh	W	50	0	1	0	$6d0020	$6d0020	$6d0020	$b39759	3	4	0	0	0	0	45	0	0	-1	0	0	OH	y:1:0000
+402	Augustana (SD)	AS	51	0	1	0	$0e1b3b	$0e1b3b	$0e1b3b	$fcd006	4	2	0	0	0	0	45	35	0	-1	0	0	SD	y:1:0000
+403	Bemidji State	BS	51	0	1	0	$004d43	$004d43	$004d43	$ffffff	5	3	0	0	0	0	45	35	0	-1	0	0	MN	y:1:0000
+404	Concordia-St. Paul	CP	51	0	1	0	$0a3154	$0a3154	$0a3154	$ddad25	2	4	0	0	0	0	45	35	0	-1	0	0	MN	y:1:0000
+405	Jamestown	J	51	0	1	0	$e86725	$e86725	$e86725	$231f20	3	2	0	0	0	0	45	35	0	-1	0	0	ND	y:1:0000
+406	Mary	M	51	0	1	0	$082e6d	$082e6d	$082e6d	$fb671d	4	3	0	0	0	0	45	35	0	-1	0	0	ND	y:1:0000
+407	Minnesota Duluth	MD	51	0	1	0	$8e0a26	$8e0a26	$8e0a26	$fab937	5	4	0	0	0	0	45	35	0	-1	0	0	MN	y:1:0000
+408	Minnesota State	MS	51	0	1	0	$480059	$480059	$480059	$f7e400	2	2	0	0	0	0	45	35	0	-1	0	0	MN	y:1:0000
+409	Minnesota State Moorhead	MSM	51	0	1	0	$ce142c	$ce142c	$ce142c	$000000	3	3	0	0	0	0	45	35	0	-1	0	0	MN	y:1:0000
+410	Minot State	MS	51	0	1	0	$2a684b	$2a684b	$2a684b	$cc0033	4	4	0	0	0	0	45	35	0	-1	0	0	ND	y:1:0000
+411	Northern State	NS	51	0	1	0	$990033	$990033	$990033	$ffcc66	5	2	0	0	0	0	45	35	0	-1	0	0	SD	y:1:0000
+412	Sioux Falls	SF	51	0	1	0	$492f91	$492f91	$492f91	$ffffff	2	3	0	0	0	0	45	35	0	-1	0	0	SD	y:1:0000
+413	Southwest Minnesota State	SMS	51	0	1	0	$381507	$381507	$381507	$ac923c	3	4	0	0	0	0	45	35	0	-1	0	0	MN	y:1:0000
+414	Wayne State (NE)	WSN	51	0	1	0	$000000	$000000	$000000	$ffc72c	4	2	0	0	0	0	45	35	0	-1	0	0	NE	y:1:0000
+415	Winona State	WS	51	0	1	0	$4b08a1	$4b08a1	$4b08a1	$ffffff	5	3	0	0	0	0	45	35	0	-1	0	0	MN	y:1:0000
+416	Arkansas Tech	AT	52	0	1	0	$115740	$115740	$115740	$ffcd00	2	4	0	0	0	0	45	0	0	-1	0	0	AR	y:1:0000
+417	Arkansas-Monticello	A	52	0	1	0	$2b7051	$2b7051	$2b7051	$ffffff	3	2	0	0	0	0	45	0	0	-1	0	0	AR	y:1:0000
+418	East Central	EC	52	0	1	0	$000000	$000000	$000000	$ff4e00	4	3	0	0	0	0	45	0	0	-1	0	0	OK	y:1:0000
+419	Harding	H	52	0	1	0	$000000	$000000	$000000	$c9a978	5	4	0	0	0	0	45	0	0	-1	0	0	AR	y:1:0000
+420	Henderson State	HS	52	0	1	0	$a32136	$a32136	$a32136	$949698	2	2	0	0	0	0	45	0	0	-1	0	0	AR	y:1:0000
+421	Northwestern Oklahoma State	NOS	52	0	1	0	$000000	$000000	$000000	$cf102d	3	3	0	0	0	0	45	0	0	-1	0	0	OK	y:1:0000
+422	Oklahoma Baptist	OB	52	0	1	0	$007a33	$007a33	$007a33	$f3d03e	4	4	0	0	0	0	45	0	0	-1	0	0	OK	y:1:0000
+423	Ouachita Baptist	OB	52	0	1	0	$4d008c	$4d008c	$4d008c	$ffce00	5	2	0	0	0	0	45	0	0	-1	0	0	AR	y:1:0000
+424	Southeastern Oklahoma State	SOS	52	0	1	0	$1a428a	$1a428a	$1a428a	$ffda27	2	3	0	0	0	0	45	0	0	-1	0	0	OK	y:1:0000
+425	Southern Arkansas	SA	52	0	1	0	$0047bb	$0047bb	$0047bb	$ffce00	3	4	0	0	0	0	45	0	0	-1	0	0	AR	y:1:0000
+426	Southern Nazarene	SN	52	0	1	0	$802629	$802629	$802629	$000000	4	2	0	0	0	0	45	0	0	-1	0	0	OK	y:1:0000
+427	Southwestern Oklahoma State	SOS	52	0	1	0	$003a70	$003a70	$003a70	$ffffff	5	3	0	0	0	0	45	0	0	-1	0	0	OK	y:1:0000
+428	Angelo State	AS	53	0	1	0	$245397	$245397	$245397	$f0c33b	2	4	0	0	0	0	45	0	0	-1	0	0	TX	y:1:0000
+429	Central Washington	CW	53	0	1	0	$a30f32	$a30f32	$a30f32	$000000	3	2	0	0	0	0	45	0	0	-1	0	0	WA	y:1:0000
+430	Eastern New Mexico	ENM	53	0	1	0	$166936	$166936	$166936	$a7a9ac	4	3	0	0	0	0	45	0	0	-1	0	0	NM	y:1:0000
+431	Midwestern State	MS	53	0	1	0	$872434	$872434	$872434	$ecac00	5	4	0	0	0	0	45	0	0	-1	0	0	TX	y:1:0000
+432	Sul Ross State	SRS	53	0	1	0	$e4002b	$e4002b	$e4002b	$8a8a8a	2	2	0	0	0	0	45	0	0	-1	0	0	TX	y:1:0000
+433	Texas A&M-Kingsville	TA	53	0	1	0	$005daa	$005daa	$005daa	$fcc01f	3	3	0	0	0	0	45	0	0	-1	0	0	TX	y:1:0000
+434	UT Permian Basin	UPB	53	0	1	0	$e35205	$e35205	$e35205	$000000	4	4	0	0	0	0	45	0	0	-1	0	0	TX	y:1:0000
+435	West Texas A&M	WTA	53	0	1	0	$581818	$581818	$581818	$ffffff	5	2	0	0	0	0	45	0	0	-1	0	0	TX	y:1:0000
+436	Western New Mexico	WNM	53	0	1	0	$42196f	$42196f	$42196f	$febe10	2	3	0	0	0	0	45	0	0	-1	0	0	NM	y:1:0000
+437	Western Oregon	WO	53	0	1	0	$e31837	$e31837	$e31837	$000000	3	4	0	0	0	0	45	0	0	-1	0	0	OR	y:1:0000
+438	Central Missouri	CM	54	0	1	0	$cf202e	$cf202e	$cf202e	$000000	4	2	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+439	Central Oklahoma	CO	54	0	1	0	$002d62	$002d62	$002d62	$ffd200	5	3	0	0	0	0	45	0	0	-1	0	0	OK	y:1:0000
+440	Emporia State	ES	54	0	1	0	$000000	$000000	$000000	$bb8d0a	2	4	0	0	0	0	45	0	0	-1	0	0	KS	y:1:0000
+441	Fort Hays State	FHS	54	0	1	0	$000000	$000000	$000000	$f7a800	3	2	0	0	0	0	45	0	0	-1	0	0	KS	y:1:0000
+442	Missouri Southern	MS	54	0	1	0	$00693e	$00693e	$00693e	$f5cf47	4	3	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+443	Missouri Western	MW	54	0	1	0	$000000	$000000	$000000	$ffc700	5	4	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+444	Nebraska-Kearney	N	54	0	1	0	$002f6c	$002f6c	$002f6c	$cc8a00	2	2	0	0	0	0	45	35	0	-1	0	0	NE	y:1:0000
+445	Northwest Missouri State	NMS	54	0	1	0	$006a4e	$006a4e	$006a4e	$ffffff	3	3	0	0	0	0	45	0	0	-1	0	0	MO	y:1:0000
+446	Pittsburg State	PS	54	0	1	0	$cc0c2f	$cc0c2f	$cc0c2f	$fcd116	4	4	0	0	0	0	45	0	0	-1	0	0	KS	y:1:0000
+447	Washburn	W	54	0	1	0	$003a70	$003a70	$003a70	$ffffff	5	2	0	0	0	0	45	0	0	-1	0	0	KS	y:1:0000
+448	Adams State	AS	55	0	1	0	$00452a	$00452a	$00452a	$ffffff	2	3	0	0	0	0	45	35	0	-1	0	0	CO	y:1:0000
+449	Black Hills State	BHS	55	0	1	0	$006233	$006233	$006233	$ffc726	3	4	0	0	0	0	45	35	0	-1	0	0	SD	y:1:0000
+450	Chadron State	CS	55	0	1	0	$660033	$660033	$660033	$d9d9d9	4	2	0	0	0	0	45	35	0	-1	0	0	NE	y:1:0000
+451	Colorado Mesa	CM	55	0	1	0	$5d0022	$5d0022	$5d0022	$fbce04	5	3	0	0	0	0	45	35	0	-1	0	0	CO	y:1:0000
+452	Colorado Mines	CM	55	0	1	0	$243f65	$243f65	$243f65	$bfbebe	2	4	0	0	0	0	45	35	0	-1	0	0	CO	y:1:0000
+453	CSU Pueblo	CP	55	0	1	0	$00205b	$00205b	$00205b	$cc0033	3	2	0	0	0	0	45	35	0	-1	0	0	CO	y:1:0000
+454	Fort Lewis	FL	55	0	1	0	$004b8d	$004b8d	$004b8d	$fdbb30	4	3	0	0	0	0	45	35	0	-1	0	0	CO	y:1:0000
+455	New Mexico Highlands	NMH	55	0	1	0	$502d7f	$502d7f	$502d7f	$ffffff	5	4	0	0	0	0	45	0	0	-1	0	0	NM	y:1:0000
+456	South Dakota Mines	SDM	55	0	1	0	$071d49	$071d49	$071d49	$b3a369	2	2	0	0	0	0	45	35	0	-1	0	0	SD	y:1:0000
+457	Western Colorado	WC	55	0	1	0	$a71930	$a71930	$a71930	$565a5c	3	3	0	0	0	0	45	35	0	-1	0	0	CO	y:1:0000
+458	Northeastern State	NS	56	0	1	0	$276444	$276444	$276444	$ffffff	4	4	0	0	0	0	45	0	0	-1	0	0	OK	y:1:0000

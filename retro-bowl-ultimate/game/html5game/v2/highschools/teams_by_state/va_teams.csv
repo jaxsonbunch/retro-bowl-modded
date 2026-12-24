@@ -1,0 +1,346 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+5754,46,1,1022,Central Virginia Disciples,Richmond,Disciples,Independent,Independent Eastern Christian (Independent),Red,Black,#C8102E,#000000,TRUE
+5755,46,1,1022,Harvest Covenant,Purcellville,Lions,Independent,Independent Eastern Christian (Independent),Blue,Gold,#003DA5,#FFD700,TRUE
+5756,46,1,1022,Northern Virginia HomeSchool,Manassas,Centurions,Independent,Independent Eastern Christian (Independent),Royal Blue,Black,#0033A0,#000000,TRUE
+5757,46,1,1023,Loudoun Sports Academy,Leesburg,Timberwolves,Independent,Independent Freelance (Independent),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+5758,46,1,1024,The St. James Performance Academy,Springfield,Strivers,Independent,Independent Independent (Independent),Blue,White,#003DA5,#FFFFFF,TRUE
+5759,46,1,1025,Norfolk Christian,Norfolk,Ambassadors,Independent,Independent VISAA Freelance (Independent),Purple,Gold,#582C83,#FFD700,TRUE
+5760,46,2,1026,Luray,Luray,Bulldogs,Class 1,VHSL Bull Run (Class 1),Maroon,White,#800000,#FFFFFF,TRUE
+5761,46,2,1027,Castlewood,Castlewood,Blue Devils,Class 1,VHSL Cumberland (Class 1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5762,46,2,1027,Eastside,Coeburn,Spartans,Class 1,VHSL Cumberland (Class 1),Forest Green,White,#006341,#FFFFFF,TRUE
+5763,46,2,1027,J.I. Burton,Norton,Raiders,Class 1,VHSL Cumberland (Class 1),Orange,Black,#F56600,#000000,TRUE
+5764,46,2,1027,Rye Cove,Clinchport,Eagles,Class 1,VHSL Cumberland (Class 1),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5765,46,2,1027,Thomas Walker,Ewing,Pioneers,Class 1,VHSL Cumberland (Class 1),Blue,Gray,#003DA5,#808080,TRUE
+5766,46,2,1027,Twin Springs,Nickelsville,Titans,Class 1,VHSL Cumberland (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+5767,46,2,1028,Altavista,Altavista,Colonels,Class 1,VHSL Dogwood (Class 1),Orange,Black,#F56600,#000000,TRUE
+5768,46,2,1028,Smith Mountain Lake Christian Academy,Moneta,Ospreys,Class 1,VHSL Dogwood (Class 1),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5769,46,2,1028,William Campbell,Naruna,Generals,Class 1,VHSL Dogwood (Class 1),Blue,Gray,#003DA5,#808080,TRUE
+5770,46,2,1029,Northampton,Eastville,Yellowjackets,Class 1,VHSL Eastern Shore (Class 1),Blue,Gold,#003DA5,#FFD700,TRUE
+5771,46,2,1030,Chilhowie,Chilhowie,Warriors,Class 1,VHSL Hogoheegee (Class 1),Orange,Black,#F56600,#000000,TRUE
+5772,46,2,1030,Holston,Damascus,Cavaliers,Class 1,VHSL Hogoheegee (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+5773,46,2,1030,Honaker,Honaker,Tigers,Class 1,VHSL Hogoheegee (Class 1),Orange,Black,#F56600,#000000,TRUE
+5774,46,2,1030,Northwood,Saltville,Panthers,Class 1,VHSL Hogoheegee (Class 1),Blue,Silver,#003DA5,#C0C0C0,TRUE
+5775,46,2,1030,Patrick Henry,Glade Spring,Rebels,Class 1,VHSL Hogoheegee (Class 1),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+5776,46,2,1030,Rural Retreat,Rural Retreat,Indians,Class 1,VHSL Hogoheegee (Class 1),Orange,Black,#F56600,#000000,TRUE
+5777,46,2,1031,Charles City,Charles City,Panthers,Class 1,VHSL Independent (Class 1),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5778,46,2,1031,King & Queen Central,King & Queen Court House,Royal Tigers,Class 1,VHSL Independent (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+5779,46,2,1031,Middlesex,Saluda,Chargers,Class 1,VHSL Independent (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+5780,46,2,1031,West Point,West Point,Pointers,Class 1,VHSL Independent (Class 1),Blue,Orange,#003DA5,#F56600,TRUE
+5781,46,2,1032,Cumberland,Cumberland,Dukes,Class 1,VHSL James River (Class 1),Blue,Gold,#003DA5,#FFD700,TRUE
+5782,46,2,1033,Auburn,Riner,Eagles,Class 1,VHSL Mountain Empire (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+5783,46,2,1033,Bland County,Rocky Gap,Bears,Class 1,VHSL Mountain Empire (Class 1),Navy Blue,Orange,#002D62,#F56600,TRUE
+5784,46,2,1033,Fort Chiswell,Max Meadows,Pioneers,Class 1,VHSL Mountain Empire (Class 1),Gold,Black,#FFD700,#000000,TRUE
+5785,46,2,1033,Galax,Galax,Maroon Tide,Class 1,VHSL Mountain Empire (Class 1),Maroon,White,#800000,#FFFFFF,TRUE
+5786,46,2,1033,George Wythe,Wytheville,Maroons,Class 1,VHSL Mountain Empire (Class 1),Maroon,Gray,#800000,#808080,TRUE
+5787,46,2,1033,Giles,Pearisburg,Spartans,Class 1,VHSL Mountain Empire (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+5788,46,2,1033,Grayson County,Independence,Blue Devils,Class 1,VHSL Mountain Empire (Class 1),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5789,46,2,1034,Colonial Beach,Colonial Beach,Drifters,Class 1,VHSL Northern Neck (Class 1),Gold,Black,#FFD700,#000000,TRUE
+5790,46,2,1034,Essex,Tappahannock,Trojans,Class 1,VHSL Northern Neck (Class 1),Purple,Gold,#582C83,#FFD700,TRUE
+5791,46,2,1034,Lancaster,Lancaster,Red Devils,Class 1,VHSL Northern Neck (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+5792,46,2,1034,Northumberland,Heathsville,Indians,Class 1,VHSL Northern Neck (Class 1),Green,Gold,#00843D,#FFD700,TRUE
+5793,46,2,1034,Rappahannock,Warsaw,Raiders,Class 1,VHSL Northern Neck (Class 1),Red,Gray,#C8102E,#808080,TRUE
+5794,46,2,1035,Bath County,Hot Springs,Chargers,Class 1,VHSL Pioneer (Class 1),Orange,Black,#F56600,#000000,TRUE
+5795,46,2,1035,Craig County,New Castle,Rockets,Class 1,VHSL Pioneer (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+5796,46,2,1035,Eastern Montgomery,Elliston,Mustangs,Class 1,VHSL Pioneer (Class 1),Maroon,White,#800000,#FFFFFF,TRUE
+5797,46,2,1035,Narrows,Narrows,Green Waves,Class 1,VHSL Pioneer (Class 1),Green,Gold,#00843D,#FFD700,TRUE
+5798,46,2,1035,Parry McCluer,Buena Vista,Fighting Blues,Class 1,VHSL Pioneer (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+5799,46,2,1036,Buffalo Gap,Swoope,Bison,Class 1,VHSL Shenandoah (Class 1),Gold,Black,#FFD700,#000000,TRUE
+5800,46,2,1036,Riverheads,Staunton,Gladiators,Class 1,VHSL Shenandoah (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+5801,46,2,1037,Brunswick,Lawrenceville,Bulldogs,Class 1,VHSL Tri-Rivers (Class 1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5802,46,2,1037,Franklin,Franklin,Broncos,Class 1,VHSL Tri-Rivers (Class 1),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5803,46,2,1037,Surry County,Dendron,Cougars,Class 1,VHSL Tri-Rivers (Class 1),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5804,46,2,1037,Sussex Central,Sussex,Tigers,Class 1,VHSL Tri-Rivers (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+5805,46,3,1038,Bruton,Williamsburg,Panthers,Class 2,VHSL Bay Rivers (Class 2),Green,Gold,#00843D,#FFD700,TRUE
+5806,46,3,1038,Poquoson,Poquoson,Bull Islanders,Class 2,VHSL Bay Rivers (Class 2),Maroon,Old Gold,#800000,#CFB53B,TRUE
+5807,46,3,1039,Central Woodstock,Woodstock,Falcons,Class 2,VHSL Bull Run (Class 2),Blue,Gold,#003DA5,#FFD700,TRUE
+5808,46,3,1039,Clarke County,Berryville,Eagles,Class 2,VHSL Bull Run (Class 2),Orange,Navy Blue,#F56600,#002D62,TRUE
+5809,46,3,1039,Madison County,Madison,Mountaineers,Class 2,VHSL Bull Run (Class 2),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5810,46,3,1039,Page County,Shenandoah,Panthers,Class 2,VHSL Bull Run (Class 2),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+5811,46,3,1039,Stonewall Jackson,Quicksburg,Generals,Class 2,VHSL Bull Run (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+5812,46,3,1039,Strasburg,Strasburg,Rams,Class 2,VHSL Bull Run (Class 2),Purple,White,#582C83,#FFFFFF,TRUE
+5813,46,3,1040,Armstrong (Kennedy),Richmond,Wildcats,Class 2,VHSL Capital (Class 2),Blue,Orange,#003DA5,#F56600,TRUE
+5814,46,3,1041,John Marshall,Richmond,Justices,Class 2,VHSL Colonial (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+5815,46,3,1041,Thomas Jefferson,Richmond,Vikings,Class 2,VHSL Colonial (Class 2),Cardinal,White,#9D2235,#FFFFFF,TRUE
+5816,46,3,1042,Appomattox County,Appomattox,Raiders,Class 2,VHSL Dogwood (Class 2),Blue,Gray,#003DA5,#808080,TRUE
+5817,46,3,1042,Chatham,Chatham,Cavaliers,Class 2,VHSL Dogwood (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+5818,46,3,1042,Dan River,Ringgold,Wildcats,Class 2,VHSL Dogwood (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+5819,46,3,1042,Gretna,Gretna,Hawks,Class 2,VHSL Dogwood (Class 2),Gold,Blue,#FFD700,#003DA5,TRUE
+5820,46,3,1042,Nelson County,Lovingston,Governors,Class 2,VHSL Dogwood (Class 2),Green,Gold,#00843D,#FFD700,TRUE
+5821,46,3,1043,Arcadia,Oak Hall,Firebirds,Class 2,VHSL Eastern Shore (Class 2),Red,Black,#C8102E,#000000,TRUE
+5822,46,3,1043,Nandua,Onley,Warriors,Class 2,VHSL Eastern Shore (Class 2),Burgundy,Gray,#800020,#808080,TRUE
+5823,46,3,1044,King William,King William,Cavaliers,Class 2,VHSL Independent (Class 2),Gold,Black,#FFD700,#000000,TRUE
+5824,46,3,1045,Amelia County,Amelia Court House,Raiders,Class 2,VHSL James River (Class 2),Green,Gold,#00843D,#FFD700,TRUE
+5825,46,3,1045,Buckingham,Buckingham,Knights,Class 2,VHSL James River (Class 2),Forest Green,Gold,#006341,#FFD700,TRUE
+5826,46,3,1045,Lunenburg Central,Victoria,Chargers,Class 2,VHSL James River (Class 2),Purple,Gold,#582C83,#FFD700,TRUE
+5827,46,3,1045,Nottoway,Nottoway,Cougars,Class 2,VHSL James River (Class 2),Maroon,Gold,#800000,#FFD700,TRUE
+5828,46,3,1045,Prince Edward County,Farmville,Eagles,Class 2,VHSL James River (Class 2),Purple,Gold,#582C83,#FFD700,TRUE
+5829,46,3,1045,Randolph-Henry,Charlotte Court House,Statesmen,Class 2,VHSL James River (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+5830,46,3,1046,Central Wise,Norton,Warriors,Class 2,VHSL Mountain (Class 2),Scarlet,Black,#CC0022,#000000,TRUE
+5831,46,3,1046,Gate City,Gate City,Blue Devils,Class 2,VHSL Mountain (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+5832,46,3,1046,John Battle,Bristol,Trojans,Class 2,VHSL Mountain (Class 2),Green,White,#00843D,#FFFFFF,TRUE
+5833,46,3,1046,Lee,Jonesville,Generals,Class 2,VHSL Mountain (Class 2),Red,Gold,#C8102E,#FFD700,TRUE
+5834,46,3,1046,Ridgeview,Clintwood,Wolfpack,Class 2,VHSL Mountain (Class 2),Blue,Black,#003DA5,#000000,TRUE
+5835,46,3,1046,Union,Big Stone Gap,Bears,Class 2,VHSL Mountain (Class 2),Navy Blue,Orange,#002D62,#F56600,TRUE
+5836,46,3,1047,Westmoreland,Montross,Eagles,Class 2,VHSL Northern Neck (Class 2),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+5837,46,3,1048,Liberty,Bedford,Minuteman,Class 2,VHSL Seminole (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+5838,46,3,1049,Fort Defiance,Fort Defiance,Indians,Class 2,VHSL Shenandoah (Class 2),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5839,46,3,1049,Stuarts Draft,Stuarts Draft,Cougars,Class 2,VHSL Shenandoah (Class 2),Maroon,White,#800000,#FFFFFF,TRUE
+5840,46,3,1050,Graham,Bluefield,G-Men,Class 2,VHSL Southwest (Class 2),Cardinal,Gold,#9D2235,#FFD700,TRUE
+5841,46,3,1050,Lebanon,Lebanon,Pioneers,Class 2,VHSL Southwest (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+5842,46,3,1050,Marion,Marion,Hurricanes,Class 2,VHSL Southwest (Class 2),Scarlet,White,#CC0022,#FFFFFF,TRUE
+5843,46,3,1050,Richlands,Richlands,Blue Tornado,Class 2,VHSL Southwest (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+5844,46,3,1050,Southern Gap,Grundy,Eagles,Class 2,VHSL Southwest (Class 2),Yellow,Black,#FFCD00,#000000,TRUE
+5845,46,3,1050,Tazewell,Tazewell,Bulldogs,Class 2,VHSL Southwest (Class 2),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5846,46,3,1050,Virginia High,Bristol,Bearcats,Class 2,VHSL Southwest (Class 2),Orange,Black,#F56600,#000000,TRUE
+5847,46,3,1051,Floyd County,Floyd,Buffaloes,Class 2,VHSL Three Rivers (Class 2),Gold,Black,#FFD700,#000000,TRUE
+5848,46,3,1051,Glenvar,Salem,Highlanders,Class 2,VHSL Three Rivers (Class 2),Green,Gold,#00843D,#FFD700,TRUE
+5849,46,3,1051,James River,Buchanan,Knights,Class 2,VHSL Three Rivers (Class 2),Scarlet,Black,#CC0022,#000000,TRUE
+5850,46,3,1051,Martinsville,Martinsville,Bulldogs,Class 2,VHSL Three Rivers (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+5851,46,3,1051,Patrick County,Stuart,Cougars,Class 2,VHSL Three Rivers (Class 2),Green,Gold,#00843D,#FFD700,TRUE
+5852,46,3,1051,Radford,Radford,Bobcats,Class 2,VHSL Three Rivers (Class 2),Gold,Black,#FFD700,#000000,TRUE
+5853,46,3,1052,Greensville County,Emporia,Eagles,Class 2,VHSL Tri-Rivers (Class 2),Dark Green,Gold,#006341,#FFD700,TRUE
+5854,46,3,1052,Southampton,Courtland,Indians,Class 2,VHSL Tri-Rivers (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+5855,46,3,1052,Windsor,Windsor,Dukes,Class 2,VHSL Tri-Rivers (Class 2),Blue,Gold,#003DA5,#FFD700,TRUE
+5856,46,4,1053,Culpeper County,Culpeper,Blue Devils,Class 3,VHSL Battlefield (Class 3),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5857,46,4,1053,James Monroe,Fredericksburg,Yellow Jackets,Class 3,VHSL Battlefield (Class 3),Orange,Black,#F56600,#000000,TRUE
+5858,46,4,1054,New Kent,New Kent,Trojans,Class 3,VHSL Bay Rivers (Class 3),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5859,46,4,1054,Tabb,Yorktown,Tigers,Class 3,VHSL Bay Rivers (Class 3),Orange,White,#F56600,#FFFFFF,TRUE
+5860,46,4,1054,York,Yorktown,Falcons,Class 3,VHSL Bay Rivers (Class 3),Blue,Gray,#003DA5,#808080,TRUE
+5861,46,4,1055,Lord Botetourt,Daleville,Cavaliers,Class 3,VHSL Blue Ridge (Class 3),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+5862,46,4,1055,Northside,Roanoke,Vikings,Class 3,VHSL Blue Ridge (Class 3),Green,White,#00843D,#FFFFFF,TRUE
+5863,46,4,1055,Staunton River,Moneta,Golden Eagles,Class 3,VHSL Blue Ridge (Class 3),Gold,White,#FFD700,#FFFFFF,TRUE
+5864,46,4,1055,William Byrd,Vinton,Terriers,Class 3,VHSL Blue Ridge (Class 3),Orange,Maroon,#F56600,#800000,TRUE
+5865,46,4,1056,Colonial Heights,Colonial Heights,Colonials,Class 3,VHSL Central (Class 3),Red,Blue,#C8102E,#003DA5,TRUE
+5866,46,4,1056,Hopewell,Hopewell,Blue Devils,Class 3,VHSL Central (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+5867,46,4,1056,Petersburg,Petersburg,Crimson Wave,Class 3,VHSL Central (Class 3),Cardinal,Gold,#9D2235,#FFD700,TRUE
+5868,46,4,1057,Booker T. Washington,Norfolk,Mighty Bookers,Class 3,VHSL Eastern (Class 3),Maroon,White,#800000,#FFFFFF,TRUE
+5869,46,4,1057,Lake Taylor,Norfolk,Titans,Class 3,VHSL Eastern (Class 3),Scarlet,White,#CC0022,#FFFFFF,TRUE
+5870,46,4,1057,Norcom,Portsmouth,Greyhounds,Class 3,VHSL Eastern (Class 3),Maroon,Gray,#800000,#808080,TRUE
+5871,46,4,1058,Fluvanna County,Palmyra,Flucos,Class 3,VHSL Jefferson (Class 3),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5872,46,4,1058,Goochland,Goochland,Bulldogs,Class 3,VHSL Jefferson (Class 3),Scarlet,Yellow,#CC0022,#FFCD00,TRUE
+5873,46,4,1058,Monticello,Charlottesville,Mustangs,Class 3,VHSL Jefferson (Class 3),Gold,Black,#FFD700,#000000,TRUE
+5874,46,4,1058,Western Albemarle,Crozet,Warriors,Class 3,VHSL Jefferson (Class 3),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5875,46,4,1059,Abingdon,Abingdon,Falcons,Class 3,VHSL Mountain (Class 3),Blue,White,#003DA5,#FFFFFF,TRUE
+5876,46,4,1060,Brentsville District,Nokesville,Tigers,Class 3,VHSL Northwestern (Class 3),Orange,Black,#F56600,#000000,TRUE
+5877,46,4,1060,Fauquier,Warrenton,Falcons,Class 3,VHSL Northwestern (Class 3),Red,Gray,#C8102E,#808080,TRUE
+5878,46,4,1060,Kettle Run,Nokesville,Cougars,Class 3,VHSL Northwestern (Class 3),Green,Orange,#00843D,#F56600,TRUE
+5879,46,4,1060,Manassas Park,Manassas Park,Cougars,Class 3,VHSL Northwestern (Class 3),Vegas Gold,Black,#C5B358,#000000,TRUE
+5880,46,4,1060,Meridian,Falls Church,Mustangs,Class 3,VHSL Northwestern (Class 3),Red,White,#C8102E,#FFFFFF,TRUE
+5881,46,4,1060,Skyline,Front Royal,Hawks,Class 3,VHSL Northwestern (Class 3),Green,Blue,#00843D,#003DA5,TRUE
+5882,46,4,1060,Warren County,Front Royal,Wildcats,Class 3,VHSL Northwestern (Class 3),Maroon,Gray,#800000,#808080,TRUE
+5883,46,4,1061,Heritage,Newport News,Hurricanes,Class 3,VHSL Peninsula (Class 3),Maroon,Silver,#800000,#C0C0C0,TRUE
+5884,46,4,1062,Bassett,Bassett,Bengals,Class 3,VHSL Piedmont (Class 3),Blue,Orange,#003DA5,#F56600,TRUE
+5885,46,4,1062,Magna Vista,Ridgeway,Warriors,Class 3,VHSL Piedmont (Class 3),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5886,46,4,1062,Tunstall,Dry Fork,Trojans,Class 3,VHSL Piedmont (Class 3),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+5887,46,4,1063,Cave Spring,Roanoke,Knights,Class 3,VHSL River Ridge (Class 3),Scarlet,Black,#CC0022,#000000,TRUE
+5888,46,4,1063,Christiansburg,Christiansburg,Blue Demons,Class 3,VHSL River Ridge (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+5889,46,4,1063,Hidden Valley,Roanoke,Titans,Class 3,VHSL River Ridge (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+5890,46,4,1063,Pulaski County,Dublin,Cougars,Class 3,VHSL River Ridge (Class 3),Cardinal,Gold,#9D2235,#FFD700,TRUE
+5891,46,4,1064,Brookville,Lynchburg,Bees,Class 3,VHSL Seminole (Class 3),Maroon,Gold,#800000,#FFD700,TRUE
+5892,46,4,1064,Heritage,Lynchburg,Pioneers,Class 3,VHSL Seminole (Class 3),Orange,Blue,#F56600,#003DA5,TRUE
+5893,46,4,1064,Liberty Christian,Lynchburg,Bulldogs,Class 3,VHSL Seminole (Class 3),Red,White,#C8102E,#FFFFFF,TRUE
+5894,46,4,1064,Rustburg,Rustburg,Red Devils,Class 3,VHSL Seminole (Class 3),Red,White,#C8102E,#FFFFFF,TRUE
+5895,46,4,1065,Alleghany,Covington,Cougars,Class 3,VHSL Shenandoah (Class 3),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+5896,46,4,1065,Staunton,Staunton,Storm,Class 3,VHSL Shenandoah (Class 3),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5897,46,4,1065,Waynesboro,Waynesboro,Little Giants,Class 3,VHSL Shenandoah (Class 3),Purple,Gold,#582C83,#FFD700,TRUE
+5898,46,4,1065,Wilson Memorial,Fishersville,Hornets,Class 3,VHSL Shenandoah (Class 3),Green,White,#00843D,#FFFFFF,TRUE
+5899,46,4,1066,Lakeland,Suffolk,Cavaliers,Class 3,VHSL Southeastern (Class 3),Blue,Columbia Blue,#003DA5,#9BCBEB,TRUE
+5900,46,4,1067,Carroll County,Hillsville,Cavaliers,Class 3,VHSL Three Rivers (Class 3),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5901,46,4,1068,Broadway,Broadway,Gobblers,Class 3,VHSL Valley (Class 3),Dark Green,White,#006341,#FFFFFF,TRUE
+5902,46,4,1068,East Rockingham,Elkton,Eagles,Class 3,VHSL Valley (Class 3),Red,Black,#C8102E,#000000,TRUE
+5903,46,4,1068,Harrisonburg,Harrisonburg,Blue Streaks,Class 3,VHSL Valley (Class 3),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5904,46,4,1068,Rockbridge County,Lexington,Wildcats,Class 3,VHSL Valley (Class 3),Blue,Silver,#003DA5,#C0C0C0,TRUE
+5905,46,4,1068,Rocktown,Harrisonburg,Raptors,Class 3,VHSL Valley (Class 3),Red,Black,#C8102E,#000000,TRUE
+5906,46,4,1068,Spotswood,Penn Laird,Trailblazers,Class 3,VHSL Valley (Class 3),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5907,46,4,1068,Turner Ashby,Bridgewater,Knights,Class 3,VHSL Valley (Class 3),Black,White,#000000,#FFFFFF,TRUE
+5908,46,4,1068,William Monroe,Stanardsville,Dragons,Class 3,VHSL Valley (Class 3),Green,White,#00843D,#FFFFFF,TRUE
+5909,46,5,1069,Caroline,Milford,Cavaliers,Class 4,VHSL Battlefield (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+5910,46,5,1069,Chancellor,Spotsylvania,Chargers,Class 4,VHSL Battlefield (Class 4),Burgundy,Gray,#800020,#808080,TRUE
+5911,46,5,1069,Courtland,Spotsylvania,Cougars,Class 4,VHSL Battlefield (Class 4),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5912,46,5,1069,Eastern View,Culpeper,Cyclones,Class 4,VHSL Battlefield (Class 4),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+5913,46,5,1069,King George,King George,Foxes,Class 4,VHSL Battlefield (Class 4),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5914,46,5,1069,Spotsylvania,Spotsylvania,Knights,Class 4,VHSL Battlefield (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+5915,46,5,1070,Gloucester,Gloucester,Dukes,Class 4,VHSL Bay Rivers (Class 4),Scarlet,White,#CC0022,#FFFFFF,TRUE
+5916,46,5,1070,Grafton,Yorktown,Clippers,Class 4,VHSL Bay Rivers (Class 4),Red,Navy Blue,#C8102E,#002D62,TRUE
+5917,46,5,1070,Jamestown,Williamsburg,Eagles,Class 4,VHSL Bay Rivers (Class 4),Green,Black,#00843D,#000000,TRUE
+5918,46,5,1070,Lafayette,Williamsburg,Rams,Class 4,VHSL Bay Rivers (Class 4),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5919,46,5,1070,Smithfield,Smithfield,Packers,Class 4,VHSL Bay Rivers (Class 4),Blue,Gold,#003DA5,#FFD700,TRUE
+5920,46,5,1070,Warhill,Williamsburg,Lions,Class 4,VHSL Bay Rivers (Class 4),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+5921,46,5,1071,Atlee,Mechanicsville,Raiders,Class 4,VHSL Capital (Class 4),Royal Blue,Black,#0033A0,#000000,TRUE
+5922,46,5,1071,Hanover,Mechanicsville,Hawks,Class 4,VHSL Capital (Class 4),Forest Green,Columbia Blue,#006341,#9BCBEB,TRUE
+5923,46,5,1071,Henrico,Richmond,Warriors,Class 4,VHSL Capital (Class 4),Dark Green,Gold,#006341,#FFD700,TRUE
+5924,46,5,1071,Mechanicsville,Mechanicsville,Mustangs,Class 4,VHSL Capital (Class 4),Purple,Orange,#582C83,#F56600,TRUE
+5925,46,5,1071,Patrick Henry,Ashland,Patriots,Class 4,VHSL Capital (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+5926,46,5,1071,Varina,Richmond,Blue Devils,Class 4,VHSL Capital (Class 4),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+5927,46,5,1072,Broad Run,Ashburn,Spartans,Class 4,VHSL Catoctin (Class 4),Maroon,Gold,#800000,#FFD700,TRUE
+5928,46,5,1072,Loudoun County,Leesburg,Captains,Class 4,VHSL Catoctin (Class 4),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5929,46,5,1072,Park View,Sterling,Patriots,Class 4,VHSL Catoctin (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+5930,46,5,1072,Woodgrove,Purcellville,Wolverines,Class 4,VHSL Catoctin (Class 4),Green,White,#00843D,#FFFFFF,TRUE
+5931,46,5,1073,Dinwiddie,Dinwiddie,The Generals,Class 4,VHSL Central (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+5932,46,5,1074,Huguenot,Richmond,Falcons,Class 4,VHSL Dominion (Class 4),Green,Gold,#00843D,#FFD700,TRUE
+5933,46,5,1074,Monacan,Richmond,Chiefs,Class 4,VHSL Dominion (Class 4),Orange,Black,#F56600,#000000,TRUE
+5934,46,5,1074,Powhatan,Powhatan,Indians,Class 4,VHSL Dominion (Class 4),Orange,Black,#F56600,#000000,TRUE
+5935,46,5,1074,Richmond High School for the Arts,Richmond,Bulldogs,Class 4,VHSL Dominion (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+5936,46,5,1075,Dominion,Sterling,Titans,Class 4,VHSL Dulles (Class 4),Black,Silver,#000000,#C0C0C0,TRUE
+5937,46,5,1075,Heritage,Leesburg,Pride,Class 4,VHSL Dulles (Class 4),Red,Black,#C8102E,#000000,TRUE
+5938,46,5,1075,Loudoun Valley,Purcellville,Vikings,Class 4,VHSL Dulles (Class 4),Green,White,#00843D,#FFFFFF,TRUE
+5939,46,5,1075,Rock Ridge,Ashburn,Phoenix,Class 4,VHSL Dulles (Class 4),Maroon,Silver,#800000,#C0C0C0,TRUE
+5940,46,5,1075,Tuscarora,Leesburg,Huskies,Class 4,VHSL Dulles (Class 4),Royal Blue,Silver,#2E64F3,#C8C8C8,TRUE
+5941,46,5,1076,Churchland,Portsmouth,Truckers,Class 4,VHSL Eastern (Class 4),Orange,Black,#F56600,#000000,TRUE
+5942,46,5,1076,Manor,Portsmouth,Mustangs,Class 4,VHSL Eastern (Class 4),Red,Black,#C8102E,#000000,TRUE
+5943,46,5,1077,Charlottesville,Charlottesville,Black Knights,Class 4,VHSL Jefferson (Class 4),Orange,Black,#F56600,#000000,TRUE
+5944,46,5,1077,Louisa County,Mineral,Lions,Class 4,VHSL Jefferson (Class 4),Green,Gold,#00843D,#FFD700,TRUE
+5945,46,5,1077,Orange County,Orange,Fighting Hornets,Class 4,VHSL Jefferson (Class 4),Orange,Blue,#F56600,#003DA5,TRUE
+5946,46,5,1078,Handley,Winchester,Judges,Class 4,VHSL Northwestern (Class 4),Maroon,White,#800000,#FFFFFF,TRUE
+5947,46,5,1078,James Wood,Winchester,Colonels,Class 4,VHSL Northwestern (Class 4),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5948,46,5,1078,Liberty,Bealeton,Eagles,Class 4,VHSL Northwestern (Class 4),Navy Blue,Red,#002D62,#C8102E,TRUE
+5949,46,5,1078,Millbrook,Winchester,Pioneers,Class 4,VHSL Northwestern (Class 4),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+5950,46,5,1078,Sherando,Stephens City,Warriors,Class 4,VHSL Northwestern (Class 4),Scarlet,Black,#CC0022,#000000,TRUE
+5951,46,5,1079,Denbigh,Newport News,Patriots,Class 4,VHSL Peninsula (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+5952,46,5,1079,Hampton,Hampton,Crabbers,Class 4,VHSL Peninsula (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+5953,46,5,1079,Phoebus,Hampton,Phantoms,Class 4,VHSL Peninsula (Class 4),Blue,Gold,#003DA5,#FFD700,TRUE
+5954,46,5,1080,George Washington,Danville,Eagles,Class 4,VHSL Piedmont (Class 4),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5955,46,5,1080,Halifax County,South Boston,Comets,Class 4,VHSL Piedmont (Class 4),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+5956,46,5,1080,Mecklenburg County,Baskerville,Phoenix,Class 4,VHSL Piedmont (Class 4),Red,Black,#C8102E,#000000,TRUE
+5957,46,5,1081,Blacksburg,Blacksburg,Bruins,Class 4,VHSL River Ridge (Class 4),Blue,Gold,#003DA5,#FFD700,TRUE
+5958,46,5,1081,Salem,Salem,Spartans,Class 4,VHSL River Ridge (Class 4),Maroon,Silver,#800000,#C0C0C0,TRUE
+5959,46,5,1082,Amherst County,Amherst,Lancers,Class 4,VHSL Seminole (Class 4),Maroon,Gray,#800000,#808080,TRUE
+5960,46,5,1082,Glass,Lynchburg,Hilltoppers,Class 4,VHSL Seminole (Class 4),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5961,46,5,1082,Jefferson Forest,Forest,Cavaliers,Class 4,VHSL Seminole (Class 4),Red,Black,#C8102E,#000000,TRUE
+5962,46,6,1083,Bayside,Virginia Beach,Marlins,Class 5,VHSL Beach (Class 5),Scarlet,Gold,#CC0022,#FFD700,TRUE
+5963,46,6,1083,Cox,Virginia Beach,Falcons,Class 5,VHSL Beach (Class 5),Green,Gold,#00843D,#FFD700,TRUE
+5964,46,6,1083,First Colonial,Virginia Beach,Patriots,Class 5,VHSL Beach (Class 5),Blue,White,#003DA5,#FFFFFF,TRUE
+5965,46,6,1083,Green Run,Virginia Beach,Stallions,Class 5,VHSL Beach (Class 5),Green,Blue,#00843D,#003DA5,TRUE
+5966,46,6,1083,Kellam,Virginia Beach,Knights,Class 5,VHSL Beach (Class 5),Gold,Black,#FFD700,#000000,TRUE
+5967,46,6,1083,Kempsville,Virginia Beach,Chiefs,Class 5,VHSL Beach (Class 5),Royal Blue,Red,#0033A0,#C8102E,TRUE
+5968,46,6,1083,Ocean Lakes,Virginia Beach,Dolphins,Class 5,VHSL Beach (Class 5),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5969,46,6,1083,Princess Anne,Virginia Beach,Cavaliers,Class 5,VHSL Beach (Class 5),Red,Royal Blue,#C8102E,#0033A0,TRUE
+5970,46,6,1083,Salem,Virginia Beach,Sundevils,Class 5,VHSL Beach (Class 5),Scarlet,Black,#CC0022,#000000,TRUE
+5971,46,6,1083,Tallwood,Virginia Beach,Lions,Class 5,VHSL Beach (Class 5),Purple,Gold,#582C83,#FFD700,TRUE
+5972,46,6,1084,Fleming,Roanoke,Colonels,Class 5,VHSL Blue Ridge (Class 5),Blue,Gold,#003DA5,#FFD700,TRUE
+5973,46,6,1084,Franklin County,Rocky Mount,Eagles,Class 5,VHSL Blue Ridge (Class 5),Scarlet,White,#CC0022,#FFFFFF,TRUE
+5974,46,6,1085,Highland Springs,Highland Springs,Springers,Class 5,VHSL Capital (Class 5),Gold,Black,#FFD700,#000000,TRUE
+5975,46,6,1086,Matoaca,Chesterfield,Warriors,Class 5,VHSL Central (Class 5),Red,Gold,#C8102E,#FFD700,TRUE
+5976,46,6,1086,Meadowbrook,Richmond,Monarchs,Class 5,VHSL Central (Class 5),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5977,46,6,1086,Prince George,Prince George,Royals,Class 5,VHSL Central (Class 5),Green,Gold,#00843D,#FFD700,TRUE
+5978,46,6,1087,Deep Run,Glen Allen,Wildcats,Class 5,VHSL Colonial (Class 5),Royal Blue,Black,#0033A0,#000000,TRUE
+5979,46,6,1087,Freeman,Richmond,Mavericks,Class 5,VHSL Colonial (Class 5),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5980,46,6,1087,Glen Allen,Glen Allen,Jaguars,Class 5,VHSL Colonial (Class 5),Teal,Black,#007C84,#000000,TRUE
+5981,46,6,1087,Godwin,Richmond,Eagles,Class 5,VHSL Colonial (Class 5),Scarlet,White,#CC0022,#FFFFFF,TRUE
+5982,46,6,1087,Hermitage,Richmond,Panthers,Class 5,VHSL Colonial (Class 5),Red,Blue,#C8102E,#003DA5,TRUE
+5983,46,6,1088,Massaponax,Spotsylvania,Panthers,Class 5,VHSL Commonwealth (Class 5),Teal,Black,#008C95,#000000,TRUE
+5984,46,6,1088,Riverbend,Fredericksburg,Bears,Class 5,VHSL Commonwealth (Class 5),Midnight Blue,Forest Green,#191970,#006341,TRUE
+5985,46,6,1089,Clover Hill,Midlothian,Cavaliers,Class 5,VHSL Dominion (Class 5),Green,Gold,#00843D,#FFD700,TRUE
+5986,46,6,1089,James River Midlothian,Midlothian,Rapids,Class 5,VHSL Dominion (Class 5),Purple,White,#582C83,#FFFFFF,TRUE
+5987,46,6,1089,Midlothian,Midlothian,Trojans,Class 5,VHSL Dominion (Class 5),Blue,Gold,#003DA5,#FFD700,TRUE
+5988,46,6,1090,Granby,Norfolk,Comets,Class 5,VHSL Eastern (Class 5),Silver,Gold,#C0C0C0,#FFD700,TRUE
+5989,46,6,1090,Maury,Norfolk,Commodores,Class 5,VHSL Eastern (Class 5),Burnt Orange,Navy Blue,#BF5700,#002D62,TRUE
+5990,46,6,1090,Norview,Norfolk,Pilots,Class 5,VHSL Eastern (Class 5),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5991,46,6,1091,Albemarle,Charlottesville,Patriots,Class 5,VHSL Jefferson (Class 5),Blue,Red,#003DA5,#C8102E,TRUE
+5992,46,6,1092,Bethel,Hampton,Bruins,Class 5,VHSL Peninsula (Class 5),Green,Gold,#00843D,#FFD700,TRUE
+5993,46,6,1092,Kecoughtan,Hampton,Warriors,Class 5,VHSL Peninsula (Class 5),Green,White,#00843D,#FFFFFF,TRUE
+5994,46,6,1092,Menchville,Newport News,Monarchs,Class 5,VHSL Peninsula (Class 5),Purple,Gold,#582C83,#FFD700,TRUE
+5995,46,6,1092,Warwick,Newport News,Raiders,Class 5,VHSL Peninsula (Class 5),Maroon,Gold,#800000,#FFD700,TRUE
+5996,46,6,1092,Woodside,Newport News,Wolverines,Class 5,VHSL Peninsula (Class 5),Teal,Purple,#008C95,#582C83,TRUE
+5997,46,6,1093,Briar Woods,Ashburn,Falcons,Class 5,VHSL Potomac (Class 5),Navy Blue,Orange,#002D62,#F56600,TRUE
+5998,46,6,1093,Freedom,South Riding,Eagles,Class 5,VHSL Potomac (Class 5),Vegas Gold,Black,#C5B358,#000000,TRUE
+5999,46,6,1093,John Champe,Aldie,Knights,Class 5,VHSL Potomac (Class 5),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+6000,46,6,1093,Lightridge,Aldie,Lightning,Class 5,VHSL Potomac (Class 5),Carolina Blue,Yellow,#7BAFD4,#FFCD00,TRUE
+6001,46,6,1093,Potomac Falls,Sterling,Panthers,Class 5,VHSL Potomac (Class 5),Purple,Black,#582C83,#000000,TRUE
+6002,46,6,1093,Riverside,Leesburg,Ram,Class 5,VHSL Potomac (Class 5),Royal Blue,Red,#0033A0,#C8102E,TRUE
+6003,46,6,1093,Stone Bridge,Ashburn,Bulldogs,Class 5,VHSL Potomac (Class 5),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+6004,46,6,1094,Patrick Henry,Roanoke,Patriots,Class 5,VHSL River Ridge (Class 5),Purple,White,#582C83,#FFFFFF,TRUE
+6005,46,6,1095,Deep Creek,Chesapeake,Hornets,Class 5,VHSL Southeastern (Class 5),Purple,White,#582C83,#FFFFFF,TRUE
+6006,46,6,1095,Great Bridge,Chesapeake,Wildcats,Class 5,VHSL Southeastern (Class 5),Green,Gold,#00843D,#FFD700,TRUE
+6007,46,6,1095,Hickory,Chesapeake,Hawks,Class 5,VHSL Southeastern (Class 5),Teal,Black,#008C95,#000000,TRUE
+6008,46,6,1095,Indian River,Chesapeake,Braves,Class 5,VHSL Southeastern (Class 5),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+6009,46,6,1095,King's Fork,Suffolk,Bulldogs,Class 5,VHSL Southeastern (Class 5),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+6010,46,6,1095,Nansemond River,Suffolk,Warriors,Class 5,VHSL Southeastern (Class 5),Red,Black,#C8102E,#000000,TRUE
+6011,46,7,1096,Landstown,Virginia Beach,Eagles,Class 6,VHSL Beach (Class 6),Royal Blue,Black,#0033A0,#000000,TRUE
+6012,46,7,1097,Charles J. Colgan,Manassas,Sharks,Class 6,VHSL Cardinal (Class 6),Navy Blue,Gray,#002D62,#808080,TRUE
+6013,46,7,1097,Forest Park,Woodbridge,Bruins,Class 6,VHSL Cardinal (Class 6),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+6014,46,7,1097,Freedom,Woodbridge,Eagles,Class 6,VHSL Cardinal (Class 6),Vegas Gold,Black,#C5B358,#000000,TRUE
+6015,46,7,1097,Gar-Field,Woodbridge,Red Wolves,Class 6,VHSL Cardinal (Class 6),Blue,Red,#003DA5,#C8102E,TRUE
+6016,46,7,1097,Hylton,Woodbridge,Bulldogs,Class 6,VHSL Cardinal (Class 6),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6017,46,7,1097,Potomac Senior,Dumfries,Panthers,Class 6,VHSL Cardinal (Class 6),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+6018,46,7,1097,Woodbridge,Woodbridge,Vikings,Class 6,VHSL Cardinal (Class 6),Green,Gold,#00843D,#FFD700,TRUE
+6019,46,7,1098,Independence,Ashburn,Tiger,Class 6,VHSL Cedar Run (Class 6),Navy Blue,Red,#0F1056,#D42741,TRUE
+6020,46,7,1099,Thomas Dale,Chester,Knights,Class 6,VHSL Central (Class 6),Maroon,Gray,#800000,#808080,TRUE
+6021,46,7,1100,J.R. Tucker,Henrico,Tigers,Class 6,VHSL Colonial (Class 6),Royal Blue,Orange,#0033A0,#F56600,TRUE
+6022,46,7,1101,Brooke Point,Stafford,Black-Hawks,Class 6,VHSL Commonwealth (Class 6),Red,Black,#C8102E,#000000,TRUE
+6023,46,7,1101,Colonial Forge,Stafford,Eagles,Class 6,VHSL Commonwealth (Class 6),Green,Navy Blue,#00843D,#002D62,TRUE
+6024,46,7,1101,Hartwood,Fredericksburg,Stallions,Class 6,VHSL Commonwealth (Class 6),Athletic Gold,Black,#FFB71C,#000000,TRUE
+6025,46,7,1101,Mountain View,Stafford,Wildcats,Class 6,VHSL Commonwealth (Class 6),Maroon,Orange,#800000,#F56600,TRUE
+6026,46,7,1101,North Stafford,Stafford,Wolverines,Class 6,VHSL Commonwealth (Class 6),Orange,Navy Blue,#F56600,#002D62,TRUE
+6027,46,7,1101,Stafford,Falmouth,Indians,Class 6,VHSL Commonwealth (Class 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6028,46,7,1102,Centreville,Clifton,Wildcats,Class 6,VHSL Concorde (Class 6),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+6029,46,7,1102,Chantilly,Chantilly,Chargers,Class 6,VHSL Concorde (Class 6),Purple,White,#582C83,#FFFFFF,TRUE
+6030,46,7,1102,James Madison,Vienna,Warhawks,Class 6,VHSL Concorde (Class 6),Red,Black,#C8102E,#000000,TRUE
+6031,46,7,1102,Oakton,Vienna,Cougars,Class 6,VHSL Concorde (Class 6),Burgundy,Gold,#800020,#FFD700,TRUE
+6032,46,7,1102,South Lakes,Reston,Seahawks,Class 6,VHSL Concorde (Class 6),Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+6033,46,7,1102,Westfield,Chantilly,Bulldogs,Class 6,VHSL Concorde (Class 6),Gold,Black,#FFD700,#000000,TRUE
+6034,46,7,1103,Cosby,Midlothian,Titans,Class 6,VHSL Dominion (Class 6),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+6035,46,7,1103,L.C. Bird,Chesterfield,Skyhawks,Class 6,VHSL Dominion (Class 6),Blue,White,#003DA5,#FFFFFF,TRUE
+6036,46,7,1103,Manchester,Midlothian,Lancers,Class 6,VHSL Dominion (Class 6),Blue,Orange,#003DA5,#F56600,TRUE
+6037,46,7,1104,George C. Marshall,Falls Church,Statesmen,Class 6,VHSL Liberty (Class 6),Columbia Blue,Scarlet,#9BCBEB,#CC0022,TRUE
+6038,46,7,1104,Herndon,Herndon,Hornets,Class 6,VHSL Liberty (Class 6),Red,Black,#C8102E,#000000,TRUE
+6039,46,7,1104,Langley,McLean,Saxons,Class 6,VHSL Liberty (Class 6),Dark Green,Gold,#006341,#FFD700,TRUE
+6040,46,7,1104,McLean,McLean,Highlanders,Class 6,VHSL Liberty (Class 6),Red,Silver,#C8102E,#C0C0C0,TRUE
+6041,46,7,1104,Wakefield,Arlington,Warriors,Class 6,VHSL Liberty (Class 6),Kelly Green,White,#00843D,#FFFFFF,TRUE
+6042,46,7,1104,Washington-Liberty,Arlington,Generals,Class 6,VHSL Liberty (Class 6),Blue,Gray,#003DA5,#808080,TRUE
+6043,46,7,1104,Yorktown,Arlington,Patriots,Class 6,VHSL Liberty (Class 6),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+6044,46,7,1105,Annandale,Annandale,Atoms,Class 6,VHSL National (Class 6),Red,White,#C8102E,#FFFFFF,TRUE
+6045,46,7,1105,Edison,Alexandria,Eagles,Class 6,VHSL National (Class 6),Red,White,#C8102E,#FFFFFF,TRUE
+6046,46,7,1105,Falls Church,Falls Church,Jaguars,Class 6,VHSL National (Class 6),Green,White,#00843D,#FFFFFF,TRUE
+6047,46,7,1105,Hayfield,Alexandria,Hawks,Class 6,VHSL National (Class 6),Orange,White,#F56600,#FFFFFF,TRUE
+6048,46,7,1105,Justice,Falls Church,Wolves,Class 6,VHSL National (Class 6),Red,White,#C8102E,#FFFFFF,TRUE
+6049,46,7,1105,Lewis,Springfield,Lancers,Class 6,VHSL National (Class 6),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+6050,46,7,1105,Mount Vernon,Alexandria,Majors,Class 6,VHSL National (Class 6),Maroon,Gray,#800000,#808080,TRUE
+6051,46,7,1105,Thomas Jefferson Science & Technology,Alexandria,Colonials,Class 6,VHSL National (Class 6),Red,White,#C8102E,#FFFFFF,TRUE
+6052,46,7,1106,Alexandria City,Alexandria,Titans,Class 6,VHSL Patriot (Class 6),Red,White,#C8102E,#FFFFFF,TRUE
+6053,46,7,1106,Fairfax,Fairfax,Lions,Class 6,VHSL Patriot (Class 6),Blue,Gray,#003DA5,#808080,TRUE
+6054,46,7,1106,Lake Braddock,Burke,Bruins,Class 6,VHSL Patriot (Class 6),Purple,Gold,#582C83,#FFD700,TRUE
+6055,46,7,1106,Robinson,Fairfax,Rams,Class 6,VHSL Patriot (Class 6),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+6056,46,7,1106,South County,Lorton,The Stallion,Class 6,VHSL Patriot (Class 6),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+6057,46,7,1106,West Potomac,Alexandria,Wolverines,Class 6,VHSL Patriot (Class 6),Blue,Silver,#003DA5,#C0C0C0,TRUE
+6058,46,7,1106,West Springfield,Springfield,Spartans,Class 6,VHSL Patriot (Class 6),Orange,Blue,#F56600,#003DA5,TRUE
+6059,46,7,1106,Woodson,Fairfax,Cavaliers,Class 6,VHSL Patriot (Class 6),Blue,White,#003DA5,#FFFFFF,TRUE
+6060,46,7,1107,Grassfield,Chesapeake,Grizzlies,Class 6,VHSL Southeastern (Class 6),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6061,46,7,1107,Oscar Smith,Chesapeake,Tigers,Class 6,VHSL Southeastern (Class 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6062,46,7,1107,Western Branch,Chesapeake,Bruins,Class 6,VHSL Southeastern (Class 6),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+6063,46,7,1108,Battlefield,Haymarket,Bobcats,Class 6,VHSL Western (Class 6),Purple,Black,#582C83,#000000,TRUE
+6064,46,7,1108,Gainesville,Gainesville,Cardinals,Class 6,VHSL Western (Class 6),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+6065,46,7,1108,Osbourn,Manassas,Eagles,Class 6,VHSL Western (Class 6),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+6066,46,7,1108,Osbourn Park,Manassas,Yellowjackets,Class 6,VHSL Western (Class 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6067,46,7,1108,Patriot,Nokesville,Pioneers,Class 6,VHSL Western (Class 6),Navy Blue,Red,#002D62,#C8102E,TRUE
+6068,46,7,1108,Unity Reed,Manassas,Lions,Class 6,VHSL Western (Class 6),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+6069,46,8,1109,Episcopal,Alexandria,Maroon,VISAA I,VISAA Multistate Interstate Athletic (IAC) (VISAA I),Maroon,Black,#800000,#000000,TRUE
+6070,46,8,1110,Flint Hill,Oakton,Huskies,VISAA I,VISAA Multistate Mid-Atlantic Athletic (MAC) (VISAA I),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+6071,46,8,1110,Potomac School,McLean,Panthers,VISAA I,VISAA Multistate Mid-Atlantic Athletic (MAC) (VISAA I),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6072,46,8,1111,Bishop Ireton,Alexandria,Cardinals,VISAA I,VISAA Multistate Washington Catholic (WCAC Metro) (VISAA I),Cardinal,Gold,#9D2235,#FFD700,TRUE
+6073,46,8,1111,Bishop O'Connell,Arlington,Knights,VISAA I,VISAA Multistate Washington Catholic (WCAC Metro) (VISAA I),Blue,Platinum,#003DA5,#E5E4E2,TRUE
+6074,46,8,1111,Paul VI,Chantilly,Panthers,VISAA I,VISAA Multistate Washington Catholic (WCAC Metro) (VISAA I),Vegas Gold,Black,#C5B358,#000000,TRUE
+6075,46,8,1112,Benedictine,Richmond,Cadets,VISAA I,VISAA VISAA Freelance (VISAA I),Green,White,#00843D,#FFFFFF,TRUE
+6076,46,8,1112,Collegiate,Richmond,Cougars,VISAA I,VISAA VISAA Freelance (VISAA I),Dark Green,Yellow,#006341,#FFCD00,TRUE
+6077,46,8,1112,Saint John Paul the Great Catholic,Dumfries,Wolves,VISAA I,VISAA VISAA Freelance (VISAA I),Green,White,#00843D,#FFFFFF,TRUE
+6078,46,8,1112,St. Anne's-Belfield,Charlottesville,Saints,VISAA I,VISAA VISAA Freelance (VISAA I),Maroon,White,#800000,#FFFFFF,TRUE
+6079,46,8,1112,St. Michael the Archangel,Fredericksburg,Warriors,VISAA I,VISAA VISAA Freelance (VISAA I),Red,Blue,#C8102E,#003DA5,TRUE
+6080,46,8,1112,St. Stephen's & St. Agnes,Alexandria,Saints,VISAA I,VISAA VISAA Freelance (VISAA I),Red,Green,#C8102E,#00843D,TRUE
+6081,46,8,1113,Catholic,Virginia Beach,Crusaders,VISAA I,VISAA VISAA TCIS (VISAA I),Silver,Green,#C0C0C0,#00843D,TRUE
+6082,46,8,1113,Norfolk Academy,Norfolk,Bulldogs,VISAA I,VISAA VISAA TCIS (VISAA I),Blue,White,#003DA5,#FFFFFF,TRUE
+6083,46,8,1114,St. Christopher's,Richmond,Saints,VISAA I,VISAA VISAA VPL (VISAA I),Red,Gray,#C8102E,#808080,TRUE
+6084,46,8,1114,Trinity Episcopal,Richmond,Titans,VISAA I,VISAA VISAA VPL (VISAA I),Forest Green,White,#006341,#FFFFFF,TRUE
+6085,46,8,1114,Woodberry Forest,Woodberry Forest,Tigers,VISAA I,VISAA VISAA VPL (VISAA I),Orange,Black,#F56600,#000000,TRUE
+6086,46,9,1115,Blue Ridge,St. George,Barons,VISAA II-A,VISAA VISAA BRAC (VISAA II-A),Blue,White,#003DA5,#FFFFFF,TRUE
+6087,46,9,1115,North Cross,Roanoke,Raiders,VISAA II-A,VISAA VISAA BRAC (VISAA II-A),Red,White,#C8102E,#FFFFFF,TRUE
+6088,46,9,1116,Atlantic Shores Christian,Chesapeake,Seahawks,VISAA II-A,VISAA VISAA Freelance (VISAA II-A),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+6089,46,9,1116,Christchurch School,Christchurch,Seahorses,VISAA II-A,VISAA VISAA Freelance (VISAA II-A),Blue,Orange,#003DA5,#F56600,TRUE
+6090,46,9,1116,Fork Union Military Academy,Fork Union,Blue Devils,VISAA II-A,VISAA VISAA Freelance (VISAA II-A),Blue,Red,#003DA5,#C8102E,TRUE
+6091,46,9,1116,Fredericksburg Christian,Fredericksburg,Eagles,VISAA II-A,VISAA VISAA Freelance (VISAA II-A),Forest Green,Black,#006341,#000000,TRUE
+6092,46,9,1116,Roanoke Catholic,Roanoke,Celtics,VISAA II-A,VISAA VISAA Freelance (VISAA II-A),Green,Gold,#00843D,#FFD700,TRUE
+6093,46,9,1117,Nansemond-Suffolk Academy,Suffolk,Saints,VISAA II-A,VISAA VISAA TCIS (VISAA II-A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+6094,46,10,1118,Hargrave Military Academy,Chatham,Tigers,VISAA II-AA,VISAA VISAA BRAC (VISAA II-AA),Orange,Black,#F56600,#000000,TRUE
+6095,46,10,1118,Virginia Episcopal School,Lynchburg,Bishops,VISAA II-AA,VISAA VISAA BRAC (VISAA II-AA),Garnet,White,#73000A,#FFFFFF,TRUE
+6096,46,10,1119,Isle of Wight Academy,Isle of Wight,Chargers,VISAA II-AA,VISAA VISAA Freelance (VISAA II-AA),Red,White,#C8102E,#FFFFFF,TRUE
+6097,46,10,1119,The Covenant School,Charlottesville,Eagles,VISAA II-AA,VISAA VISAA Freelance (VISAA II-AA),Navy Blue,Gray,#002D62,#808080,TRUE
+6098,46,10,1120,Hampton Roads Academy,Newport News,Navigators,VISAA II-AA,VISAA VISAA TCIS (VISAA II-AA),Navy Blue,Gold,#002D62,#FFD700,TRUE

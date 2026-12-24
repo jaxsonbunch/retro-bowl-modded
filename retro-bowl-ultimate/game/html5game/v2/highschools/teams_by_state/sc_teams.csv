@@ -1,0 +1,245 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+1,40,1,1,Byrnes,Duncan,Rebels,5A,Region 1-5A,Royal Blue,Gray,#0033A0,#808080,TRUE
+2,40,1,1,Eastside,Taylors,Eagles,5A,Region 1-5A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+3,40,1,1,Hillcrest,Simpsonville,Rams,5A,Region 1-5A,Red,Black,#C8102E,#000000,TRUE
+4,40,1,1,J.L. Mann,Greenville,Patriots,5A,Region 1-5A,Carolina Blue,Patriot Red,#56A0D3,#C8102E,TRUE
+5,40,1,1,Mauldin,Mauldin,Mavericks,5A,Region 1-5A,Orange,Brown,#F56600,#5B3A29,TRUE
+6,40,1,1,Woodmont,Piedmont,Wildcats,5A,Region 1-5A,Blue,Black,#0033A0,#000000,TRUE
+7,40,1,2,Boiling Springs,Spartanburg,Bulldogs,5A,Region 2-5A,Red,Black,#C8102E,#000000,TRUE
+8,40,1,2,Dorman,Roebuck,Cavaliers,5A,Region 2-5A,Navy Blue,Teal,#2C213C,#6182B0,TRUE
+9,40,1,2,Fort Mill,Fort Mill,Yellow Jackets,5A,Region 2-5A,Blue,Gold,#0057B8,#FFD700,TRUE
+10,40,1,2,Northwestern,Rock Hill,Trojans,5A,Region 2-5A,Purple,Gold,#512888,#FFD700,TRUE
+11,40,1,2,Rock Hill,Rock Hill,Bearcats,5A,Region 2-5A,Garnet,Black,#73000A,#000000,TRUE
+12,40,1,2,Spartanburg,Spartanburg,Vikings,5A,Region 2-5A,Navy,Gold,#002D62,#FFD700,TRUE
+13,40,1,3,Chapin,Chapin,Eagles,5A,Region 3-5A,Columbia Blue,Navy,#75AADB,#002D62,TRUE
+14,40,1,3,Dutch Fork,Irmo,Silver Foxes,5A,Region 3-5A,Green,Silver,#00843D,#C0C0C0,TRUE
+15,40,1,3,Lexington,Lexington,Wildcats,5A,Region 3-5A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+16,40,1,3,River Bluff,Lexington,Gators,5A,Region 3-5A,Dark Green,Vegas Gold,#006B3F,#C5B358,TRUE
+17,40,1,3,White Knoll,Lexington,Timberwolves,5A,Region 3-5A,Garnet,Silver,#73000A,#C0C0C0,TRUE
+18,40,1,4,Blythewood,Blythewood,Bengals,5A,Region 4-5A,Navy,Vegas Gold,#002D62,#C5B358,TRUE
+19,40,1,4,Gray Collegiate,West Columbia,War Eagles,5A,Region 4-5A,Black,Yellow,#000000,#FFD700,TRUE
+20,40,1,4,Ridge View,Columbia,Blazers,5A,Region 4-5A,Purple,Silver,#512888,#C0C0C0,TRUE
+21,40,1,4,Spring Valley,Columbia,Vikings,5A,Region 4-5A,Green,Gold,#00843D,#FFD700,TRUE
+22,40,1,4,Sumter,Sumter,Gamecocks,5A,Region 4-5A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+23,40,1,5,Ashley Ridge,Summerville,Swamp Fox,5A,Region 5-5A,Cardinal,Gold,#C41E3A,#FFD700,TRUE
+24,40,1,5,Fort Dorchester,North Charleston,Patriots,5A,Region 5-5A,Red,Blue,#C8102E,#0057B8,TRUE
+25,40,1,5,James Island,Charleston,Trojans,5A,Region 5-5A,Blue,Orange,#0057B8,#F56600,TRUE
+26,40,1,5,R.B. Stall,Charleston,Warriors,5A,Region 5-5A,Carolina Blue,Navy,#56A0D3,#002D62,TRUE
+27,40,1,5,Stratford,Goose Creek,Knights,5A,Region 5-5A,Red,Black,#C8102E,#000000,TRUE
+28,40,1,5,Summerville,Summerville,Green Wave,5A,Region 5-5A,Green,Gold,#00843D,#FFD700,TRUE
+29,40,1,5,West Ashley,Charleston,Wildcats,5A,Region 5-5A,Purple,Black,#512888,#000000,TRUE
+30,40,1,6,Berkeley,Moncks Corner,Stags,5A,Region 6-5A,Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+31,40,1,6,Cane Bay,Summerville,Cobras,5A,Region 6-5A,Blue,Black,#0057B8,#000000,TRUE
+32,40,1,6,Carolina Forest,Myrtle Beach,Panthers,5A,Region 6-5A,Burgundy,Silver,#800020,#C0C0C0,TRUE
+33,40,1,6,Goose Creek,Goose Creek,Gators,5A,Region 6-5A,Gold,Black,#FFD700,#000000,TRUE
+34,40,1,6,Socastee,Myrtle Beach,Braves,5A,Region 6-5A,Gold,Black,#FFD700,#000000,TRUE
+35,40,1,6,Wando,Mt. Pleasant,Warriors,5A,Region 6-5A,Cardinal Red,Black,#C41E3A,#000000,TRUE
+36,40,2,7,Easley,Easley,Green Wave,4A,Region 1-4A,Kelly Green,White,#00843D,#FFFFFF,TRUE
+37,40,2,7,Fountain Inn,Fountain Inn,Fury,4A,Region 1-4A,Maroon,Navy,#800000,#002D62,TRUE
+38,40,2,7,Greenwood,Greenwood,Eagles,4A,Region 1-4A,Gold,Black,#FFD700,#000000,TRUE
+39,40,2,7,Laurens,Laurens,Raiders,4A,Region 1-4A,Green,Gold,#00843D,#FFD700,TRUE
+40,40,2,7,T. L. Hanna,Anderson,Yellow Jackets,4A,Region 1-4A,Vegas Gold,White,#C5B358,#FFFFFF,TRUE
+41,40,2,7,Westside,Anderson,Rams,4A,Region 1-4A,Maroon,Gray,#800000,#808080,TRUE
+42,40,2,8,Gaffney,Gaffney,Indians,4A,Region 2-4A,Gold,Black,#B69D54,#000000,TRUE
+43,40,2,8,Greenville,Greenville,Red Raiders,4A,Region 2-4A,Red,White,#C8102E,#FFFFFF,TRUE
+44,40,2,8,Greer,Greer,Yellow Jackets,4A,Region 2-4A,Vegas Gold,Black,#C5B358,#000000,TRUE
+45,40,2,8,Riverside,Greer,Warriors,4A,Region 2-4A,Red,Royal Blue,#C8102E,#0033A0,TRUE
+46,40,2,8,Travelers Rest,Travelers Rest,Devildogs,4A,Region 2-4A,Blue,Gold,#0057B8,#FFD700,TRUE
+47,40,2,8,Wade Hampton,Greenville,Generals,4A,Region 2-4A,Red,Gray,#C8102E,#808080,TRUE
+48,40,2,9,Catawba Ridge,Fort Mill,Copperheads,4A,Region 3-4A,Green,Gold,#00843D,#FFD700,TRUE
+49,40,2,9,Clover,Clover,Blue Eagles,4A,Region 3-4A,Blue,Gray,#0057B8,#808080,TRUE
+50,40,2,9,Indian Land,Fort Mill,Warriors,4A,Region 3-4A,Royal Blue,Old Gold,#0033A0,#CFB53B,TRUE
+51,40,2,9,Lake Wylie,York,Chargers,4A,Region 3-4A,Light Blue,Gold,#75AADB,#FFD700,TRUE
+52,40,2,9,Nation Ford,Fort Mill,Falcons,4A,Region 3-4A,Red,Black,#C8102E,#000000,TRUE
+53,40,2,9,South Pointe,Rock Hill,Stallions,4A,Region 3-4A,Red,Silver,#C8102E,#C0C0C0,TRUE
+54,40,2,9,York,York,Cougars,4A,Region 3-4A,Gray,Black,#808080,#000000,TRUE
+55,40,2,10,A.C. Flora,Columbia,Falcons,4A,Region 4-4A,Scarlet,Columbia Blue,#C8102E,#75AADB,TRUE
+56,40,2,10,Dreher,Columbia,Blue Devils,4A,Region 4-4A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+57,40,2,10,Lancaster,Lancaster,Bruins,4A,Region 4-4A,Blue,Gold,#0057B8,#FFD700,TRUE
+58,40,2,10,Lugoff-Elgin,Lugoff,Demons,4A,Region 4-4A,Red,Blue,#C8102E,#0057B8,TRUE
+59,40,2,10,Richland Northeast,Columbia,Cavaliers,4A,Region 4-4A,Orange,Blue,#F56600,#0057B8,TRUE
+60,40,2,10,Westwood,Blythewood,Redhawks,4A,Region 4-4A,Red,Black,#C8102E,#000000,TRUE
+61,40,2,11,Aiken,Aiken,Fighting Green Hornets,4A,Region 5-4A,Green,Gold,#00843D,#FFD700,TRUE
+62,40,2,11,Fox Creek,North Augusta,Predators,4A,Region 5-4A,Red,Black,#C8102E,#000000,TRUE
+63,40,2,11,Irmo,Columbia,Yellow Jackets,4A,Region 5-4A,Yellow Gold,Black,#EAAA00,#000000,TRUE
+64,40,2,11,Midland Valley,Graniteville,Mustangs,4A,Region 5-4A,Blue,Orange,#0057B8,#F56600,TRUE
+65,40,2,11,North Augusta,North Augusta,Yellow Jackets,4A,Region 5-4A,Gold,Black,#FFD700,#000000,TRUE
+66,40,2,11,South Aiken,Aiken,Thoroughbreds,4A,Region 5-4A,Garnet,Gold,#73000A,#FFD700,TRUE
+67,40,2,12,Beaufort,Beaufort,Eagles,4A,Region 6-4A,Green,White,#00843D,#FFFFFF,TRUE
+68,40,2,12,Bluffton,Bluffton,Bobcats,4A,Region 6-4A,Green,Black,#00843D,#000000,TRUE
+69,40,2,12,Colleton County,Walterboro,Cougars,4A,Region 6-4A,Navy,Silver,#002D62,#C0C0C0,TRUE
+70,40,2,12,Hilton Head Island,Hilton Head Island,Seahawks,4A,Region 6-4A,Navy,Light Blue,#002D62,#75AADB,TRUE
+71,40,2,12,Lucy Beckham,Mt. Pleasant,Bengals,4A,Region 6-4A,Navy,Kelly Green,#002D62,#00843D,TRUE
+72,40,2,12,May River,Bluffton,Sharks,4A,Region 6-4A,Royal Blue,Black,#0033A0,#000000,TRUE
+73,40,2,13,Conway,Conway,Tigers,4A,Region 7-4A,Forest Green,Gold,#006B3F,#FFD700,TRUE
+74,40,2,13,Myrtle Beach,Myrtle Beach,Seahawks,4A,Region 7-4A,Green,Gold,#00843D,#FFD700,TRUE
+75,40,2,13,North Myrtle Beach,Little River,Chiefs,4A,Region 7-4A,Blue,Gold,#0057B8,#FFD700,TRUE
+76,40,2,13,South Florence,Florence,Bruins,4A,Region 7-4A,Columbia Blue,Gold,#75AADB,#FFD700,TRUE
+77,40,2,13,St. James,Murrells Inlet,Sharks,4A,Region 7-4A,Blue,White,#0057B8,#FFFFFF,TRUE
+78,40,2,13,West Florence,Florence,Knights,4A,Region 7-4A,Green,Gold,#00843D,#FFD700,TRUE
+79,40,2,13,Wilson,Florence,Tigers,4A,Region 7-4A,Royal Purple,Gold,#512888,#FFD700,TRUE
+80,40,3,14,Berea,Greenville,Bulldogs,3A,Region 1-3A,Green,Gold,#00843D,#FFD700,TRUE
+81,40,3,14,Daniel,Central,Lions,3A,Region 1-3A,Columbia Blue,Gold,#75AADB,#FFD700,TRUE
+82,40,3,14,Pickens,Pickens,Blue Flame,3A,Region 1-3A,Blue,White,#0057B8,#FFFFFF,TRUE
+83,40,3,14,Seneca,Seneca,Bobcats,3A,Region 1-3A,Navy,Vegas Gold,#002D62,#C5B358,TRUE
+84,40,3,14,Southside,Greenville,Tigers,3A,Region 1-3A,Orange,Black,#F56600,#000000,TRUE
+85,40,3,14,Walhalla,Walhalla,Razorbacks,3A,Region 1-3A,Purple,Gray,#512888,#808080,TRUE
+86,40,3,15,Belton-Honea Path,Honea Path,Bears,3A,Region 2-3A,Blue,Red,#0057B8,#C8102E,TRUE
+87,40,3,15,Emerald,Greenwood,Vikings,3A,Region 2-3A,Purple,Gold,#512888,#FFD700,TRUE
+88,40,3,15,Palmetto,Williamston,Mustangs,3A,Region 2-3A,Red,Gray,#C8102E,#808080,TRUE
+89,40,3,15,Powdersville,Greenville,Patriots,3A,Region 2-3A,Red,Blue,#C8102E,#0057B8,TRUE
+90,40,3,15,Wren,Piedmont,Hurricanes,3A,Region 2-3A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+91,40,3,16,Blue Ridge,Greer,Tigers,3A,Region 3-3A,Red,Black,#C8102E,#000000,TRUE
+92,40,3,16,Broome,Spartanburg,Centurions,3A,Region 3-3A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+93,40,3,16,Chapman,Inman,Panthers,3A,Region 3-3A,Navy,Orange,#002D62,#F56600,TRUE
+94,40,3,16,Christ Church,Greenville,Cavaliers,3A,Region 3-3A,Blue,White,#0057B8,#FFFFFF,TRUE
+95,40,3,16,Union County,Union,Yellowjackets,3A,Region 3-3A,Gold,Black,#FFD700,#000000,TRUE
+96,40,3,17,Airport,West Columbia,Eagles,3A,Region 4-3A,Blue,Gray,#0057B8,#808080,TRUE
+97,40,3,17,Brookland-Cayce,Cayce,Bearcats,3A,Region 4-3A,Maroon,Black,#800000,#000000,TRUE
+98,40,3,17,Camden,Camden,Bulldogs,3A,Region 4-3A,Gold,Black,#FFD700,#000000,TRUE
+99,40,3,17,Gilbert,Gilbert,Indians,3A,Region 4-3A,Red,Black,#C8102E,#000000,TRUE
+100,40,3,17,Lower Richland,Hopkins,Diamond Hornets,3A,Region 4-3A,Vegas Gold,Black,#C5B358,#000000,TRUE
+101,40,3,17,Swansea,Swansea,Tigers,3A,Region 4-3A,Purple,Gold,#512888,#FFD700,TRUE
+102,40,3,18,Bishop England,Charleston,Battling Bishops,3A,Region 5-3A,Green,White,#00843D,#FFFFFF,TRUE
+103,40,3,18,Georgetown,Georgetown,Bulldogs,3A,Region 5-3A,Navy,Gray,#002D62,#808080,TRUE
+104,40,3,18,Hanahan,Hanahan,Hawks,3A,Region 5-3A,Orange,Blue,#F56600,#0057B8,TRUE
+105,40,3,18,North Charleston,North Charleston,Cougars,3A,Region 5-3A,Blue,Gold,#0057B8,#FFD700,TRUE
+106,40,3,18,Oceanside Collegiate,Mt. Pleasant,Landsharks,3A,Region 5-3A,Aqua Blue,Black,#00B7EB,#000000,TRUE
+107,40,3,19,Atlantic Collegiate,Conway,Armada,3A,Region 6-3A,Teal,Black,#008C95,#000000,TRUE
+108,40,3,19,Aynor,Aynor,Blue Jackets,3A,Region 6-3A,Navy Blue,Columbia Blue,#002D62,#75AADB,TRUE
+109,40,3,19,Crestwood,Sumter,Knights,3A,Region 6-3A,Purple,Silver,#512888,#C0C0C0,TRUE
+110,40,3,19,Darlington,Darlington,Falcons,3A,Region 6-3A,Purple,Silver,#512888,#C0C0C0,TRUE
+111,40,3,19,Hartsville,Hartsville,Red Foxes,3A,Region 6-3A,Red,Black,#C8102E,#000000,TRUE
+112,40,3,19,Lakewood,Sumter,Gators,3A,Region 6-3A,Kelly Green,White,#00843D,#FFFFFF,TRUE
+113,40,3,19,Loris,Loris,Lions,3A,Region 6-3A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+610,40,4,84,Carolina,Greenville,Trojans,2A,Region 1-2A,Navy Blue,Orange,#002D62,#F56600,TRUE
+611,40,4,84,Crescent,Iva,Tigers,2A,Region 1-2A,Gold,Black,#FFD700,#000000,TRUE
+612,40,4,84,Liberty,Liberty,Red Devils,2A,Region 1-2A,Red,Black,#CC0022,#222222,TRUE
+613,40,4,84,Pendleton,Anderson,Bulldog,2A,Region 1-2A,Gold,Black,#FFD700,#000000,TRUE
+614,40,4,84,St. Joseph's,Greenville,Knights,2A,Region 1-2A,Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+615,40,4,84,West-Oak,Westminster,Warriors,2A,Region 1-2A,Navy Blue,Cardinal Red,#022C66,#C41E3A,TRUE
+616,40,4,85,Chesnee,Chesnee,Eagles,2A,Region 2-2A,Gold,Black,#C8880A,#222222,TRUE
+617,40,4,85,Clinton,Clinton,Red Devils,2A,Region 2-2A,Red,Black,#CC0022,#000000,TRUE
+618,40,4,85,Landrum,Campobello,Cardinals,2A,Region 2-2A,Red,Black,#C8102E,#000000,TRUE
+619,40,4,85,Mountain View Prep,Spartanburg,Stars,2A,Region 2-2A,Teal,Orange,#008080,#F56600,TRUE
+620,40,4,85,Southside Christian,Simpsonville,Sabres,2A,Region 2-2A,Navy Blue,Columbia Blue,#022C66,#046DFF,TRUE
+621,40,4,85,Woodruff,Woodruff,Wolverines,2A,Region 2-2A,Maroon,Gold,#8F0018,#C8880A,TRUE
+622,40,4,86,Andrew Jackson,Kershaw,Volunteers,2A,Region 3-2A,Orange,White,#CC4E10,#FFFFFF,TRUE
+623,40,4,86,Chester,Chester,Cyclones,2A,Region 3-2A,Navy Blue,Red,#002D62,#C8102E,TRUE
+624,40,4,86,Columbia,Columbia,Capitals,2A,Region 3-2A,Maroon,Vegas Gold,#8F0018,#C8880A,TRUE
+625,40,4,86,Keenan,Columbia,Raiders,2A,Region 3-2A,Blue,Gold,#0033A0,#C8880A,TRUE
+626,40,4,86,Mid-Carolina,Prosperity,Rebels,2A,Region 3-2A,Cardinal Red,Black,#CC0022,#222222,TRUE
+627,40,4,86,Newberry,Newberry,Bulldogs,2A,Region 3-2A,Navy Blue,Columbia Blue,#022C66,#046DFF,TRUE
+628,40,4,87,American Leadership Academy,Lexington,-,2A,Region 4-2A,Red,White,#CC0022,#FFFFFF,TRUE
+629,40,4,87,Orangeburg-Wilkinson,Orangeburg,Bruins,2A,Region 4-2A,Maroon,Orange,#8F0018,#D5350B,TRUE
+630,40,4,87,Pelion,Pelion,Panthers,2A,Region 4-2A,Maroon,White,#8F0018,#FFFFFF,TRUE
+631,40,4,87,Saluda,Saluda,Fighting Tigers,2A,Region 4-2A,Purple,White,#5F259F,#FFFFFF,TRUE
+632,40,4,87,Silver Bluff,Aiken,Bulldogs,2A,Region 4-2A,Blue,Silver,#0033A0,#454444,TRUE
+633,40,4,87,Strom Thurmond,Johnston,Rebels,2A,Region 4-2A,Navy Blue,Red,#022C66,#CC0022,TRUE
+634,40,4,88,Academic Magnet,North Charleston,Raptors,2A,Region 5-2A,Forest Green,Black,#006B3F,#222222,TRUE
+635,40,4,88,Battery Creek,Beaufort,Dolphins,2A,Region 5-2A,Navy Blue,Vegas Gold,#022C66,#C5B358,TRUE
+636,40,4,88,Lake Marion,Santee,Gators,2A,Region 5-2A,Green,Black,#00824B,#222222,TRUE
+637,40,4,88,Philip Simmons,Charleston,Iron Horses,2A,Region 5-2A,Purple,Black,#754ACC,#222222,TRUE
+638,40,4,88,Timberland,St. Stephen,Wolves,2A,Region 5-2A,Green,Orange,#00843D,#F56600,TRUE
+639,40,4,88,Woodland,Dorchester,Wolverines,2A,Region 5-2A,Hunter Green,White,#005B34,#FFFFFF,TRUE
+640,40,4,89,Dillon,Dillon,Wildcats,2A,Region 6-2A,Gold,Black,#C8880A,#222222,TRUE
+641,40,4,89,East Clarendon,Turbeville,Wolverines,2A,Region 6-2A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+642,40,4,89,Lake City,Lake City,Panthers,2A,Region 6-2A,Royal Blue,Gold,#0033A0,#C8880A,TRUE
+643,40,4,89,Manning,Manning,Monarchs,2A,Region 6-2A,Gold,Black,#C8880A,#222222,TRUE
+644,40,4,89,Marlboro County,Bennettsville,Bulldogs,2A,Region 6-2A,Vegas Gold,Black,#C8880A,#222222,TRUE
+645,40,4,89,Waccamaw,Pawleys Island,Warriors,2A,Region 6-2A,Red,Black,#C8102E,#222222,TRUE
+646,40,5,90,Abbeville,Abbeville,Panthers,1A,Region 1-1A,Garnet,Gold,#52000E,#C8880A,TRUE
+647,40,5,90,Calhoun Falls,Calhoun Falls,Blue Flashes,1A,Region 1-1A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+648,40,5,90,Dixie,Due West,Hornets,1A,Region 1-1A,Kelly Green,White,#00824B,#FFFFFF,TRUE
+649,40,5,90,McCormick,McCormick,Chiefs,1A,Region 1-1A,Red,Black,#CC0022,#222222,TRUE
+650,40,5,90,Ninety Six,Ninety Six,Wildcats,1A,Region 1-1A,Maroon,Gold,#8F0018,#C8880A,TRUE
+651,40,5,90,Thornwell,Clinton,Saints,1A,Region 1-1A,Navy Blue,Vegas Gold,#022C66,#C8880A,TRUE
+652,40,5,90,Ware Shoals,Ware Shoals,Hornets,1A,Region 1-1A,Purple,Vegas Gold,#5F259F,#C5B358,TRUE
+653,40,5,91,Batesburg-Leesville,Batesburg,Panthers,1A,Region 2-1A,Purple,Gold,#754ACC,#C8880A,TRUE
+654,40,5,91,C.A. Johnson,Columbia,Green Hornets,1A,Region 2-1A,Kelly Green,Gold,#00824B,#C8880A,TRUE
+655,40,5,91,Clear Dot Charter,Columbia,Bats,1A,Region 2-1A,Royal Blue,Black,#034CB2,#222222,TRUE
+656,40,5,91,Eau Claire,Columbia,Shamrocks,1A,Region 2-1A,Green,Orange,#00824B,#CC4E10,TRUE
+657,40,5,91,Ridge Spring-Monetta,Monetta,Trojans,1A,Region 2-1A,Columbia Blue,Gold,#046DFF,#C8880A,TRUE
+658,40,5,91,Whitmire,Whitmire,Wolverines,1A,Region 2-1A,Royal Blue,Gold,#022C66,#C8880A,TRUE
+659,40,5,92,Blacksburg,Blacksburg,Wildcats,1A,Region 3-1A,Vegas Gold,Black,#C5B358,#222222,TRUE
+660,40,5,92,Buford,Lancaster,Yellow Jackets,1A,Region 3-1A,Maroon,Vegas Gold,#800000,#C5B358,TRUE
+661,40,5,92,Fairfield Central,Winnsboro,Griffins,1A,Region 3-1A,Vegas Gold,Black,#C8880A,#222222,TRUE
+662,40,5,92,Great Falls,Great Falls,Red Devils,1A,Region 3-1A,Red,Black,#CC0022,#222222,TRUE
+663,40,5,92,Lewisville,Richburg,Lions,1A,Region 3-1A,Royal Blue,Gold,#0033A0,#C8880A,TRUE
+664,40,5,93,Barnwell,Barnwell,Warhorses,1A,Region 4-1A,Red,White,#CC0022,#FFFFFF,TRUE
+665,40,5,93,Blackville-Hilda,Blackville,Hawks,1A,Region 4-1A,Maroon,Gold,#800000,#FFD700,TRUE
+666,40,5,93,Calhoun County,St. Matthews,Saints,1A,Region 4-1A,Red,Black,#CC0022,#222222,TRUE
+667,40,5,93,Hunter-Kinard-Tyler,Neeses,Trojans,1A,Region 4-1A,Columbia Blue,Silver,#75B2DD,#C0C0C0,TRUE
+668,40,5,93,Wagener-Salley,Wagener,War Eagles,1A,Region 4-1A,Red,Blue,#CC0022,#034CB2,TRUE
+669,40,5,94,Central,Pageland,Eagles,1A,Region 5-1A,Red,White,#CC0022,#FFFFFF,TRUE
+670,40,5,94,Cheraw,Cheraw,Braves,1A,Region 5-1A,Navy Blue,Red,#022C66,#C8102E,TRUE
+671,40,5,94,Chesterfield,Chesterfield,Rams,1A,Region 5-1A,Blue,Gold,#0033A0,#FFD700,TRUE
+672,40,5,94,Lamar,Lamar,Silver Fox,1A,Region 5-1A,Black,Silver,#222222,#737272,TRUE
+673,40,5,94,Lee Central,Bishopville,Stallions,1A,Region 5-1A,Vegas Gold,Black,#C8880A,#222222,TRUE
+674,40,5,94,McBee,McBee,Panthers,1A,Region 5-1A,Red,Black,#CC0022,#222222,TRUE
+675,40,5,94,North Central,Kershaw,Knights,1A,Region 5-1A,Dark Green,Gold,#006B3F,#C8880A,TRUE
+676,40,5,95,Bamberg-Ehrhardt,Bamberg,Red Raiders,1A,Region 6-1A,Garnet,Black,#52000E,#222222,TRUE
+677,40,5,95,Bethune-Bowman,Bowman,Mohawks,1A,Region 6-1A,Maroon,Gold,#800000,#FFD700,TRUE
+678,40,5,95,Branchville,Branchville,Yellow Jackets,1A,Region 6-1A,Purple,Gold,#754ACC,#C8880A,TRUE
+679,40,5,95,Denmark-Olar,Denmark,Vikings,1A,Region 6-1A,Royal Blue,Gold,#022C66,#C8880A,TRUE
+680,40,5,95,Edisto,Cordova,Cougars,1A,Region 6-1A,Royal Blue,Gold,#034CB2,#FFD700,TRUE
+681,40,5,95,Scott's Branch,Summerton,Eagles,1A,Region 6-1A,Blue,Gold,#034CB2,#C8880A,TRUE
+682,40,5,96,Allendale-Fairfax,Fairfax,Tigers,1A,Region 7-1A,Vegas Gold,Black,#C8880A,#222222,TRUE
+683,40,5,96,Hampton County,Hampton,Hurricanes,1A,Region 7-1A,Royal Blue,Columbia Blue,#0033A0,#75B2DD,TRUE
+684,40,5,96,Hardeeville,Hardeeville,Hurricanes,1A,Region 7-1A,Hunter Green,Orange,#005B34,#D5350B,TRUE
+685,40,5,96,Ridgeland,Ridgeland,Jaguars,1A,Region 7-1A,Red,Black,#C8102E,#000000,TRUE
+686,40,5,96,Whale Branch,Seabrook,Warriors,1A,Region 7-1A,Purple,Gold,#5F259F,#FFD700,TRUE
+687,40,5,97,Baptist Hill,Hollywood,Bobcats,1A,Region 8-1A,Maroon,Gray,#8F0018,#454444,TRUE
+688,40,5,97,Burke,Charleston,Bulldogs,1A,Region 8-1A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+689,40,5,97,Cross,Cross,Trojans,1A,Region 8-1A,Blue,White,#0033A0,#FFFFFF,TRUE
+690,40,5,97,Military Magnet,North Charleston,Eagles,1A,Region 8-1A,Red,White,#C8102E,#FFFFFF,TRUE
+691,40,5,97,St. John's,Johns Island,Islanders,1A,Region 8-1A,Cardinal Red,Royal Blue,#CC0022,#0033A0,TRUE
+692,40,5,98,Andrews,Andrews,Yellow Jackets,1A,Region 9-1A,Gold,Black,#FFD700,#000000,TRUE
+693,40,5,98,Carvers Bay,Hemingway,Bears,1A,Region 9-1A,Cardinal Red,Vegas Gold,#CC0022,#C5B358,TRUE
+694,40,5,98,Hannah Pamplico,Pamplico,Raiders,1A,Region 9-1A,Red,White,#CC0022,#FFFFFF,TRUE
+695,40,5,98,Hemingway,Hemingway,Tigers,1A,Region 9-1A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+696,40,5,98,Johnsonville,Johnsonville,Golden Flashes,1A,Region 9-1A,Vegas Gold,Black,#C5B358,#000000,TRUE
+697,40,5,98,Kingstree,Kingstree,Blazers,1A,Region 9-1A,Maroon,Black,#8F0018,#222222,TRUE
+698,40,5,99,Green Sea Floyds,Green Sea,Trojans,1A,Region 10-1A,Vegas Gold,Black,#C8880A,#222222,TRUE
+699,40,5,99,Lake View,Lake View,Wild Gators,1A,Region 10-1A,Royal Blue,Vegas Gold,#034CB2,#C8880A,TRUE
+700,40,5,99,Latta,Latta,Vikings,1A,Region 10-1A,Steeltown Gold,Forest Green,#D4AF37,#006B3F,TRUE
+701,40,5,99,Marion,Marion,Swamp Foxes,1A,Region 10-1A,Maroon,Gold,#8F0018,#C8880A,TRUE
+702,40,5,99,Mullins,Mullins,Auctioneers,1A,Region 10-1A,Red,White,#CC0022,#FFFFFF,TRUE
+13627,40,6,3188,Hammond,Columbia,Skyhawks,4A,SCISA Region 1 (4A),Red,Navy,#C8102E,#002D62,FALSE
+13628,40,6,3188,Ben Lippen,Columbia,Falcons,4A,SCISA Region 1 (4A),Green,Gold,#006341,#FFC72C,FALSE
+13629,40,6,3188,Heathwood Hall Episcopal,Columbia,Highlanders,4A,SCISA Region 1 (4A),Navy,Green,#002D62,#006341,FALSE
+13630,40,6,3188,Augusta Christian,Martinez,Lions,4A,SCISA Region 1 (4A),Royal,Gold,#0033A0,#FFC72C,FALSE
+13631,40,6,3188,Cardinal Newman,Columbia,Cardinals,4A,SCISA Region 1 (4A),Red,White,#C8102E,#FFFFFF,FALSE
+13632,40,6,3189,Northwood Academy,Summerville,Chargers,4A,SCISA Region 2 (4A),Navy,Gold,#002D62,#FFC72C,FALSE
+13633,40,6,3189,Pinewood Prep,Summerville,Panthers,4A,SCISA Region 2 (4A),Navy,White,#002D62,#FFFFFF,FALSE
+13634,40,6,3189,Laurence Manning Academy,Manning,Swampcats,4A,SCISA Region 2 (4A),Green,Gold,#006341,#FFC72C,FALSE
+13635,40,6,3189,Porter-Gaud,Charleston,Cyclones,4A,SCISA Region 2 (4A),Maroon,White,#800000,#FFFFFF,FALSE
+13636,40,6,3189,John Paul II,Ridgeland,Golden Warriors,4A,SCISA Region 2 (4A),Navy,Gold,#002D62,#FFC72C,FALSE
+13637,40,7,3190,Wilson Hall,Sumter,Barons,3A,SCISA Region 1 (3A),Maroon,Gray,#800000,#808080,FALSE
+13638,40,7,3190,Florence Christian,Florence,Eagles,3A,SCISA Region 1 (3A),Royal,Gold,#0033A0,#FFC72C,FALSE
+13639,40,7,3190,Northside Christian Academy,Lexington,Crusaders,3A,SCISA Region 1 (3A),Navy,Gold,#002D62,#FFC72C,FALSE
+13640,40,7,3190,Trinity Collegiate,Darlington,Titans,3A,SCISA Region 1 (3A),Navy,White,#002D62,#FFFFFF,FALSE
+13641,40,7,3190,Spartanburg Christian Academy,Spartanburg,Warriors,3A,SCISA Region 1 (3A),Royal,White,#0033A0,#FFFFFF,FALSE
+13642,40,7,3190,Thomas Sumter Academy,Dalzell,Generals,3A,SCISA Region 1 (3A),Royal,Red,#0033A0,#C8102E,FALSE
+13643,40,7,3191,First Baptist School,Charleston,Hurricanes,3A,SCISA Region 2 (3A),Green,Gold,#006341,#FFC72C,FALSE
+13644,40,7,3191,Hilton Head Christian Academy,Bluffton,Eagles,3A,SCISA Region 2 (3A),Navy,Gold,#002D62,#FFC72C,FALSE
+13645,40,7,3191,Bethesda Academy,Savannah,Blazers,3A,SCISA Region 2 (3A),Navy,Gold,#002D62,#FFC72C,FALSE
+13646,40,7,3191,Hilton Head Prep,Hilton Head Island,Dolphins,3A,SCISA Region 2 (3A),Navy,Red,#002D62,#C8102E,FALSE
+13647,40,8,3192,Colleton Prep Academy,Walterboro,War Hawks,2A,SCISA Region 1 (2A),Navy,White,#002D62,#FFFFFF,FALSE
+13648,40,8,3192,Calhoun Academy,St. Matthews,Cavaliers,2A,SCISA Region 1 (2A),Royal,White,#0033A0,#FFFFFF,FALSE
+13649,40,8,3192,Patrick Henry Academy,Estill,Patriots,2A,SCISA Region 1 (2A),Navy,Red,#002D62,#C8102E,FALSE
+13650,40,8,3192,Cross Schools,Bluffton,Stingrays,2A,SCISA Region 1 (2A),Navy,Teal,#002D62,#008080,FALSE
+13651,40,8,3192,St. John's Christian Academy,Moncks Corner,Cavaliers,2A,SCISA Region 1 (2A),Navy,Gold,#002D62,#FFC72C,FALSE
+13652,40,8,3193,Williamsburg Academy,Kingstree,Stallions,2A,SCISA Region 2 (2A),Orange,Navy,#F56600,#002D62,FALSE
+13653,40,8,3193,Pee Dee Academy,Mullins,Golden Eagles,2A,SCISA Region 2 (2A),Royal,Gold,#0033A0,#FFC72C,FALSE
+13654,40,8,3193,Greenwood Christian,Greenwood,Hawks,2A,SCISA Region 2 (2A),Navy,Gold,#002D62,#FFC72C,FALSE
+13655,40,8,3193,Orangeburg Prep,Orangeburg,Indians,2A,SCISA Region 2 (2A),Red,Navy,#C8102E,#002D62,FALSE
+13656,40,8,3193,Spartanburg Day,Spartanburg,Griffins,2A,SCISA Region 2 (2A),Red,Navy,#C8102E,#002D62,FALSE
+13657,40,9,3194,Dillon Christian,Dillon,Warriors,1A,SCISA Region 1 (1A),Navy,Gold,#002D62,#FFC72C,FALSE
+13658,40,9,3194,Clarendon Hall,Summerton,Saints,1A,SCISA Region 1 (1A),Maroon,Gold,#800000,#FFC72C,FALSE
+13659,40,9,3194,Lee Academy,Bishopville,Cavaliers,1A,SCISA Region 1 (1A),Navy,Gold,#002D62,#FFC72C,FALSE
+13660,40,9,3194,Carolina Academy,Lake City,Bobcats,1A,SCISA Region 1 (1A),Maroon,Gold,#800000,#FFC72C,FALSE
+13661,40,9,3195,Dorchester Academy,St. George,Raiders,1A,SCISA Region 2 (1A),Red,White,#C8102E,#FFFFFF,FALSE
+13662,40,9,3195,Beaufort Academy,Beaufort,Eagles,1A,SCISA Region 2 (1A),Royal,White,#0033A0,#FFFFFF,FALSE
+13663,40,9,3195,Thomas Heyward Academy,Ridgeland,Rebels,1A,SCISA Region 2 (1A),Red,Navy,#C8102E,#002D62,FALSE
+13664,40,9,3195,Holly Hill Academy,Holly Hill,Raiders,1A,SCISA Region 2 (1A),Red,White,#C8102E,#FFFFFF,FALSE

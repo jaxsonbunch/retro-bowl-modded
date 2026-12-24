@@ -1,0 +1,217 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+8682,16,1,1931,Christ Prep Academy,Lenexa,Patriots,11-man,GPCAC Great Plains Christian (11-man),Red,White,#C8102E,#FFFFFF,TRUE
+8683,16,1,1931,St. Mary's Academy,St. Marys,Crusaders,11-man,GPCAC Great Plains Christian (11-man),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+8684,16,2,1932,Maur Hill Prep-Mount Academy,Atchison,Junior Ravens,Independent,Independent Independent (Independent),Gold,Black,#FFD700,#000000,TRUE
+8685,16,2,1932,Reno County Homeschool,Hutchinson,Sabres,Independent,Independent Independent (Independent),Red,Black,#C8102E,#000000,TRUE
+8686,16,3,1933,Eureka,Eureka,Tornadoes,1A,KSHSAA District 1 (1A),Blue,Red,#003DA5,#C8102E,TRUE
+8687,16,3,1933,Northeast,Arma,Vikings,1A,KSHSAA District 1 (1A),Brown,White,#371009,#FFFFFF,TRUE
+8688,16,3,1933,Olpe,Olpe,Eagles,1A,KSHSAA District 1 (1A),Green,Gold,#00843D,#FFD700,TRUE
+8689,16,3,1933,St. Mary's-Colgan,Pittsburg,Panthers,1A,KSHSAA District 1 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8690,16,3,1933,Uniontown,Uniontown,Eagles,1A,KSHSAA District 1 (1A),Orange,Black,#F56600,#000000,TRUE
+8691,16,3,1934,Mission Valley,Eskridge,Vikings,1A,KSHSAA District 2 (1A),Maroon,Gold,#800000,#FFD700,TRUE
+8692,16,3,1934,Rossville,Rossville,Bulldogs,1A,KSHSAA District 2 (1A),Red,Black,#C8102E,#000000,TRUE
+8693,16,3,1934,St. Marys,St. Marys,Bears,1A,KSHSAA District 2 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+8694,16,3,1934,Wabaunsee,Alma,Chargers,1A,KSHSAA District 2 (1A),Blue,Red,#003DA5,#C8102E,TRUE
+8695,16,3,1935,Doniphan West,Highland,Mustangs,1A,KSHSAA District 3 (1A),Navy Blue,Orange,#002D62,#F56600,TRUE
+8696,16,3,1935,Jefferson County North,Winchester,Chargers,1A,KSHSAA District 3 (1A),Green,White,#00843D,#FFFFFF,TRUE
+8697,16,3,1935,McLouth,McLouth,Bulldogs,1A,KSHSAA District 3 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+8698,16,3,1936,Centralia,Centralia,Panthers,1A,KSHSAA District 4 (1A),Orange,Black,#F56600,#000000,TRUE
+8699,16,3,1936,Jackson Heights,Holton,Cobras,1A,KSHSAA District 4 (1A),Green,Gold,#00843D,#FFD700,TRUE
+8700,16,3,1936,Onaga,Onaga,Buffaloes,1A,KSHSAA District 4 (1A),Orange,Black,#F56600,#000000,TRUE
+8701,16,3,1936,Valley Falls,Valley Falls,Dragons,1A,KSHSAA District 4 (1A),Gold,Black,#FFD700,#000000,TRUE
+8702,16,3,1936,Valley Heights,Blue Rapids,Mustangs,1A,KSHSAA District 4 (1A),Purple,White,#582C83,#FFFFFF,TRUE
+8703,16,3,1937,Hillsboro,Hillsboro,Trojans,1A,KSHSAA District 5 (1A),Maroon,Gold,#800000,#FFD700,TRUE
+8704,16,3,1937,Inman,Inman,Teutons,1A,KSHSAA District 5 (1A),Orange,Black,#F56600,#000000,TRUE
+8705,16,3,1937,Moundridge,Moundridge,Wildcats,1A,KSHSAA District 5 (1A),Red,Black,#C8102E,#000000,TRUE
+8706,16,3,1937,Remington,Whitewater,Broncos,1A,KSHSAA District 5 (1A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+8707,16,3,1938,Plainville/Natoma,Plainville,Cardinals,1A,KSHSAA District 6 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+8708,16,3,1938,Republic County,Belleville,Buffaloes,1A,KSHSAA District 6 (1A),Blue,Red,#003DA5,#C8102E,TRUE
+8709,16,3,1938,Sacred Heart,Salina,Knights,1A,KSHSAA District 6 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+8710,16,3,1938,Smith Center,Smith Center,Redmen,1A,KSHSAA District 6 (1A),Red,Green,#C8102E,#00843D,TRUE
+8711,16,3,1939,Belle Plaine,Belle Plaine,Dragons,1A,KSHSAA District 7 (1A),Chocolate,Gold,#5B342E,#FFD700,TRUE
+8712,16,3,1939,Bluestem,Leon,Lions,1A,KSHSAA District 7 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+8713,16,3,1939,Conway Springs,Conway Springs,Cardinals,1A,KSHSAA District 7 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+8714,16,3,1939,Sedgwick,Sedgwick,Cardinals,1A,KSHSAA District 7 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+8715,16,3,1940,Ellinwood,Ellinwood,Eagles,1A,KSHSAA District 8 (1A),Blue,Red,#003DA5,#C8102E,TRUE
+8716,16,3,1940,Medicine Lodge,Medicine Lodge,Indians,1A,KSHSAA District 8 (1A),Purple,White,#582C83,#FFFFFF,TRUE
+8717,16,3,1940,Sterling,Sterling,Black Bears,1A,KSHSAA District 8 (1A),Black,White,#000000,#FFFFFF,TRUE
+8718,16,3,1940,Syracuse,Syracuse,Bulldogs,1A,KSHSAA District 8 (1A),Orange,Black,#F56600,#000000,TRUE
+8719,16,3,1941,Trinity,Hutchinson,Celtics,1A,KSHSAA Heart of America (1A),Red,Blue,#C8102E,#003DA5,TRUE
+8720,16,3,1942,Thomas More Prep-Marian,Hays,Monarchs,1A,KSHSAA Mid-Continent (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+8721,16,3,1943,Atchison County,Effingham,Tigers,1A,KSHSAA Northeast Kansas (1A),Orange,Black,#F56600,#000000,TRUE
+8722,16,4,1944,Baxter Springs,Baxter Springs,Lions,2A,KSHSAA District 1 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8723,16,4,1944,Caney Valley,Caney,Bullpups,2A,KSHSAA District 1 (2A),Blue,Red,#003DA5,#C8102E,TRUE
+8724,16,4,1944,Cherryvale,Cherryvale,Chargers,2A,KSHSAA District 1 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8725,16,4,1944,Galena,Galena,Bulldogs,2A,KSHSAA District 1 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8726,16,4,1944,Riverton,Riverton,Rams,2A,KSHSAA District 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8727,16,4,1945,Central Heights,Richmond,Vikings,2A,KSHSAA District 2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8728,16,4,1945,Fredonia/Elk Valley,Fredonia,Yellowjackets,2A,KSHSAA District 2 (2A),Gold,Black,#FFD700,#000000,TRUE
+8729,16,4,1945,Humboldt,Humboldt,Cubs,2A,KSHSAA District 2 (2A),Orange,Black,#F56600,#000000,TRUE
+8730,16,4,1945,Jayhawk Linn,Mound City,Jayhawks,2A,KSHSAA District 2 (2A),Red,Gold,#C8102E,#FFD700,TRUE
+8731,16,4,1945,Neodesha,Neodesha,Blue Streaks,2A,KSHSAA District 2 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8732,16,4,1946,Osage City,Osage City,Indians,2A,KSHSAA District 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8733,16,4,1946,Oskaloosa,Oskaloosa,Bears,2A,KSHSAA District 3 (2A),Blue,Red,#003DA5,#C8102E,TRUE
+8734,16,4,1946,Silver Lake,Silver Lake,Eagles,2A,KSHSAA District 3 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+8735,16,4,1946,West Franklin,Pomona,Falcons,2A,KSHSAA District 3 (2A),Royal Blue,Black,#0033A0,#000000,TRUE
+8736,16,4,1947,Horton,Horton,Chargers,2A,KSHSAA District 4 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8737,16,4,1947,Pleasant Ridge,Easton,Rams,2A,KSHSAA District 4 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8738,16,4,1947,Royal Valley,Hoyt,Panthers,2A,KSHSAA District 4 (2A),Purple,White,#582C83,#FFFFFF,TRUE
+8739,16,4,1947,Sabetha,Sabetha,Bluejays,2A,KSHSAA District 4 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8740,16,4,1948,Council Grove,Council Grove,Braves,2A,KSHSAA District 5 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8741,16,4,1948,Marysville,Marysville,Bulldogs,2A,KSHSAA District 5 (2A),Red,Black,#C8102E,#000000,TRUE
+8742,16,4,1948,Minneapolis,Minneapolis,Lions,2A,KSHSAA District 5 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8743,16,4,1948,Riley County,Riley,Falcons,2A,KSHSAA District 5 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8744,16,4,1949,Beloit,Beloit,Trojans,2A,KSHSAA District 6 (2A),Orange,Black,#F56600,#000000,TRUE
+8745,16,4,1949,Ellsworth,Ellsworth,Bearcats,2A,KSHSAA District 6 (2A),Red,Black,#C8102E,#000000,TRUE
+8746,16,4,1949,Phillipsburg,Phillipsburg,Panthers,2A,KSHSAA District 6 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8747,16,4,1949,Russell,Russell,Broncos,2A,KSHSAA District 6 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+8748,16,4,1950,Douglass,Douglass,Bulldogs,2A,KSHSAA District 7 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+8749,16,4,1950,Garden Plain,Garden Plain,Owls,2A,KSHSAA District 7 (2A),Gold,Black,#FFD700,#000000,TRUE
+8750,16,4,1950,Halstead,Halstead,Dragons,2A,KSHSAA District 7 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8751,16,4,1950,Haven,Haven,Wildcats,2A,KSHSAA District 7 (2A),Gold,Black,#FFD700,#000000,TRUE
+8752,16,4,1950,Marion,Marion,Warriors,2A,KSHSAA District 7 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+8753,16,4,1951,Chaparral,Anthony,Roadrunners,2A,KSHSAA District 8 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8754,16,4,1951,Cimarron,Cimarron,Bluejays,2A,KSHSAA District 8 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8755,16,4,1951,Kingman,Kingman,Eagles,2A,KSHSAA District 8 (2A),Red,Black,#C8102E,#000000,TRUE
+8756,16,4,1951,Lakin,Lakin,Broncs,2A,KSHSAA District 8 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+8757,16,4,1951,Southwestern Heights,Kismet,Mustangs,2A,KSHSAA District 8 (2A),Black,White,#000000,#FFFFFF,TRUE
+8758,16,4,1952,Maranatha Christian Academy,Shawnee,Eagles,2A,KSHSAA Flint Hills (2A),Green,Black,#00843D,#000000,TRUE
+8759,16,4,1953,Norton,Norton,Bluejays,2A,KSHSAA Mid-Continent (2A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+8760,16,4,1954,Southeast of Saline,Gypsum,Trojans,2A,KSHSAA North Central AA (2A),Purple,White,#582C83,#FFFFFF,TRUE
+8761,16,4,1955,Riverside [Wathena/Elwood],Wathena,Cyclones,2A,KSHSAA Northeast Kansas (2A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+8762,16,5,1956,Columbus,Columbus,Titans,3A,KSHSAA District 1 (3A),Red,Gold,#C8102E,#FFD700,TRUE
+8763,16,5,1956,Frontenac,Frontenac,#raidernation,3A,KSHSAA District 1 (3A),Black,White,#000000,#FFFFFF,TRUE
+8764,16,5,1956,Girard,Girard,Trojans,3A,KSHSAA District 1 (3A),Maroon,Gold,#800000,#FFD700,TRUE
+8765,16,5,1956,Iola,Iola,Mustangs,3A,KSHSAA District 1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8766,16,5,1956,Parsons,Parsons,Vikings,3A,KSHSAA District 1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8767,16,5,1957,Anderson County,Garnett,Bulldogs,3A,KSHSAA District 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8768,16,5,1957,Burlington,Burlington,Wildcats,3A,KSHSAA District 2 (3A),Red,Gray,#C8102E,#808080,TRUE
+8769,16,5,1957,Osawatomie,Osawatomie,Trojans,3A,KSHSAA District 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8770,16,5,1957,Prairie View,La Cygne,Buffalos,3A,KSHSAA District 2 (3A),Dark Green,White,#006341,#FFFFFF,TRUE
+8771,16,5,1957,Wellsville,Wellsville,Eagles,3A,KSHSAA District 2 (3A),Red,Royal Blue,#C8102E,#0033A0,TRUE
+8772,16,5,1958,Baldwin,Baldwin,Bulldogs,3A,KSHSAA District 3 (3A),Purple,White,#582C83,#FFFFFF,TRUE
+8773,16,5,1958,Bishop Ward,Kansas City,Cyclones,3A,KSHSAA District 3 (3A),Black,White,#000000,#FFFFFF,TRUE
+8774,16,5,1958,Hayden,Topeka,Wildcats,3A,KSHSAA District 3 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8775,16,5,1958,Perry-Lecompton/Bishop Seabury Academy,Perry,Kaws,3A,KSHSAA District 3 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8776,16,5,1958,Santa Fe Trail,Carbondale,Chargers,3A,KSHSAA District 3 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+8777,16,5,1959,Atchison,Atchison,Phoenix,3A,KSHSAA District 4 (3A),Red,Gold,#C8102E,#FFD700,TRUE
+8778,16,5,1959,Hiawatha,Hiawatha,Red Hawks,3A,KSHSAA District 4 (3A),Red,Blue,#C8102E,#003DA5,TRUE
+8779,16,5,1959,Holton,Holton,Wildcats,3A,KSHSAA District 4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8780,16,5,1959,Jefferson West,Meriden,Tigers,3A,KSHSAA District 4 (3A),Red,Black,#C8102E,#000000,TRUE
+8781,16,5,1959,Nemaha Central,Seneca,Thunder,3A,KSHSAA District 4 (3A),Purple,White,#582C83,#FFFFFF,TRUE
+8782,16,5,1960,Chapman,Chapman,Irish,3A,KSHSAA District 5 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8783,16,5,1960,Concordia,Concordia,Panthers,3A,KSHSAA District 5 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8784,16,5,1960,Hesston,Hesston,Swathers,3A,KSHSAA District 5 (3A),Red,Black,#C8102E,#000000,TRUE
+8785,16,5,1960,Smoky Valley,Lindsborg,Vikings,3A,KSHSAA District 5 (3A),Orange,Black,#F56600,#000000,TRUE
+8786,16,5,1961,Andale,Andale,Indians,3A,KSHSAA District 6 (3A),Gold,Black,#FFD700,#000000,TRUE
+8787,16,5,1961,Cheney,Cheney,Cardinals,3A,KSHSAA District 6 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+8788,16,5,1961,Clearwater,Clearwater,Indians,3A,KSHSAA District 6 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8789,16,5,1961,Collegiate,Wichita,Spartans,3A,KSHSAA District 6 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8790,16,5,1961,Trinity Academy,Wichita,Knights,3A,KSHSAA District 6 (3A),Forest Green,Navy Blue,#006341,#002D62,TRUE
+8791,16,5,1962,Hoisington,Hoisington,Cardinals,3A,KSHSAA District 7 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8792,16,5,1962,Larned,Larned,Indians,3A,KSHSAA District 7 (3A),Orange,Black,#F56600,#000000,TRUE
+8793,16,5,1962,Lyons,Lyons,Lions,3A,KSHSAA District 7 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8794,16,5,1962,Nickerson,Nickerson,Panthers,3A,KSHSAA District 7 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8795,16,5,1962,Pratt,Pratt,Fighting Frogs,3A,KSHSAA District 7 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8796,16,5,1963,Colby,Colby,Eagles,3A,KSHSAA District 8 (3A),Orange,Black,#F56600,#000000,TRUE
+8797,16,5,1963,Goodland,Goodland,Cowboys,3A,KSHSAA District 8 (3A),Gold,Black,#FFD700,#000000,TRUE
+8798,16,5,1963,Holcomb,Holcomb,Longhorns,3A,KSHSAA District 8 (3A),Orange,Black,#F56600,#000000,TRUE
+8799,16,5,1963,Hugoton,Hugoton,Eagles,3A,KSHSAA District 8 (3A),Red,Blue,#C8102E,#003DA5,TRUE
+8800,16,5,1964,Scott,Scott City,Beavers,3A,KSHSAA Great West (3A),Royal Blue,Royal Blue,#000FB0,#6795FF,TRUE
+8801,16,5,1965,Clay Center,Clay Center,Tigers,3A,KSHSAA North Central Kansas (3A),Orange,Black,#F56600,#000000,TRUE
+8802,16,6,1966,Arkansas City,Arkansas City,Bulldogs,4A,KSHSAA Ark Valley-Chisholm Trail Division II (4A),Purple,Gold,#582C83,#FFD700,TRUE
+8803,16,6,1967,Augusta,Augusta,Orioles,4A,KSHSAA Ark Valley-Chisholm Trail Division III (4A),Orange,Black,#F56600,#000000,TRUE
+8804,16,6,1967,Buhler,Buhler,Crusaders,4A,KSHSAA Ark Valley-Chisholm Trail Division III (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8805,16,6,1967,Circle,Towanda,Thunderbirds,4A,KSHSAA Ark Valley-Chisholm Trail Division III (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8806,16,6,1967,McPherson,McPherson,Bullpups,4A,KSHSAA Ark Valley-Chisholm Trail Division III (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8807,16,6,1967,Mulvane,Mulvane,Wildcats,4A,KSHSAA Ark Valley-Chisholm Trail Division III (4A),Green,White,#00843D,#FFFFFF,TRUE
+8808,16,6,1967,Winfield,Winfield,Vikings,4A,KSHSAA Ark Valley-Chisholm Trail Division III (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8809,16,6,1968,El Dorado,El Dorado,Wildcats,4A,KSHSAA Ark Valley-Chisholm Trail Division IV (4A),Red,Black,#C8102E,#000000,TRUE
+8810,16,6,1968,Rose Hill,Rose Hill,Rockets,4A,KSHSAA Ark Valley-Chisholm Trail Division IV (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8811,16,6,1968,Wellington,Wellington,Crusaders,4A,KSHSAA Ark Valley-Chisholm Trail Division IV (4A),Red,Silver,#C8102E,#C0C0C0,TRUE
+8812,16,6,1969,Bishop Miege,Shawnee Mission,Stags,4A,KSHSAA Eastern Kansas (4A),Blue,Scarlet,#003DA5,#CC0022,TRUE
+8813,16,6,1969,Saint Thomas Aquinas,Overland Park,Saints,4A,KSHSAA Eastern Kansas (4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+8814,16,6,1970,Bonner Springs,Bonner Springs,Braves,4A,KSHSAA Frontier (4A),Orange,Black,#F56600,#000000,TRUE
+8815,16,6,1970,Eudora,Eudora,Cardinals,4A,KSHSAA Frontier (4A),Blue,Red,#003DA5,#C8102E,TRUE
+8816,16,6,1970,Louisburg,Louisburg,Wildcats,4A,KSHSAA Frontier (4A),Purple,White,#582C83,#FFFFFF,TRUE
+8817,16,6,1970,Ottawa,Ottawa,Cyclones,4A,KSHSAA Frontier (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8818,16,6,1970,Paola,Paola,Panthers,4A,KSHSAA Frontier (4A),Gold,Black,#FFD700,#000000,TRUE
+8819,16,6,1970,Tonganoxie,Tonganoxie,Chieftains,4A,KSHSAA Frontier (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8820,16,6,1971,Ulysses,Ulysses,Tigers,4A,KSHSAA Great West (4A),Orange,Black,#F56600,#000000,TRUE
+8821,16,6,1972,Highland Park,Topeka,Scots,4A,KSHSAA Meadowlark (4A),Red,Green,#C8102E,#00843D,TRUE
+8822,16,6,1972,Schlagle,Kansas City,Stallions,4A,KSHSAA Meadowlark (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8823,16,6,1972,Sumner Academy,Kansas City,Sabres,4A,KSHSAA Meadowlark (4A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+8824,16,6,1973,Abilene,Abilene,Cowboys/Cowgirls,4A,KSHSAA North Central Kansas (4A),Brown,Orange,#5C4033,#F56600,TRUE
+8825,16,6,1973,Rock Creek,St. George,Mustangs,4A,KSHSAA North Central Kansas (4A),Black,Silver,#000000,#C0C0C0,TRUE
+8826,16,6,1973,Wamego,Wamego,Red Raiders,4A,KSHSAA North Central Kansas (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8827,16,6,1974,Chanute,Chanute,Comets,4A,KSHSAA Southeast Kansas (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8828,16,6,1974,Field Kindley,Coffeyville,Golden Tornado,4A,KSHSAA Southeast Kansas (4A),Purple,Gold,#582C83,#FFD700,TRUE
+8829,16,6,1974,Fort Scott,Fort Scott,Tigers,4A,KSHSAA Southeast Kansas (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8830,16,6,1974,Independence,Independence,Bulldogs,4A,KSHSAA Southeast Kansas (4A),Orange,Black,#F56600,#000000,TRUE
+8831,16,6,1974,Labette County,Altamont,Grizzlies,4A,KSHSAA Southeast Kansas (4A),Red,Yellow,#C8102E,#FFCD00,TRUE
+8832,16,6,1975,Lansing,Lansing,Lions,4A,KSHSAA United Kansas (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8833,16,6,1976,Great Bend,Great Bend,Panthers,4A,KSHSAA Western (4A),Red,Black,#C8102E,#000000,TRUE
+8834,16,7,1977,Hutchinson,Hutchinson,Salthawks,5A,KSHSAA Ark Valley-Chisholm Trail Division I (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+8835,16,7,1977,Maize South,Wichita,Mavericks,5A,KSHSAA Ark Valley-Chisholm Trail Division I (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+8836,16,7,1977,Salina South,Salina,Cougars,5A,KSHSAA Ark Valley-Chisholm Trail Division I (5A),Green,Gold,#00843D,#FFD700,TRUE
+8837,16,7,1977,Valley Center,Valley Center,Hornets,5A,KSHSAA Ark Valley-Chisholm Trail Division I (5A),Purple,Gold,#582C83,#FFD700,TRUE
+8838,16,7,1978,Andover,Andover,Trojans,5A,KSHSAA Ark Valley-Chisholm Trail Division II (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8839,16,7,1978,Andover Central,Andover,Jaguars,5A,KSHSAA Ark Valley-Chisholm Trail Division II (5A),Gold,Black,#FFD700,#000000,TRUE
+8840,16,7,1978,Eisenhower,Goddard,Tigers,5A,KSHSAA Ark Valley-Chisholm Trail Division II (5A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+8841,16,7,1978,Goddard,Goddard,Lions,5A,KSHSAA Ark Valley-Chisholm Trail Division II (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8842,16,7,1978,Newton,Newton,Railers,5A,KSHSAA Ark Valley-Chisholm Trail Division II (5A),Yellow,Black,#FFCD00,#000000,TRUE
+8843,16,7,1978,Salina Central,Salina,Mustangs,5A,KSHSAA Ark Valley-Chisholm Trail Division II (5A),Maroon,White,#800000,#FFFFFF,TRUE
+8844,16,7,1979,Emporia,Emporia,Spartans,5A,KSHSAA Centennial (5A),Red,Black,#C8102E,#000000,TRUE
+8845,16,7,1980,Blue Valley,Stilwell,Tigers,5A,KSHSAA Eastern Kansas (5A),Gold,Black,#FFD700,#000000,TRUE
+8846,16,7,1980,Blue Valley North,Overland Park,Mustangs,5A,KSHSAA Eastern Kansas (5A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+8847,16,7,1980,Blue Valley Southwest,Overland Park,Timberwolves,5A,KSHSAA Eastern Kansas (5A),Green,Black,#00843D,#000000,TRUE
+8848,16,7,1980,St. James Academy,Lenexa,Thunder,5A,KSHSAA Eastern Kansas (5A),Navy Blue,Crimson,#002D62,#9E1B32,TRUE
+8849,16,7,1981,Bishop Carroll,Wichita,Golden Eagles,5A,KSHSAA Greater Wichita City (5A),Green,Gold,#00843D,#FFD700,TRUE
+8850,16,7,1981,Kapaun Mt. Carmel,Wichita,Crusaders,5A,KSHSAA Greater Wichita City (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8851,16,7,1981,West,Wichita,Pioneers,5A,KSHSAA Greater Wichita City (5A),Maroon,Gold,#800000,#FFD700,TRUE
+8852,16,7,1982,Harmon,Kansas City,Hawks,5A,KSHSAA Meadowlark (5A),Purple,White,#582C83,#FFFFFF,TRUE
+8853,16,7,1982,Washington,Kansas City,Wildcats,5A,KSHSAA Meadowlark (5A),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+8854,16,7,1983,Pittsburg,Pittsburg,Purple Dragons,5A,KSHSAA Southeast Kansas (5A),Purple,White,#582C83,#FFFFFF,TRUE
+8855,16,7,1984,Basehor-Linwood,Basehor,Bobcats,5A,KSHSAA United Kansas (5A),Green,Gold,#00843D,#FFD700,TRUE
+8856,16,7,1984,De Soto,De Soto,Wildcats,5A,KSHSAA United Kansas (5A),Green,White,#00843D,#FFFFFF,TRUE
+8857,16,7,1984,Leavenworth,Leavenworth,PIONEERS,5A,KSHSAA United Kansas (5A),Royal Blue,Black,#0033A0,#000000,TRUE
+8858,16,7,1984,Piper,Kansas City,Pirates,5A,KSHSAA United Kansas (5A),Purple,White,#582C83,#FFFFFF,TRUE
+8859,16,7,1984,Seaman,Topeka,Vikings,5A,KSHSAA United Kansas (5A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+8860,16,7,1984,Shawnee Heights,Tecumseh,Thunderbirds,5A,KSHSAA United Kansas (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8861,16,7,1984,Spring Hill,Spring Hill,Broncos,5A,KSHSAA United Kansas (5A),Purple,Gold,#582C83,#FFD700,TRUE
+8862,16,7,1984,Turner,Kansas City,Golden Bears,5A,KSHSAA United Kansas (5A),Gold,Black,#FFD700,#000000,TRUE
+8863,16,7,1984,West,Topeka,Chargers,5A,KSHSAA United Kansas (5A),Purple,White,#582C83,#FFFFFF,TRUE
+8864,16,7,1985,Hays,Hays,Indians,5A,KSHSAA Western (5A),Maroon,Gold,#800000,#FFD700,TRUE
+8865,16,7,1985,Liberal,Liberal,Redskins,5A,KSHSAA Western (5A),Red,Black,#C8102E,#000000,TRUE
+8866,16,8,1986,Derby,Derby,Panthers,6A,KSHSAA Ark Valley-Chisholm Trail Division I (6A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+8867,16,8,1986,Haysville Campus,Wichita,Colts,6A,KSHSAA Ark Valley-Chisholm Trail Division I (6A),Gold,Black,#FFD700,#000000,TRUE
+8868,16,8,1986,Maize,Maize,Eagles,6A,KSHSAA Ark Valley-Chisholm Trail Division I (6A),Red,White,#C8102E,#FFFFFF,TRUE
+8869,16,8,1987,Junction City,Junction City,Bluejays,6A,KSHSAA Centennial (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8870,16,8,1987,Manhattan,Manhattan,Indians,6A,KSHSAA Centennial (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8871,16,8,1987,Topeka,Topeka,Trojans,6A,KSHSAA Centennial (6A),Gold,Black,#FFD700,#000000,TRUE
+8872,16,8,1987,Washburn Rural,Topeka,Junior Blues,6A,KSHSAA Centennial (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8873,16,8,1988,Blue Valley Northwest,Overland Park,Huskies,6A,KSHSAA Eastern Kansas (6A),Black,Silver,#000000,#C0C0C0,TRUE
+8874,16,8,1988,Blue Valley West,Stilwell,Jaguars,6A,KSHSAA Eastern Kansas (6A),Red,Black,#C8102E,#000000,TRUE
+8875,16,8,1989,East,Wichita,Blue Aces,6A,KSHSAA Greater Wichita City (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8876,16,8,1989,Heights,Wichita,Falcons,6A,KSHSAA Greater Wichita City (6A),Red,Black,#C8102E,#000000,TRUE
+8877,16,8,1989,North,Wichita,RedHawks,6A,KSHSAA Greater Wichita City (6A),Red,White,#C8102E,#FFFFFF,TRUE
+8878,16,8,1989,Northwest,Wichita,Grizzlies,6A,KSHSAA Greater Wichita City (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8879,16,8,1989,South,Wichita,Titans,6A,KSHSAA Greater Wichita City (6A),Blue,Red,#003DA5,#C8102E,TRUE
+8880,16,8,1989,Southeast,Wichita,Golden Buffaloes,6A,KSHSAA Greater Wichita City (6A),Gold,White,#FFD700,#FFFFFF,TRUE
+8881,16,8,1990,Wyandotte,Kansas City,Bulldogs,6A,KSHSAA Meadowlark (6A),Red,White,#C8102E,#FFFFFF,TRUE
+8882,16,8,1991,Gardner-Edgerton,Gardner,Trailblazers,6A,KSHSAA Sunflower (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8883,16,8,1991,Lawrence,Lawrence,Chesty Lions,6A,KSHSAA Sunflower (6A),Red,Black,#C8102E,#000000,TRUE
+8884,16,8,1991,Lawrence Free State,Lawrence,Firebirds,6A,KSHSAA Sunflower (6A),Hunter Green,White,#154734,#FFFFFF,TRUE
+8885,16,8,1991,Mill Valley,Shawnee,Jaguars,6A,KSHSAA Sunflower (6A),Black,White,#000000,#FFFFFF,TRUE
+8886,16,8,1991,Olathe East,Olathe,Hawks,6A,KSHSAA Sunflower (6A),Navy Blue,Orange,#002D62,#F56600,TRUE
+8887,16,8,1991,Olathe North,Olathe,Eagles,6A,KSHSAA Sunflower (6A),Blue,Scarlet,#003DA5,#CC0022,TRUE
+8888,16,8,1991,Olathe Northwest,Olathe,Ravens,6A,KSHSAA Sunflower (6A),Blue,Black,#003DA5,#000000,TRUE
+8889,16,8,1991,Olathe South,Olathe,Falcons,6A,KSHSAA Sunflower (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8890,16,8,1991,Olathe West,Olathe,Owls,6A,KSHSAA Sunflower (6A),Silver,Royal Blue,#C0C0C0,#0033A0,TRUE
+8891,16,8,1991,Shawnee Mission East,Shawnee Mission,Lancers,6A,KSHSAA Sunflower (6A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+8892,16,8,1991,Shawnee Mission North,Shawnee Mission,Bison,6A,KSHSAA Sunflower (6A),Red,Black,#C8102E,#000000,TRUE
+8893,16,8,1991,Shawnee Mission Northwest,Shawnee Mission,Cougars,6A,KSHSAA Sunflower (6A),Orange,Black,#F56600,#000000,TRUE
+8894,16,8,1991,Shawnee Mission South,Shawnee Mission,Raiders,6A,KSHSAA Sunflower (6A),Green,Gold,#00843D,#FFD700,TRUE
+8895,16,8,1991,Shawnee Mission West,Shawnee Mission,Vikings,6A,KSHSAA Sunflower (6A),Yellow,Black,#FFCD00,#000000,TRUE
+8896,16,8,1992,Dodge City,Dodge City,Red Demons,6A,KSHSAA Western (6A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+8897,16,8,1992,Garden City,Garden City,Buffaloes,6A,KSHSAA Western (6A),Brown,White,#5C4033,#FFFFFF,TRUE

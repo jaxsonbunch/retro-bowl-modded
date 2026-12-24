@@ -1,0 +1,502 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+10211,22,1,2186,North Oakland,Rochester Hills,Bucks,Independent,Independent Freelance (Independent),Navy Blue,Red,#002D62,#C8102E,TRUE
+10212,22,1,2187,Capital HomeSchool,East Lansing,Chariots,Independent,Independent Independent (Independent),Navy Blue,White,#1B365D,#FFFFFF,FALSE
+10213,22,1,2187,Washtenaw Saints,Saline,Saints,Independent,Independent Independent (Independent),Gold,Black,#FFD700,#000000,TRUE
+10214,22,1,2188,Grand Valley Christian Patriots,Byron Center,Patriots,Independent,Independent Michigan Independent (Independent),Red,Black,#C8102E,#000000,TRUE
+10215,22,2,2189,Grand Ledge,Grand Ledge,Comets,Division 1,MHSAA Capital Area - Blue (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+10216,22,2,2189,Holt,Holt,Rams,Division 1,MHSAA Capital Area - Blue (Division 1),Copper,Athletic Gold,#97651A,#FDB833,TRUE
+10217,22,2,2189,Okemos,Okemos,Wolves,Division 1,MHSAA Capital Area - Blue (Division 1),Maroon,White,#800000,#FFFFFF,TRUE
+10218,22,2,2190,Catholic Central,Novi,Shamrocks,Division 1,MHSAA Catholic - Central (Division 1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10219,22,2,2191,Cass Tech,Detroit,Technicians,Division 1,MHSAA Detroit Public - Blue (Division 1),Forest Green,White,#006341,#FFFFFF,TRUE
+10220,22,2,2191,Western International,Detroit,Cowboys,Division 1,MHSAA Detroit Public - Blue (Division 1),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10221,22,2,2192,Edsel Ford,Dearborn,Thunderbirds,Division 1,MHSAA Downriver (Division 1),Black,White,#000000,#FFFFFF,TRUE
+10222,22,2,2192,Taylor,Taylor,Griffins,Division 1,MHSAA Downriver (Division 1),Tan,Black,#BFB07F,#000000,TRUE
+10223,22,2,2192,Woodhaven,Brownstown,Warriors,Division 1,MHSAA Downriver (Division 1),Purple,White,#582C83,#FFFFFF,TRUE
+10224,22,2,2193,Norrix,Kalamazoo,Knights,Division 1,MHSAA Freelance (Division 1),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10225,22,2,2194,Belleville,Belleville,Tigers,Division 1,MHSAA Kensington Lakes - East (Division 1),Orange,Black,#F56600,#000000,TRUE
+10226,22,2,2194,Dearborn,Dearborn,Pioneers,Division 1,MHSAA Kensington Lakes - East (Division 1),Orange,Black,#FF6600,#000000,TRUE
+10227,22,2,2194,Fordson,Dearborn,Tractors,Division 1,MHSAA Kensington Lakes - East (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+10228,22,2,2194,Glenn,Westland,Rockets,Division 1,MHSAA Kensington Lakes - East (Division 1),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10229,22,2,2195,Brighton,Brighton,Bulldogs,Division 1,MHSAA Kensington Lakes - West (Division 1),Orange,Black,#F56600,#000000,TRUE
+10230,22,2,2195,Canton,Canton,Cobras,Division 1,MHSAA Kensington Lakes - West (Division 1),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10231,22,2,2195,Hartland,Hartland,Eagles,Division 1,MHSAA Kensington Lakes - West (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+10232,22,2,2195,Howell,Howell,Highlanders,Division 1,MHSAA Kensington Lakes - West (Division 1),Green,Gold,#00843D,#FFD700,TRUE
+10233,22,2,2195,Northville,Northville,Mustangs,Division 1,MHSAA Kensington Lakes - West (Division 1),Orange,Black,#F56600,#000000,TRUE
+10234,22,2,2195,Novi,Novi,Wildcats,Division 1,MHSAA Kensington Lakes - West (Division 1),Green,White,#005200,#FFFFFF,TRUE
+10235,22,2,2195,Plymouth,Canton,Wildcats,Division 1,MHSAA Kensington Lakes - West (Division 1),Silver,Black,#CCCCCC,#000000,TRUE
+10236,22,2,2195,Salem,Canton,Rocks,Division 1,MHSAA Kensington Lakes - West (Division 1),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10237,22,2,2196,Farmington,Farmington,Falcons,Division 1,MHSAA Lakes Valley (Division 1),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10238,22,2,2196,Stevenson,Livonia,Spartans,Division 1,MHSAA Lakes Valley (Division 1),Navy Blue,Carolina Blue,#010141,#5B92E5,TRUE
+10239,22,2,2196,Walled Lake Northern,Commerce,Knights,Division 1,MHSAA Lakes Valley (Division 1),Maroon,Silver,#800000,#CCCCCC,TRUE
+10240,22,2,2197,Fraser,Fraser,Ramblers,Division 1,MHSAA Macomb Area - Blue (Division 1),Royal Blue,Gold,#000080,#FFD700,TRUE
+10241,22,2,2197,L'Anse Creuse North,Macomb,Crusaders,Division 1,MHSAA Macomb Area - Blue (Division 1),Tan,Black,#9D864E,#000000,TRUE
+10242,22,2,2197,Utica Ford,Sterling Heights,Falcons,Division 1,MHSAA Macomb Area - Blue (Division 1),White,Black,#F3F3F3,#141414,TRUE
+10243,22,2,2198,Chippewa Valley,Clinton Township,Big Reds,Division 1,MHSAA Macomb Area - Red (Division 1),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10244,22,2,2198,Dakota,Macomb,Cougars,Division 1,MHSAA Macomb Area - Red (Division 1),Green,Navy Blue,#00843D,#002D62,TRUE
+10245,22,2,2198,Romeo,Romeo,Bulldogs,Division 1,MHSAA Macomb Area - Red (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+10246,22,2,2198,Sterling Heights Stevenson,Sterling Heights,Titans,Division 1,MHSAA Macomb Area - Red (Division 1),Royal Blue,Silver,#0000FF,#CCCCCC,TRUE
+10247,22,2,2198,Utica Eisenhower,Shelby Township,Eagles,Division 1,MHSAA Macomb Area - Red (Division 1),Royal Blue,Silver,#0000FF,#CCCCCC,TRUE
+10248,22,2,2199,Anchor Bay,Fair Haven,Tars,Division 1,MHSAA Macomb Area - White (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+10249,22,2,2199,Utica,Utica,Chieftains,Division 1,MHSAA Macomb Area - White (Division 1),Orange,Black,#FF6600,#000000,TRUE
+10250,22,2,2200,Adams,Rochester,Highlanders,Division 1,MHSAA Oakland - Red (Division 1),Brown,Gold,#5C4033,#FFD700,TRUE
+10251,22,2,2200,Clarkston,Clarkston,Wolves,Division 1,MHSAA Oakland - Red (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+10252,22,2,2200,Lake Orion,Lake Orion,Dragons,Division 1,MHSAA Oakland - Red (Division 1),Green,White,#00843D,#FFFFFF,TRUE
+10253,22,2,2200,Oxford,Oxford,Wildcats,Division 1,MHSAA Oakland - Red (Division 1),Navy Blue,Gold,#002D62,#FFD700,TRUE
+10254,22,2,2200,West Bloomfield,West Bloomfield,Lakers,Division 1,MHSAA Oakland - Red (Division 1),Green,White,#228B22,#FFFFFF,TRUE
+10255,22,2,2201,Athens,Troy,Red Hawks,Division 1,MHSAA Oakland - White (Division 1),Scarlet,Copper,#CC0022,#C8880A,TRUE
+10256,22,2,2201,Bloomfield Hills,Bloomfield Hills,Black Hawks,Division 1,MHSAA Oakland - White (Division 1),Purple,Black,#532977,#060609,TRUE
+10257,22,2,2201,Rochester,Rochester Hills,Falcons,Division 1,MHSAA Oakland - White (Division 1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10258,22,2,2201,Stoney Creek,Rochester Hills,Cougars,Division 1,MHSAA Oakland - White (Division 1),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+10259,22,2,2201,Troy,Troy,Colts,Division 1,MHSAA Oakland - White (Division 1),Black,Silver,#000000,#CCCCCC,TRUE
+10260,22,2,2202,Union,Grand Rapids,Red Hawks,Division 1,MHSAA Ottawa-Kent - Green (Division 1),Scarlet,Black,#FF0000,#000000,TRUE
+10261,22,2,2203,East Kentwood,Kentwood,Falcons,Division 1,MHSAA Ottawa-Kent - Red (Division 1),Red,Black,#C8102E,#000000,TRUE
+10262,22,2,2203,Grand Haven,Grand Haven,Buccaneers,Division 1,MHSAA Ottawa-Kent - Red (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+10263,22,2,2203,Grandville,Grandville,Bulldogs,Division 1,MHSAA Ottawa-Kent - Red (Division 1),Maroon,White,#800000,#FFFFFF,TRUE
+10264,22,2,2203,Hudsonville,Hudsonville,Eagles,Division 1,MHSAA Ottawa-Kent - Red (Division 1),Maize,Blue,#FFCB05,#003DA5,TRUE
+10265,22,2,2203,Jenison,Jenison,Wildcats,Division 1,MHSAA Ottawa-Kent - Red (Division 1),Green,White,#00FF00,#FFFFFF,TRUE
+10266,22,2,2203,Rockford,Rockford,Rams,Division 1,MHSAA Ottawa-Kent - Red (Division 1),Orange,Black,#F56600,#000000,TRUE
+10267,22,2,2203,West Ottawa,Holland,Panthers,Division 1,MHSAA Ottawa-Kent - Red (Division 1),Black,White,#000000,#FFFFFF,TRUE
+10268,22,2,2204,Davison,Davison,Cardinals,Division 1,MHSAA Saginaw Valley - South (Division 1),Maroon,Gold,#800000,#FFD700,TRUE
+10269,22,2,2204,Grand Blanc,Grand Blanc,Bobcats,Division 1,MHSAA Saginaw Valley - South (Division 1),Red,Black,#C8102E,#000000,TRUE
+10270,22,2,2205,Huron,Ann Arbor,River Rats,Division 1,MHSAA Southeastern - Red (Division 1),Green,Gold,#00FF00,#FFD700,TRUE
+10271,22,2,2205,Monroe,Monroe,Trojans,Division 1,MHSAA Southeastern - Red (Division 1),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10272,22,2,2205,Pioneer,Ann Arbor,Pioneers,Division 1,MHSAA Southeastern - Red (Division 1),Royal Blue,White,#754ACC,#FFFFFF,TRUE
+10273,22,2,2205,Saline,Saline,Hornets,Division 1,MHSAA Southeastern - Red (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+10274,22,2,2205,Skyline,Ann Arbor,Eagles,Division 1,MHSAA Southeastern - Red (Division 1),Carolina Blue,White,#7CC0E8,#FFFFFF,TRUE
+10275,22,2,2206,Kalamazoo Central,Kalamazoo,Maroon Giants,Division 1,MHSAA Southwestern Michigan - East (Division 1),Maroon,White,#800000,#FFFFFF,TRUE
+10276,22,2,2206,Portage Central,Portage,Mustangs,Division 1,MHSAA Southwestern Michigan - East (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+10277,22,3,2207,Alpena,Alpena,Wildcats,Division 2,MHSAA Big North (Division 2),Hunter Green,White,#2F462B,#FFFFFF,TRUE
+10278,22,3,2208,East Lansing,East Lansing,Trojans,Division 2,MHSAA Capital Area - Blue (Division 2),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10279,22,3,2208,Everett,Lansing,Vikings,Division 2,MHSAA Capital Area - Blue (Division 2),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10280,22,3,2209,Eastern,Lansing,Quakers,Division 2,MHSAA Capital Area - Red (Division 2),Royal Blue,Gold,#1F2384,#FFD700,TRUE
+10281,22,3,2210,Brother Rice,Bloomfield Hills,Warriors,Division 2,MHSAA Catholic - Central (Division 2),Orange,Black,#F56600,#000000,TRUE
+10282,22,3,2210,St. Mary's Prep,Orchard Lake,Eaglets,Division 2,MHSAA Catholic - Central (Division 2),Red,White,#C8102E,#FFFFFF,TRUE
+10283,22,3,2211,Hamtramck,Hamtramck,Cosmos,Division 2,MHSAA Charter - Silver (Division 2),Maroon,Gray,#7A1300,#737378,TRUE
+10284,22,3,2212,Mumford,Detroit,Mustangs,Division 2,MHSAA Detroit Public - Blue (Division 2),Columbia Blue,Maroon,#68D0F7,#790C00,TRUE
+10285,22,3,2212,Renaissance,Detroit,Phoenix,Division 2,MHSAA Detroit Public - Blue (Division 2),Maroon,White,#800000,#FFFFFF,TRUE
+10286,22,3,2213,Allen Park,Allen Park,Jaguars,Division 2,MHSAA Downriver (Division 2),Hunter Green,White,#043223,#FFFFFF,TRUE
+10287,22,3,2213,Anderson,Southgate,Titans,Division 2,MHSAA Downriver (Division 2),Maroon,Silver,#800000,#CCCCCC,TRUE
+10288,22,3,2213,Carlson,Gibraltar,Marauders,Division 2,MHSAA Downriver (Division 2),Royal Blue,White,#003EFF,#FFFFFF,TRUE
+10289,22,3,2213,Lincoln Park,Lincoln Park,Railsplitters,Division 2,MHSAA Downriver (Division 2),Royal Blue,Orange,#003EFF,#FF6600,TRUE
+10290,22,3,2213,Roosevelt,Wyandotte,Bears,Division 2,MHSAA Downriver (Division 2),Gold,Royal Blue,#FFD700,#0000FF,TRUE
+10291,22,3,2214,Flushing,Flushing,Raiders,Division 2,MHSAA Flint Metro - Stripes (Division 2),Athletic Gold,Black,#F8981D,#000000,TRUE
+10292,22,3,2214,Swartz Creek,Swartz Creek,Dragons,Division 2,MHSAA Flint Metro - Stripes (Division 2),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10293,22,3,2215,Mattawan,Mattawan,Wildcats,Division 2,MHSAA Freelance (Division 2),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10294,22,3,2216,Wayne Memorial,Wayne,Zebras,Division 2,MHSAA Kensington Lakes - East (Division 2),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10295,22,3,2217,Churchill,Livonia,Chargers,Division 2,MHSAA Lakes Valley (Division 2),Scarlet,Black,#FF0000,#000000,TRUE
+10296,22,3,2217,Franklin,Livonia,Patriots,Division 2,MHSAA Lakes Valley (Division 2),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10297,22,3,2217,Lakeland,White Lake,Eagles,Division 2,MHSAA Lakes Valley (Division 2),Navy Blue,Royal Blue,#132B66,#14388D,TRUE
+10298,22,3,2217,Milford,Highland,Mavericks,Division 2,MHSAA Lakes Valley (Division 2),Cardinal,White,#9D2235,#FFFFFF,TRUE
+10299,22,3,2217,North Farmington,Farmington Hills,Raiders,Division 2,MHSAA Lakes Valley (Division 2),Brown,Gold,#663300,#FFD700,TRUE
+10300,22,3,2217,South Lyon,South Lyon,Lions,Division 2,MHSAA Lakes Valley (Division 2),Blue,Gold,#003DA5,#FFD700,TRUE
+10301,22,3,2217,South Lyon East,South Lyon,Cougars,Division 2,MHSAA Lakes Valley (Division 2),Black,Silver,#000000,#C0C0C0,TRUE
+10302,22,3,2217,Walled Lake Central,Walled Lake,Vikings,Division 2,MHSAA Lakes Valley (Division 2),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10303,22,3,2217,Walled Lake Western,Walled Lake,Warriors,Division 2,MHSAA Lakes Valley (Division 2),Blue,Silver,#003DA5,#C0C0C0,TRUE
+10304,22,3,2218,Cousino,Warren,Patriots,Division 2,MHSAA Macomb Area - Blue (Division 2),Gray,Black,#898989,#040506,TRUE
+10305,22,3,2218,L'Anse Creuse,Harrison Township,Lancers,Division 2,MHSAA Macomb Area - Blue (Division 2),Royal Blue,White,#034CB2,#FFFFFF,TRUE
+10306,22,3,2219,Sterling Heights,Sterling Heights,Stallions,Division 2,MHSAA Macomb Area - Gold (Division 2),Gold,Black,#FFD700,#000000,TRUE
+10307,22,3,2220,Grosse Pointe South,Grosse Pointe,Blue Devils,Division 2,MHSAA Macomb Area - Red (Division 2),Blue,Gold,#003DA5,#FFD700,TRUE
+10308,22,3,2221,Lakeview,St. Clair Shores,Huskies,Division 2,MHSAA Macomb Area - White (Division 2),Silver,Royal Blue,#CCCCCC,#000099,TRUE
+10309,22,3,2221,Mott,Warren,Marauders,Division 2,MHSAA Macomb Area - White (Division 2),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10310,22,3,2221,Port Huron Northern,Port Huron,Huskies,Division 2,MHSAA Macomb Area - White (Division 2),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10311,22,3,2221,Roseville,Roseville,Panthers,Division 2,MHSAA Macomb Area - White (Division 2),Red,White,#C8102E,#FFFFFF,TRUE
+10312,22,3,2222,Groves,Beverly Hills,Falcons,Division 2,MHSAA Oakland - Blue (Division 2),Green,White,#00843D,#FFFFFF,TRUE
+10313,22,3,2222,Seaholm,Birmingham,Maples,Division 2,MHSAA Oakland - Blue (Division 2),Maroon,Gold,#800000,#FFD700,TRUE
+10314,22,3,2222,Southfield Arts & Tech,Southfield,Warriors,Division 2,MHSAA Oakland - Blue (Division 2),Royal Blue,Scarlet,#0000FF,#FF0000,TRUE
+10315,22,3,2223,Berkley,Berkley,Bears,Division 2,MHSAA Oakland - Gold (Division 2),Navy Blue,Burgundy,#081F3F,#701D47,TRUE
+10316,22,3,2223,Ferndale,Ferndale,Eagles,Division 2,MHSAA Oakland - Gold (Division 2),Brown,White,#5C4033,#FFFFFF,TRUE
+10317,22,3,2223,Royal Oak,Royal Oak,Ravens,Division 2,MHSAA Oakland - Gold (Division 2),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10318,22,3,2224,Northview,Grand Rapids,Wildcats,Division 2,MHSAA Ottawa-Kent - Black (Division 2),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10319,22,3,2224,Ottawa Hills,Grand Rapids,Bengals,Division 2,MHSAA Ottawa-Kent - Black (Division 2),Orange,Black,#FF6600,#000000,TRUE
+10320,22,3,2225,Wyoming,Wyoming,Wolves,Division 2,MHSAA Ottawa-Kent - Gold (Division 2),Purple,Silver,#6B2668,#B2B9B7,TRUE
+10321,22,3,2226,Byron Center,Byron Center,Bulldogs,Division 2,MHSAA Ottawa-Kent - Green (Division 2),Orange,Black,#F56600,#000000,TRUE
+10322,22,3,2226,Forest Hills Northern,Grand Rapids,Huskies,Division 2,MHSAA Ottawa-Kent - Green (Division 2),Columbia Blue,Black,#A8C4E6,#231F20,TRUE
+10323,22,3,2226,Mona Shores,Norton Shores,Sailors,Division 2,MHSAA Ottawa-Kent - Green (Division 2),Navy Blue,White,#002D62,#FFFFFF,TRUE
+10324,22,3,2226,Muskegon,Muskegon,Big Reds,Division 2,MHSAA Ottawa-Kent - Green (Division 2),Cardinal,White,#9D2235,#FFFFFF,TRUE
+10325,22,3,2227,Caledonia,Caledonia,Fighting Scots,Division 2,MHSAA Ottawa-Kent - Red (Division 2),Purple,White,#582C83,#FFFFFF,TRUE
+10326,22,3,2228,Greenville,Greenville,Yellow Jackets,Division 2,MHSAA River Cities Alliance (Division 2),Purple,Gold,#663399,#FFD700,TRUE
+10327,22,3,2229,Dow,Midland,Chargers,Division 2,MHSAA Saginaw Valley - North (Division 2),Green,Gold,#00843D,#FFD700,TRUE
+10328,22,3,2229,Midland,Midland,Chemics,Division 2,MHSAA Saginaw Valley - North (Division 2),Navy Blue,Athletic Gold,#003C74,#FCBC36,TRUE
+10329,22,3,2229,Traverse City Central,Traverse City,Trojans,Division 2,MHSAA Saginaw Valley - North (Division 2),Gold,Black,#FFD700,#000000,TRUE
+10330,22,3,2229,Traverse City West,Traverse City,Titans,Division 2,MHSAA Saginaw Valley - North (Division 2),Hunter Green,Tan,#154733,#CCBC93,TRUE
+10331,22,3,2230,Heritage,Saginaw,Hawks,Division 2,MHSAA Saginaw Valley - South (Division 2),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+10332,22,3,2230,Lapeer,Lapeer,Lightning,Division 2,MHSAA Saginaw Valley - South (Division 2),Silver,Green,#B7BBBE,#01834D,TRUE
+10333,22,3,2230,Saginaw United,Saginaw,Phoenix.,Division 2,MHSAA Saginaw Valley - South (Division 2),Gold,Black,#FFD700,#000000,TRUE
+10334,22,3,2231,Bedford,Temperance,Kicking Mules,Division 2,MHSAA Southeastern - Red (Division 2),Orange,Silver,#FF1A00,#CCCCCC,TRUE
+10335,22,3,2232,Lakeview,Battle Creek,Spartans,Division 2,MHSAA Southwestern Michigan - East (Division 2),Navy Blue,White,#4A3671,#FFFFFF,TRUE
+10336,22,3,2232,Portage Northern,Portage,Huskies,Division 2,MHSAA Southwestern Michigan - East (Division 2),Brown,White,#663300,#FFFFFF,TRUE
+10337,22,3,2233,Crestwood,Dearborn Heights,Chargers,Division 2,MHSAA Western Wayne (Division 2),Royal Blue,Gold,#000080,#FFD700,TRUE
+10338,22,4,2234,Cadillac,Cadillac,Vikings,Division 3,MHSAA Big North (Division 3),Blue,Gold,#003DA5,#FFD700,TRUE
+10339,22,4,2234,Gaylord,Gaylord,Blue Devils,Division 3,MHSAA Big North (Division 3),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10340,22,4,2234,Marquette,Marquette,Sentinels,Division 3,MHSAA Big North (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+10341,22,4,2234,Petoskey,Petoskey,Northmen,Division 3,MHSAA Big North (Division 3),Blue,White,#003DA5,#FFFFFF,TRUE
+10342,22,4,2235,DeWitt,DeWitt,Panthers,Division 3,MHSAA Capital Area - Blue (Division 3),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+10343,22,4,2235,Waverly,Lansing,Warriors,Division 3,MHSAA Capital Area - Blue (Division 3),Gold,Black,#FFD700,#000000,TRUE
+10344,22,4,2236,Mason,Mason,Bulldogs,Division 3,MHSAA Capital Area - Red (Division 3),Blue,Red,#003DA5,#C8102E,TRUE
+10345,22,4,2237,University of Detroit Jesuit,Detroit,Cubs,Division 3,MHSAA Catholic - AA (Division 3),Maroon,White,#800000,#FFFFFF,TRUE
+10346,22,4,2238,De La Salle Collegiate,Warren,Pilots,Division 3,MHSAA Catholic - Central (Division 3),Purple,Gold,#582C83,#FFD700,TRUE
+10347,22,4,2239,Cranbrook Kingswood,Bloomfield Hills,Cranes,Division 3,MHSAA Catholic - Intersectional 1 (Division 3),Navy Blue,Green,#00356C,#4E9B21,TRUE
+10348,22,4,2240,Martin Luther King Jr.,Detroit,Crusaders,Division 3,MHSAA Detroit Public - Blue (Division 3),Gold,Black,#FFD700,#000000,TRUE
+10349,22,4,2241,Trenton,Trenton,Trojans,Division 3,MHSAA Downriver (Division 3),Royal Blue,Gold,#000080,#FFD700,TRUE
+10350,22,4,2242,Fenton,Fenton,Tigers,Division 3,MHSAA Flint Metro - Stripes (Division 3),Orange,Black,#F56600,#000000,TRUE
+10351,22,4,2242,Holly,Holly,Bronchos,Division 3,MHSAA Flint Metro - Stripes (Division 3),Scarlet,White,#CC0022,#FFFFFF,TRUE
+10352,22,4,2242,Kearsley,Flint,Hornets,Division 3,MHSAA Flint Metro - Stripes (Division 3),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10353,22,4,2242,Linden,Linden,Eagles,Division 3,MHSAA Flint Metro - Stripes (Division 3),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10354,22,4,2243,Gull Lake,Richland,Blue Devils,Division 3,MHSAA Freelance (Division 3),Royal Blue,White,#000080,#FFFFFF,TRUE
+10355,22,4,2243,River Rouge,River Rouge,Panthers,Division 3,MHSAA Freelance (Division 3),Maroon,White,#800000,#FFFFFF,TRUE
+10356,22,4,2243,St. Joseph,St. Joseph,Bears,Division 3,MHSAA Freelance (Division 3),Maize,Blue,#FFCB05,#003DA5,TRUE
+10357,22,4,2244,Huron,New Boston,Chiefs,Division 3,MHSAA Huron (Division 3),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10358,22,4,2244,Riverview,Riverview,Pirates,Division 3,MHSAA Huron (Division 3),Maroon,Gold,#800000,#FFD700,TRUE
+10359,22,4,2245,University Prep Science & Math,Detroit,Cobras,Division 3,MHSAA Independent (Division 3),Royal Blue,Silver,#0055B8,#B5B9BC,TRUE
+10360,22,4,2246,Coldwater,Coldwater,Cardinals,Division 3,MHSAA Interstate 8 (Division 3),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10361,22,4,2246,Harper Creek,Battle Creek,Beavers,Division 3,MHSAA Interstate 8 (Division 3),Royal Blue,White,#003EFF,#FFFFFF,TRUE
+10362,22,4,2246,Northwest,Jackson,Mounties,Division 3,MHSAA Interstate 8 (Division 3),Scarlet,Black,#FF0000,#000000,TRUE
+10363,22,4,2246,Western,Parma,Panthers,Division 3,MHSAA Interstate 8 (Division 3),Burgundy,White,#460023,#FFFFFF,TRUE
+10364,22,4,2247,Port Huron,Port Huron,Big Reds,Division 3,MHSAA Macomb Area - Blue (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+10365,22,4,2248,Fitzgerald,Warren,Spartans,Division 3,MHSAA Macomb Area - Gold (Division 3),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10366,22,4,2248,Grosse Pointe North,Grosse Pointe,Norsemen,Division 3,MHSAA Macomb Area - Gold (Division 3),Forest Green,Vegas Gold,#235D37,#EBCE7B,TRUE
+10367,22,4,2248,Lake Shore,St. Clair Shores,Shorians,Division 3,MHSAA Macomb Area - Gold (Division 3),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10368,22,4,2249,Warren Woods-Tower,Warren,Titans,Division 3,MHSAA Macomb Area - Silver (Division 3),White,Silver,#FFFFFF,#CCCCCC,TRUE
+10369,22,4,2250,Harper Woods,Harper Woods,Pioneers,Division 3,MHSAA Oakland - Blue (Division 3),Maroon,White,#800000,#FFFFFF,TRUE
+10370,22,4,2250,Mott,Waterford,Corsairs,Division 3,MHSAA Oakland - Blue (Division 3),Light Blue,Dark Blue,#ADD8E6,#002D62,TRUE
+10371,22,4,2250,Oak Park,Oak Park,Knights,Division 3,MHSAA Oakland - Blue (Division 3),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10372,22,4,2251,Avondale,Auburn Hills,Yellow Jackets,Division 3,MHSAA Oakland - Gold (Division 3),Purple,Gold,#663399,#FFD700,TRUE
+10373,22,4,2251,Kettering,Waterford,Captains,Division 3,MHSAA Oakland - Gold (Division 3),Green,White,#228B22,#FFFFFF,TRUE
+10374,22,4,2252,East Grand Rapids,Grand Rapids,Pioneers,Division 3,MHSAA Ottawa-Kent - Black (Division 3),Blue,Gold,#003DA5,#FFD700,TRUE
+10375,22,4,2252,Thornapple Kellogg,Middleville,Trojans,Division 3,MHSAA Ottawa-Kent - Black (Division 3),Orange,Black,#F56600,#000000,TRUE
+10376,22,4,2253,Forest Hills Central,Grand Rapids,Rangers,Division 3,MHSAA Ottawa-Kent - Gold (Division 3),Green,White,#228B22,#FFFFFF,TRUE
+10377,22,4,2253,Zeeland East,Zeeland,Chix,Division 3,MHSAA Ottawa-Kent - Gold (Division 3),Brown,Gold,#663300,#FFD700,TRUE
+10378,22,4,2253,Zeeland West,Zeeland,Dux,Division 3,MHSAA Ottawa-Kent - Gold (Division 3),Green,Vegas Gold,#00843D,#C5B358,TRUE
+10379,22,4,2254,Reeths-Puffer,Muskegon,Rockets,Division 3,MHSAA Ottawa-Kent - Green (Division 3),Green,White,#00FF00,#FFFFFF,TRUE
+10380,22,4,2255,Holland,Holland,Dutch,Division 3,MHSAA Ottawa-Kent - Silver (Division 3),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10381,22,4,2256,Wayland,Wayland,Wildcats,Division 3,MHSAA Ottawa-Kent - White (Division 3),Forest Green,White,#005128,#FFFFFF,TRUE
+10382,22,4,2257,Cedar Springs,Cedar Springs,Red Hawks,Division 3,MHSAA River Cities Alliance (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+10383,22,4,2257,Coopersville,Coopersville,Broncos,Division 3,MHSAA River Cities Alliance (Division 3),Green,White,#00843D,#FFFFFF,TRUE
+10384,22,4,2257,Lowell,Lowell,Red Arrows,Division 3,MHSAA River Cities Alliance (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+10385,22,4,2258,Bay City Western,Auburn,Warriors,Division 3,MHSAA Saginaw Valley - North (Division 3),Brown,Gold,#663300,#FFD700,TRUE
+10386,22,4,2258,Central,Bay City,Wolves,Division 3,MHSAA Saginaw Valley - North (Division 3),Purple,Gold,#663399,#FFD700,TRUE
+10387,22,4,2258,Mt. Pleasant,Mt. Pleasant,Oilers,Division 3,MHSAA Saginaw Valley - North (Division 3),Blue,Gold,#003DA5,#FFD700,TRUE
+10388,22,4,2259,Carman-Ainsworth,Flint,Cavaliers,Division 3,MHSAA Saginaw Valley - South (Division 3),Royal Blue,Silver,#003EFF,#CCCCCC,TRUE
+10389,22,4,2260,Dexter,Dexter,Dreadnaughts,Division 3,MHSAA Southeastern - Red (Division 3),Maroon,Gold,#800000,#FFD700,TRUE
+10390,22,4,2261,Chelsea,Chelsea,Bulldogs,Division 3,MHSAA Southeastern - White (Division 3),Blue,Gold,#003DA5,#FFD700,TRUE
+10391,22,4,2261,Jackson,Jackson,Vikings,Division 3,MHSAA Southeastern - White (Division 3),Orange,Black,#FF6600,#000000,TRUE
+10392,22,4,2261,Lincoln,Ypsilanti,Railsplitters,Division 3,MHSAA Southeastern - White (Division 3),Royal Blue,Silver,#0000FF,#CCCCCC,TRUE
+10393,22,4,2261,Ypsilanti,Ypsilanti,Grizzlies,Division 3,MHSAA Southeastern - White (Division 3),Gold,Black,#FFD700,#000000,TRUE
+10394,22,4,2262,Central,Battle Creek,Bearcats,Division 3,MHSAA Southwestern Michigan - East (Division 3),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10395,22,4,2263,Garden City,Garden City,Cougars,Division 3,MHSAA Western Wayne (Division 3),Royal Blue,Orange,#0E0EAA,#FF4F00,TRUE
+10396,22,4,2263,Melvindale,Melvindale,Cardinals,Division 3,MHSAA Western Wayne (Division 3),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10397,22,4,2263,Thurston,Redford,Eagles,Division 3,MHSAA Western Wayne (Division 3),Royal Blue,White,#000080,#FFFFFF,TRUE
+10398,22,4,2264,Niles,Niles,Vikings,Division 3,MHSAA Wolverine (Division 3),Navy Blue,Tan,#1C2542,#CFC19A,TRUE
+10399,22,4,2264,Plainwell,Plainwell,Trojans,Division 3,MHSAA Wolverine (Division 3),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10400,22,4,2264,Sturgis,Sturgis,Trojans,Division 3,MHSAA Wolverine (Division 3),Orange,Black,#FF8206,#000000,TRUE
+10401,22,5,2265,Escanaba,Escanaba,Eskymos,Division 4,MHSAA Big North (Division 4),Orange,Black,#FF6600,#000000,TRUE
+10402,22,5,2265,Sault Area,Sault St. Marie,Blue Devils,Division 4,MHSAA Big North (Division 4),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10403,22,5,2266,Lutheran North,Macomb,Mustangs,Division 4,MHSAA Blue Water Area (Division 4),Gold,Black,#FFD700,#000000,TRUE
+10404,22,5,2266,North Branch,North Branch,Broncos,Division 4,MHSAA Blue Water Area (Division 4),Royal Blue,White,#000099,#FFFFFF,TRUE
+10405,22,5,2267,Fowlerville,Fowlerville,Gladiators,Division 4,MHSAA Capital Area - Red (Division 4),Purple,Gold,#663399,#FFD700,TRUE
+10406,22,5,2267,Haslett,Haslett,Vikings,Division 4,MHSAA Capital Area - Red (Division 4),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10407,22,5,2267,St. Johns,St. Johns,Redwings,Division 4,MHSAA Capital Area - Red (Division 4),Red,Black,#C8102E,#000000,TRUE
+10408,22,5,2267,Williamston,Williamston,Hornets,Division 4,MHSAA Capital Area - Red (Division 4),Green,White,#085408,#FFFFFF,TRUE
+10409,22,5,2268,Charlotte,Charlotte,Orioles,Division 4,MHSAA Capital Area - White (Division 4),Orange,Black,#FF6600,#000000,TRUE
+10410,22,5,2268,Eaton Rapids,Eaton Rapids,Greyhounds,Division 4,MHSAA Capital Area - White (Division 4),Burgundy,Gray,#75191F,#696A6C,TRUE
+10411,22,5,2268,Ionia,Ionia,Bulldogs,Division 4,MHSAA Capital Area - White (Division 4),Royal Blue,White,#003EFF,#FFFFFF,TRUE
+10412,22,5,2268,Portland,Portland,Raiders,Division 4,MHSAA Capital Area - White (Division 4),Cardinal,White,#9D2235,#FFFFFF,TRUE
+10413,22,5,2268,Sexton,Lansing,J-Dubbs,Division 4,MHSAA Capital Area - White (Division 4),Red,Black,#BA2632,#1B1B19,TRUE
+10414,22,5,2269,Detroit Country Day,Beverly Hills,Yellowjackets,Division 4,MHSAA Catholic - AA (Division 4),Blue,Gold,#003DA5,#FFD700,TRUE
+10415,22,5,2269,Divine Child,Dearborn,Falcons,Division 4,MHSAA Catholic - AA (Division 4),Red,Gray,#C8102E,#808080,TRUE
+10416,22,5,2270,Big Rapids,Big Rapids,Cardinals,Division 4,MHSAA Central State - Red (Division 4),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10417,22,5,2271,Chandler Park Academy,Harper Woods,Eagles,Division 4,MHSAA Charter - Gold (Division 4),Royal Blue,White,#000080,#FFFFFF,TRUE
+10418,22,5,2272,East English Village Prep,Detroit,Bulldogs,Division 4,MHSAA Detroit Public - Blue (Division 4),Yellow,Black,#FBC314,#0C1D2D,TRUE
+10419,22,5,2272,Southeastern,Detroit,Jungaleers,Division 4,MHSAA Detroit Public - Blue (Division 4),Purple,White,#663399,#FFFFFF,TRUE
+10420,22,5,2273,Cody,Detroit,Comets,Division 4,MHSAA Detroit Public - Gold (Division 4),Green,Silver,#00FF00,#CCCCCC,TRUE
+10421,22,5,2274,Brandon,Ortonville,Blackhawks,Division 4,MHSAA Flint Metro - Stars (Division 4),Royal Blue,White,#214099,#FFFFFF,TRUE
+10422,22,5,2274,Clio,Clio,Mustangs,Division 4,MHSAA Flint Metro - Stars (Division 4),Orange,Black,#FF6600,#000000,TRUE
+10423,22,5,2274,Goodrich,Goodrich,Martians,Division 4,MHSAA Flint Metro - Stars (Division 4),Blue,Gold,#003DA5,#FFD700,TRUE
+10424,22,5,2274,Lake Fenton,Linden,Blue Devils,Division 4,MHSAA Flint Metro - Stars (Division 4),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10425,22,5,2274,Owosso,Owosso,Trojans,Division 4,MHSAA Flint Metro - Stars (Division 4),Royal Blue,Gold,#1A53ED,#FFDF1B,TRUE
+10426,22,5,2275,Lakeshore,Stevensville,Lancers,Division 4,MHSAA Freelance (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+10427,22,5,2276,Flint Southwestern Academy,Flint,Jaguars,Division 4,MHSAA Genesee Area (Division 4),White,Black,#E5F9FE,#030304,TRUE
+10428,22,5,2277,Airport,Carleton,Jets,Division 4,MHSAA Huron (Division 4),Royal Blue,Gold,#000080,#FFD700,TRUE
+10429,22,5,2278,Hastings,Hastings,Saxons,Division 4,MHSAA Interstate 8 (Division 4),Navy Blue,Gold,#002D62,#FFD700,TRUE
+10430,22,5,2278,Marshall,Marshall,Redhawks,Division 4,MHSAA Interstate 8 (Division 4),Red,Black,#C8102E,#000000,TRUE
+10431,22,5,2278,Pennfield,Battle Creek,Panthers,Division 4,MHSAA Interstate 8 (Division 4),Green,Black,#0E8342,#060709,TRUE
+10432,22,5,2279,Lamphere,Madison Heights,Rams,Division 4,MHSAA Macomb Area - Gold (Division 4),Royal Blue,White,#034CB2,#FFFFFF,TRUE
+10433,22,5,2279,Marysville,Marysville,Vikings,Division 4,MHSAA Macomb Area - Gold (Division 4),Silver,Navy Blue,#B6B6B4,#183049,TRUE
+10434,22,5,2280,Center Line,Center Line,Panthers,Division 4,MHSAA Macomb Area - Silver (Division 4),Orange,Black,#FF6600,#000000,TRUE
+10435,22,5,2280,St. Clair,St Clair,Saints,Division 4,MHSAA Macomb Area - Silver (Division 4),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10436,22,5,2281,Pontiac,Pontiac,All-Stars,Division 4,MHSAA Oakland - Gold (Division 4),Silver,Royal Blue,#C0C0C0,#420C88,TRUE
+10437,22,5,2282,Holland Christian,Holland,Maroons,Division 4,MHSAA Ottawa-Kent - Black (Division 4),Brown,White,#3C0B0C,#FFFFFF,TRUE
+10438,22,5,2283,South Christian,Grand Rapids,Sailors,Division 4,MHSAA Ottawa-Kent - Gold (Division 4),Navy Blue,White,#002D62,#FFFFFF,TRUE
+10439,22,5,2283,Unity Christian,Hudsonville,Crusaders,Division 4,MHSAA Ottawa-Kent - Gold (Division 4),Navy Blue,White,#002D62,#FFFFFF,TRUE
+10440,22,5,2284,Fruitport,Fruitport,Trojans,Division 4,MHSAA Ottawa-Kent - Silver (Division 4),Royal Blue,White,#000080,#FFFFFF,TRUE
+10441,22,5,2285,Christian,Grand Rapids,Eagles,Division 4,MHSAA Ottawa-Kent - White (Division 4),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+10442,22,5,2285,Forest Hills Eastern,Ada,Hawks,Division 4,MHSAA Ottawa-Kent - White (Division 4),Garnet,Black,#73000A,#000000,TRUE
+10443,22,5,2285,Hamilton,Hamilton,Hawkeyes,Division 4,MHSAA Ottawa-Kent - White (Division 4),Gold,Black,#FFD700,#000000,TRUE
+10444,22,5,2285,Spring Lake,Spring Lake,Lakers,Division 4,MHSAA Ottawa-Kent - White (Division 4),Red,Gray,#C8102E,#808080,TRUE
+10445,22,5,2286,Allendale,Allendale,Falcons,Division 4,MHSAA River Cities Alliance (Division 4),Orange,White,#FF1A00,#FFFFFF,TRUE
+10446,22,5,2286,Kenowa Hills,Grand Rapids,Knights,Division 4,MHSAA River Cities Alliance (Division 4),Gold,Black,#FFD700,#000000,TRUE
+10447,22,5,2286,Sparta,Sparta,Spartans,Division 4,MHSAA River Cities Alliance (Division 4),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10448,22,5,2287,Adrian,Adrian,Maples,Division 4,MHSAA Southeastern - White (Division 4),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10449,22,5,2287,Pinckney,Pinckney,Pirates,Division 4,MHSAA Southeastern - White (Division 4),Cardinal,Black,#872A3A,#020202,TRUE
+10450,22,5,2287,Tecumseh,Tecumseh,Indians,Division 4,MHSAA Southeastern - White (Division 4),Orange,Black,#FF6600,#000000,TRUE
+10451,22,5,2288,Freeland,Freeland,Falcons,Division 4,MHSAA Tri-Valley - Red (Division 4),Hunter Green,White,#004433,#FFFFFF,TRUE
+10452,22,5,2288,Glenn,Bay City,Bobcats,Division 4,MHSAA Tri-Valley - Red (Division 4),Navy Blue,White,#262A53,#FFFFFF,TRUE
+10453,22,5,2289,Fremont,Fremont,Packers,Division 4,MHSAA West Michigan - Lakes (Division 4),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10454,22,5,2289,Ludington,Ludington,Orioles,Division 4,MHSAA West Michigan - Lakes (Division 4),Orange,Black,#FF6600,#000000,TRUE
+10455,22,5,2290,Annapolis,Dearborn Heights,Cougars,Division 4,MHSAA Western Wayne (Division 4),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10456,22,5,2290,Romulus,Romulus,Eagles,Division 4,MHSAA Western Wayne (Division 4),Maroon,Silver,#800000,#CCCCCC,TRUE
+10457,22,5,2291,Edwardsburg,Edwardsburg,Eddies,Division 4,MHSAA Wolverine (Division 4),Orange,Royal Blue,#F56600,#0033A0,TRUE
+10458,22,5,2291,Otsego,Otsego,Bulldogs,Division 4,MHSAA Wolverine (Division 4),Royal Blue,Gold,#000080,#FFD700,TRUE
+10459,22,5,2291,Paw Paw,Paw Paw,Red Wolves,Division 4,MHSAA Wolverine (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+10460,22,5,2291,Three Rivers,Three Rivers,Wildcats,Division 4,MHSAA Wolverine (Division 4),Purple,White,#663399,#FFFFFF,TRUE
+10461,22,5,2291,Vicksburg,Vicksburg,Bulldogs,Division 4,MHSAA Wolverine (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+10462,22,6,2292,Armada,Armada,Tigers,Division 5,MHSAA Blue Water Area (Division 5),Orange,Black,#F56600,#000000,TRUE
+10463,22,6,2292,Croswell-Lexington,Croswell,Pioneers,Division 5,MHSAA Blue Water Area (Division 5),Royal Blue,White,#003EFF,#FFFFFF,TRUE
+10464,22,6,2292,Imlay City,Imlay City,Spartans,Division 5,MHSAA Blue Water Area (Division 5),Navy Blue,Athletic Gold,#006EB7,#FFC425,TRUE
+10465,22,6,2292,Richmond,Richmond,Blue Devils,Division 5,MHSAA Blue Water Area (Division 5),Royal Blue,White,#0D0D89,#FFFFFF,TRUE
+10466,22,6,2292,Yale,Yale,Bulldogs,Division 5,MHSAA Blue Water Area (Division 5),Royal Blue,White,#000080,#FFFFFF,TRUE
+10467,22,6,2293,Lakewood,Lake Odessa,Vikings,Division 5,MHSAA Capital Area - White (Division 5),Navy Blue,White,#002D62,#FFFFFF,TRUE
+10468,22,6,2294,Michigan Center,Michigan Center,Cardinals,Division 5,MHSAA Cascades - North (Division 5),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10469,22,6,2295,Gabriel Richard,Ann Arbor,Irish,Division 5,MHSAA Catholic - AA (Division 5),Green,White,#00843D,#FFFFFF,TRUE
+10470,22,6,2296,Chippewa Hills,Remus,Warriors,Division 5,MHSAA Central State - Red (Division 5),Royal Blue,Red,#0033A0,#C8102E,TRUE
+10471,22,6,2296,Reed City,Reed City,Coyotes,Division 5,MHSAA Central State - Red (Division 5),Scarlet,Black,#FF0000,#000000,TRUE
+10472,22,6,2296,Tri County Area,Howard City,Vikings,Division 5,MHSAA Central State - Red (Division 5),Gold,Black,#FFD700,#000000,TRUE
+10473,22,6,2297,Lincoln-King Academy,Detroit,Hawks,Division 5,MHSAA Charter - Gold (Division 5),Forest Green,Forest Green,#006940,#00673F,TRUE
+10474,22,6,2297,Summit Academy,Romulus,Dragons,Division 5,MHSAA Charter - Gold (Division 5),Teal,Black,#008C95,#000000,TRUE
+10475,22,6,2297,Voyageur Academy,Detroit,Cougar,Division 5,MHSAA Charter - Gold (Division 5),Columbia Blue,White,#ABC4E3,#F4FAFC,TRUE
+10476,22,6,2298,Westfield Prep,Redford,Warriors,Division 5,MHSAA Charter - Silver (Division 5),Navy Blue,Gray,#00539F,#918F90,TRUE
+10477,22,6,2299,Ford,Detroit,Trojans,Division 5,MHSAA Detroit Public - Blue (Division 5),Brown,Gold,#5C4033,#FFD700,TRUE
+10478,22,6,2300,Denby,Detroit,Tars,Division 5,MHSAA Detroit Public - Gold (Division 5),Blue,Gold,#003DA5,#FFD700,TRUE
+10479,22,6,2300,Pershing,Detroit,Doughboys,Division 5,MHSAA Detroit Public - Gold (Division 5),Royal Blue,Gold,#003EFF,#FFD700,TRUE
+10480,22,6,2301,Corunna,Corunna,Cavaliers,Division 5,MHSAA Flint Metro - Stars (Division 5),Gray,Gold,#5E5E5E,#FFD700,TRUE
+10481,22,6,2302,Benton Harbor,Benton Harbor,Tigers,Division 5,MHSAA Freelance (Division 5),Orange,Black,#F67208,#030202,TRUE
+10482,22,6,2302,Notre Dame Prep,Pontiac,Fighting Irish,Division 5,MHSAA Freelance (Division 5),Green,Old Gold,#008733,#CC9900,TRUE
+10483,22,6,2302,Powers Catholic,Flint,Chargers,Division 5,MHSAA Freelance (Division 5),Navy Blue,Orange,#001E62,#FF6B00,TRUE
+10484,22,6,2303,Flat Rock,Flat Rock,Rams,Division 5,MHSAA Huron (Division 5),Athletic Gold,Hunter Green,#FABA34,#014124,TRUE
+10485,22,6,2303,Grosse Ile,Grosse Ile,Red Devils,Division 5,MHSAA Huron (Division 5),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10486,22,6,2303,Jefferson,Monroe,Bears,Division 5,MHSAA Huron (Division 5),Blue,Gold,#003DA5,#FFD700,TRUE
+10487,22,6,2303,Milan,Milan,Big Reds,Division 5,MHSAA Huron (Division 5),Scarlet,Black,#FF0000,#000000,TRUE
+10488,22,6,2304,Clare,Clare,Pioneers,Division 5,MHSAA Jack Pine - Division 1 (Division 5),Green,White,#005710,#FFFFFF,TRUE
+10489,22,6,2304,Ogemaw Heights,West Branch,Falcons,Division 5,MHSAA Jack Pine - Division 1 (Division 5),Brown,Gold,#5C4033,#FFD700,TRUE
+10490,22,6,2304,Shepherd,Shepherd,Bluejays,Division 5,MHSAA Jack Pine - Division 1 (Division 5),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10491,22,6,2305,Berrien Springs,Berrien Springs,Shamrocks,Division 5,MHSAA Lakeland (Division 5),Green,White,#00843D,#FFFFFF,TRUE
+10492,22,6,2305,Dowagiac,Dowagiac,Chieftains,Division 5,MHSAA Lakeland (Division 5),Orange,Black,#FF6600,#000000,TRUE
+10493,22,6,2306,Dundee,Dundee,Vikings,Division 5,MHSAA Lenawee County (Division 5),Royal Blue,White,#003EFF,#FFFFFF,TRUE
+10494,22,6,2306,Ida,Ida,Bluestreaks,Division 5,MHSAA Lenawee County (Division 5),Blue,Gold,#003DA5,#FFD700,TRUE
+10495,22,6,2307,Eastpointe,Eastpointe,Shamrocks,Division 5,MHSAA Macomb Area - Bronze (Division 5),Green,White,#00FF00,#FFFFFF,TRUE
+10496,22,6,2307,Lincoln,Warren,Abes,Division 5,MHSAA Macomb Area - Bronze (Division 5),Scarlet,Black,#FF0000,#000000,TRUE
+10497,22,6,2308,Hazel Park,Hazel Park,Vikings,Division 5,MHSAA Macomb Area - Silver (Division 5),Maroon,Silver,#800000,#CCCCCC,TRUE
+10498,22,6,2309,Clarenceville,Livonia,Trojans,Division 5,MHSAA Michigan Independent (Division 5),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10499,22,6,2309,Whitmore Lake,Whitmore Lake,Trojans,Division 5,MHSAA Michigan Independent (Division 5),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10500,22,6,2310,University Prep,Detroit,Panthers,Division 5,MHSAA Michigan Metro (Division 5),Scarlet,Black,#FF0000,#000000,TRUE
+10501,22,6,2311,Birch Run,Birch Run,Panthers,Division 5,MHSAA Mid-Michigan (Division 5),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10502,22,6,2312,Catholic Central,Grand Rapids,Cougars,Division 5,MHSAA Ottawa-Kent - Black (Division 5),Blue,White,#003DA5,#FFFFFF,TRUE
+10503,22,6,2313,Calvin Christian,Grandville,Squires,Division 5,MHSAA Ottawa-Kent - Silver (Division 5),Green,Athletic Gold,#047832,#FEC524,TRUE
+10504,22,6,2313,Comstock Park,Comstock Park,Panthers,Division 5,MHSAA Ottawa-Kent - Silver (Division 5),Hunter Green,Tan,#0D5136,#C1AD70,TRUE
+10505,22,6,2313,Godwin Heights,Wyoming,Wolverines,Division 5,MHSAA Ottawa-Kent - Silver (Division 5),Royal Blue,Gold,#000080,#FFD700,TRUE
+10506,22,6,2313,Hopkins,Hopkins,Vikings,Division 5,MHSAA Ottawa-Kent - Silver (Division 5),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10507,22,6,2313,Kelloggsville,Wyoming,Rockets,Division 5,MHSAA Ottawa-Kent - Silver (Division 5),Orange,Royal Blue,#FF6600,#0000FF,TRUE
+10508,22,6,2314,West Catholic,Grand Rapids,Falcons,Division 5,MHSAA Ottawa-Kent - White (Division 5),Forest Green,White,#006341,#FFFFFF,TRUE
+10509,22,6,2315,Allegan,Allegan,Tigers,Division 5,MHSAA Southwestern - Lakeshore (Division 5),Orange,Black,#FF6600,#000000,TRUE
+10510,22,6,2315,Hackett Catholic Prep,Kalamazoo,Fighting Irish,Division 5,MHSAA Southwestern - Lakeshore (Division 5),Green,White,#00843D,#FFFFFF,TRUE
+10511,22,6,2315,South Haven,South Haven,Rams,Division 5,MHSAA Southwestern - Lakeshore (Division 5),Purple,Gold,#663399,#FFD700,TRUE
+10512,22,6,2316,Alma,Alma,Panthers,Division 5,MHSAA Tri-Valley - Red (Division 5),Orange,Black,#FF6600,#000000,TRUE
+10513,22,6,2316,Bridgeport,Bridgeport,Bearcats,Division 5,MHSAA Tri-Valley - Red (Division 5),Maroon,Athletic Gold,#880000,#EEBB11,TRUE
+10514,22,6,2316,Frankenmuth,Frankenmuth,Eagles,Division 5,MHSAA Tri-Valley - Red (Division 5),Scarlet,Gray,#CC0022,#808080,TRUE
+10515,22,6,2316,Garber,Essexville,Dukes,Division 5,MHSAA Tri-Valley - Red (Division 5),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10516,22,6,2316,Swan Valley,Saginaw,Vikings,Division 5,MHSAA Tri-Valley - Red (Division 5),Purple,White,#582C83,#FFFFFF,TRUE
+10517,22,6,2317,Oakridge,Muskegon,Eagles,Division 5,MHSAA West Michigan - Lakes (Division 5),Royal Blue,White,#0B30B2,#FFFFFF,TRUE
+10518,22,6,2317,Orchard View,Muskegon,Cardinals,Division 5,MHSAA West Michigan - Lakes (Division 5),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10519,22,6,2317,Whitehall,Whitehall,Vikings,Division 5,MHSAA West Michigan - Lakes (Division 5),Scarlet,White,#E2241B,#FFFFFF,TRUE
+10520,22,6,2318,Hancock,Hancock,Bulldogs,Division 5,MHSAA West-PAC (Division 5),Scarlet,Tan,#FF0000,#D2B48C,TRUE
+10521,22,6,2319,Houghton,Houghton,Gremlins,Division 5,MHSAA West-PAC Copper (Division 5),Orange,Black,#FF6600,#000000,TRUE
+10522,22,6,2319,Kingsford,Kingsford,Flivver,Division 5,MHSAA West-PAC Copper (Division 5),Maize,Blue,#FFCB05,#003DA5,TRUE
+10523,22,6,2319,Negaunee,Negaunee,Miners,Division 5,MHSAA West-PAC Copper (Division 5),Maize,Blue,#FFCB05,#003DA5,TRUE
+10524,22,6,2320,Redford Union,Redford,Panthers,Division 5,MHSAA Western Wayne (Division 5),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10525,22,7,2321,Caro,Caro,Tigers,Division 6,MHSAA Big Thumb - White (Division 6),Purple,Old Gold,#663399,#F6BE47,TRUE
+10526,22,7,2322,Almont,Almont,Raiders,Division 6,MHSAA Blue Water Area (Division 6),Orange,Black,#F56600,#000000,TRUE
+10527,22,7,2323,Lansing Catholic,Lansing,Cougars,Division 6,MHSAA Capital Area - White (Division 6),Royal Blue,Orange,#0000FF,#FF6600,TRUE
+10528,22,7,2323,Olivet,Olivet,Eagles,Division 6,MHSAA Capital Area - White (Division 6),Green,White,#00FF00,#FFFFFF,TRUE
+10529,22,7,2324,Grass Lake,Grass Lake,Warriors,Division 6,MHSAA Cascades - North (Division 6),Royal Blue,White,#000080,#FFFFFF,TRUE
+10530,22,7,2325,Columbia Central,Brooklyn,Golden Eagles,Division 6,MHSAA Cascades - South (Division 6),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10531,22,7,2325,Napoleon,Napoleon,Pirates,Division 6,MHSAA Cascades - South (Division 6),Green,White,#00843D,#FFFFFF,TRUE
+10532,22,7,2326,Lumen Christi Catholic,Jackson,Titans,Division 6,MHSAA Catholic - AA (Division 6),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+10533,22,7,2327,Grant,Grant,Tigers,Division 6,MHSAA Central State - Red (Division 6),Orange,Black,#FF6600,#000000,TRUE
+10534,22,7,2327,Newaygo,Newaygo,Lions,Division 6,MHSAA Central State - Red (Division 6),Black,White,#000000,#FFFFFF,TRUE
+10535,22,7,2328,Central Montcalm,Stanton,Hornets,Division 6,MHSAA Central State - White (Division 6),Forest Green,White,#0F643B,#FFFFFF,TRUE
+10536,22,7,2328,Kent City,Kent City,Eagles,Division 6,MHSAA Central State - White (Division 6),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10537,22,7,2329,Edison Academy,Detroit,Pioneers,Division 6,MHSAA Charter - Gold (Division 6),Red,Black,#C8102E,#000000,TRUE
+10538,22,7,2329,Michigan Collegiate,Warren,Cougars,Division 6,MHSAA Charter - Gold (Division 6),Brown,Scarlet,#472627,#EC1C24,TRUE
+10539,22,7,2330,Central,Detroit,Trail Blazers,Division 6,MHSAA Detroit Public - Gold (Division 6),Royal Blue,White,#000080,#FFFFFF,TRUE
+10540,22,7,2330,Communication Media Arts,Detroit,Pharaohs,Division 6,MHSAA Detroit Public - Gold (Division 6),Purple,White,#663399,#FFFFFF,TRUE
+10541,22,7,2330,Osborn,Detroit,Knights,Division 6,MHSAA Detroit Public - Gold (Division 6),Scarlet,Royal Blue,#FF0000,#003390,TRUE
+10542,22,7,2331,Kalkaska,Kalkaska,Blazers,Division 6,MHSAA Freelance (Division 6),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10543,22,7,2332,New Standard Academy,Flint,Spartans,Division 6,MHSAA Genesee Area (Division 6),Navy Blue,Orange,#004991,#F2682A,TRUE
+10544,22,7,2333,Lake City,Lake City,Trojans,Division 6,MHSAA Highland (Division 6),Scarlet,Black,#FF0000,#000000,TRUE
+10545,22,7,2334,Cheboygan,Cheboygan,Chiefs,Division 6,MHSAA Independent (Division 6),Orange,Black,#FF6600,#000000,TRUE
+10546,22,7,2335,Bullock Creek,Midland,Lancers,Division 6,MHSAA Jack Pine - Division 1 (Division 6),Gold,Black,#FFD700,#000000,TRUE
+10547,22,7,2335,Gladwin,Gladwin,Flying G'S,Division 6,MHSAA Jack Pine - Division 1 (Division 6),Royal Blue,White,#003EFF,#FFFFFF,TRUE
+10548,22,7,2335,Standish-Sterling,Standish,Panthers,Division 6,MHSAA Jack Pine - Division 1 (Division 6),Gold,White,#FFDF00,#FFFFFF,TRUE
+10549,22,7,2336,Meridian,Sanford,Mustangs,Division 6,MHSAA Jack Pine - Division 2 (Division 6),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+10550,22,7,2337,Buchanan,Buchanan,Bucks,Division 6,MHSAA Lakeland (Division 6),Maroon,White,#800000,#FFFFFF,TRUE
+10551,22,7,2338,Clinton,Clinton,Redskins,Division 6,MHSAA Lenawee County (Division 6),Red,Black,#C8102E,#000000,TRUE
+10552,22,7,2338,Hillsdale,Hillsdale,Hornets,Division 6,MHSAA Lenawee County (Division 6),Old Gold,Royal Blue,#D8A830,#0000FF,TRUE
+10553,22,7,2338,Madison,Adrian,Trojans,Division 6,MHSAA Lenawee County (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+10554,22,7,2338,Onsted,Onsted,Wildcats,Division 6,MHSAA Lenawee County (Division 6),Purple,Gold,#663399,#FFD700,TRUE
+10555,22,7,2339,Algonac,Algonac,Muskrats,Division 6,MHSAA Macomb Area - Bronze (Division 6),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10556,22,7,2339,Clawson,Clawson,Trojans,Division 6,MHSAA Macomb Area - Bronze (Division 6),Navy Blue,Athletic Gold,#162D55,#FAB61A,TRUE
+10557,22,7,2340,Marine City,Marine City,Mariners,Division 6,MHSAA Macomb Area - Silver (Division 6),Orange,Black,#F56600,#000000,TRUE
+10558,22,7,2340,South Lake,St. Clair Shores,Cavaliers,Division 6,MHSAA Macomb Area - Silver (Division 6),Royal Blue,Copper,#034CB2,#C8880A,TRUE
+10559,22,7,2341,Lutheran,Westland,Warriors,Division 6,MHSAA Michigan Independent (Division 6),Black,White,#000000,#FFFFFF,TRUE
+10560,22,7,2342,Ecorse,Ecorse,Red Raiders,Division 6,MHSAA Michigan Metro (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+10561,22,7,2343,Chesaning,Chesaning,Indians,Division 6,MHSAA Mid-Michigan (Division 6),Orange,Black,#FF6600,#000000,TRUE
+10562,22,7,2343,Durand,Durand,Railroaders,Division 6,MHSAA Mid-Michigan (Division 6),Royal Blue,White,#0E0568,#FFFFFF,TRUE
+10563,22,7,2343,Montrose,Montrose,Rams,Division 6,MHSAA Mid-Michigan (Division 6),Red,Black,#C8102E,#000000,TRUE
+10564,22,7,2343,Mt. Morris,Mt Morris,Panthers,Division 6,MHSAA Mid-Michigan (Division 6),Royal Blue,White,#000080,#FFFFFF,TRUE
+10565,22,7,2343,Ovid-Elsie,Elsie,Marauders,Division 6,MHSAA Mid-Michigan (Division 6),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10566,22,7,2344,Elk Rapids,Elk Rapids,Elks,Division 6,MHSAA Northern Michigan - Leaders (Division 6),Orange,Black,#FF6600,#000000,TRUE
+10567,22,7,2344,Tawas Area,Tawas City,Braves,Division 6,MHSAA Northern Michigan - Leaders (Division 6),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10568,22,7,2345,Harbor Springs,Harbor Springs,Rams,Division 6,MHSAA Northern Michigan - Legacy (Division 6),Orange,Black,#F05223,#000000,TRUE
+10569,22,7,2346,Boyne City,Boyne City,Ramblers,Division 6,MHSAA Northern Michigan - Legends (Division 6),Orange,Royal Blue,#FF1A00,#000080,TRUE
+10570,22,7,2346,Grayling,Grayling,Vikings,Division 6,MHSAA Northern Michigan - Legends (Division 6),Green,White,#00FF00,#FFFFFF,TRUE
+10571,22,7,2346,Hamady,Flint,Hawks,Division 6,MHSAA Northern Michigan - Legends (Division 6),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+10572,22,7,2346,Kingsley,Kingsley,Stags,Division 6,MHSAA Northern Michigan - Legends (Division 6),Orange,Black,#F56600,#000000,TRUE
+10573,22,7,2346,St. Francis,Traverse City,Gladiators,Division 6,MHSAA Northern Michigan - Legends (Division 6),Navy Blue,Tan,#003165,#CDBC8A,TRUE
+10574,22,7,2347,Belding,Belding,Black Knights,Division 6,MHSAA Ottawa-Kent - Silver (Division 6),Orange,Black,#FF6600,#000000,TRUE
+10575,22,7,2347,NorthPointe Christian,Grand Rapids,Mustangs,Division 6,MHSAA Ottawa-Kent - Silver (Division 6),Navy Blue,Athletic Gold,#00468C,#FDB813,TRUE
+10576,22,7,2348,Hartford,Hartford,Huskies,Division 6,MHSAA Southwest 10 (Division 6),Green,White,#00FF00,#FFFFFF,TRUE
+10577,22,7,2349,Muskegon Catholic Central,Muskegon,Crusaders,Division 6,MHSAA Southwestern - Lakeshore (Division 6),Green,Gold,#00FF00,#FFD700,TRUE
+10578,22,7,2349,Parchment,Parchment,Panthers,Division 6,MHSAA Southwestern - Lakeshore (Division 6),Maroon,White,#800000,#FFFFFF,TRUE
+10579,22,7,2350,Carrollton,Carrollton,Cavaliers,Division 6,MHSAA Tri-Valley - Blue (Division 6),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10580,22,7,2351,Montague,Montague,Wildcats,Division 6,MHSAA West Michigan - Lakes (Division 6),Royal Blue,White,#003EFF,#FFFFFF,TRUE
+10581,22,7,2352,Hart,Hart,Pirates,Division 6,MHSAA West Michigan - Rivers (Division 6),Scarlet,Black,#ED1F24,#000000,TRUE
+10582,22,7,2352,Mason County Central,Scottville,Spartans,Division 6,MHSAA West Michigan - Rivers (Division 6),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10583,22,7,2352,Shelby,Shelby,Tigers,Division 6,MHSAA West Michigan - Rivers (Division 6),Purple,White,#663399,#FFFFFF,TRUE
+10584,22,7,2353,Calumet,Calumet,Kings,Division 6,MHSAA West-PAC Copper (Division 6),Royal Blue,Silver,#0000FF,#CCCCCC,TRUE
+10585,22,7,2353,Gladstone,Gladstone,Braves,Division 6,MHSAA West-PAC Copper (Division 6),Purple,White,#663399,#FFFFFF,TRUE
+10586,22,7,2353,Westwood,Ishpeming,Patriots,Division 6,MHSAA West-PAC Copper (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+10587,22,7,2354,Robichaud,Dearborn Heights,Bulldogs,Division 6,MHSAA Western Wayne (Division 6),Scarlet,White,#EE1C25,#FFFFFF,TRUE
+10588,22,8,2355,Bronson,Bronson,Vikings,Division 7,MHSAA Big 8 (Division 7),Purple,Gold,#582C83,#FFD700,TRUE
+10589,22,8,2355,Quincy,Quincy,Orioles,Division 7,MHSAA Big 8 (Division 7),Orange,Black,#FF6600,#000000,TRUE
+10590,22,8,2355,Stockbridge,Stockbridge,Panthers,Division 7,MHSAA Big 8 (Division 7),Orange,Black,#FA7907,#000000,TRUE
+10591,22,8,2355,Union City,Union City,Chargers,Division 7,MHSAA Big 8 (Division 7),Maroon,Silver,#800000,#CCCCCC,TRUE
+10592,22,8,2356,Cass City,Cass City,Redhawks,Division 7,MHSAA Big Thumb - White (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+10593,22,8,2356,Laker,Pigeon,Lakers,Division 7,MHSAA Big Thumb - White (Division 7),Green,White,#00843D,#FFFFFF,TRUE
+10594,22,8,2356,Millington,Millington,Cardinals,Division 7,MHSAA Big Thumb - White (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+10595,22,8,2356,Sandusky,Sandusky,Wolves,Division 7,MHSAA Big Thumb - White (Division 7),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10596,22,8,2357,Leslie,Leslie,Blackhawks,Division 7,MHSAA Cascades - North (Division 7),Orange,Black,#FF6600,#000000,TRUE
+10597,22,8,2357,Vandercook Lake,Jackson,Jayhawks,Division 7,MHSAA Cascades - North (Division 7),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10598,22,8,2358,Hanover-Horton,Horton,Comets,Division 7,MHSAA Cascades - South (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+10599,22,8,2358,Jonesville,Jonesville,Comets,Division 7,MHSAA Cascades - South (Division 7),Orange,Black,#FF6600,#000000,TRUE
+10600,22,8,2359,University Liggett,Grosse Pointe Woods,Knights,Division 7,MHSAA Catholic - Intersectional 1 (Division 7),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10601,22,8,2360,Bishop Foley,Madison Heights,Ventures,Division 7,MHSAA Catholic - Intersectional 2 (Division 7),Gold,Black,#FFD700,#000000,TRUE
+10602,22,8,2361,Bath,Bath,Fighting Bees,Division 7,MHSAA Central Michigan (Division 7),Columbia Blue,Gold,#9BDDFF,#FFD700,TRUE
+10603,22,8,2361,Laingsburg,Laingsburg,Wolfpack,Division 7,MHSAA Central Michigan (Division 7),Black,White,#232323,#FFFFFF,TRUE
+10604,22,8,2361,Perry,Perry,Ramblers,Division 7,MHSAA Central Michigan (Division 7),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10605,22,8,2361,Pewamo-Westphalia,Pewamo,Pirates,Division 7,MHSAA Central Michigan (Division 7),Blue,Gold,#003DA5,#FFD700,TRUE
+10606,22,8,2361,Saranac,Saranac,Redskins,Division 7,MHSAA Central Michigan (Division 7),Scarlet,Black,#FF0000,#000000,TRUE
+10607,22,8,2362,Lakeview,Lakeview,Wildcats,Division 7,MHSAA Central State - White (Division 7),Royal Blue,Black,#002D9C,#000000,TRUE
+10608,22,8,2362,Morley Stanwood,Morley,Mohawks,Division 7,MHSAA Central State - White (Division 7),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10609,22,8,2363,Arts & Tech,Pontiac,Lions,Division 7,MHSAA Charter - Silver (Division 7),Navy Blue,Athletic Gold,#0162AA,#FEC52C,TRUE
+10610,22,8,2363,Detroit Community,Detroit,Hurricanes,Division 7,MHSAA Charter - Silver (Division 7),Black,Silver,#000000,#CCCCCC,TRUE
+10611,22,8,2364,Northwestern,Detroit,Colts,Division 7,MHSAA Detroit Public - Gold (Division 7),Crimson,Black,#9B1D2A,#0B0C0B,TRUE
+10612,22,8,2365,Bendle,Burton,Tigers,Division 7,MHSAA Genesee Area (Division 7),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10613,22,8,2365,International Academy,Flint,Phoenix,Division 7,MHSAA Genesee Area (Division 7),Red,White,#BD2031,#FFFFFF,TRUE
+10614,22,8,2366,Houghton Lake,Houghton Lake,Bobcats,Division 7,MHSAA Highland (Division 7),Green,White,#00FF00,#FFFFFF,TRUE
+10615,22,8,2366,Manton,Manton,Rangers,Division 7,MHSAA Highland (Division 7),Orange,Black,#FF6600,#000000,TRUE
+10616,22,8,2366,McBain,Mcbain,Ramblers,Division 7,MHSAA Highland (Division 7),Forest Green,Yellow,#104300,#FFCF01,TRUE
+10617,22,8,2366,Pine River Area,Leroy,Bucks,Division 7,MHSAA Highland (Division 7),Green,White,#00FF00,#FFFFFF,TRUE
+10618,22,8,2366,Roscommon,Roscommon,Bucks,Division 7,MHSAA Highland (Division 7),Gold,Royal Blue,#FFD700,#0000FF,TRUE
+10619,22,8,2367,St. Mary Catholic Central,Monroe,Falcons,Division 7,MHSAA Huron (Division 7),Green,Gold,#00843D,#FFD700,TRUE
+10620,22,8,2368,Center Line Prep,Center Line,Bears,Division 7,MHSAA Independent (Division 7),Navy Blue,Silver,#1A274A,#A6AAB8,TRUE
+10621,22,8,2368,Erie-Mason,Erie,Eagles,Division 7,MHSAA Independent (Division 7),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10622,22,8,2368,Whiteford,Ottawa Lake,Bobcats,Division 7,MHSAA Independent (Division 7),Blue,Gold,#003DA5,#FFD700,TRUE
+10623,22,8,2369,Harrison,Harrison,Hornets,Division 7,MHSAA Jack Pine - Division 2 (Division 7),Royal Blue,Gold,#0038CF,#F1F12C,TRUE
+10624,22,8,2369,Pinconning,Pinconning,Spartans,Division 7,MHSAA Jack Pine - Division 2 (Division 7),Forest Green,Silver,#057A50,#DAE9E4,TRUE
+10625,22,8,2370,Brandywine,Niles,Bobcats,Division 7,MHSAA Lakeland (Division 7),Maroon,Gold,#800000,#FFD700,TRUE
+10626,22,8,2371,Blissfield,Blissfield,Royals,Division 7,MHSAA Lenawee County (Division 7),Purple,Gold,#663399,#FFD700,TRUE
+10627,22,8,2372,New Haven,New Haven,Rockets,Division 7,MHSAA Macomb Area - Bronze (Division 7),Forest Green,White,#046A38,#FFFFFF,TRUE
+10628,22,8,2373,Clintondale,Clinton Township,Dragons,Division 7,MHSAA Macomb Area - Silver (Division 7),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10629,22,8,2374,Lutheran Northwest,Rochester Hills,Crusaders,Division 7,MHSAA Michigan Independent (Division 7),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10630,22,8,2375,Lakeville,Otisville,Falcons,Division 7,MHSAA Mid-Michigan (Division 7),Gold,Black,#FFD700,#000000,TRUE
+10631,22,8,2376,Benzie Central,Benzonia,Huskies,Division 7,MHSAA Northern Michigan - Leaders (Division 7),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10632,22,8,2376,Charlevoix,Charlevoix,Rayders,Division 7,MHSAA Northern Michigan - Leaders (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+10633,22,8,2376,Oscoda,Oscoda,Owls,Division 7,MHSAA Northern Michigan - Leaders (Division 7),Navy Blue,White,#022C66,#FFFFFF,TRUE
+10634,22,8,2377,Cassopolis,Cassopolis,Rangers,Division 7,MHSAA Southwest 10 (Division 7),Royal Blue,White,#0E0EB2,#FFFFFF,TRUE
+10635,22,8,2377,Centreville,Centreville,Bulldogs,Division 7,MHSAA Southwest 10 (Division 7),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10636,22,8,2377,Comstock,Kalamazoo,Colts,Division 7,MHSAA Southwest 10 (Division 7),Carolina Blue,Navy Blue,#66B3E9,#06205C,TRUE
+10637,22,8,2378,Constantine,Constantine,Falcons,Division 7,MHSAA Southwestern - Lakeshore (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+10638,22,8,2378,Watervliet,Watervliet,Panthers,Division 7,MHSAA Southwestern - Lakeshore (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+10639,22,8,2379,Coloma,Coloma,Comets,Division 7,MHSAA Southwestern - Valley (Division 7),Green,Vegas Gold,#228B22,#C5B358,TRUE
+10640,22,8,2379,Galesburg-Augusta,Galesburg,Rams,Division 7,MHSAA Southwestern - Valley (Division 7),Red,Athletic Gold,#A70C1B,#FDB833,TRUE
+10641,22,8,2379,Kellogg,Delton,Panthers,Division 7,MHSAA Southwestern - Valley (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+10642,22,8,2379,Lawton,Lawton,Blue Devils,Division 7,MHSAA Southwestern - Valley (Division 7),Royal Blue,Gold,#003EFF,#FFD700,TRUE
+10643,22,8,2379,Schoolcraft,Schoolcraft,Eagles,Division 7,MHSAA Southwestern - Valley (Division 7),Purple,Gold,#582C83,#FFD700,TRUE
+10644,22,8,2380,Hemlock,Hemlock,Huskies,Division 7,MHSAA Tri-Valley - Blue (Division 7),Navy Blue,White,#0A2B4C,#FFFFFF,TRUE
+10645,22,8,2380,Ithaca,Ithaca,Yellowjackets,Division 7,MHSAA Tri-Valley - Blue (Division 7),Blue,Gold,#003DA5,#FFD700,TRUE
+10646,22,8,2380,Valley Lutheran,Saginaw,Chargers,Division 7,MHSAA Tri-Valley - Blue (Division 7),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10647,22,8,2381,Hesperia,Hesperia,Panthers,Division 7,MHSAA West Michigan - Rivers (Division 7),Green,White,#00FF00,#FFFFFF,TRUE
+10648,22,8,2381,Manistee,Manistee,Mariners,Division 7,MHSAA West Michigan - Rivers (Division 7),Royal Blue,Gold,#000080,#FFD700,TRUE
+10649,22,8,2381,North Muskegon,North Muskegon,Norsemen,Division 7,MHSAA West Michigan - Rivers (Division 7),Blue,Gold,#003DA5,#FFD700,TRUE
+10650,22,8,2381,Ravenna,Ravenna,Bulldogs,Division 7,MHSAA West Michigan - Rivers (Division 7),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10651,22,8,2382,Menominee,Menominee,Maroons,Division 7,MHSAA West-PAC Copper (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+10652,22,9,2383,East Jackson,Jackson,Trojans,Division 8,MHSAA Big 8 (Division 8),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10653,22,9,2383,Homer,Homer,Trojans,Division 8,MHSAA Big 8 (Division 8),Orange,Black,#FF6600,#000000,TRUE
+10654,22,9,2383,Maple Valley,Vermontville,Lions,Division 8,MHSAA Big 8 (Division 8),Navy Blue,Carolina Blue,#0C2340,#6CACE6,TRUE
+10655,22,9,2383,Reading,Reading,Rangers,Division 8,MHSAA Big 8 (Division 8),Scarlet,Gold,#FF0000,#FFD700,TRUE
+10656,22,9,2383,Springport,Springport,Spartans,Division 8,MHSAA Big 8 (Division 8),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10657,22,9,2384,Harbor Beach,Harbor Beach,Pirates,Division 8,MHSAA Big Thumb - Black (Division 8),Orange,Black,#FF4500,#000000,TRUE
+10658,22,9,2384,Reese,Reese,Rockets,Division 8,MHSAA Big Thumb - Black (Division 8),Maroon,Gold,#800000,#FFD700,TRUE
+10659,22,9,2384,Ubly,Ubly,Bearcats,Division 8,MHSAA Big Thumb - Black (Division 8),Orange,Black,#F56600,#000000,TRUE
+10660,22,9,2384,Unionville-Sebewaing,Sebewaing,Patriots,Division 8,MHSAA Big Thumb - Black (Division 8),Red,White,#C8102E,#FFFFFF,TRUE
+10661,22,9,2384,Vassar,Vassar,Vulcans,Division 8,MHSAA Big Thumb - Black (Division 8),Orange,Black,#FF6600,#000000,TRUE
+10662,22,9,2385,Manchester,Manchester,Flying Dutchmen,Division 8,MHSAA Cascades - North (Division 8),Maroon,Gold,#800000,#FFD700,TRUE
+10663,22,9,2386,Addison,Addison,Panthers,Division 8,MHSAA Cascades - South (Division 8),Scarlet,Black,#FF0000,#000000,TRUE
+10664,22,9,2387,Everest Collegiate,Clarkston,Mountaineers,Division 8,MHSAA Catholic - Intersectional 1 (Division 8),Gold,Black,#FFD700,#000000,TRUE
+10665,22,9,2387,Loyola,Detroit,Bulldogs,Division 8,MHSAA Catholic - Intersectional 1 (Division 8),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10666,22,9,2388,Cabrini,Allen Park,Monarchs,Division 8,MHSAA Catholic - Intersectional 2 (Division 8),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10667,22,9,2388,Cardinal Mooney Catholic,Marine City,Cardinals,Division 8,MHSAA Catholic - Intersectional 2 (Division 8),Scarlet,Black,#ED1C24,#040707,TRUE
+10668,22,9,2388,Our Lady of the Lakes,Waterford,Lakers,Division 8,MHSAA Catholic - Intersectional 2 (Division 8),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10669,22,9,2388,Shrine Catholic,Royal Oak,Knights,Division 8,MHSAA Catholic - Intersectional 2 (Division 8),Navy Blue,White,#081F3F,#FFFFFF,TRUE
+10670,22,9,2389,Fowler,Fowler,Eagles,Division 8,MHSAA Central Michigan (Division 8),Blue,White,#003DA5,#FFFFFF,TRUE
+10671,22,9,2390,White Cloud,White Cloud,Indians,Division 8,MHSAA Central State - White (Division 8),Orange,Black,#FF6600,#000000,TRUE
+10672,22,9,2391,Bradford Academy,Southfield,Bulldogs,Division 8,MHSAA Charter - Silver (Division 8),Scarlet,Black,#EE2327,#030202,TRUE
+10673,22,9,2391,Detroit Leadership Academy,Detroit,Detroit Leadership,Division 8,MHSAA Charter - Silver (Division 8),Scarlet,White,#CC0000,#F5FDFD,TRUE
+10674,22,9,2391,Mt. Clemens,Mt Clemens,Battling Bathers,Division 8,MHSAA Charter - Silver (Division 8),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10675,22,9,2392,Douglass,Detroit,Hurricanes,Division 8,MHSAA Detroit Public - Gold (Division 8),Orange,Green,#FF6600,#00FF00,TRUE
+10676,22,9,2393,Gobles,Gobles,Tigers,Division 8,MHSAA Freelance (Division 8),Royal Blue,Orange,#0000FF,#FF6600,TRUE
+10677,22,9,2393,Sacred Heart Academy,Mt Pleasant,Fighting Irish,Division 8,MHSAA Freelance (Division 8),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10678,22,9,2393,Vestaburg,Vestaburg,Wolverines,Division 8,MHSAA Freelance (Division 8),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10679,22,9,2394,Atherton,Burton,Wolverines,Division 8,MHSAA Genesee Area (Division 8),Gray,Carolina Blue,#6D6E71,#00A1E4,TRUE
+10680,22,9,2394,Beecher,Flint,Buccaneers,Division 8,MHSAA Genesee Area (Division 8),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10681,22,9,2394,Genesee,Genesee,Wolves,Division 8,MHSAA Genesee Area (Division 8),Green,White,#00FF00,#FFFFFF,TRUE
+10682,22,9,2395,Beal City,Mt. Pleasant,Aggies,Division 8,MHSAA Highland (Division 8),Blue,White,#003DA5,#FFFFFF,TRUE
+10683,22,9,2395,Evart,Evart,Wildcats,Division 8,MHSAA Highland (Division 8),Royal Blue,Gold,#003EFF,#FFD700,TRUE
+10684,22,9,2396,Sand Creek,Sand Creek,Aggies,Division 8,MHSAA Independent (Division 8),Green,White,#00FF00,#FFFFFF,TRUE
+10685,22,9,2396,Summerfield,Petersburg,Bulldogs,Division 8,MHSAA Independent (Division 8),Orange,Black,#FF6600,#000000,TRUE
+10686,22,9,2397,Beaverton,Beaverton,Beavers,Division 8,MHSAA Jack Pine - Division 2 (Division 8),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10687,22,9,2397,Farwell,Farwell,Eagles,Division 8,MHSAA Jack Pine - Division 2 (Division 8),Purple,Gold,#663399,#FFD700,TRUE
+10688,22,9,2397,St. Louis,St Louis,Sharks,Division 8,MHSAA Jack Pine - Division 2 (Division 8),Scarlet,Black,#FF0000,#000000,TRUE
+10689,22,9,2398,Hudson,Hudson,Tigers,Division 8,MHSAA Lenawee County (Division 8),Orange,Black,#F56600,#000000,TRUE
+10690,22,9,2399,Madison,Madison Heights,Eagles,Division 8,MHSAA Macomb Area - Bronze (Division 8),Purple,Gold,#582C83,#FFD700,TRUE
+10691,22,9,2400,Academy for Business & Tech,Melvindale,Gators,Division 8,MHSAA Macomb Area - Red (Division 8),Green,Yellow,#027C3B,#F3CC03,TRUE
+10692,22,9,2401,Oakland Christian,Auburn Hills,Lancers,Division 8,MHSAA Michigan Independent (Division 8),Green,Copper,#00824B,#C8880A,TRUE
+10693,22,9,2401,Parkway Christian,Sterling Heights,Eagles,Division 8,MHSAA Michigan Independent (Division 8),Royal Blue,Scarlet,#0000FF,#FF0000,TRUE
+10694,22,9,2402,New Lothrop,New Lothrop,Hornets,Division 8,MHSAA Mid-Michigan (Division 8),Black,White,#000000,#FFFFFF,TRUE
+10695,22,9,2403,East Jordan,East Jordan,Red Devils,Division 8,MHSAA Northern Michigan - Legacy (Division 8),Scarlet,Black,#FF0000,#000000,TRUE
+10696,22,9,2403,Frankfort,Frankfort,Panthers,Division 8,MHSAA Northern Michigan - Legacy (Division 8),Purple,Yellow,#2A074E,#FFC300,TRUE
+10697,22,9,2403,Glen Lake,Maple City,Lakers,Division 8,MHSAA Northern Michigan - Legacy (Division 8),Gold,Black,#FFD700,#000000,TRUE
+10698,22,9,2403,Johannesburg-Lewiston,Johannesburg,Cardinals,Division 8,MHSAA Northern Michigan - Legacy (Division 8),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10699,22,9,2403,Mancelona,Mancelona,Ironmen,Division 8,MHSAA Northern Michigan - Legacy (Division 8),Orange,Black,#FF7300,#000000,TRUE
+10700,22,9,2404,Carson City-Crystal,Carson City,Eagles,Division 8,MHSAA Saginaw Valley - South (Division 8),Royal Blue,Gold,#003EFF,#FFD700,TRUE
+10701,22,9,2405,Decatur,Decatur,Raiders,Division 8,MHSAA Southwest 10 (Division 8),Brown,Gold,#5C4033,#FFD700,TRUE
+10702,22,9,2405,White Pigeon,White Pigeon,Chiefs,Division 8,MHSAA Southwest 10 (Division 8),Scarlet,Black,#FF0000,#000000,TRUE
+10703,22,9,2406,Saugatuck,Saugatuck,Trailblazers,Division 8,MHSAA Southwestern - Valley (Division 8),Royal Blue,Orange,#0000FF,#FF6600,TRUE
+10704,22,9,2407,Michigan Lutheran Seminary,Saginaw,Cardinals,Division 8,MHSAA Tri-Valley - Blue (Division 8),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10705,22,9,2407,Nouvel Catholic Central,Saginaw,Panthers,Division 8,MHSAA Tri-Valley - Blue (Division 8),Navy Blue,Silver,#243E88,#C6C8C9,TRUE
+10706,22,9,2408,Gwinn,Gwinn,Modeltowners,Division 8,MHSAA West-PAC (Division 8),Gold,Black,#FFD700,#000000,TRUE
+10707,22,9,2409,Bark River-Harris,Harris,Broncos,Division 8,MHSAA West-PAC Iron (Division 8),Navy Blue,Gold,#002D62,#FFD700,TRUE
+10708,22,9,2409,Iron Mountain,Iron Mountain,Mountaineers,Division 8,MHSAA West-PAC Iron (Division 8),Gold,Black,#FFD700,#000000,TRUE
+10709,22,9,2409,L'Anse,Lanse,Purple Hornets,Division 8,MHSAA West-PAC Iron (Division 8),Purple,White,#663399,#FFFFFF,TRUE
+10710,22,9,2409,Manistique,Manistique,Emeralds,Division 8,MHSAA West-PAC Iron (Division 8),Green,Black,#00FF00,#000000,TRUE
+10711,22,9,2409,West Iron County,Iron River,Wykons,Division 8,MHSAA West-PAC Iron (Division 8),Royal Blue,White,#0000FF,#FFFFFF,TRUE

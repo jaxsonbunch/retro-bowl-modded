@@ -1,0 +1,166 @@
+uid	name	file	song	logo	color	teamtext	style	color2	endzone
+299	Bluefield State	d2/bluefield_state.png		d2/bluefield-state.png	13294B	Big Blues		B9975B	
+300	Bowie State	d2/bowie_state.png		d2/bowie-state.png	010101	Bulldogs		EAAA00	
+301	Elizabeth City State	d2/elizabeth_city_state.png		d2/elizabeth-city-state.png	0039A6	Vikings		FFFFFF	
+302	Fayetteville State	d2/fayetteville_state.png		d2/fayetteville-state.png	1468B2	Broncos		FFFFFF	
+303	Johnson C. Smith	d2/johnson_c_smith.png		d2/johnson-c.-smith.png	051C2C	Golden Bulls		F1C400	
+304	Lincoln (PA)	d2/lincoln.png		d2/lincoln-pa.png	001674	Lions		FF6D00	
+305	Livingstone	d2/livingstone.png		d2/livingstone.png	8DB9CA	Blue Bears		010101	
+306	Shaw	d2/bradshaw_field.png		d2/shaw.png	862633	Bears		CC8A00	
+307	Virginia State	d2/virginia_state.png		d2/virginia-state.png	E35205	Trojans		003087	
+308	Virginia Union	d2/virginia_union.png		d2/virginia-union.png	9B2743	Panthers		8D9093	
+309	Winston-Salem State	d2/winston_salem_state.png		d2/winston-salem-state.png	C8102E	Rams		FFFFFF	
+310	Charleston (WV)	d2/field_charleston.png		d2/charleston.png	992244	Golden Eagles		FFD200	
+311	Concord	d2/field_concord.png		d2/concord.png	74033B	Mountain Lions		86949F	
+312	Fairmont State	d2/field_fairmont.png		d2/fairmont-state.png	6F313C	Fighting Falcons		FFFFFF	
+313	Frostburg State	d2/field_frostburg.png		d2/frostburg-state.png	BA0C2F	Bobcats		010101	
+314	Glenville State	d2/field_glenville.png		d2/glenville-state.png	0051BA	Pioneers		FFFFFF	
+315	West Liberty	d2/field_westliberty.png		d2/west-liberty.png	000000	Hilltoppers		FFCD32	
+316	West Virginia State	d2/field_wvstate.png		d2/west-virginia-state.png	CFAB2B	Yellow Jackets		010101	
+317	West Virginia Wesleyan	d2/field_wvwesleyan.png		d2/west-virginia-wesleyan.png	FF4C00	Bobcats		010101	
+318	Wheeling	d2/field_wheeling.png		d2/wheeling-jesuit.png	E71636	Cardinals		FCBF17	
+319	American International	d2/field_aic.png		d2/american-international.png	000000	Yellow Jackets		FFB60F	
+320	Assumption	d2/field_assumption.png		d2/assumption.png	004B87	Greyhounds		FFFFFF	
+321	Bentley	d2/field_bentley.png		d2/bentley.png	1B5FAA	Falcons		88898A	
+322	Franklin Pierce	d2/field_franklinpierce.png		d2/franklin-pierce.png	A91938	Ravens		6D6E71	
+323	Pace	d2/field_pace.png		d2/pace.png	002D72	Setters		FFC72C	
+324	Post	d2/field_post.png		d2/post.png	632D4F	Eagles		FF8300	
+325	Saint Anselm	d2/field_saintanselm.png		d2/saint-anselm.png	002B5C	Hawks		FFFFFF	
+326	Southern Connecticut	d2/field_southernct.png		d2/southern-connecticut.png	001489	Owls		485CC7	
+327	Bloomsburg	d2/field_bloomsburg.png		d2/bloomsburg.png	860037	Huskies		FED356	
+328	California (PA)	d2/field_california.png		d2/california.png	DA291C	Vulcans		000000	
+329	Clarion	d2/field_clarion.png		d2/clarion.png	003366	Golden Eagles		97824A	
+330	East Stroudsburg	d2/field_eaststroudsburg.png		d2/east-stroudsburg.png	DB0436	Warriors		000000	
+331	Edinboro	d2/field_edinboro.png		d2/edinboro.png	BA1418	Fighting Scots		808080	
+332	Gannon	d2/field_gannon.png		d2/gannon.png	B20838	Golden Knights		FCB041	
+333	IUP	d2/field_iup.png		d2/iup.png	AB2941	Crimson Hawks		E4E4E4	
+334	Kutztown	d2/field_kutztown.png		d2/kutztown.png	6F1A31	Golden Bears		9C9B65	
+335	Lock Haven	d2/field_lockhaven.png		d2/lock-haven.png	8F001E	Bald Eagles		FFFFFF	
+336	Millersville	d2/field_millersville.png		d2/millersville.png	000000	Marauders		EEB111	
+337	Seton Hill	d2/field_setonhill.png		d2/seton-hill.png	CF1141	Griffins		FFD87D	
+338	Shepherd	d2/field_shepherd.png		d2/shepherd.png	081F3F	Rams		C1B45E	
+339	Shippensburg	d2/field_shippensburg.png		d2/shippensburg.png	EE3A43	Raiders		0D223F	
+340	Slippery Rock	d2/field_slipperyrock.png		d2/slippery-rock.png	016F54	The Rock		FFFFFF	
+341	West Chester	d2/field_westchester.png		d2/west-chester.png	621B7B	Golden Rams		F9B118	
+342	Barton	d2/barton.png		d2/barton.png	003082	Bulldogs		FFFFFF	
+343	Chowan	d2/chowan.png		d2/chowan.png	002C5F	Hawks		FFFFFF	
+344	Erskine	d2/erskine.png		d2/erskine.png	782F40	Flying Fleet		B8A46A	
+345	Ferrum	d2/ferrum.png		d2/ferrum.png	000000	Panthers		B4975A	
+346	North Greenville	d2/north_greenville.png		d2/north-greenville.png	D60036	Trailblazers		231F20	
+347	Shorter	d2/shorter.png		d2/shorter.png	2F63B7	Hawks		FFFFFF	
+348	UNC Pembroke	d2/unc_pembroke.png		d2/unc-pembroke.png	000000	Braves		947843	
+349	Anderson (SC)	d2/field_anderson.png		d2/anderson.png	010101	Trojans		8C714C	
+350	Carson-Newman	d2/field_carsonnewman.png		d2/carson-newman.png	F4731C	Eagles		0C2950	
+351	Catawba	d2/field_catawba.png		d2/catawba-college.png	002969	Indians		CF142B	
+352	Emory & Henry	d2/field_emoryhenry.png		d2/emory-henry.png	002D72	Wasps		FFC72C	
+353	Lenoir-Rhyne	d2/field_lenoirrhyne.png		d2/lenoir-rhyne.png	810027	Bears		000000	
+354	Mars Hill	d2/field_marshill.png		d2/mars-hill.png	222861	Lions		EEC61A	
+355	Newberry	d2/field_newberry.png		d2/newberry1.png	CE0E2D	Wolves		898A8D	
+356	Tusculum	d2/field_tusculum.png		d2/tusculum.png	F25424	Pioneers		000000	
+357	UVA Wise	d2/field_uvawise.png		d2/uva-wise.png	CC0033	Cavaliers		636363	
+358	Wingate	d2/field_wingate.png		d2/wingate1.png	0A0F2D	Bulldogs		C5B358	
+359	Albany State	d2/field_albanystate.png		d2/albany-state.png	0039A6	Golden Rams		EAAB00	
+360	Allen	d2/field_allen.png		d2/allen.png	025399	Yellow Jackets		F3CF3E	
+361	Benedict	d2/field_benedict.png		d2/benedict.png	800080	Tigers		FFD700	
+362	Central State	d2/field_centralstate.png		d2/central-state.png	46132D	Marauders		E8C31C	
+363	Clark Atlanta	d2/field_clarkatlanta.png		d2/clark-atlanta.png	E91D25	Panthers		000000	
+364	Edward Waters	d2/field_edwardwaters.png		d2/edward-waters.png	782A81	Tigers		EC6728	
+365	Fort Valley State	d2/field_fortvalleystate.png		d2/fort-valley.png	205097	Wildcats		EAAA00	
+366	Kentucky State	d2/field_kentuckystate.png		d2/kentucky-state.png	056839	Thorobreds		FFDE16	
+367	Lane	d2/field_lane.png		d2/lane.png	C51F33	Dragons		0C314C	
+368	Miles	d2/field_miles.png		d2/miles.png	4D2165	Golden Bears		D8D10F	
+369	Morehouse	d2/field_morehouse.png		d2/morehouse.png	8B2433	Maroon Tigers		FFFFFF	
+370	Savannah State	d2/field_savannahstate.png		d2/savannah-state.png	002395	Tigers		FF5800	
+371	Tuskegee	d2/field_tuskegee.png		d2/tuskegee.png	A32035	Golden Tigers		EBA900	
+372	Delta State	d2/field_deltastate.png		d2/delta-state.png	00753E	Statesmen		FFFFFF	
+373	Valdosta State	d2/field_valdosta.png		d2/valdosta-state.png	DA1A32	Blazers		000000	
+374	West Alabama	d2/field_westalabama.png		d2/west-alabama.png	A6192E	Tigers		FFFFFF	
+375	Davenport	d2/field_davenport.png		d2/davenport.png	D5160C	Panthers		000000	
+376	Ferris State	d2/field_ferrisstate.png		d2/ferris-state.png	BA0C2F	Bulldogs		FCC917	
+377	Grand Valley State	d2/field_grandvalley.png		d2/grand-valley.png	0033A0	Lakers		000000	
+378	Michigan Tech	d2/field_michigantech.png		d2/mtech.png	000000	Huskies		FFCD00	
+379	Northern Michigan	d2/field_northernmichigan.png		d2/northern-mich.png	095339	Wildcats		FFC425	
+380	Roosevelt	d2/field_roosevelt_lakers.png		d2/roosevelt.png	008852	Lakers		414142	
+381	Saginaw Valley State	d2/field_svsu.png		d2/saginaw.png	AC162A	Cardinals		000000	
+382	Wayne State (MI)	d2/Wayne state.Png		d2/wayne-state.png	008168	Warriors		D4A637	
+383	Indianapolis	d2/field_uindy.png		d2/indianapolis.png	AB0033	Greyhounds		BCBCBC	
+384	Lincoln (MO)	d2/field_lincoln.png		d2/lincoln-mo..png	182744	Blue Tigers		FFFFFF	
+385	McKendree	d2/field_mckendree.png		d2/mckendree.png	592C82	Bearcats		BA9D17	
+386	Missouri S&T	d2/field_missourist.png		d2/missouri-st.png	124734	Miners		D1B888	
+387	Quincy	d2/field_quincy.png		d2/quincy.png	512C1E	Hawks		FFC658	
+388	Southwest Baptist	d2/field_southwestbaptist.png		d2/southwest-baptist.png	4A217E	Bearcats		C2C6C9	
+389	Truman State	d2/field_truman.png		d2/truman-state.png	510C76	Bulldogs		00A8E2	
+390	Upper Iowa	d2/field_upperiowa.png		d2/upper-iowa.png	90C7E7	Peacocks		001F60	
+391	William Jewell	d2/field_jewell.png		d2/william-jewell.png	E4002B	Cardinals		FFC72C	
+392	Ashland	d2/field_ashland.png		d2/ashland.png	5C0F8C	Eagles		FFC72A	
+393	Findlay	d2/field_findlay.png		d2/findlay.png	101820	Oilers		EE7624	
+394	Hillsdale	d2/field_hillsdale.png		d2/hillsdale.png	003A70	Chargers		FFFFFF	
+395	Kentucky Wesleyan	d2/field_kentuckywesleyan.png		d2/kentucky-wesleyan.png	392082	Panthers		A7A8AA	
+396	Lake Erie	d2/field_harvey.png		d2/lake-erie.png	124734	Storm		FFFFFF	
+397	Northwood	d2/field_northwood.png		d2/northwood.png	041E42	Timberwolves		9BCBEB	
+398	Ohio Dominican	d2/field_ohiodominican.png		d2/ohio-dominican.png	101820	Panthers		FFC72A	
+399	Thomas More	d2/field_thomasmore.png		d2/thomas-more.png	003594	Saints		8C8F91	
+400	Tiffin	d2/field_tiffin.png		d2/tiffin.png	154734	Dragons		DAAA00	
+401	Walsh	d2/field_walsh.png		d2/walsh.png	6D0020	Cavaliers		B39759	
+402	Augustana (SD)	d2/field_augustana.png		d2/augie.png	0E1B3B	Vikings		FCD006	
+403	Bemidji State	d2/field_bemidjistate.png		d2/bemidji-state.png	004D43	Beavers		FFFFFF	
+404	Concordia-St. Paul	d2/field_concordiastpaul.png		d2/concordia-st.-paul.png	0A3154	Golden Bears		DDAD25	
+405	Jamestown	d2/field_jamestown.png		d2/jamestown.png	E86725	Jimmies		231F20	
+406	Mary	d2/field_umary.png		d2/mary.png	082E6D	Marauders		FB671D	
+407	Minnesota Duluth	d2/field_minnesotaduluth.png		d2/minnesota-duluth.png	8E0A26	Bulldogs		FAB937	
+408	Minnesota State	d2/field_minnesotastate.png		d2/minnesota-state.png	480059	Mavericks		F7E400	
+409	Minnesota State Moorhead	d2/field_msumoorhead.png		d2/msu-moorhead.png	CE142C	Dragons		000000	
+410	Minot State	d2/field_minotstate.png		d2/minot-state.png	2A684B	Beavers		CC0033	
+411	Northern State	d2/field_northernstate.png		d2/northern-state.png	990033	Wolves		FFCC66	
+412	Sioux Falls	d2/field_siouxfalls.png		d2/sioux-falls.png	492F91	Cougars		FFFFFF	
+413	Southwest Minnesota State	d2/field_swmnstate.png		d2/southwest-minnesota-state.png	381507	Mustangs		AC923C	
+414	Wayne State (NE)	d2/field_waynestate.png		d2/wayne-state-neb..png	000000	Wildcats		FFC72C	
+415	Winona State	d2/field_winonastate.png		d2/winona-state.png	4B08A1	Warriors		FFFFFF	
+416	Arkansas Tech	d2/field_arkansastech.png		d2/arkansas-tech.png	115740	Wonder Boys		FFCD00	
+417	Arkansas-Monticello	d2/field_arkansasmonticello.png		d2/arkansas-monticello.png	2B7051	Boll Weevils		FFFFFF	
+418	East Central	d2/field_eastcentral.png		d2/east-central.png	000000	Tigers		FF4E00	
+419	Harding	d2/field_harding.png		d2/harding.png	000000	Bisons		C9A978	
+420	Henderson State	d2/field_henderson.png		d2/henderson-state.png	A32136	Reddies		949698	
+421	Northwestern Oklahoma State	d2/field_northwesternok.png		d2/northwestern-oklahoma.png	000000	Rangers		CF102D	
+422	Oklahoma Baptist	d2/field_oklahomabaptist.png		d2/oklahoma-baptist.png	007A33	Bison		F3D03E	
+423	Ouachita Baptist	d2/field_ouachita.png		d2/ouachita.png	4D008C	Tigers		FFCE00	
+424	Southeastern Oklahoma State	d2/field_southeastern.png		d2/southeastern-oklahoma.png	1A428A	Savage Storm		FFDA27	
+425	Southern Arkansas	d2/field_southernarkansas.png		d2/southern-arkansas.png	0047BB	Muleriders		FFCE00	
+426	Southern Nazarene	d2/field_southernnazarene.png		d2/southern-nazarene.png	802629	Crimson Storm		000000	
+427	Southwestern Oklahoma State	d2/field_swosu.png		d2/southwestern-oklahoma.png	003A70	Bulldogs		FFFFFF	
+428	Angelo State	d2/field_angelostate (2).png		d2/angelo-state.png	245397	Rams		F0C33B	
+429	Central Washington	d2/field_centralwashington.png		d2/central-washington.png	A30F32	Wildcats		000000	
+430	Eastern New Mexico	d2/field_easternnewmexico.png		d2/eastern-new-mexico.png	166936	Greyhounds		A7A9AC	
+431	Midwestern State	d2/field_midwesternstate.png		d2/midwestern-state.png	872434	Mustangs		ECAC00	
+432	Sul Ross State	d2/field_sulross.png		d2/sul-ross.png	E4002B	Lobos		8A8A8A	
+433	Texas A&M-Kingsville	d2/field_tamuk.png		d2/texas-am-kingsville.png	005DAA	Javelinas		FCC01F	
+434	UT Permian Basin	d2/UT_permian_basin.png		d2/ut-permian-basin.png	E35205	Falcons		000000	
+435	West Texas A&M	d2/west_texas_am.png		d2/west-texas-am.png	581818	Buffaloes		FFFFFF	
+436	Western New Mexico	d2/field_westernnewmexico.png		d2/western-new-mexico.png	42196F	Mustangs		FEBE10	
+437	Western Oregon	d2/field_westernoregon.png		d2/western-oregon.png	E31837	Wolves		000000	
+438	Central Missouri	d2/field_centralmissouri.png		d2/central-missouri.png	CF202E	Mules		000000	
+439	Central Oklahoma	d2/field_centraloklahoma.png		d2/central-oklahoma.png	002D62	Bronchos		FFD200	
+440	Emporia State	d2/field_emporiastate.png		d2/emporia-state.png	000000	Hornets		BB8D0A	
+441	Fort Hays State	d2/field_forthays.png		d2/fort-hays.png	000000	Tigers		F7A800	
+442	Missouri Southern	d2/field_missourisouthern.png		d2/missouri-southern.png	00693E	Lions		F5CF47	
+443	Missouri Western	d2/field_missouriwestern.png		d2/missouri-western.png	000000	Griffons		FFC700	
+444	Nebraska-Kearney	d2/field_nebraskakearney.png		d2/nebraska-kearney.png	002F6C	Lopers		CC8A00	
+445	Northwest Missouri State	d2/field_northwestmissouri.png		d2/northwest-missouri.png	006A4E	Bearcats		FFFFFF	
+446	Pittsburg State	d2/field_pittsburgstate.png		d2/pittsburg-state.png	CC0C2F	Gorillas		FCD116	
+447	Washburn	d2/field_washburn.png		d2/washburn.png	003A70	Ichabods		FFFFFF	
+448	Adams State	d2/field_adamsstate.png		d2/adams-state.png	00452A	Grizzlies		FFFFFF	
+449	Black Hills State	d2/field_blackhills.png		d2/black-hills-state.png	006233	Yellow Jackets		FFC726	
+450	Chadron State	d2/field_chadronstate.png		d2/chadron-state.png	660033	Eagles		D9D9D9	
+451	Colorado Mesa	d2/field_coloradomesa.png		d2/colorado-mesa.png	5D0022	Mavericks		FBCE04	
+452	Colorado Mines	d2/field_mines.png		d2/colorado-mines.png	243F65	Orediggers		BFBEBE	
+453	CSU Pueblo	d2/field_csupueblo.png		d2/csu-pueblo.png	00205B	ThunderWolves		CC0033	
+454	Fort Lewis	d2/field_fortlewis.png		d2/fort-lewis.png	004B8D	Skyhawks		FDBB30	
+455	New Mexico Highlands	d2/field_nmhighlands.png		d2/new-mexico-highlands.png	502D7F	Cowboys		FFFFFF	
+456	South Dakota Mines	d2/field_sdmines.png		d2/sd-mines.png	071D49	Hardrockers		B3A369	
+457	Western Colorado	d2/field_westerncolorado.png		d2/western-colorado.png	A71930	Mountaineers		565A5C	
+458	Northeastern State	d2/northeastern_state.png		d2/northeastern-state.png	276444	RiverHawks		FFFFFF
+bowl:4101	D2 Super Region 1 Playoff	_basic.png					0		
+bowl:4102	D2 Super Region 2 Playoff	_basic.png					0		
+bowl:4103	D2 Super Region 3 Playoff	_basic.png					0		
+bowl:4104	D2 Super Region 4 Playoff	_basic.png					0		
+bowl:4100	NCAA Division II Football National Championship	_basic.png					0

@@ -1,0 +1,1109 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+114,43,1,20,Coronado,El Paso,Thunderbirds,6A,District 1-6A,Navy Blue,Gold,#062359,#A9915E,TRUE
+115,43,1,20,Eastlake,El Paso,Falcons,6A,District 1-6A,Purple,Orange,#540858,#F56600,TRUE
+116,43,1,20,Eastwood,El Paso,Troopers,6A,District 1-6A,Blue,Gold,#0033A0,#FFD700,TRUE
+117,43,1,20,Franklin,El Paso,Cougars,6A,District 1-6A,Purple,Black,#5B2C83,#000000,TRUE
+118,43,1,20,Montwood,El Paso,Rams,6A,District 1-6A,Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+119,43,1,20,Pebble Hills,El Paso,Spartans,6A,District 1-6A,Teal,Desert Orange,#008C95,#C65D26,TRUE
+120,43,1,20,Socorro,El Paso,Bulldogs,6A,District 1-6A,Red,Columbia Blue,#C8102E,#75AADB,TRUE
+121,43,1,21,Midland,Midland,Bulldogs,6A,District 2-6A,Purple,Gold,#512888,#FFD700,TRUE
+122,43,1,21,Lee,Midland,Rebels,6A,District 2-6A,Maroon,White,#800000,#FFFFFF,TRUE
+123,43,1,21,Odessa,Odessa,Bronchos,6A,District 2-6A,Red,White,#C8102E,#FFFFFF,TRUE
+124,43,1,21,Permian,Odessa,Panthers,6A,District 2-6A,Black,White,#000000,#FFFFFF,TRUE
+125,43,1,21,Central,San Angelo,Bobcats,6A,District 2-6A,Orange,Black,#F56600,#000000,TRUE
+126,43,1,22,Aledo,Aledo,Bearcats,6A,District 3-6A,Orange,Black,#F56600,#000000,TRUE
+127,43,1,22,Arlington,Arlington,Colts,6A,District 3-6A,Kelly Green,White,#00843D,#FFFFFF,TRUE
+128,43,1,22,Bowie,Arlington,Volunteers,6A,District 3-6A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+129,43,1,22,Houston,Arlington,Texans,6A,District 3-6A,Red,White,#C8102E,#FFFFFF,TRUE
+130,43,1,22,Lamar,Arlington,Vikings,6A,District 3-6A,Navy,Gold,#002D62,#FFD700,TRUE
+131,43,1,22,Martin,Arlington,Warriors,6A,District 3-6A,Red,Black,#C8102E,#000000,TRUE
+132,43,1,22,Granbury,Granbury,Pirates,6A,District 3-6A,Purple,Vegas Gold,#512888,#C5B358,TRUE
+133,43,1,22,Weatherford,Weatherford,Kangaroos,6A,District 3-6A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+134,43,1,23,Boswell,Fort Worth,Pioneers,6A,District 4-6A,Gold,White,#FFD700,#FFFFFF,TRUE
+135,43,1,23,Keller,Keller,Indians,6A,District 4-6A,Navy Blue,Gold,#181247,#D0A452,TRUE
+136,43,1,23,Central,Keller,Chargers,6A,District 4-6A,Crimson,Gold,#9E1B32,#FFD700,TRUE
+137,43,1,23,Timber Creek,Keller,Falcons,6A,District 4-6A,Purple,Gold,#32004B,#C5B356,TRUE
+138,43,1,23,Northwest,Justin,Texans,6A,District 4-6A,Red,White,#C8102E,#FFFFFF,TRUE
+139,43,1,23,Northwest Eaton,Haslet,Eagles,6A,District 4-6A,Navy Blue,Green,#002D62,#00843D,TRUE
+140,43,1,23,Northwest Nelson,Trophy Club,Bobcats,6A,District 4-6A,Royal Blue,Black,#0033A0,#000000,TRUE
+141,43,1,23,Carroll,Southlake,Dragons,6A,District 4-6A,Green,White,#00843D,#FFFFFF,TRUE
+142,43,1,24,Braswell,Denton,Bengals,6A,District 5-6A,Red,Black,#DA291C,#000000,TRUE
+143,43,1,24,Guyer,Denton,Wildcats,6A,District 5-6A,Blue,Gray,#223F96,#B2B2B2,TRUE
+144,43,1,24,Wakeland,Frisco,Wolverines,6A,District 5-6A,Orange,Navy Blue,#F56600,#002D62,TRUE
+145,43,1,24,Lewisville,Lewisville,Farmers,6A,District 5-6A,Maroon,White,#800000,#FFFFFF,TRUE
+146,43,1,24,Flower Mound,Lewisville,Jaguars,6A,District 5-6A,Blue,Silver,#0033A0,#C0C0C0,TRUE
+147,43,1,24,Hebron,Lewisville,Hawks,6A,District 5-6A,Black,Royal Blue,#000000,#0033A0,TRUE
+148,43,1,24,Marcus,Lewisville,Marauders,6A,District 5-6A,Black,Red,#000000,#C8102E,TRUE
+149,43,1,24,Little Elm,Little Elm,Lobos,6A,District 5-6A,Blue,Gold,#0033A0,#FFD700,TRUE
+150,43,1,25,Allen,Allen,Eagles,6A,District 6-6A,Navy Blue,Red,#00205B,#C8102E,TRUE
+151,43,1,25,Dallas Jesuit,Dallas,Rangers,6A,District 6-6A,Blue,Gold,#003B5C,#B3A369,TRUE
+152,43,1,25,McKinney,McKinney,Lions,6A,District 6-6A,Navy Blue,Gold,#062844,#FFD700,TRUE
+153,43,1,25,Boyd,McKinney,Broncos,6A,District 6-6A,Cardinal Red,Navy Blue,#C41E3A,#062844,TRUE
+154,43,1,25,Princeton,Princeton,Panthers,6A,District 6-6A,Maroon,White,#800000,#FFFFFF,TRUE
+155,43,1,25,Prosper,Prosper,Eagles,6A,District 6-6A,Dark Green,White,#006400,#FFFFFF,TRUE
+156,43,1,25,Rock Hill,Prosper,Blue Hawks,6A,District 6-6A,Electric Blue,Black,#0072CE,#000000,TRUE
+157,43,1,25,Walnut Grove,Prosper,Wildcats,6A,District 6-6A,Wildcat Blue,Silver,#001A31,#A2A2A2,TRUE
+158,43,1,26,Coppell,Coppell,Cowboys,6A,District 7-6A,Red,Black,#C8102E,#000000,TRUE
+159,43,1,26,Plano,Plano,Wildcats,6A,District 7-6A,Maroon,White,#800000,#FFFFFF,TRUE
+160,43,1,26,East,Plano,Panthers,6A,District 7-6A,Black,Gold,#000000,#CBA15B,TRUE
+161,43,1,26,West,Plano,Wolves,6A,District 7-6A,Royal Blue,Black,#0033A0,#000000,TRUE
+162,43,1,26,Richardson,Richardson,Eagles,6A,District 7-6A,Purple,Gold,#512888,#FFD700,TRUE
+163,43,1,26,Berkner,Richardson,Rams,6A,District 7-6A,Green,White,#00843D,#FFFFFF,TRUE
+164,43,1,26,Lake Highlands,Richardson,Wildcats,6A,District 7-6A,Red,Black,#C8102E,#000000,TRUE
+165,43,1,26,Pearce,Richardson,Mustangs,6A,District 7-6A,Royal Blue,Red,#0033A0,#C8102E,TRUE
+166,43,1,27,Trinity,Euless,Trojans,6A,District 8-6A,Scarlet,Black,#C8102E,#000000,TRUE
+167,43,1,27,Grand Prairie,Grand Prairie,Gophers,6A,District 8-6A,Blue,White,#0033A0,#FFFFFF,TRUE
+168,43,1,27,Haltom,Haltom City,Buffaloes,6A,District 8-6A,Orange,Black,#F56600,#000000,TRUE
+169,43,1,27,Bell,Hurst,Blue Raiders,6A,District 8-6A,Silver,Blue,#C0C0C0,#0033A0,TRUE
+170,43,1,27,Irving,Irving,Tigers,6A,District 8-6A,Black,Gold,#000000,#FFD700,TRUE
+171,43,1,27,MacArthur,Irving,Cardinals,6A,District 8-6A,Red,White,#C8102E,#FFFFFF,TRUE
+172,43,1,27,Nimitz,Irving,Vikings,6A,District 8-6A,Blue,Silver,#0033A0,#C0C0C0,TRUE
+173,43,1,27,South Grand Prairie,South Grand Prairie,Warriors,6A,District 8-6A,Red,Gold,#AE142F,#D4A869,TRUE
+174,43,1,28,Garland,Garland,Owls,6A,District 9-6A,Black,Gold,#000000,#FFD700,TRUE
+175,43,1,28,Lakeview Centennial,Garland,Patriots,6A,District 9-6A,Blue,Gold,#0033A0,#FFD700,TRUE
+176,43,1,28,Rowlett,Garland,Eagles,6A,District 9-6A,Maroon,White,#800000,#FFFFFF,TRUE
+177,43,1,28,Sachse,Garland,Mustangs,6A,District 9-6A,Navy Blue,Orange,#002D62,#F56600,TRUE
+178,43,1,28,North Garland,North Garland,Raiders,6A,District 9-6A,Red,Black,#C8102E,#000000,TRUE
+179,43,1,28,South Garland,South Garland,Titans,6A,District 9-6A,Royal Blue,Red,#0033A0,#C8102E,TRUE
+180,43,1,28,Wylie,Wylie,Pirates,6A,District 9-6A,Maroon,Black,#61162D,#1D1D1D,TRUE
+181,43,1,28,Wylie East,Wylie,Raiders,6A,District 9-6A,Navy Blue,Royal Blue,#002D62,#0033A0,TRUE
+182,43,1,29,Forney,Forney,Jackrabbits,6A,District 10-6A,Black,Gold,#000000,#FFD700,TRUE
+183,43,1,29,Longview,Longview,Lobos,6A,District 10-6A,Green,White,#00843D,#FFFFFF,TRUE
+184,43,1,29,John Horn,Mesquite,Jaguars,6A,District 10-6A,Red,Black,#AE2624,#040707,TRUE
+185,43,1,29,North Forney,North Forney,Falcons,6A,District 10-6A,Royal Blue,Black,#0015AA,#000000,TRUE
+186,43,1,29,Rockwall,Rockwall,Yellow Jackets,6A,District 10-6A,Orange,White,#F56600,#FFFFFF,TRUE
+187,43,1,29,Heath,Rockwall,Hawks,6A,District 10-6A,Red,Black,#C8102E,#000000,TRUE
+188,43,1,29,Royse City,Royse City,Bulldogs,6A,District 10-6A,Black,Gold,#000000,#FFD700,TRUE
+189,43,1,29,Tyler Legacy,Tyler,Red Raiders,6A,District 10-6A,Red,White,#C8102E,#FFFFFF,TRUE
+190,43,1,30,Crowley,Crowley,Eagles,6A,District 11-6A,Purple,White,#512888,#FFFFFF,TRUE
+191,43,1,30,Skyline,Dallas,Raiders,6A,District 11-6A,Red,Columbia Blue,#C8102E,#75AADB,TRUE
+192,43,1,30,Duncanville,Duncanville,Panthers,6A,District 11-6A,Cardinal Red,Royal Blue,#C8102E,#0033A0,TRUE
+193,43,1,30,Mansfield,Mansfield,Tigers,6A,District 11-6A,Black,Gold,#000000,#FFD700,TRUE
+194,43,1,30,Lake Ridge,Mansfield,Eagles,6A,District 11-6A,Hunter Green,Black,#355E3B,#000000,TRUE
+195,43,1,30,North Crowley,North Crowley,Panthers,6A,District 11-6A,Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+196,43,1,30,Red Oak,Red Oak,Hawks,6A,District 11-6A,Maroon,White,#500000,#FFFFFF,TRUE
+197,43,1,30,Waxahachie,Waxahachie,Indians,6A,District 11-6A,Green,White,#00843D,#FFFFFF,TRUE
+198,43,1,31,Bryan,Bryan,Vikings,6A,District 12-6A,Navy Blue,Silver,#00205B,#C0C0C0,TRUE
+199,43,1,31,Copperas Cove,Copperas Cove,Bulldogs,6A,District 12-6A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+200,43,1,31,Chaparral,Killeen,Bobcats,6A,District 12-6A,Cardinal Red,Navy Blue,#C8102E,#002D62,TRUE
+201,43,1,31,Harker Heights,Harker Heights,Knights,6A,District 12-6A,Red,Black,#C60A1D,#000000,TRUE
+202,43,1,31,Lake Belton,Temple,Broncos,6A,District 12-6A,Red,Silver,#C8102E,#C0C0C0,TRUE
+203,43,1,31,Temple,Temple,Wildcats,6A,District 12-6A,Blue,White,#0033A0,#FFFFFF,TRUE
+204,43,1,31,Midway,Waco,Panthers,6A,District 12-6A,Royal Blue,Red,#0033A0,#C8102E,TRUE
+205,43,1,32,Cleveland,Cleveland,Indians,6A,District 13-6A,Red,Black,#DF0000,#000000,TRUE
+206,43,1,32,Conroe,Conroe,Tigers,6A,District 13-6A,Gold,Black,#D4BE8B,#000000,TRUE
+207,43,1,32,Caney Creek,Conroe,Panthers,6A,District 13-6A,Scarlet Red,Vegas Gold,#C8102E,#C5B358,TRUE
+208,43,1,32,Grand Oaks,Conroe,Grizzlies,6A,District 13-6A,Royal Blue,Orange,#17468F,#F2682B,TRUE
+209,43,1,32,Oak Ridge,Conroe,War Eagles,6A,District 13-6A,Red,Royal Blue,#CF1E2F,#21458D,TRUE
+210,43,1,32,The Woodlands,The Woodlands,Highlanders,6A,District 13-6A,Hunter Green,Red,#355E3B,#C8102E,TRUE
+211,43,1,32,College Park,The Woodlands,Cavaliers,6A,District 13-6A,Navy Blue,Hunter Green,#002D62,#355E3B,TRUE
+212,43,1,32,Willis,Willis,Wildkats,6A,District 13-6A,Purple,Black,#573C98,#000000,TRUE
+213,43,1,33,Aldine,Houston,Mustangs,6A,District 14-6A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+214,43,1,33,Benjamin O. Davis Jr.,Houston,Falcons,6A,District 14-6A,Red,White,#C8102E,#FFFFFF,TRUE
+215,43,1,33,Eisenhower,Houston,Eagles,6A,District 14-6A,Black,Gold,#000000,#FFD700,TRUE
+216,43,1,33,MacArthur,Houston,Generals,6A,District 14-6A,Silver,Red,#C0C0C0,#C8102E,TRUE
+217,43,1,33,Nimitz,Houston,Cougars,6A,District 14-6A,Blue,Gold,#0033A0,#FFD700,TRUE
+218,43,1,33,Spring,Spring,Lions,6A,District 14-6A,Hunter Green,Black,#355E3B,#000000,TRUE
+219,43,1,33,Andy Dekaney,Spring,Wildcats,6A,District 14-6A,Kentucky Blue,Silver,#003DA5,#C0C0C0,TRUE
+220,43,1,33,Westfield,Spring,Mustangs,6A,District 14-6A,Red,Black,#C8102E,#000000,TRUE
+221,43,1,34,Klein,Klein,Bearkats,6A,District 15-6A,Blue,Gold,#0033A0,#FFD700,TRUE
+222,43,1,34,Klein Cain,Klein,Hurricanes,6A,District 15-6A,Purple,Gray,#512888,#808080,TRUE
+223,43,1,34,Klein Collins,Klein,Tigers,6A,District 15-6A,Blue,Gold,#0033A0,#FFD700,TRUE
+224,43,1,34,Klein Forest,Klein,Golden Eagles,6A,District 15-6A,Green,White,#00843D,#FFFFFF,TRUE
+225,43,1,34,Klein Oak,Klein,Panthers,6A,District 15-6A,Black,Gold,#000000,#FFD700,TRUE
+226,43,1,34,Magnolia,Magnolia,Bulldogs,6A,District 15-6A,Maroon,Gray,#670000,#5D5D5D,TRUE
+227,43,1,34,Magnolia West,Magnolia,Mustangs,6A,District 15-6A,Maroon,Gold,#481212,#E6DCA5,TRUE
+228,43,1,34,Tomball,Tomball,Cougars,6A,District 15-6A,Red,White,#C8102E,#FFFFFF,TRUE
+229,43,1,34,Tomball Memorial,Tomball,Wildcats,6A,District 15-6A,Gold,Gray,#BB9439,#C2C5C9,TRUE
+230,43,1,35,Cy-Fair,Cypress,Bobcats,6A,District 16-6A,Maroon,White,#800000,#FFFFFF,TRUE
+231,43,1,35,Cypress Creek,Cypress,Cougars,6A,District 16-6A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+232,43,1,35,Cypress Falls,Cypress,Golden Eagles,6A,District 16-6A,Gold,Green,#FFD700,#00843D,TRUE
+233,43,1,35,Cypress Lakes,Cypress,Spartans,6A,District 16-6A,Red,Gray,#C8102E,#A7A9AC,TRUE
+234,43,1,35,Cypress Ridge,Cypress,Rams,6A,District 16-6A,Blue,White,#0033A0,#FFFFFF,TRUE
+235,43,1,35,Cypress Woods,Cypress,Wildcats,6A,District 16-6A,Maroon,Gold,#800000,#FFD700,TRUE
+236,43,1,35,Jersey Village,Houston,Falcons,6A,District 16-6A,Purple,Gold,#48246E,#FBBD10,TRUE
+237,43,1,35,Langham Creek,Houston,Lobos,6A,District 16-6A,Black,White,#000000,#FFFFFF,TRUE
+238,43,1,36,Channelview,Channelview,Falcons,6A,District 17-6A,Blue,Gold,#24408F,#F9B732,TRUE
+239,43,1,36,Crosby,Crosby,Cougars,6A,District 17-6A,Red,White,#C2272D,#FFFFFF,TRUE
+240,43,1,36,North Shore,Houston,Mustangs,6A,District 17-6A,Black,Red,#000000,#C8102E,TRUE
+241,43,1,36,Humble,Humble,Wildcats,6A,District 17-6A,Purple,Gray,#512888,#A7A9AC,TRUE
+242,43,1,36,Atascocita,Humble,Eagles,6A,District 17-6A,Red,Royal Blue,#C8102E,#0033A0,TRUE
+243,43,1,36,Kingwood,Humble,Mustangs,6A,District 17-6A,Navy Blue,Light Blue,#0C173E,#2684C5,TRUE
+244,43,1,36,Summer Creek,Humble,Bulldogs,6A,District 17-6A,Maroon,Gold,#691C32,#D29F13,TRUE
+245,43,1,36,Sheldon C.E. King,Houston,Panthers,6A,District 17-6A,Blue,White,#0055A6,#FFFFFF,TRUE
+246,43,1,37,Deer Park,Deer Park,Deer,6A,District 18-6A,Maroon,Gold,#6F263D,#FFD101,TRUE
+247,43,1,37,Dickinson,Dickinson,Gators,6A,District 18-6A,Green,Blue,#00843D,#0033A0,TRUE
+248,43,1,37,Clear Brook,Friendswood,Wolverines,6A,District 18-6A,Red,Black,#D32429,#000000,TRUE
+249,43,1,37,Clear Lake,Houston,Falcons,6A,District 18-6A,Blue,Red,#0033A0,#C8102E,TRUE
+250,43,1,37,Clear Creek,League City,Wildcats,6A,District 18-6A,Maroon,White,#800000,#FFFFFF,TRUE
+251,43,1,37,Clear Falls,League City,Knights,6A,District 18-6A,Green,Black,#204F2A,#000000,TRUE
+252,43,1,37,Clear Springs,League City,Chargers,6A,District 18-6A,Blue,Gray,#0033A0,#A7A9AC,TRUE
+253,43,1,37,Barbers Hill,Mont Belvieu,Eagles,6A,District 18-6A,Blue,Gray,#0033A0,#A7A9AC,TRUE
+254,43,1,38,Alvin,Alvin,Yellow Jackets,6A,District 19-6A,Orange,Black,#CE6A28,#000000,TRUE
+255,43,1,38,Shadow Creek,Pearland,Sharks,6A,District 19-6A,Blue,Black,#4A96C8,#000000,TRUE
+256,43,1,38,Brazoswood,Clute,Buccaneers,6A,District 19-6A,Air Force Blue,Silver,#5AACE4,#C0C0C0,TRUE
+257,43,1,38,Manvel,Manvel,Mavericks,6A,District 19-6A,Navy Blue,Red,#000080,#FF2400,TRUE
+258,43,1,38,J. Frank Dobie,Pasadena,Longhorns,6A,District 19-6A,Orange,White,#F56600,#FFFFFF,TRUE
+259,43,1,38,Memorial,Pasadena,Mavericks,6A,District 19-6A,Teal,Black,#008C95,#000000,TRUE
+260,43,1,38,Sam Rayburn,Pasadena,Texans,6A,District 19-6A,Columbia Blue,White,#75AADB,#FFFFFF,TRUE
+261,43,1,38,Pearland,Pearland,Oilers,6A,District 19-6A,Maroon,Black,#800000,#000000,TRUE
+262,43,1,38,Dawson,Pearland,Eagles,6A,District 19-6A,Red,White,#C8102E,#FFFFFF,TRUE
+263,43,1,39,Elsik,Alief,Rams,6A,District 20-6A,Columbia Blue,White,#75AADB,#FFFFFF,TRUE
+264,43,1,39,Hastings,Alief,Bears,6A,District 20-6A,Gold,Black,#FFC002,#000000,TRUE
+265,43,1,39,Taylor,Alief,Lions,6A,District 20-6A,Crimson,Navy Blue,#ED1B24,#1F3153,TRUE
+266,43,1,39,Bellaire,Houston,Cardinals,6A,District 20-6A,Cardinal Red,White,#C8102E,#FFFFFF,TRUE
+267,43,1,39,Heights,Houston,Bulldogs,6A,District 20-6A,Maroon,White,#800000,#FFFFFF,TRUE
+268,43,1,39,Lamar,Houston,Texans,6A,District 20-6A,Navy Blue,Red,#001F3F,#C8102E,TRUE
+269,43,1,39,Westside,Houston,Wolves,6A,District 20-6A,Royal Blue,Black,#0033A0,#000000,TRUE
+270,43,1,39,Memorial,Houston,Mustangs,6A,District 20-6A,Red,Black,#C8102E,#000000,TRUE
+271,43,1,39,Stratford,Houston,Spartans,6A,District 20-6A,Green,White,#00843D,#FFFFFF,TRUE
+272,43,1,40,Stephen F. Austin,Sugar Land,Bulldogs,6A,District 21-6A,Red,Black,#E4002B,#000000,TRUE
+273,43,1,40,George Bush,Richmond,Broncos,6A,District 21-6A,Navy Blue,Orange,#041E42,#FA4616,TRUE
+274,43,1,40,William P. Clements,Sugar Land,Rangers,6A,District 21-6A,Light Blue,Navy Blue,#69B3E7,#002D74,TRUE
+275,43,1,40,Fort Bend Elkins,Missouri City,Knights,6A,District 21-6A,Blue,Gold,#10069F,#DAAA00,TRUE
+276,43,1,40,Fort Bend Hightower,Missouri City,Hurricanes,6A,District 21-6A,Hunter Green,Silver,#154734,#A7A8AA,TRUE
+277,43,1,40,Fort Bend Ridge Point,Missouri City,Panthers,6A,District 21-6A,Purple,Gray,#582C83,#968C83,TRUE
+278,43,1,40,Fort Bend Travis,Richmond,Tigers,6A,District 21-6A,Red,Black,#AF272F,#000000,TRUE
+279,43,1,40,Strake Jesuit,Houston,Crusaders,6A,District 21-6A,Green,White,#00843D,#FFFFFF,TRUE
+280,43,1,41,Katy,Katy,Tigers,6A,District 22-6A,Red,White,#C8102E,#FFFFFF,TRUE
+281,43,1,41,Cinco Ranch,Katy,Cougars,6A,District 22-6A,Maroon,White,#800000,#FFFFFF,TRUE
+282,43,1,41,Jordan,Katy,Warriors,6A,District 22-6A,Gold,White,#FFD700,#FFFFFF,TRUE
+283,43,1,41,Mayde Creek,Katy,Rams,6A,District 22-6A,Green,White,#00843D,#FFFFFF,TRUE
+284,43,1,41,Morton Ranch,Katy,Mavericks,6A,District 22-6A,Purple,White,#512888,#FFFFFF,TRUE
+285,43,1,41,Patricia E. Paetow,Katy,Panthers,6A,District 22-6A,Light Blue,White,#75AADB,#FFFFFF,TRUE
+286,43,1,41,Seven Lakes,Katy,Spartans,6A,District 22-6A,Navy Blue,Orange,#001F3F,#F56600,TRUE
+287,43,1,41,James E. Taylor,Katy,Mustangs,6A,District 22-6A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+288,43,1,41,Obra D. Tompkins,Katy,Falcons,6A,District 22-6A,Navy Blue,Crimson,#001F3F,#C8102E,TRUE
+289,43,1,42,Bridgeland,Cypress,Bears,6A,District 23-6A,Orange,Navy Blue,#F56600,#001F3F,TRUE
+290,43,1,42,Cypress Park,Cypress,Tigers,6A,District 23-6A,Black,Gold,#000000,#FFD700,TRUE
+291,43,1,42,Cypress Ranch,Cypress,Mustangs,6A,District 23-6A,Navy Blue,Gold,#001F3F,#FFD700,TRUE
+292,43,1,42,Cypress Springs,Cypress,Panthers,6A,District 23-6A,Navy Blue,Red,#001F3F,#C8102E,TRUE
+293,43,1,42,Lamar Fulshear,Fulshear,Chargers,6A,District 23-6A,Purple,White,#5E2C85,#FFFFFF,TRUE
+294,43,1,42,Foster,Richmond,Falcons,6A,District 23-6A,Gold,Black,#FFD700,#000000,TRUE
+295,43,1,42,George Ranch,Richmond,Longhorns,6A,District 23-6A,Maroon,Black,#800000,#000000,TRUE
+297,43,1,42,Waller,Waller,Bulldogs,6A,District 23-6A,Maroon,White,#800000,#FFFFFF,TRUE
+298,43,1,43,Vandegrift,Austin,Vipers,6A,District 24-6A,Black,Silver,#000000,#C0C0C0,TRUE
+299,43,1,43,Cedar Park,Cedar Park,Timberwolves,6A,District 24-6A,Forest Green,Silver,#228B22,#C0C0C0,TRUE
+300,43,1,43,Vista Ridge,Cedar Park,Rangers,6A,District 24-6A,Red,Black,#C8102E,#000000,TRUE
+301,43,1,43,East View,Georgetown,Patriots,6A,District 24-6A,Red,White,#C8102E,#FFFFFF,TRUE
+302,43,1,43,Hutto,Hutto,Hippos,6A,District 24-6A,Orange,White,#D25D12,#FFFFFF,TRUE
+303,43,1,43,Leander,Leander,Lions,6A,District 24-6A,Blue,Red,#0B0DB2,#EF191D,TRUE
+304,43,1,43,Rouse,Leander,Raiders,6A,District 24-6A,Maroon,Gold,#800000,#FFD700,TRUE
+305,43,1,44,Lake Travis,Austin,Cavaliers,6A,District 25-6A,Red,Black,#C8102E,#000000,TRUE
+306,43,1,44,Westlake,Austin,Chaparrals,6A,District 25-6A,Red,White,#C8102E,#FFFFFF,TRUE
+307,43,1,44,Round Rock,Round Rock,Dragons,6A,District 25-6A,Maroon,White,#800000,#FFFFFF,TRUE
+308,43,1,44,McNeil,Austin,Mavericks,6A,District 25-6A,Navy Blue,Forest Green,#000080,#228B22,TRUE
+309,43,1,44,Stony Point,Round Rock,Tigers,6A,District 25-6A,Navy Blue,Gold,#001F3F,#FFD700,TRUE
+310,43,1,44,Westwood,Austin,Warriors,6A,District 25-6A,Orange,White,#F56600,#FFFFFF,TRUE
+311,43,1,44,Cedar Ridge,Round Rock,Raiders,6A,District 25-6A,Purple,Black,#512888,#000000,TRUE
+312,43,1,45,Austin,Austin,Maroons,6A,District 26-6A,Maroon,White,#800000,#FFFFFF,TRUE
+313,43,1,45,Akins,Austin,Eagles,6A,District 26-6A,Blue,Gold,#0033A0,#FFD700,TRUE
+314,43,1,45,James Bowie,Austin,Bulldogs,6A,District 26-6A,Red,Black,#C8102E,#000000,TRUE
+315,43,1,45,Jack C. Hays,Buda,Hawks,6A,District 26-6A,Royal Blue,Scarlet Red,#0047AB,#C8102E,TRUE
+316,43,1,45,Moe & Gene Johnson,Buda,Jaguars,6A,District 26-6A,Black,Gold,#000000,#FFD700,TRUE
+317,43,1,45,Del Valle,Del Valle,Cardinals,6A,District 26-6A,Red,White,#C8102E,#FFFFFF,TRUE
+318,43,1,45,Dripping Springs,Dripping Springs,Tigers,6A,District 26-6A,Maroon,Gold,#800000,#FFD700,TRUE
+319,43,1,46,Steele,Cibolo,Knights,6A,District 27-6A,Black,Silver,#000000,#C0C0C0,TRUE
+320,43,1,46,Canyon,New Braunfels,Cougars,6A,District 27-6A,Red,White,#C8102E,#FFFFFF,TRUE
+321,43,1,46,Pieper,San Antonio,Warriors,6A,District 27-6A,Purple,Gold,#512888,#FDB712,TRUE
+322,43,1,46,Judson,Converse,Rockets,6A,District 27-6A,Red,Gray,#800101,#404040,TRUE
+323,43,1,46,East Central,San Antonio,Hornets,6A,District 27-6A,Black,Gold,#000000,#FFD700,TRUE
+324,43,1,46,Wagner,San Antonio,Thunderbirds,6A,District 27-6A,Red,Black,#EF3225,#000000,TRUE
+325,43,1,46,San Marcos,San Marcos,Rattlers,6A,District 27-6A,Purple,Black,#512888,#000000,TRUE
+326,43,1,46,Samuel Clemens,Schertz,Buffaloes,6A,District 27-6A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+327,43,1,47,Brandeis,San Antonio,Broncos,6A,District 28-6A,Orange,Navy Blue,#F56600,#001F3F,TRUE
+328,43,1,47,Clark,San Antonio,Cougars,6A,District 28-6A,Black,White,#000000,#FFFFFF,TRUE
+329,43,1,47,Churchill,San Antonio,Chargers,6A,District 28-6A,Black,Red,#1C1C1C,#C74349,TRUE
+330,43,1,47,Johnson,San Antonio,Jaguars,6A,District 28-6A,Columbia Blue,Navy Blue,#4F90CD,#0C3479,TRUE
+331,43,1,47,LEE,San Antonio,Volunteers,6A,District 28-6A,Red,Gray,#DE2A2E,#515757,TRUE
+332,43,1,47,Madison,San Antonio,Mavericks,6A,District 28-6A,Navy Blue,Orange,#0B1E60,#DF7A16,TRUE
+333,43,1,47,Reagan,San Antonio,Rattlers,6A,District 28-6A,Green,Silver,#114D11,#CCCCCC,TRUE
+334,43,1,47,Roosevelt,San Antonio,Rough Riders,6A,District 28-6A,Red,Navy Blue,#AA3339,#102B8C,TRUE
+335,43,1,48,Brennan,San Antonio,Bears,6A,District 29-6A,Black,Gold,#000000,#FFD700,TRUE
+336,43,1,48,Harlan,San Antonio,Hawks,6A,District 29-6A,Columbia Blue,Black,#75AADB,#000000,TRUE
+337,43,1,48,Holmes,San Antonio,Huskies,6A,District 29-6A,Hunter Green,Gold,#355E3B,#FFD700,TRUE
+338,43,1,48,Marshall,San Antonio,Rams,6A,District 29-6A,Maroon,White,#800000,#FFFFFF,TRUE
+339,43,1,48,O'Connor,San Antonio,Panthers,6A,District 29-6A,Navy Blue,Vegas Gold,#001F3F,#C5B358,TRUE
+340,43,1,48,Sotomayor,San Antonio,Wildcats,6A,District 29-6A,Black,Silver,#000000,#C0C0C0,TRUE
+341,43,1,48,Stevens,San Antonio,Falcons,6A,District 29-6A,Red,Black,#C8102E,#000000,TRUE
+342,43,1,48,Taft,San Antonio,Raiders,6A,District 29-6A,Red,White,#C8102E,#FFFFFF,TRUE
+343,43,1,48,Warren,San Antonio,Warriors,6A,District 29-6A,Purple,Silver,#512888,#C0C0C0,TRUE
+344,43,1,49,Del Rio,Del Rio,Rams,6A,District 30-6A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+345,43,1,49,Eagle Pass,Eagle Pass,Eagles,6A,District 30-6A,Burnt Orange,White,#BF5700,#FFFFFF,TRUE
+346,43,1,49,Alexander,Laredo,Bulldogs,6A,District 30-6A,Blue,Vegas Gold,#002148,#D2A545,TRUE
+347,43,1,49,Lyndon B. Johnson,Laredo,Wolves,6A,District 30-6A,Purple,Gold,#512888,#FFD700,TRUE
+348,43,1,49,United,Laredo,Longhorns,6A,District 30-6A,Orange,White,#F56600,#FFFFFF,TRUE
+349,43,1,49,United South,Laredo,Panthers,6A,District 30-6A,Carolina Blue,Silver,#75AADB,#C0C0C0,TRUE
+350,43,1,49,Southwest,San Antonio,Dragons,6A,District 30-6A,Green,Black,#073E29,#000000,TRUE
+351,43,1,49,Southwest Legacy,Von Ormy,Titans,6A,District 30-6A,Southwest Green,Vegas Gold,#006B3F,#C5B358,TRUE
+352,43,1,50,Edinburg,Edinburg,Bobcats,6A,District 31-6A,Red,Blue,#FF0101,#033193,TRUE
+353,43,1,50,Johnny G. Economedes,Edinburg,Jaguars,6A,District 31-6A,Orange,Royal Blue,#FF6600,#4169E1,TRUE
+354,43,1,50,Edinburg North,Edinburg,Cougars,6A,District 31-6A,Navy Blue,Gold,#000080,#FFD700,TRUE
+355,43,1,50,Robert Vela,Edinburg,Sabercats,6A,District 31-6A,Royal Blue,Black,#4169E1,#000000,TRUE
+356,43,1,50,La Joya,La Joya,Coyotes,6A,District 31-6A,Red,White,#C8102E,#FFFFFF,TRUE
+357,43,1,50,Weslaco,Weslaco,Panthers,6A,District 31-6A,Gray,Purple,#808080,#512888,TRUE
+358,43,1,51,Veterans Memorial,Brownsville,Chargers,6A,District 32-6A,Red,Blue,#C8102E,#0033A0,TRUE
+359,43,1,51,Harlingen,Harlingen,Cardinals,6A,District 32-6A,Red,White,#C8102E,#FFFFFF,TRUE
+360,43,1,51,Los Fresnos,Los Fresnos,Falcons,6A,District 32-6A,Maroon,Gold,#800000,#FFD700,TRUE
+361,43,1,51,Pharr-San Juan-Alamo,San Juan,Bears,6A,District 32-6A,Maroon,White,#7E161E,#FFFFFF,TRUE
+362,43,1,51,PSJA North,Pharr,Raiders,6A,District 32-6A,Black,Silver,#000000,#C0C0C0,TRUE
+363,43,1,51,San Benito,San Benito,Greyhounds,6A,District 32-6A,Purple,Gold,#512888,#FFD700,TRUE
+364,43,2,52,Horizon,Clint,Scorpions,5A DI,District 1-5A DI,Gray,Black,#808080,#000000,TRUE
+365,43,2,52,Americas,El Paso,Trail Blazers,5A DI,District 1-5A DI,Royal,Red,#0033A0,#C8102E,TRUE
+366,43,2,52,Bel Air,El Paso,Highlanders,5A DI,District 1-5A DI,Scarlet,White,#C8102E,#FFFFFF,TRUE
+367,43,2,52,El Dorado,El Paso,Aztecs,5A DI,District 1-5A DI,Cardinal Red,Gold,#C41E3A,#FFD700,TRUE
+368,43,2,52,Hanks,El Paso,Silver Knights,5A DI,District 1-5A DI,Silver,Black,#C0C0C0,#000000,TRUE
+369,43,2,52,Parkland,El Paso,Matadors,5A DI,District 1-5A DI,Gold,Black,#FFD700,#000000,TRUE
+370,43,2,53,Abilene,Abilene,Eagles,5A DI,District 2-5A DI,Gold,Black,#FFD700,#000000,TRUE
+371,43,2,53,Amarillo,Amarillo,Sandies,5A DI,District 2-5A DI,Gold,Black,#FFD700,#000000,TRUE
+372,43,2,53,Caprock,Amarillo,Longhorns,5A DI,District 2-5A DI,Orange,White,#F56600,#FFFFFF,TRUE
+373,43,2,53,Tascosa,Amarillo,Rebels,5A DI,District 2-5A DI,Scarlet,Black,#C8102E,#000000,TRUE
+374,43,2,53,Frenship Memorial,Lubbock,Panthers,5A DI,District 2-5A DI,Frenship Blue,Bright Blue,#0B4F8A,#5BC0EB,TRUE
+375,43,2,53,Lubbock,Lubbock,Westerners,5A DI,District 2-5A DI,Gold,Black,#FFD700,#000000,TRUE
+376,43,2,53,Monterey,Lubbock,Plainsmen,5A DI,District 2-5A DI,Columbia Blue,Scarlet Red,#75AADB,#C8102E,TRUE
+377,43,2,53,Frenship,Wolfforth,Tigers,5A DI,District 2-5A DI,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+378,43,2,54,Azle,Azle,Hornets,5A DI,District 3-5A DI,Green,White,#00843D,#FFFFFF,TRUE
+379,43,2,54,Denton,Denton,Broncos,5A DI,District 3-5A DI,Purple,Gold,#512888,#FFD700,TRUE
+380,43,2,54,Ryan,Denton,Raiders,5A DI,District 3-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+381,43,2,54,Chisholm Trail,Fort Worth,Rangers,5A DI,District 3-5A DI,Purple,Gold,#512888,#FFD700,TRUE
+382,43,2,54,Fossil Ridge,Keller,Panthers,5A DI,District 3-5A DI,Gold,Black,#FFD700,#000000,TRUE
+383,43,2,54,Saginaw,Saginaw,Rough Riders,5A DI,District 3-5A DI,Cardinal Red,Vegas Gold,#C41E3A,#C5B358,TRUE
+384,43,2,54,Sherman,Sherman,Bearcats,5A DI,District 3-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+385,43,2,55,Arlington Heights,Fort Worth,Yellow Jackets,5A DI,District 4-5A DI,Blue,Yellow,#00539B,#FFD700,TRUE
+386,43,2,55,North Side,Fort Worth,Steers,5A DI,District 4-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+387,43,2,55,Paschal,Fort Worth,Panthers,5A DI,District 4-5A DI,Purple,White,#512888,#FFFFFF,TRUE
+388,43,2,55,Polytechnic,Fort Worth,Parrots,5A DI,District 4-5A DI,Orange,Black,#F56600,#000000,TRUE
+389,43,2,55,South Hills,Fort Worth,Scorpions,5A DI,District 4-5A DI,Silver,Black,#C0C0C0,#000000,TRUE
+390,43,2,55,Trimble Tech,Fort Worth,Bulldogs,5A DI,District 4-5A DI,Kelly Green,White,#00843D,#FFFFFF,TRUE
+391,43,2,55,Wyatt,Fort Worth,Chaparrals,5A DI,District 4-5A DI,Blue,Navy Blue,#00539B,#002D62,TRUE
+392,43,2,55,Brewer,White Settlement,Bears,5A DI,District 4-5A DI,Royal,White,#0033A0,#FFFFFF,TRUE
+393,43,2,56,Centennial,Frisco,Titans,5A DI,District 5-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+394,43,2,56,Heritage,Frisco,Coyotes,5A DI,District 5-5A DI,Maroon,Vegas Gold,#800000,#C5B358,TRUE
+395,43,2,56,Lebanon Trail,Frisco,Trail Blazers,5A DI,District 5-5A DI,Green,Gold,#00843D,#FFD700,TRUE
+396,43,2,56,Liberty,Frisco,RedHawks,5A DI,District 5-5A DI,Red,Black,#C8102E,#000000,TRUE
+397,43,2,56,Lone Star,Frisco,Rangers,5A DI,District 5-5A DI,Dark Blue,Silver,#002D62,#C0C0C0,TRUE
+398,43,2,56,Reedy,Frisco,Lions,5A DI,District 5-5A DI,Green,Blue,#00843D,#00539B,TRUE
+399,43,2,56,McKinney North,McKinney,Bulldogs,5A DI,District 5-5A DI,Blue,Orange,#00539B,#F56600,TRUE
+400,43,2,56,Melissa,Melissa,Cardinals,5A DI,District 5-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+401,43,2,57,Creekview,Carrollton,Mustangs,5A DI,District 6-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+402,43,2,57,Newman Smith,Carrollton,Trojans,5A DI,District 6-5A DI,Kelly Green,Gold,#00843D,#FFD700,TRUE
+403,43,2,57,R.L. Turner,Carrollton,Lions,5A DI,District 6-5A DI,Blue,White,#00539B,#FFFFFF,TRUE
+404,43,2,57,Highland Park,Dallas,Scots,5A DI,District 6-5A DI,Blue,Gold,#00539B,#FFD700,TRUE
+405,43,2,57,Naaman Forest,Garland,Rangers,5A DI,District 6-5A DI,Green,White,#00843D,#FFFFFF,TRUE
+406,43,2,57,Birdville,North Richland Hills,Hawks,5A DI,District 6-5A DI,Green,Gold,#00843D,#FFD700,TRUE
+407,43,2,57,Richland,North Richland Hills,Royals,5A DI,District 6-5A DI,Blue,Gray,#00539B,#808080,TRUE
+408,43,2,58,Crandall,Crandall,Pirates,5A DI,District 7-5A DI,Gold,Black,#FFD700,#000000,TRUE
+409,43,2,58,Bryan Adams,Dallas,Cougars,5A DI,District 7-5A DI,Kelly Green,White,#00843D,#FFFFFF,TRUE
+410,43,2,58,Sunset,Dallas,Bison,5A DI,District 7-5A DI,Purple,White,#512888,#FFFFFF,TRUE
+411,43,2,58,W.T. White,Dallas,Longhorns,5A DI,District 7-5A DI,Orange,White,#F56600,#FFFFFF,TRUE
+412,43,2,58,Mesquite,Mesquite,Skeeters,5A DI,District 7-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+413,43,2,58,North Mesquite,Mesquite,Stallions,5A DI,District 7-5A DI,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+414,43,2,58,Tyler,Tyler,Lions,5A DI,District 7-5A DI,Blue,White,#00539B,#FFFFFF,TRUE
+415,43,2,58,West Mesquite,Mesquite,Wranglers,5A DI,District 7-5A DI,Texas Orange,White,#BF5700,#FFFFFF,TRUE
+416,43,2,59,Centennial,Burleson,Spartans,5A DI,District 8-5A DI,Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+417,43,2,59,Cedar Hill,Cedar Hill,Longhorns,5A DI,District 8-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+418,43,2,59,Cleburne,Cleburne,Yellow Jackets,5A DI,District 8-5A DI,Gold,Black,#FFD700,#000000,TRUE
+419,43,2,59,DeSoto,De Soto,Eagles,5A DI,District 8-5A DI,Green,Gold,#00843D,#FFD700,TRUE
+420,43,2,59,Lancaster,Lancaster,Tigers,5A DI,District 8-5A DI,Orange,Black,#F56600,#000000,TRUE
+421,43,2,59,Legacy,Mansfield,Broncos,5A DI,District 8-5A DI,Red,Black,#C8102E,#000000,TRUE
+422,43,2,59,Summit,Mansfield,Jaguars,5A DI,District 8-5A DI,Royal Blue,Black,#0033A0,#000000,TRUE
+423,43,2,59,Midlothian,Midlothian,Panthers,5A DI,District 8-5A DI,Royal,White,#0033A0,#FFFFFF,TRUE
+424,43,2,60,Goose Creek Memorial,Baytown,Patriots,5A DI,District 9-5A DI,Red,Black,#C8102E,#000000,TRUE
+425,43,2,60,Sterling,Baytown,Rangers,5A DI,District 9-5A DI,Blue,Silver,#00539B,#C0C0C0,TRUE
+426,43,2,60,United,Beaumont,Timberwolves,5A DI,District 9-5A DI,Maroon,Gold,#800000,#FFD700,TRUE
+427,43,2,60,West Brook,Beaumont,Bruins,5A DI,District 9-5A DI,Royal,Red,#0033A0,#C8102E,TRUE
+428,43,2,60,Ball,Galveston,Tornadoes,5A DI,District 9-5A DI,Purple,Gold,#512888,#FFD700,TRUE
+429,43,2,60,La Porte,La Porte,Bulldogs,5A DI,District 9-5A DI,Orange,White,#F56600,#FFFFFF,TRUE
+430,43,2,60,Lufkin,Lufkin,Panthers,5A DI,District 9-5A DI,Purple,Gold,#512888,#FFD700,TRUE
+431,43,2,60,New Caney,New Caney,Eagles,5A DI,District 9-5A DI,Royal,White,#0033A0,#FFFFFF,TRUE
+432,43,2,60,Memorial,Port Arthur,Titans,5A DI,District 9-5A DI,Silver,Red,#C0C0C0,#C8102E,TRUE
+433,43,2,61,Cesar E. Chavez,Houston,Lobos,5A DI,District 10-5A DI,Blue,Silver,#00539B,#C0C0C0,TRUE
+434,43,2,61,Madison,Houston,Marlins,5A DI,District 10-5A DI,Blue,Red,#00539B,#C8102E,TRUE
+435,43,2,61,"Sam Houston Math, Science & Technology Center",Houston,Tigers,5A DI,District 10-5A DI,Gold,Black,#FFD700,#000000,TRUE
+436,43,2,61,Milby,Houston,Buffaloes,5A DI,District 10-5A DI,Blue,Gold,#00539B,#FFD700,TRUE
+437,43,2,61,Sharpstown,Houston,Apollos,5A DI,District 10-5A DI,Green,Gold,#00843D,#FFD700,TRUE
+438,43,2,61,Waltrip,Houston,Rams,5A DI,District 10-5A DI,Red,Gray,#C8102E,#808080,TRUE
+439,43,2,61,Westbury,Houston,Huskies,5A DI,District 10-5A DI,Blue,Gray,#00539B,#808080,TRUE
+440,43,2,61,Wisdom,Houston,Generals,5A DI,District 10-5A DI,Gold,Black,#FFD700,#000000,TRUE
+441,43,2,61,Northbrook,Houston,Raiders,5A DI,District 10-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+442,43,2,62,Iowa Colony,Iowa Colony,Pioneers,5A DI,District 11-5A DI,Forest Green,Silver,#006B3F,#C0C0C0,TRUE
+443,43,2,62,Angleton,Angleton,Wildcats,5A DI,District 11-5A DI,Purple,White,#512888,#FFFFFF,TRUE
+444,43,2,62,Dulles,Sugar Land,Vikings,5A DI,District 11-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+445,43,2,62,Friendswood,Friendswood,Mustangs,5A DI,District 11-5A DI,Blue,White,#00539B,#FFFFFF,TRUE
+446,43,2,62,Freeman,Katy,Golden Eagles,5A DI,District 11-5A DI,Navy Blue,Blue,#002D62,#00539B,TRUE
+447,43,2,62,Pasadena,Pasadena,Eagles,5A DI,District 11-5A DI,Green,White,#00843D,#FFFFFF,TRUE
+448,43,2,62,South Houston,Pasadena,Trojans,5A DI,District 11-5A DI,Scarlet,Gray,#C8102E,#808080,TRUE
+449,43,2,62,Randle,Richmond,Lions,5A DI,District 11-5A DI,Silver,Black,#C0C0C0,#000000,TRUE
+450,43,2,62,Victoria East,Victoria,Titans,5A DI,District 11-5A DI,Red,Gold,#C8102E,#FFD700,TRUE
+451,43,2,63,College Station,College Station,Cougars,5A DI,District 12-5A DI,Purple,Black,#512888,#000000,TRUE
+452,43,2,63,A&M Consolidated,College Station,Tigers,5A DI,District 12-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+453,43,2,63,Georgetown,Georgetown,Eagles,5A DI,District 12-5A DI,Blue,White,#00539B,#FFFFFF,TRUE
+454,43,2,63,Killeen,Killeen,Kangaroos,5A DI,District 12-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+455,43,2,63,Shoemaker,Killeen,Grey Wolves,5A DI,District 12-5A DI,Gray,Black,#808080,#000000,TRUE
+456,43,2,63,Glenn,Leander,Grizzlies,5A DI,District 12-5A DI,Navy Blue,Orange,#002D62,#F56600,TRUE
+457,43,2,63,Connally,Pflugerville,Cougars,5A DI,District 12-5A DI,Green,Black,#00843D,#000000,TRUE
+458,43,2,63,Hendrickson,Pflugerville,Hawks,5A DI,District 12-5A DI,Navy,Silver,#002D62,#C0C0C0,TRUE
+459,43,2,63,Weiss,Pflugerville,Wolves,5A DI,District 12-5A DI,Crimson,Silver,#9E1B32,#C0C0C0,TRUE
+460,43,2,64,Anderson,Austin,Trojans,5A DI,District 13-5A DI,Royal,Gold,#0033A0,#FFD700,TRUE
+461,43,2,64,McCallum,Austin,Knights,5A DI,District 13-5A DI,Blue,Gray,#00539B,#808080,TRUE
+462,43,2,64,Cedar Creek,Bastrop,Eagles,5A DI,District 13-5A DI,Columbia Blue,Black,#75AADB,#000000,TRUE
+463,43,2,64,Boerne Champion,Boerne,Chargers,5A DI,District 13-5A DI,Midnight Blue,Platinum,#191970,#E5E4E2,TRUE
+464,43,2,64,Smithson Valley,Spring Branch,Rangers,5A DI,District 13-5A DI,Navy,White,#002D62,#FFFFFF,TRUE
+465,43,2,64,Lehman,Kyle,Lobos,5A DI,District 13-5A DI,Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+466,43,2,64,Lockhart,Lockhart,Lions,5A DI,District 13-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+467,43,2,64,Manor,Manor,Mustangs,5A DI,District 13-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+468,43,2,64,Seguin,Seguin,Matadors,5A DI,District 13-5A DI,Gold,White,#FFD700,#FFFFFF,TRUE
+469,43,2,65,Medina Valley,Castroville,Panthers,5A DI,District 14-5A DI,Orange,Black,#F56600,#000000,TRUE
+470,43,2,65,C.C. Winn,Eagle Pass,Mavericks,5A DI,District 14-5A DI,Silver,Black,#C0C0C0,#000000,TRUE
+471,43,2,65,Martin,Laredo,Tigers,5A DI,District 14-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+472,43,2,65,J.W. Nixon,Laredo,Mustangs,5A DI,District 14-5A DI,Green,Gold,#00843D,#FFD700,TRUE
+473,43,2,65,John Jay,San Antonio,Mustangs,5A DI,District 14-5A DI,Blue,Silver,#00539B,#C0C0C0,TRUE
+474,43,2,65,MacArthur,San Antonio,Brahmas,5A DI,District 14-5A DI,Royal,White,#0033A0,#FFFFFF,TRUE
+475,43,2,65,Southside,San Antonio,Cardinals,5A DI,District 14-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+476,43,2,65,South San Antonio,San Antonio,Bobcats,5A DI,District 14-5A DI,Blue,White,#00539B,#FFFFFF,TRUE
+477,43,2,66,Hanna,Brownsville,Golden Eagles,5A DI,District 15-5A DI,Brown,Gold,#8B4513,#FFD700,TRUE
+478,43,2,66,Rivera,Brownsville,Raiders,5A DI,District 15-5A DI,Red,Silver,#C8102E,#C0C0C0,TRUE
+479,43,2,66,Carroll,Corpus Christi,Tigers,5A DI,District 15-5A DI,Navy Blue,Carolina Blue,#062D6F,#7EC0EB,TRUE
+480,43,2,66,Flour Bluff,Corpus Christi,Hornets,5A DI,District 15-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+481,43,2,66,Veterans Memorial,Corpus Christi,Eagles,5A DI,District 15-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+482,43,2,66,Harlingen South,Harlingen,Hawks,5A DI,District 15-5A DI,Forest Green,Orange,#006B3F,#F56600,TRUE
+483,43,2,66,Weslaco East,Weslaco,Wildcats,5A DI,District 15-5A DI,Purple,Black,#512888,#000000,TRUE
+484,43,2,67,Donna North,Donna,Chiefs,5A DI,District 16-5A DI,Maroon,Black,#800000,#000000,TRUE
+485,43,2,67,Palmview,La Joya,Lobos,5A DI,District 16-5A DI,Red,Black,#C8102E,#000000,TRUE
+486,43,2,67,McAllen,McAllen,Bulldogs,5A DI,District 16-5A DI,Purple,Gold,#652E8D,#F4C01E,TRUE
+487,43,2,67,Memorial,McAllen,Mustangs,5A DI,District 16-5A DI,Columbia Blue,Gold,#75AADB,#FFD700,TRUE
+488,43,2,67,Nikki Rowe,McAllen,Warriors,5A DI,District 16-5A DI,Forest Green,Gold,#006B3F,#FFD700,TRUE
+489,43,2,67,Mission,Mission,Eagles,5A DI,District 16-5A DI,Maroon,White,#800000,#FFFFFF,TRUE
+490,43,2,67,PSJA Memorial,Pharr,Wolverines,5A DI,District 16-5A DI,Green,Black,#00843D,#000000,TRUE
+491,43,2,67,Rio Grande City,Rio Grande City,Rattlers,5A DI,District 16-5A DI,Red,White,#C8102E,#FFFFFF,TRUE
+492,43,3,68,Canutillo,Canutillo,Eagles,5A DII,District 1-5A DII,Orange,White,#F56600,#FFFFFF,TRUE
+493,43,3,68,El Paso,El Paso,Tigers,5A DII,District 1-5A DII,Orange,Black,#F56600,#000000,TRUE
+494,43,3,68,Burges,El Paso,Mustangs,5A DII,District 1-5A DII,Purple,Gold,#512888,#FFD700,TRUE
+495,43,3,68,Chapin,El Paso,Huskies,5A DII,District 1-5A DII,Navy,Columbia Blue,#002D62,#75AADB,TRUE
+496,43,3,68,Del Valle,El Paso,Conquistadors,5A DII,District 1-5A DII,Blue,Silver,#00539B,#C0C0C0,TRUE
+497,43,3,68,Jefferson,El Paso,Foxes,5A DII,District 1-5A DII,Scarlet,Silver,#C8102E,#C0C0C0,TRUE
+498,43,3,69,Abilene Cooper,Abilene,Cougars,5A DII,District 2-5A DII,Blue,Red,#00539B,#C8102E,TRUE
+499,43,3,69,Wylie,Abilene,Bulldogs,5A DII,District 2-5A DII,Purple,Gold,#512888,#FFD700,TRUE
+500,43,3,69,Palo Duro,Amarillo,Dons,5A DII,District 2-5A DII,Royal,White,#0033A0,#FFFFFF,TRUE
+501,43,3,69,Lubbock Cooper,Lubbock,Pirates,5A DII,District 2-5A DII,Red,Black,#C8102E,#000000,TRUE
+502,43,3,69,Coronado,Lubbock,Mustangs,5A DII,District 2-5A DII,Scarlet,Gold,#C8102E,#FFD700,TRUE
+503,43,3,69,Legacy,Wichita Falls,Leopards,5A DII,District 2-5A DII,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+504,43,3,69,Memorial,Wichita Falls,Mavericks,5A DII,District 2-5A DII,Navy,Red,#002D62,#C8102E,TRUE
+505,43,3,70,Argyle,Argyle,Eagles,5A DII,District 3-5A DII,Red,Black,#C8102E,#000000,TRUE
+506,43,3,70,Heritage,Colleyville,Panthers,5A DII,District 3-5A DII,Scarlet,Black,#C8102E,#000000,TRUE
+507,43,3,70,Eagle Mountain,Fort Worth,Knights,5A DII,District 3-5A DII,Old Gold,Black,#A8860D,#000000,TRUE
+508,43,3,70,Grapevine,Grapevine,Mustangs,5A DII,District 3-5A DII,Royal,Red,#0033A0,#C8102E,TRUE
+509,43,3,70,The Colony,Lewisville,Cougars,5A DII,District 3-5A DII,Gold,Black,#FFD700,#000000,TRUE
+510,43,3,70,Lovejoy,Lucas,Leopards,5A DII,District 3-5A DII,Red,Silver,#C8102E,#C0C0C0,TRUE
+511,43,3,70,Community,Nevada,Braves,5A DII,District 3-5A DII,Royal,Gold,#0033A0,#FFD700,TRUE
+512,43,3,71,Anna,Anna,Coyotes,5A DII,District 4-5A DII,Purple,White,#512888,#FFFFFF,TRUE
+513,43,3,71,Celina,Celina,Bobcats,5A DII,District 4-5A DII,Orange,White,#F56600,#FFFFFF,TRUE
+514,43,3,71,Denison,Denison,Yellow Jackets,5A DII,District 4-5A DII,Gold,Black,#FFD700,#000000,TRUE
+515,43,3,71,Frisco,Frisco,Raccoons,5A DII,District 4-5A DII,Royal,Gold,#0033A0,#FFD700,TRUE
+516,43,3,71,Emerson,Frisco,Mavericks,5A DII,District 4-5A DII,Dark Blue,Light Blue,#002D62,#7BAFD4,TRUE
+517,43,3,71,Independence,Frisco,Knights,5A DII,District 4-5A DII,Purple,White,#512888,#FFFFFF,TRUE
+518,43,3,71,Memorial,Frisco,Warriors,5A DII,District 4-5A DII,Gold,Black,#FFD700,#000000,TRUE
+519,43,3,71,Panther Creek,Frisco,Panthers,5A DII,District 4-5A DII,Silver,Black,#C0C0C0,#000000,TRUE
+520,43,3,71,Richland,Prosper,Raiders,5A DII,District 4-5A DII,Purple,Gray,#512888,#808080,TRUE
+521,43,3,72,Adamson,Dallas,Leopards,5A DII,District 5-5A DII,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+522,43,3,72,Hillcrest,Dallas,Panthers,5A DII,District 5-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+523,43,3,72,Jefferson,Dallas,Patriots,5A DII,District 5-5A DII,Cardinal,Blue,#C41E3A,#00539B,TRUE
+524,43,3,72,Molina,Dallas,Jaguars,5A DII,District 5-5A DII,Teal,Black,#008C95,#000000,TRUE
+525,43,3,72,Samuell,Dallas,Spartans,5A DII,District 5-5A DII,Royal,Gold,#0033A0,#FFD700,TRUE
+526,43,3,72,Seagoville,Dallas,Dragons,5A DII,District 5-5A DII,Royal,White,#0033A0,#FFFFFF,TRUE
+527,43,3,72,South Oak Cliff,Dallas,Golden Bears,5A DII,District 5-5A DII,Gold,White,#FFD700,#FFFFFF,TRUE
+528,43,3,72,Wilson,Dallas,Wildcats,5A DII,District 5-5A DII,Red,Gray,#C8102E,#808080,TRUE
+529,43,3,72,Poteet,Mesquite,Pirates,5A DII,District 5-5A DII,Green,White,#00843D,#FFFFFF,TRUE
+530,43,3,73,Greenville,Greenville,Lions,5A DII,District 6-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+531,43,3,73,Hallsville,Hallsville,Bobcats,5A DII,District 6-5A DII,Purple,Gold,#512888,#FFD700,TRUE
+532,43,3,73,Marshall,Marshall,Mavericks,5A DII,District 6-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+533,43,3,73,Mount Pleasant,Mount Pleasant,Tigers,5A DII,District 6-5A DII,Gold,Black,#FFD700,#000000,TRUE
+534,43,3,73,Nacogdoches,Nacogdoches,Dragons,5A DII,District 6-5A DII,Gold,Black,#FFD700,#000000,TRUE
+535,43,3,73,Terrell,Terrell,Tigers,5A DII,District 6-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+536,43,3,73,Texas,Texarkana,Tigers,5A DII,District 6-5A DII,Texas Orange,White,#BF5700,#FFFFFF,TRUE
+537,43,3,73,Whitehouse,Whitehouse,Wildcats,5A DII,District 6-5A DII,Maroon,White,#800000,#FFFFFF,TRUE
+538,43,3,74,Seguin,Arlington,Cougars,5A DII,District 7-5A DII,Blue,Black,#00539B,#000000,TRUE
+539,43,3,74,Burleson,Burleson,Elks,5A DII,District 7-5A DII,Red,Black,#C8102E,#000000,TRUE
+540,43,3,74,Corsicana,Corsicana,Tigers,5A DII,District 7-5A DII,Blue,Gold,#00539B,#FFD700,TRUE
+541,43,3,74,Ennis,Ennis,Lions,5A DII,District 7-5A DII,Maroon,White,#800000,#FFFFFF,TRUE
+542,43,3,74,Everman,Everman,Bulldogs,5A DII,District 7-5A DII,Purple,Gold,#512888,#FFD700,TRUE
+543,43,3,74,Joshua,Joshua,Owls,5A DII,District 7-5A DII,Blue,White,#00539B,#FFFFFF,TRUE
+544,43,3,74,Timberview,Mansfield,Wolves,5A DII,District 7-5A DII,Maroon,Silver,#800000,#C0C0C0,TRUE
+545,43,3,74,Heritage,Midlothian,Jaguars,5A DII,District 7-5A DII,Red,Blue,#C8102E,#00539B,TRUE
+546,43,3,75,Belton,Belton,Tigers,5A DII,District 8-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+547,43,3,75,Brenham,Brenham,Cubs,5A DII,District 8-5A DII,Green,White,#00843D,#FFFFFF,TRUE
+548,43,3,75,Rudder,Bryan,Rangers,5A DII,District 8-5A DII,Blue,Green,#00539B,#00843D,TRUE
+549,43,3,75,Ellison,Killeen,Eagles,5A DII,District 8-5A DII,Kelly Green,White,#00843D,#FFFFFF,TRUE
+550,43,3,75,Waco,Waco,Lions,5A DII,District 8-5A DII,Gray,Red,#808080,#C8102E,TRUE
+551,43,3,75,University,Waco,Trojans,5A DII,District 8-5A DII,Purple,White,#512888,#FFFFFF,TRUE
+552,43,3,76,Spring Woods,Houston,Tigers,5A DII,District 9-5A DII,Gold,Black,#FFD700,#000000,TRUE
+553,43,3,76,Humble Kingwood Park,Houston,Panthers,5A DII,District 9-5A DII,Forest Green,Black,#006B3F,#000000,TRUE
+554,43,3,76,Huntsville,Huntsville,Hornets,5A DII,District 9-5A DII,Forest Green,White,#006B3F,#FFFFFF,TRUE
+555,43,3,76,Montgomery,Montgomery,Bears,5A DII,District 9-5A DII,Purple,Gold,#512888,#FFD700,TRUE
+556,43,3,76,Lake Creek,Montgomery,Lions,5A DII,District 9-5A DII,Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+557,43,3,76,Porter,New Caney,Spartans,5A DII,District 9-5A DII,Red,Vegas Gold,#C8102E,#C5B358,TRUE
+558,43,3,76,West Fork,New Caney,Gators,5A DII,District 9-5A DII,Dark Green,Silver,#006400,#C0C0C0,TRUE
+559,43,3,76,Splendora,Splendora,Wildcats,5A DII,District 9-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+560,43,3,77,Lee,Baytown,Ganders,5A DII,District 10-5A DII,Maroon,White,#800000,#FFFFFF,TRUE
+561,43,3,77,Dayton,Dayton,Broncos,5A DII,District 10-5A DII,Purple,White,#512888,#FFFFFF,TRUE
+562,43,3,77,Galena Park,Galena Park,Yellow Jackets,5A DII,District 10-5A DII,Gold,Black,#FFD700,#000000,TRUE
+563,43,3,77,Nederland,Nederland,Bulldogs,5A DII,District 10-5A DII,Gold,Black,#FFD700,#000000,TRUE
+564,43,3,77,Port Neches-Groves,Port Neches,Indians,5A DII,District 10-5A DII,Purple,White,#512888,#FFFFFF,TRUE
+565,43,3,77,Santa Fe,Santa Fe,Indians,5A DII,District 10-5A DII,Kelly Green,Gold,#00843D,#FFD700,TRUE
+566,43,3,77,Texas City,Texas City,Stingarees,5A DII,District 10-5A DII,Orange,Black,#F56600,#000000,TRUE
+567,43,3,78,Crawford,Sugar Land,Chargers,5A DII,District 11-5A DII,Blue,Gray,#00539B,#808080,TRUE
+568,43,3,78,Kempner,Sugar Land,Cougars,5A DII,District 11-5A DII,Maroon,Silver,#800000,#C0C0C0,TRUE
+569,43,3,78,Marshall,Missouri City,Buffalos,5A DII,District 11-5A DII,Yellow,Black,#FFD700,#000000,TRUE
+570,43,3,78,Tomas,Richmond,Gators,5A DII,District 11-5A DII,Green,White,#00843D,#FFFFFF,TRUE
+571,43,3,78,Lamar Cons,Rosenberg,Mustangs,5A DII,District 11-5A DII,Blue,Silver,#00539B,#C0C0C0,TRUE
+572,43,3,78,Terry,Rosenberg,Rangers,5A DII,District 11-5A DII,Red,Black,#C8102E,#000000,TRUE
+573,43,3,78,Victoria West,Victoria,Warriors,5A DII,District 11-5A DII,Red,Silver,#C8102E,#C0C0C0,TRUE
+574,43,3,79,Crockett,Austin,Cougars,5A DII,District 12-5A DII,Brown,Gold,#8B4513,#FFD700,TRUE
+575,43,3,79,LASA,Austin,Raptors,5A DII,District 12-5A DII,Navy Blue,White,#002D62,#FFFFFF,TRUE
+576,43,3,79,Navarro,Austin,Vikings,5A DII,District 12-5A DII,Gold,Black,#FFD700,#000000,TRUE
+577,43,3,79,Bastrop,Bastrop,Bears,5A DII,District 12-5A DII,Maroon,White,#800000,#FFFFFF,TRUE
+578,43,3,79,Elgin,Elgin,Wildcats,5A DII,District 12-5A DII,Purple,White,#512888,#FFFFFF,TRUE
+579,43,3,79,Pflugerville,Pflugerville,Panthers,5A DII,District 12-5A DII,Royal,Yellow,#0033A0,#FFD700,TRUE
+580,43,3,80,Boerne,Boerne,Greyhounds,5A DII,District 13-5A DII,Purple,White,#512888,#FFFFFF,TRUE
+581,43,3,80,Legacy Ranch,Leander,Wranglers,5A DII,District 13-5A DII,Legacy Blue,Navy Blue,#1E63B0,#002D62,TRUE
+582,43,3,80,Liberty Hill,Liberty Hill,Panthers,5A DII,District 13-5A DII,Purple,Gold,#512888,#FFD700,TRUE
+583,43,3,80,New Braunfels,New Braunfels,Unicorns,5A DII,District 13-5A DII,Blue,White,#00539B,#FFFFFF,TRUE
+584,43,3,80,Long Creek,New Braunfels,Dragons,5A DII,District 13-5A DII,Navy Blue,Dark Green,#002D62,#006400,TRUE
+585,43,3,80,Alamo Heights,San Antonio,Mules,5A DII,District 13-5A DII,Gold,Blue,#FFD700,#00539B,TRUE
+586,43,3,80,Veterans Memorial,San Antonio,Patriots,5A DII,District 13-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+587,43,3,81,Brackenridge,San Antonio,Eagles,5A DII,District 14-5A DII,Purple,White,#512888,#FFFFFF,TRUE
+588,43,3,81,Burbank,San Antonio,Bulldogs,5A DII,District 14-5A DII,Orange,White,#F56600,#FFFFFF,TRUE
+589,43,3,81,Edison,San Antonio,Bears,5A DII,District 14-5A DII,Gold,Black,#FFD700,#000000,TRUE
+590,43,3,81,Harlandale,San Antonio,Indians,5A DII,District 14-5A DII,Gold,Maroon,#FFD700,#800000,TRUE
+591,43,3,81,Highlands,San Antonio,Owls,5A DII,District 14-5A DII,Maroon,White,#800000,#FFFFFF,TRUE
+592,43,3,81,Sam Houston,San Antonio,Hurricanes,5A DII,District 14-5A DII,Green,Orange,#00843D,#F56600,TRUE
+593,43,3,81,Jefferson,San Antonio,Mustangs,5A DII,District 14-5A DII,Royal,Red,#0033A0,#C8102E,TRUE
+594,43,3,81,Lanier,San Antonio,Voks,5A DII,District 14-5A DII,Royal,Gray,#0033A0,#808080,TRUE
+595,43,3,81,McCollum,San Antonio,Cowboys,5A DII,District 14-5A DII,Green,Gold,#00843D,#FFD700,TRUE
+596,43,3,82,Lopez,Brownsville,Lobos,5A DII,District 15-5A DII,Navy,Gold,#002D62,#FFD700,TRUE
+597,43,3,82,Pace,Brownsville,Vikings,5A DII,District 15-5A DII,Green,White,#00843D,#FFFFFF,TRUE
+598,43,3,82,Porter,Brownsville,Cowboys,5A DII,District 15-5A DII,Blue,Silver,#00539B,#C0C0C0,TRUE
+599,43,3,82,Ray,Corpus Christi,Texans,5A DII,District 15-5A DII,Scarlet,Silver,#C8102E,#C0C0C0,TRUE
+600,43,3,82,Donna,Donna,Redskins,5A DII,District 15-5A DII,Maroon,Gold,#800000,#FFD700,TRUE
+601,43,3,82,Gregory-Portland,Portland,Wildcats,5A DII,District 15-5A DII,Red,Blue,#C8102E,#00539B,TRUE
+602,43,3,82,Mercedes,Mercedes,Tigers,5A DII,District 15-5A DII,Orange,White,#F56600,#FFFFFF,TRUE
+603,43,3,83,Juarez-Lincoln,La Joya,Huskies,5A DII,District 16-5A DII,Red,Silver,#C8102E,#C0C0C0,TRUE
+604,43,3,83,Cigarroa,Laredo,Toros,5A DII,District 16-5A DII,Silver,Blue,#C0C0C0,#00539B,TRUE
+605,43,3,83,Sharyland,Mission,Rattlers,5A DII,District 16-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+606,43,3,83,Veterans Memorial,Mission,Patriots,5A DII,District 16-5A DII,Royal,Red,#0033A0,#C8102E,TRUE
+607,43,3,83,PSJA Southwest,Pharr,Javelinas,5A DII,District 16-5A DII,Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+608,43,3,83,Roma,Roma,Gladiators,5A DII,District 16-5A DII,Red,White,#C8102E,#FFFFFF,TRUE
+609,43,3,83,Pioneer,Sharyland,Diamondbacks,5A DII,District 16-5A DII,Red,Charcoal Gray,#C8102E,#36454F,TRUE
+703,43,4,100,Andress,El Paso,Golden Eagles,4A-D1,District 1-4A-D1,Maroon,Gold,#800000,#FFD700,TRUE
+704,43,4,100,Austin,El Paso,Panthers,4A-D1,District 1-4A-D1,Brown,Gold,#4F311C,#C8880A,TRUE
+705,43,4,100,Riverside,El Paso,Rangers,4A-D1,District 1-4A-D1,Orange,White,#D5350B,#FFFFFF,TRUE
+706,43,4,100,San Elizario,San Elizario,Eagles,4A-D1,District 1-4A-D1,Royal Blue,Gold,#022C66,#C8880A,TRUE
+707,43,4,100,Ysleta,El Paso,Indians,4A-D1,District 1-4A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+708,43,4,101,Canyon,Canyon,Eagles,4A-D1,District 2-4A-D1,Purple,White,#800080,#FFFFFF,TRUE
+709,43,4,101,Dumas,Dumas,Demons,4A-D1,District 2-4A-D1,Orange,Black,#CC4E10,#222222,TRUE
+710,43,4,101,Hereford,Hereford,Whitefaces,4A-D1,District 2-4A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+711,43,4,101,Pampa,Pampa,Harvesters,4A-D1,District 2-4A-D1,Green,Gold,#00824B,#C8880A,TRUE
+712,43,4,101,Randall,Amarillo,Raiders,4A-D1,District 2-4A-D1,Silver,Black,#737272,#222222,TRUE
+713,43,4,101,West Plains,Amarillo,Wolves,4A-D1,District 2-4A-D1,Navy Blue,Carolina Blue,#022C66,#046DFF,TRUE
+714,43,4,102,Andrews,Andrews,Mustangs,4A-D1,District 3-4A-D1,Gold,Black,#C8880A,#222222,TRUE
+715,43,4,102,Greenwood,Midland,Rangers,4A-D1,District 3-4A-D1,Navy Blue,White,#022C66,#FFFFFF,TRUE
+716,43,4,102,Lake View,San Angelo,Chiefs,4A-D1,District 3-4A-D1,Blue,White,#0033A0,#FFFFFF,TRUE
+717,43,4,102,Plainview,Plainview,Bulldogs,4A-D1,District 3-4A-D1,Red,Blue,#CC0022,#034CB2,TRUE
+718,43,4,103,Alvarado,Alvarado,Indians,4A-D1,District 4-4A-D1,Purple,Old Gold,#754ACC,#C8880A,TRUE
+719,43,4,103,Aubrey,Aubrey,Chaparrals,4A-D1,District 4-4A-D1,Red,Navy Blue,#CC0022,#022C66,TRUE
+720,43,4,103,Castleberry,River Oaks,Lions,4A-D1,District 4-4A-D1,Blue,Red,#0033A0,#C8102E,TRUE
+721,43,4,103,Decatur,Decatur,Eagles,4A-D1,District 4-4A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+722,43,4,103,Godley,Godley,Wildcats,4A-D1,District 4-4A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+723,43,4,103,Lake Dallas,Lake Dallas,Falcons,4A-D1,District 4-4A-D1,Green,White,#00843D,#FFFFFF,TRUE
+724,43,4,103,Ranchview,Irving,Wolves,4A-D1,District 4-4A-D1,Navy Blue,Gray,#022C66,#454444,TRUE
+725,43,4,103,Springtown,Springtown,Porcupines,4A-D1,District 4-4A-D1,Orange,Black,#CC4E10,#222222,TRUE
+726,43,4,104,Benbrook,Benbrook,Bobcats,4A-D1,District 5-4A-D1,Green,Yellow,#00824B,#FFC005,TRUE
+727,43,4,104,Carter-Riverside,Fort Worth,Eagles,4A-D1,District 5-4A-D1,Red,Royal Blue,#CC0022,#022C66,TRUE
+728,43,4,104,Diamond Hill-Jarvis,Fort Worth,Eagles,4A-D1,District 5-4A-D1,Scarlet Red,Black,#CC0022,#222222,TRUE
+729,43,4,104,Dunbar,Fort Worth,Wildcats,4A-D1,District 5-4A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+730,43,4,104,Eastern Hills,Fort Worth,Highlanders,4A-D1,District 5-4A-D1,Blue,Gray,#034CB2,#454444,TRUE
+731,43,4,104,Kennedale,Kennedale,Wildcats,4A-D1,District 5-4A-D1,Green,Black,#00824B,#222222,TRUE
+732,43,4,104,Southwest,Fort Worth,Raiders,4A-D1,District 5-4A-D1,Cardinal Red,Blue,#CC0022,#034CB2,TRUE
+733,43,4,104,Western Hills,Fort Worth,Cougars,4A-D1,District 5-4A-D1,Green,Gold,#00824B,#C8880A,TRUE
+734,43,4,105,Carter,Dallas,Cowboys,4A-D1,District 6-4A-D1,Scarlet Red,Columbia Blue,#CC0022,#046DFF,TRUE
+735,43,4,105,Conrad,Dallas,Chargers,4A-D1,District 6-4A-D1,Royal Blue,Old Gold,#022C66,#C8880A,TRUE
+736,43,4,105,Kimball,Dallas,Knights,4A-D1,District 6-4A-D1,Navy Blue,Scarlet Red,#022C66,#CC0022,TRUE
+737,43,4,105,Lincoln,Dallas,Tigers,4A-D1,District 6-4A-D1,Purple,White,#754ACC,#FFFFFF,TRUE
+738,43,4,105,North Dallas,Dallas,Bulldogs,4A-D1,District 6-4A-D1,Orange,White,#D5350B,#FFFFFF,TRUE
+739,43,4,105,Pinkston,Dallas,Vikings,4A-D1,District 6-4A-D1,Gold,Black,#C8880A,#222222,TRUE
+740,43,4,105,Roosevelt,Dallas,Mustangs,4A-D1,District 6-4A-D1,Columbia Blue,White,#046DFF,#FFFFFF,TRUE
+741,43,4,105,Spruce,Dallas,Timberwolves,4A-D1,District 6-4A-D1,Scarlet Red,Royal Blue,#CC0022,#022C66,TRUE
+742,43,4,105,Wilmer-Hutchins,Dallas,Eagles,4A-D1,District 6-4A-D1,Royal Blue,Columbia Blue,#034CB2,#046DFF,TRUE
+743,43,4,106,Caddo Mills,Caddo Mills,Foxes,4A-D1,District 7-4A-D1,Green,White,#00824B,#FFFFFF,TRUE
+744,43,4,106,Ferris,Ferris,Yellow Jackets,4A-D1,District 7-4A-D1,Orange,Black,#F56600,#000000,TRUE
+745,43,4,106,Kaufman,Kaufman,Lions,4A-D1,District 7-4A-D1,Gold,Black,#C8880A,#222222,TRUE
+746,43,4,106,Life Waxahachie,Waxahachie,Mustangs,4A-D1,District 7-4A-D1,Blue,Red,#034CB2,#CC0022,TRUE
+747,43,4,106,Mabank,Mabank,Panthers,4A-D1,District 7-4A-D1,Kelly Green,White,#00824B,#FFFFFF,TRUE
+748,43,4,106,Paris,Paris,Wildcats,4A-D1,District 7-4A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+749,43,4,106,Sulphur Springs,Sulphur Springs,Wildcats,4A-D1,District 7-4A-D1,Royal Blue,Gold,#022C66,#C8880A,TRUE
+750,43,4,107,Bullard,Bullard,Panthers,4A-D1,District 8-4A-D1,Red,Blue,#CC0022,#034CB2,TRUE
+751,43,4,107,Chapel Hill,Tyler,Bulldogs,4A-D1,District 8-4A-D1,Blue,Gold,#034CB2,#C8880A,TRUE
+752,43,4,107,Henderson,Henderson,Lions,4A-D1,District 8-4A-D1,Blue,Red,#034CB2,#CC0022,TRUE
+753,43,4,107,Jacksonville,Jacksonville,Indians,4A-D1,District 8-4A-D1,Royal Blue,Gold,#022C66,#C8880A,TRUE
+754,43,4,107,Kilgore,Kilgore,Bulldogs,4A-D1,District 8-4A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+755,43,4,107,Lindale,Lindale,Eagles,4A-D1,District 8-4A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+756,43,4,107,Palestine,Palestine,Wildcats,4A-D1,District 8-4A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+757,43,4,107,Pine Tree,Longview,Pirates,4A-D1,District 8-4A-D1,Royal Blue,Gold,#022C66,#C8880A,TRUE
+758,43,4,108,Bridge City,Bridge City,Cardinals,4A-D1,District 9-4A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+759,43,4,108,Hargrave,Huffman,Falcons,4A-D1,District 9-4A-D1,Red,Black,#CC0022,#222222,TRUE
+760,43,4,108,Liberty,Liberty,Panthers,4A-D1,District 9-4A-D1,Gold,Black,#C8880A,#222222,TRUE
+761,43,4,108,Little Cypress-Mauriceville,Orange,Bears,4A-D1,District 9-4A-D1,Green,Gold,#00824B,#C8880A,TRUE
+762,43,4,108,Livingston,Livingston,Lions,4A-D1,District 9-4A-D1,Green,White,#00824B,#FFFFFF,TRUE
+763,43,4,108,Lumberton,Lumberton,Raiders,4A-D1,District 9-4A-D1,Columbia Blue,Silver,#046DFF,#737272,TRUE
+764,43,4,108,Vidor,Vidor,Pirates,4A-D1,District 9-4A-D1,Gold,Black,#C8880A,#222222,TRUE
+765,43,4,109,Austin,Houston,Mustangs,4A-D1,District 10-4A-D1,Green,White,#00824B,#FFFFFF,TRUE
+766,43,4,109,Harmony School of Innovation,Sugar Land,Mustangs,4A-D1,District 10-4A-D1,Blue,Red,#034CB2,#CC0022,TRUE
+767,43,4,109,Northside,Houston,Panthers,4A-D1,District 10-4A-D1,Purple,Gray,#754ACC,#454444,TRUE
+768,43,4,109,Stafford,Stafford,Spartans,4A-D1,District 10-4A-D1,Gold,Red,#C8880A,#CC0022,TRUE
+769,43,4,109,Sterling,Houston,Raiders,4A-D1,District 10-4A-D1,Navy Blue,Blue,#002D62,#0033A0,TRUE
+770,43,4,109,Willowridge,Houston,Eagles,4A-D1,District 10-4A-D1,Blue,Silver,#0033A0,#C0C0C0,TRUE
+771,43,4,110,Bay City,Bay City,Blackcats,4A-D1,District 11-4A-D1,Royal Blue,Gold,#022C66,#C8880A,TRUE
+772,43,4,110,Columbia,West Columbia,Roughnecks,4A-D1,District 11-4A-D1,Maroon,White,#800000,#FFFFFF,TRUE
+773,43,4,110,El Campo,El Campo,Ricebirds,4A-D1,District 11-4A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+774,43,4,110,Navasota,Navasota,Rattlers,4A-D1,District 11-4A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+775,43,4,110,Needville,Needville,Blue Jays,4A-D1,District 11-4A-D1,Blue,White,#0033A0,#FFFFFF,TRUE
+776,43,4,110,Royal,Brookshire,Falcons,4A-D1,District 11-4A-D1,Royal Blue,Scarlet Red,#022C66,#CC0022,TRUE
+777,43,4,110,Sealy,Sealy,Tigers,4A-D1,District 11-4A-D1,Gold,Black,#C8880A,#222222,TRUE
+778,43,4,111,Burnet,Burnet,Bulldogs,4A-D1,District 12-4A-D1,Kelly Green,White,#00824B,#FFFFFF,TRUE
+779,43,4,111,China Spring,China Spring,Cougars,4A-D1,District 12-4A-D1,Columbia Blue,White,#046DFF,#FFFFFF,TRUE
+780,43,4,111,Jarrell,Jarrell,Cougars,4A-D1,District 12-4A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+781,43,4,111,Lampasas,Lampasas,Badgers,4A-D1,District 12-4A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+782,43,4,111,Marble Falls,Marble Falls,Mustangs,4A-D1,District 12-4A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+783,43,4,111,Stephenville,Stephenville,Yellowjackets,4A-D1,District 12-4A-D1,Navy Blue,Gold,#022C66,#C8880A,TRUE
+784,43,4,112,Canyon Lake,Fischer,Hawks,4A-D1,District 13-4A-D1,Forest Green,Vegas Gold,#00341E,#C8880A,TRUE
+785,43,4,112,Davenport,San Antonio,Wolves,4A-D1,District 13-4A-D1,Maroon,Gray,#8F0018,#454444,TRUE
+786,43,4,112,Fredericksburg,Fredericksburg,Battlin' Billies,4A-D1,District 13-4A-D1,Red,White,#C8102E,#FFFFFF,TRUE
+787,43,4,112,LBJ Austin,Austin,Jaguars,4A-D1,District 13-4A-D1,Purple,White,#754ACC,#FFFFFF,TRUE
+788,43,4,112,Northeast Early College,Austin,Raiders,4A-D1,District 13-4A-D1,Carolina Blue,White,#046DFF,#FFFFFF,TRUE
+789,43,4,112,Taylor,Taylor,Ducks,4A-D1,District 13-4A-D1,Dark Green,White,#005B34,#FFFFFF,TRUE
+790,43,4,112,Tivy,Kerrville,Antlers,4A-D1,District 13-4A-D1,Royal Blue,Gold,#034CB2,#C8880A,TRUE
+791,43,4,112,Travis,Austin,Rebels,4A-D1,District 13-4A-D1,Red,Gray,#CC0022,#454444,TRUE
+792,43,4,113,Creek View,Castroville,Cougars,4A-D1,District 14-4A-D1,Baby Blue,Black,#89CFF0,#000000,TRUE
+793,43,4,113,Floresville,Floresville,Tigers,4A-D1,District 14-4A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+794,43,4,113,Kennedy,San Antonio,Rockets,4A-D1,District 14-4A-D1,Green,White,#00843D,#FFFFFF,TRUE
+795,43,4,113,La Vernia,La Vernia,Bears,4A-D1,District 14-4A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+796,43,4,113,Pleasanton,Pleasanton,Eagles,4A-D1,District 14-4A-D1,Kelly Green,White,#00824B,#FFFFFF,TRUE
+797,43,4,113,Somerset,Somerset,Bulldogs,4A-D1,District 14-4A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+798,43,4,113,Uvalde,Uvalde,Coyotes,4A-D1,District 14-4A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+799,43,4,114,Calallen,Corpus Christi,Wildcats,4A-D1,District 15-4A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+800,43,4,114,Calhoun,Port Lavaca,Sandcrabs,4A-D1,District 15-4A-D1,Gold,Black,#C8880A,#222222,TRUE
+801,43,4,114,Jones,Beeville,Trojans,4A-D1,District 15-4A-D1,Orange,White,#CC4E10,#FFFFFF,TRUE
+802,43,4,114,King,Corpus Christi,Mustangs,4A-D1,District 15-4A-D1,Forest Green,White,#00341E,#FFFFFF,TRUE
+803,43,4,114,Miller,Corpus Christi,Buccaneers,4A-D1,District 15-4A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+804,43,4,114,Moody,Corpus Christi,Trojans,4A-D1,District 15-4A-D1,Blue,Gold,#0033A0,#FFD700,TRUE
+805,43,4,114,Tuloso-Midway,Corpus Christi,Warriors,4A-D1,District 15-4A-D1,Maroon,Gold,#8F0018,#C8880A,TRUE
+806,43,4,115,Alice,Alice,Coyotes,4A-D1,District 16-4A-D1,Burnt Orange,White,#CC4E10,#FFFFFF,TRUE
+807,43,4,115,Edcouch-Elsa,Edcouch,Yellow Jackets,4A-D1,District 16-4A-D1,Old Gold,Black,#CFB53B,#000000,TRUE
+808,43,4,115,Hidalgo,Hidalgo,Pirates,4A-D1,District 16-4A-D1,Navy Blue,Gold,#002D62,#FFD700,TRUE
+809,43,4,115,Valley View,Pharr,Tigers,4A-D1,District 16-4A-D1,Royal Blue,Gold,#022C66,#C8880A,TRUE
+810,43,4,115,Zapata,Zapata,Hawks,4A-D1,District 16-4A-D1,Maroon,Vegas Gold,#8F0018,#C8880A,TRUE
+811,43,5,116,Bowie,El Paso,Bears,4A-D2,District 1-4A-D2,Royal Blue,White,#034CB2,#FFFFFF,TRUE
+812,43,5,116,Clint,Clint,Lions,4A-D2,District 1-4A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+813,43,5,116,Fabens,Fabens,Wildcats,4A-D2,District 1-4A-D2,Navy Blue,Gold,#022C66,#C8880A,TRUE
+814,43,5,116,Irvin,El Paso,Rockets,4A-D2,District 1-4A-D2,Red,Blue,#CC0022,#034CB2,TRUE
+815,43,5,116,Mountain View,Clint,Lobos,4A-D2,District 1-4A-D2,Navy Blue,Gray,#002D62,#808080,TRUE
+816,43,5,117,Big Spring,Big Spring,Steers,4A-D2,District 2-4A-D2,Vegas Gold,Black,#C8880A,#222222,TRUE
+817,43,5,117,Fort Stockton,Fort Stockton,Panthers,4A-D2,District 2-4A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+818,43,5,117,Monahans,Monahans,Loboes,4A-D2,District 2-4A-D2,Kelly Green,White,#00824B,#FFFFFF,TRUE
+819,43,5,117,Pecos,Pecos,Eagles,4A-D2,District 2-4A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+820,43,5,117,Seminole,Seminole,Indians,4A-D2,District 2-4A-D2,Gold,Black,#C8880A,#222222,TRUE
+821,43,5,117,Snyder,Snyder,Tigers,4A-D2,District 2-4A-D2,Gold,Black,#C8880A,#222222,TRUE
+822,43,5,118,Borger,Borger,Bulldogs,4A-D2,District 3-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+823,43,5,118,Estacado,Lubbock,Matadors,4A-D2,District 3-4A-D2,Blue,Silver,#034CB2,#454444,TRUE
+824,43,5,118,Levelland,Levelland,Lobos,4A-D2,District 3-4A-D2,Scarlet Red,Black,#CC0022,#222222,TRUE
+825,43,5,118,Liberty,Lubbock,Patriots,4A-D2,District 3-4A-D2,Navy Blue,White,#022C66,#FFFFFF,TRUE
+826,43,5,118,Perryton,Perryton,Rangers,4A-D2,District 3-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+827,43,5,119,Bridgeport,Bridgeport,Bulls,4A-D2,District 4-4A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+828,43,5,119,Brock,Brock,Eagles,4A-D2,District 4-4A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+829,43,5,119,Burkburnett,Burkburnett,Bulldogs,4A-D2,District 4-4A-D2,Orange,Black,#CC4E10,#222222,TRUE
+830,43,5,119,Graham,Graham,Steers,4A-D2,District 4-4A-D2,Red,Blue,#CC0022,#034CB2,TRUE
+831,43,5,119,Iowa Park,Iowa Park,Hawks,4A-D2,District 4-4A-D2,Green,White,#00824B,#FFFFFF,TRUE
+832,43,5,119,Mineral Wells,Mineral Wells,Rams,4A-D2,District 4-4A-D2,Red,Black,#CC0022,#222222,TRUE
+833,43,5,120,Glen Rose,Glen Rose,Tigers,4A-D2,District 5-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+834,43,5,120,Hillsboro,Hillsboro,Eagles,4A-D2,District 5-4A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+835,43,5,120,Kemp,Kemp,Yellow Jackets,4A-D2,District 5-4A-D2,Orange,White,#F56600,#FFFFFF,TRUE
+836,43,5,120,Venus,Venus,Bulldogs,4A-D2,District 5-4A-D2,Royal Blue,Gold,#022C66,#C8880A,TRUE
+837,43,5,121,Gainesville,Gainesville,Leopards,4A-D2,District 6-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+838,43,5,121,Krum,Krum,Bobcats,4A-D2,District 6-4A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+839,43,5,121,Lake Worth,Lake Worth,Bullfrogs,4A-D2,District 6-4A-D2,Hunter Green,Black,#005B34,#222222,TRUE
+840,43,5,121,Ponder,Ponder,Lions,4A-D2,District 6-4A-D2,Red,Gray,#CC0022,#454444,TRUE
+841,43,5,121,Sanger,Sanger,Indians,4A-D2,District 6-4A-D2,Gold,Purple,#C8880A,#754ACC,TRUE
+842,43,5,121,Van Alstyne,Van Alstyne,Panthers,4A-D2,District 6-4A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+843,43,5,122,Bonham,Bonham,Warriors,4A-D2,District 7-4A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+844,43,5,122,Farmersville,Farmersville,Farmers,4A-D2,District 7-4A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+845,43,5,122,Ford,Quinlan,Panthers,4A-D2,District 7-4A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+846,43,5,122,North Lamar,Paris,Panthers,4A-D2,District 7-4A-D2,Royal Blue,Gold,#022C66,#C8880A,TRUE
+847,43,5,122,Sunnyvale,Sunnyvale,Raiders,4A-D2,District 7-4A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+848,43,5,122,Wills Point,Wills Point,Tigers,4A-D2,District 7-4A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+849,43,5,123,Carthage,Carthage,Bulldogs,4A-D2,District 8-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+850,43,5,123,Center,Center,Roughriders,4A-D2,District 8-4A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+851,43,5,123,Gilmer,Gilmer,Buckeyes,4A-D2,District 8-4A-D2,Orange,Black,#CC4E10,#222222,TRUE
+852,43,5,123,Pittsburg,Pittsburg,Pirates,4A-D2,District 8-4A-D2,Vegas Gold,Black,#C8880A,#222222,TRUE
+853,43,5,123,Pleasant Grove,Texarkana,Hawks,4A-D2,District 8-4A-D2,Vegas Gold,Black,#C8880A,#222222,TRUE
+854,43,5,123,Spring Hill,Longview,Panthers,4A-D2,District 8-4A-D2,Royal Blue,White,#034CB2,#FFFFFF,TRUE
+855,43,5,124,Athens,Athens,Hornets,4A-D2,District 9-4A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+856,43,5,124,Brownsboro,Brownsboro,Bears,4A-D2,District 9-4A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+857,43,5,124,Canton,Canton,Eagles,4A-D2,District 9-4A-D2,Hunter Green,Black,#005B34,#222222,TRUE
+858,43,5,124,Madisonville,Madisonville,Mustangs,4A-D2,District 9-4A-D2,Red,Blue,#CC0022,#034CB2,TRUE
+859,43,5,124,Rusk,Rusk,Eagles,4A-D2,District 9-4A-D2,Scarlet Red,Black,#CC0022,#222222,TRUE
+860,43,5,124,Van,Van,Vandals,4A-D2,District 9-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+861,43,5,125,Hamshire-Fannett,Hamshire,Longhorns,4A-D2,District 10-4A-D2,Royal Blue,Vegas Gold,#022C66,#C8880A,TRUE
+862,43,5,125,Hardin-Jefferson,Sour Lake,Hawks,4A-D2,District 10-4A-D2,Red,Blue,#CC0022,#034CB2,TRUE
+863,43,5,125,Jasper,Jasper,Bulldogs,4A-D2,District 10-4A-D2,Crimson,White,#52000E,#FFFFFF,TRUE
+864,43,5,125,Shepherd,Shepherd,Pirates,4A-D2,District 10-4A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+865,43,5,125,Silsbee,Silsbee,Tigers,4A-D2,District 10-4A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+866,43,5,125,West Orange-Stark,Orange,Mustangs,4A-D2,District 10-4A-D2,Blue,Silver,#034CB2,#454444,TRUE
+867,43,5,126,Furr,Houston,Brahmas,4A-D2,District 11-4A-D2,Red,Black,#C8102E,#000000,TRUE
+868,43,5,126,Kashmere,Houston,Rams,4A-D2,District 11-4A-D2,Red,Blue,#CC0022,#034CB2,TRUE
+869,43,5,126,North Forest,Houston,Bulldogs,4A-D2,District 11-4A-D2,Vegas Gold,Black,#C8880A,#222222,TRUE
+870,43,5,126,Scarborough,Houston,Spartans,4A-D2,District 11-4A-D2,Orange,White,#CC4E10,#FFFFFF,TRUE
+871,43,5,126,Washington,Houston,Golden Eagles,4A-D2,District 11-4A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+872,43,5,126,Wheatley,Houston,Wildcats,4A-D2,District 11-4A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+873,43,5,126,Worthing,Houston,Colts,4A-D2,District 11-4A-D2,Kelly Green,Old Gold,#00824B,#C8880A,TRUE
+874,43,5,126,Yates,Houston,Lions,4A-D2,District 11-4A-D2,Crimson,Gold,#8F0018,#C8880A,TRUE
+875,43,5,127,Bellville,Bellville,Brahmas,4A-D2,District 12-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+876,43,5,127,Brazosport,Freeport,Exporters,4A-D2,District 12-4A-D2,Red,Royal Blue,#CC0022,#022C66,TRUE
+877,43,5,127,Harmony,Katy,Wildcats,4A-D2,District 12-4A-D2,Red,White,#C8102E,#FFFFFF,TRUE
+878,43,5,127,Hitchcock,Hitchcock,Bulldogs,4A-D2,District 12-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+879,43,5,127,La Grange,La Grange,Leopards,4A-D2,District 12-4A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+880,43,5,127,La Marque,La Marque,Cougars,4A-D2,District 12-4A-D2,Navy Blue,Gold,#022C66,#C8880A,TRUE
+881,43,5,128,Brownwood,Brownwood,Lions,4A-D2,District 13-4A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+882,43,5,128,Connally,Waco,Cadets,4A-D2,District 13-4A-D2,Blue,Gray,#034CB2,#454444,TRUE
+883,43,5,128,Gatesville,Gatesville,Hornets,4A-D2,District 13-4A-D2,Gold,Black,#C8880A,#222222,TRUE
+884,43,5,128,La Vega,Waco,Pirates,4A-D2,District 13-4A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+885,43,5,128,Robinson,Robinson,Rockets,4A-D2,District 13-4A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+886,43,5,128,Salado,Salado,Eagles,4A-D2,District 13-4A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+887,43,5,129,Achieve,Austin,Polar Bears,4A-D2,District 14-4A-D2,Purple,White,#5F259F,#FFFFFF,TRUE
+888,43,5,129,Eastside Early College,Austin,Panthers,4A-D2,District 14-4A-D2,Black,Silver,#222222,#737272,TRUE
+889,43,5,129,Giddings,Giddings,Buffaloes,4A-D2,District 14-4A-D2,Vegas Gold,Black,#C8880A,#222222,TRUE
+890,43,5,129,Lago Vista,Lago Vista,Vikings,4A-D2,District 14-4A-D2,Royal Blue,Gold,#022C66,#C8880A,TRUE
+891,43,5,129,New Tech,Manor,Titans,4A-D2,District 14-4A-D2,Admiral Blue,Silver,#003B6F,#C0C0C0,TRUE
+892,43,5,129,Wimberley,Wimberley,Texans,4A-D2,District 14-4A-D2,Red,Navy Blue,#CC0022,#022C66,TRUE
+893,43,5,130,Bandera,Bandera,BULLDOGS,4A-D2,District 15-4A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+894,43,5,130,Cuero,Cuero,Gobblers,4A-D2,District 15-4A-D2,Green,White,#00824B,#FFFFFF,TRUE
+895,43,5,130,Gonzales,Gonzales,Apaches,4A-D2,District 15-4A-D2,Orange,Black,#CC4E10,#222222,TRUE
+896,43,5,130,Memorial,San Antonio,Minutemen,4A-D2,District 15-4A-D2,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+897,43,5,130,Navarro,Geronimo,Panthers,4A-D2,District 15-4A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+898,43,5,130,Pearsall,Pearsall,Mavericks,4A-D2,District 15-4A-D2,Kelly Green,White,#00824B,#FFFFFF,TRUE
+899,43,5,131,Ingleside,Ingleside,Mustangs,4A-D2,District 16-4A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+900,43,5,131,King,Kingsville,Brahmas,4A-D2,District 16-4A-D2,Vegas Gold,Black,#C8880A,#222222,TRUE
+901,43,5,131,La Feria,La Feria,Lions,4A-D2,District 16-4A-D2,Maroon,Gold,#8F0018,#C8880A,TRUE
+902,43,5,131,Grulla,Rio Grande City,Gators,4A-D2,District 16-4A-D2,Blue,White,#0033A0,#FFFFFF,TRUE
+903,43,5,131,London,Corpus Christi,Pirates,4A-D2,District 16-4A-D2,Maroon,Gray,#8F0018,#454444,TRUE
+904,43,5,131,Port Isabel,Port Isabel,Silver Tarpons,4A-D2,District 16-4A-D2,Blue,White,#0033A0,#FFFFFF,TRUE
+906,43,5,131,Robstown,Robstown,Cotton Pickers,4A-D2,District 16-4A-D2,Red,White,#C8102E,#FFFFFF,TRUE
+907,43,5,131,Rockport-Fulton,Rockport,Pirates,4A-D2,District 16-4A-D2,Green,White,#00824B,#FFFFFF,TRUE
+908,43,6,132,Brownfield,Brownfield,Cubs,3A-D1,District 1-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+909,43,6,132,Bushland,Bushland,Falcons,3A-D1,District 1-3A-D1,Gold,Black,#C8880A,#222222,TRUE
+910,43,6,132,Dalhart,Dalhart,Golden Wolves,3A-D1,District 1-3A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+911,43,6,132,Denver City,Denver City,Mustangs,3A-D1,District 1-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+912,43,6,132,Shallowater,Shallowater,Mustangs,3A-D1,District 1-3A-D1,Red,Black,#CC0022,#222222,TRUE
+913,43,6,133,Clyde,Clyde,Bulldogs,3A-D1,District 2-3A-D1,Gold,Black,#C8880A,#222222,TRUE
+914,43,6,133,Compass Academy,Odessa,Cougars,3A-D1,District 2-3A-D1,Royal Blue,Kelly Green,#022C66,#00824B,TRUE
+915,43,6,133,Jim Ned,Tuscola,Indians,3A-D1,District 2-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+916,43,6,133,Kermit,Kermit,Yellow Jackets,3A-D1,District 2-3A-D1,Maroon,Gold,#8F0018,#C8880A,TRUE
+917,43,6,133,Lamesa,Lamesa,Golden Tornadoes,3A-D1,District 2-3A-D1,Gold,Black,#C8880A,#222222,TRUE
+918,43,6,133,Sweetwater,Sweetwater,Mustangs,3A-D1,District 2-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+919,43,6,134,Early,Early,Longhorns,3A-D1,District 3-3A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+920,43,6,134,Ingram Moore,Ingram,Warriors,3A-D1,District 3-3A-D1,Red,Black,#CC0022,#222222,TRUE
+921,43,6,134,Llano,Llano,Yellow Jackets,3A-D1,District 3-3A-D1,Orange,Black,#F56600,#000000,TRUE
+922,43,6,134,Texas Leadership Charter Academy,San Angelo,Eagles,3A-D1,District 3-3A-D1,Columbia Blue,Black,#75B2DD,#000000,TRUE
+923,43,6,134,Wall,Wall,Hawks,3A-D1,District 3-3A-D1,Green,White,#00824B,#FFFFFF,TRUE
+924,43,6,135,Bowie,Bowie,Jackrabbits,3A-D1,District 4-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+925,43,6,135,Boyd,Boyd,Yellow Jackets,3A-D1,District 4-3A-D1,Green,Gold,#00843D,#FFD700,TRUE
+926,43,6,135,Paradise,Paradise,Panthers,3A-D1,District 4-3A-D1,Green,White,#00824B,#FFFFFF,TRUE
+927,43,6,135,Peaster,Peaster,Greyhounds,3A-D1,District 4-3A-D1,Royal Blue,Black,#022C66,#222222,TRUE
+928,43,6,135,Vernon,Vernon,Lions,3A-D1,District 4-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+929,43,6,136,A+ Academy,Dallas,Knights,3A-D1,District 5-3A-D1,Red,White,#C8102E,#FFFFFF,TRUE
+930,43,6,136,Gunter,Gunter,Tigers,3A-D1,District 5-3A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+931,43,6,136,Life Oak Cliff,Dallas,Lions,3A-D1,District 5-3A-D1,Navy Blue,Gold,#022C66,#C8880A,TRUE
+932,43,6,136,Pilot Point,Pilot Point,Bearcats,3A-D1,District 5-3A-D1,Orange,Black,#CC4E10,#222222,TRUE
+933,43,6,136,Pottsboro,Pottsboro,Cardinals,3A-D1,District 5-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+934,43,6,136,Whitesboro,Whitesboro,Whitesboro,3A-D1,District 5-3A-D1,Maroon,Gold,#8F0018,#C8880A,TRUE
+935,43,6,137,Grandview,Grandview,Zebras,3A-D1,District 6-3A-D1,Black,White,#222222,#FFFFFF,TRUE
+936,43,6,137,Groesbeck,Groesbeck,Goats,3A-D1,District 6-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+937,43,6,137,Mexia,Mexia,Black Cats,3A-D1,District 6-3A-D1,Crimson,Black,#52000E,#222222,TRUE
+938,43,6,137,Palmer,Palmer,Bulldogs,3A-D1,District 6-3A-D1,Gold,Black,#C8880A,#222222,TRUE
+939,43,6,137,West,West,Trojans,3A-D1,District 6-3A-D1,Red,Black,#CC0022,#222222,TRUE
+940,43,6,137,Whitney,Whitney,Wildcats,3A-D1,District 6-3A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+941,43,6,138,Commerce,Commerce,Tigers,3A-D1,District 7-3A-D1,Orange,Black,#CC4E10,#222222,TRUE
+942,43,6,138,Eustace,Eustace,Bulldogs,3A-D1,District 7-3A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+943,43,6,138,Malakoff,Malakoff,Tigers,3A-D1,District 7-3A-D1,Gold,Black,#C8880A,#222222,TRUE
+944,43,6,138,Mineola,Mineola,Yellow Jackets,3A-D1,District 7-3A-D1,Orange,White,#F56600,#FFFFFF,TRUE
+945,43,6,138,Mount Vernon,Mount Vernon,Tigers,3A-D1,District 7-3A-D1,Purple,White,#754ACC,#FFFFFF,TRUE
+946,43,6,138,Rains,Emory,Wildcats,3A-D1,District 7-3A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+947,43,6,138,Winnsboro,Winnsboro,Red Raiders,3A-D1,District 7-3A-D1,Red,Black,#CC0022,#222222,TRUE
+948,43,6,139,Atlanta,Atlanta,Rabbits,3A-D1,District 8-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+949,43,6,139,Gladewater,Gladewater,Bears,3A-D1,District 8-3A-D1,Orange,Black,#CC4E10,#222222,TRUE
+950,43,6,139,Liberty-Eylau,Texarkana,Leopards,3A-D1,District 8-3A-D1,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+951,43,6,139,Sabine,Gladewater,Cardinals,3A-D1,District 8-3A-D1,Red,Royal Blue,#CC0022,#034CB2,TRUE
+952,43,6,139,Tatum,Tatum,Eagles,3A-D1,District 8-3A-D1,Kelly Green,White,#00824B,#FFFFFF,TRUE
+953,43,6,139,White Oak,White Oak,Roughnecks,3A-D1,District 8-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+954,43,6,140,Crockett,Crockett,Bulldogs,3A-D1,District 9-3A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+955,43,6,140,Diboll,Diboll,Lumberjacks,3A-D1,District 9-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+956,43,6,140,Fairfield,Fairfield,Eagles,3A-D1,District 9-3A-D1,Maroon,Gold,#8F0018,#C8880A,TRUE
+957,43,6,140,Huntington,Huntington,Red Devils,3A-D1,District 9-3A-D1,Red,Black,#CC0022,#222222,TRUE
+958,43,6,140,Palestine Westwood,Palestine Westwood,Panthers,3A-D1,District 9-3A-D1,Orange,White,#F56600,#FFFFFF,TRUE
+959,43,6,140,Trinity,Trinity,Tigers,3A-D1,District 9-3A-D1,Orange,White,#CC4E10,#FFFFFF,TRUE
+960,43,6,141,Anahuac,Anahuac,Panthers,3A-D1,District 10-3A-D1,Vegas Gold,Black,#C8880A,#222222,TRUE
+961,43,6,141,Buna,Buna,Cougars,3A-D1,District 10-3A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+962,43,6,141,Coldspring-Oakhurst,Coldspring,Trojans,3A-D1,District 10-3A-D1,Red,Black,#CC0022,#222222,TRUE
+963,43,6,141,East Chambers,Winnie,Buccaneers,3A-D1,District 10-3A-D1,Green,Gold,#00824B,#C8880A,TRUE
+964,43,6,141,Kirbyville,Kirbyville,Wildcats,3A-D1,District 10-3A-D1,Red,Black,#CC0022,#222222,TRUE
+965,43,6,141,Orangefield,Orangefield,Bobcats,3A-D1,District 10-3A-D1,Orange,White,#CC4E10,#FFFFFF,TRUE
+966,43,6,141,Tarkington,Cleveland,Longhorns,3A-D1,District 10-3A-D1,Maroon,Gold,#8F0018,#C8880A,TRUE
+967,43,6,142,Columbus,Columbus,Cardinals,3A-D1,District 11-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+968,43,6,142,Edna,Edna,Cowboys,3A-D1,District 11-3A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+969,43,6,142,Hempstead,Hempstead,Bobcats,3A-D1,District 11-3A-D1,Kelly Green,White,#00824B,#FFFFFF,TRUE
+970,43,6,142,Palacios,Palacios,Sharks,3A-D1,District 11-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+971,43,6,142,Sweeny,Sweeny,Bulldogs,3A-D1,District 11-3A-D1,Columbia Blue,Navy Blue,#046DFF,#022C66,TRUE
+972,43,6,142,Wharton,Wharton,Tigers,3A-D1,District 11-3A-D1,Blue,Red,#034CB2,#CC0022,TRUE
+973,43,6,143,Academy,Little River Academy,Bumblebees,3A-D1,District 12-3A-D1,Green,Gold,#00843D,#FFD700,TRUE
+974,43,6,143,Caldwell,Caldwell,Hornets,3A-D1,District 12-3A-D1,Orange,White,#CC4E10,#FFFFFF,TRUE
+975,43,6,143,Franklin,Franklin,Lions,3A-D1,District 12-3A-D1,Green,White,#00824B,#FFFFFF,TRUE
+976,43,6,143,Lorena,Lorena,Leopards,3A-D1,District 12-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+977,43,6,143,McGregor,McGregor,Bulldogs,3A-D1,District 12-3A-D1,Gold,Black,#C8880A,#222222,TRUE
+978,43,6,143,Rockdale,Rockdale,Tigers,3A-D1,District 12-3A-D1,Royal Blue,Gold,#022C66,#C8880A,TRUE
+979,43,6,143,Troy,Troy,Trojans,3A-D1,District 12-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+980,43,6,143,Yoe,Cameron,Yoemen,3A-D1,District 12-3A-D1,Maroon,Gray,#800000,#808080,TRUE
+981,43,6,144,Cole,San Antonio,Cougars,3A-D1,District 13-3A-D1,Forest Green,Vegas Gold,#00341E,#C8880A,TRUE
+982,43,6,144,Hallettsville,Hallettsville,Brahmas,3A-D1,District 13-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+983,43,6,144,Luling,Luling,Eagles,3A-D1,District 13-3A-D1,Forest Green,White,#00341E,#FFFFFF,TRUE
+984,43,6,144,Marion,Marion,Bulldogs,3A-D1,District 13-3A-D1,Forest Green,White,#00341E,#FFFFFF,TRUE
+985,43,6,144,Randolph,Universal City,Ro-Hawks,3A-D1,District 13-3A-D1,Blue,Silver,#034CB2,#454444,TRUE
+986,43,6,144,Smithville,Smithville,Tigers,3A-D1,District 13-3A-D1,Orange,Black,#CC4E10,#222222,TRUE
+987,43,6,144,Yoakum,Yoakum,Bulldogs,3A-D1,District 13-3A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+988,43,6,145,Carrizo Springs,Carrizo Springs,Wildcats,3A-D1,District 14-3A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+989,43,6,145,Crystal City,Crystal City,Javelinas,3A-D1,District 14-3A-D1,Green,Gold,#00824B,#C8880A,TRUE
+990,43,6,145,Devine,Devine,Warhorses,3A-D1,District 14-3A-D1,Maroon,Gold,#800000,#FFD700,TRUE
+991,43,6,145,Hondo,Hondo,Owls,3A-D1,District 14-3A-D1,Navy Blue,White,#022C66,#FFFFFF,TRUE
+992,43,6,145,Jourdanton,Jourdanton,Indians,3A-D1,District 14-3A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+993,43,6,145,Lytle,Lytle,Pirates,3A-D1,District 14-3A-D1,Gold,Black,#C8880A,#222222,TRUE
+994,43,6,145,Natalia,Natalia,Mustangs,3A-D1,District 14-3A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+995,43,6,145,Poteet,Poteet,Aggies,3A-D1,District 14-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+996,43,6,146,Aransas Pass,Aransas Pass,Panthers,3A-D1,District 15-3A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+997,43,6,146,Goliad,Goliad,Tigers,3A-D1,District 15-3A-D1,Navy Blue,White,#022C66,#FFFFFF,TRUE
+998,43,6,146,Grove,Orange,Bulldogs,3A-D1,District 15-3A-D1,Orange,Black,#F56600,#000000,TRUE
+999,43,6,146,Mathis,Mathis,Pirates,3A-D1,District 15-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1000,43,6,146,Sinton,Sinton,Pirates,3A-D1,District 15-3A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1001,43,6,146,West Oso,Corpus Christi,Bears,3A-D1,District 15-3A-D1,Scarlet Red,Black,#CC0022,#222222,TRUE
+1002,43,6,147,Bishop,Bishop,Badgers,3A-D1,District 16-3A-D1,Kelly Green,Gold,#00824B,#C8880A,TRUE
+1003,43,6,147,Lyford,Lyford,Bulldogs,3A-D1,District 16-3A-D1,Green,Gold,#00824B,#C8880A,TRUE
+1004,43,6,147,Progreso,Progreso,Red Ants,3A-D1,District 16-3A-D1,Red,Black,#CC0022,#222222,TRUE
+1005,43,6,147,Raymondville,Raymondville,Bearkats,3A-D1,District 16-3A-D1,Blue,Gold,#034CB2,#C8880A,TRUE
+1006,43,6,147,Rio Hondo,Rio Hondo,Bobcats,3A-D1,District 16-3A-D1,Gold,Black,#C8880A,#222222,TRUE
+1007,43,6,147,San Diego,San Diego,Vaqueros,3A-D1,District 16-3A-D1,Blue,Vegas Gold,#034CB2,#C8880A,TRUE
+1008,43,6,147,Santa Gertrudis Academy,Kingsville,The Pride,3A-D1,District 16-3A-D1,Blue,Gray,#0033A0,#808080,TRUE
+1009,43,7,148,Canadian,Canadian,Wildcats,3A-D2,District 1-3A-D2,Gold,Black,#C8880A,#222222,TRUE
+1010,43,7,148,Childress,Childress,Bobcats,3A-D2,District 1-3A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1011,43,7,148,Dimmitt,Dimmitt,Bobcats ,3A-D2,District 1-3A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+1012,43,7,148,Friona,Friona,Chieftains,3A-D2,District 1-3A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1013,43,7,148,River Road,Amarillo,Wildcats,3A-D2,District 1-3A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1014,43,7,149,Idalou,Idalou,Wildcats,3A-D2,District 2-3A-D2,Green,Gold,#00824B,#C8880A,TRUE
+1015,43,7,149,Littlefield,Littlefield,Wildcats,3A-D2,District 2-3A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1016,43,7,149,Muleshoe,Muleshoe,Mules,3A-D2,District 2-3A-D2,Black,White,#222222,#FFFFFF,TRUE
+1017,43,7,149,Roosevelt,Lubbock,Eagles,3A-D2,District 2-3A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1018,43,7,149,Slaton,Slaton,Tigers,3A-D2,District 2-3A-D2,Red,Black,#CC0022,#222222,TRUE
+1019,43,7,150,Alpine,Alpine,Bucks,3A-D2,District 3-3A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1020,43,7,150,Anthony,Anthony,Wildcats,3A-D2,District 3-3A-D2,Columbia Blue,White,#046DFF,#FFFFFF,TRUE
+1021,43,7,150,Coahoma,Coahoma,Bulldogs,3A-D2,District 3-3A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1022,43,7,150,Crane,Crane,Golden Cranes,3A-D2,District 3-3A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1023,43,7,150,Grape Creek,San Angelo,Eagles,3A-D2,District 3-3A-D2,Forest Green,Black,#00341E,#222222,TRUE
+1024,43,7,150,Stanton,Stanton,Buffaloes,3A-D2,District 3-3A-D2,Red,Gray,#CC0022,#454444,TRUE
+1025,43,7,151,Breckenridge,Breckenridge,Buckaroos,3A-D2,District 4-3A-D2,Dark Green,White,#005B34,#FFFFFF,TRUE
+1026,43,7,151,City View,Wichita Falls,Mustangs,3A-D2,District 4-3A-D2,Royal Blue,Silver,#022C66,#737272,TRUE
+1027,43,7,151,Henrietta,Henrietta,Bearcats,3A-D2,District 4-3A-D2,Gold,Black,#C8880A,#222222,TRUE
+1028,43,7,151,Holliday,Holliday,Eagles,3A-D2,District 4-3A-D2,Red,Silver,#CC0022,#454444,TRUE
+1029,43,7,151,Jacksboro,Jacksboro,Tigers,3A-D2,District 4-3A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+1030,43,7,151,Merkel,Merkel,Badgers,3A-D2,District 4-3A-D2,Purple,Yellow,#754ACC,#FFC005,TRUE
+1031,43,7,152,Clifton,Clifton,Cubs,3A-D2,District 5-3A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1032,43,7,152,Comanche,Comanche,Indians,3A-D2,District 5-3A-D2,Vegas Gold,Black,#C8880A,#222222,TRUE
+1033,43,7,152,Dublin,Dublin,Lions,3A-D2,District 5-3A-D2,Green,Gold,#00824B,#C8880A,TRUE
+1034,43,7,152,Eastland,Eastland,Mavericks,3A-D2,District 5-3A-D2,Red,Black,#CC0022,#222222,TRUE
+1035,43,7,152,Hamilton,Hamilton,Bulldogs,3A-D2,District 5-3A-D2,Red,Black,#CC0022,#222222,TRUE
+1036,43,7,152,Millsap,Millsap,Bulldogs,3A-D2,District 5-3A-D2,Maroon,Black,#8F0018,#222222,TRUE
+1037,43,7,152,Rio Vista,Rio Vista,Eagles,3A-D2,District 5-3A-D2,Green,Black,#00824B,#222222,TRUE
+1038,43,7,152,Tolar,Tolar,Rattlers,3A-D2,District 5-3A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+1039,43,7,153,Gateway Charter Academy,Dallas,Gators,3A-D2,District 6-3A-D2,Green,Gold,#00824B,#C8880A,TRUE
+1040,43,7,153,Inspired Vision,Dallas,EAGLES,3A-D2,District 6-3A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1041,43,7,153,Madison,Dallas,Trojans,3A-D2,District 6-3A-D2,Forest Green,Gold,#00341E,#C8880A,TRUE
+1042,43,7,153,Maypearl,Maypearl,Panthers,3A-D2,District 6-3A-D2,Scarlet Red,White,#CC0022,#FFFFFF,TRUE
+1043,43,7,153,Scurry-Rosser,Scurry,Wildcats,3A-D2,District 6-3A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1044,43,7,153,Trinity Leadership,Cedar Hill,Tigers,3A-D2,District 6-3A-D2,Blue,Black,#034CB2,#222222,TRUE
+1045,43,7,154,Bells,Bells,Panthers,3A-D2,District 7-3A-D2,Maroon,Gold,#8F0018,#C8880A,TRUE
+1046,43,7,154,Blue Ridge,Blue Ridge,Tigers,3A-D2,District 7-3A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1047,43,7,154,Callisburg,Callisburg,Wildcats,3A-D2,District 7-3A-D2,Maroon,White,#800000,#FFFFFF,TRUE
+1048,43,7,154,Howe,Howe,Bulldogs,3A-D2,District 7-3A-D2,Black,White,#222222,#FFFFFF,TRUE
+1049,43,7,154,Leonard,Leonard,Tigers,3A-D2,District 7-3A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+1050,43,7,154,S&S Consolidated,Sadler,Rams,3A-D2,District 7-3A-D2,Red,Gold,#C8102E,#FFD700,TRUE
+1051,43,7,154,Valley View,Valley View,Eagles,3A-D2,District 7-3A-D2,Kelly Green,White,#00824B,#FFFFFF,TRUE
+1052,43,7,155,Chisum,Paris,Mustangs,3A-D2,District 8-3A-D2,Red,Gray,#CC0022,#454444,TRUE
+1053,43,7,155,Edgewood,Edgewood,Bulldogs,3A-D2,District 8-3A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1054,43,7,155,Grand Saline,Grand Saline,Indians,3A-D2,District 8-3A-D2,Orange,Black,#CC4E10,#222222,TRUE
+1055,43,7,155,Harmony,Big Sandy,Eagles,3A-D2,District 8-3A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1056,43,7,155,Lone Oak,Lone Oak,Buffaloes,3A-D2,District 8-3A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1057,43,7,155,Prairiland,Pattonville,Patriots,3A-D2,District 8-3A-D2,Red,Blue,#CC0022,#034CB2,TRUE
+1058,43,7,155,Quitman,Quitman,Bulldogs,3A-D2,District 8-3A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1059,43,7,156,Daingerfield,Daingerfield,Tigers,3A-D2,District 9-3A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1060,43,7,156,De Kalb,DeKalb,Bears,3A-D2,District 9-3A-D2,Orange,Black,#F56600,#000000,TRUE
+1061,43,7,156,Hooks,Hooks,Hornets,3A-D2,District 9-3A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1062,43,7,156,Hughes Springs,Hughes Springs,Mustangs,3A-D2,District 9-3A-D2,Red,Black,#CC0022,#222222,TRUE
+1063,43,7,156,New Boston,New Boston,Lions,3A-D2,District 9-3A-D2,Maroon,Gold,#8F0018,#C8880A,TRUE
+1064,43,7,156,Queen City,Queen City,Bulldogs,3A-D2,District 9-3A-D2,Orange,Black,#CC4E10,#222222,TRUE
+1065,43,7,156,Redwater,Redwater,Dragons,3A-D2,District 9-3A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1066,43,7,157,Arp,Arp,Tigers,3A-D2,District 10-3A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1067,43,7,157,Jefferson,Jefferson,Bulldogs,3A-D2,District 10-3A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1068,43,7,157,New Diana,Diana,Eagles,3A-D2,District 10-3A-D2,Navy Blue,Vegas Gold,#022C66,#C8880A,TRUE
+1069,43,7,157,Troup,Troup,Tigers,3A-D2,District 10-3A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1070,43,7,157,West Rusk,New London,Raiders,3A-D2,District 10-3A-D2,Columbia Blue,White,#046DFF,#FFFFFF,TRUE
+1071,43,7,157,Winona,Winona,Wildcats,3A-D2,District 10-3A-D2,Gold,Black,#C8880A,#222222,TRUE
+1072,43,7,158,Blooming Grove,Blooming Grove,Lions,3A-D2,District 11-3A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1073,43,7,158,Buffalo,Buffalo,Bison,3A-D2,District 11-3A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1074,43,7,158,Elkhart,Elkhart,Elks,3A-D2,District 11-3A-D2,Royal Blue,Red,#022C66,#CC0022,TRUE
+1075,43,7,158,Mildred,Corsicana,Eagles,3A-D2,District 11-3A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1076,43,7,158,Rice,Rice,Bulldogs,3A-D2,District 11-3A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1077,43,7,158,Teague,Teague,Lions,3A-D2,District 11-3A-D2,Orange,White,#CC4E10,#FFFFFF,TRUE
+1078,43,7,159,Hardin,Hardin,Hornets,3A-D2,District 12-3A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+1079,43,7,159,Kountze,Kountze,Lions,3A-D2,District 12-3A-D2,Red,Black,#CC0022,#222222,TRUE
+1080,43,7,159,New Waverly,New Waverly,Bulldogs,3A-D2,District 12-3A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1081,43,7,159,Newton,Newton,Eagles,3A-D2,District 12-3A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+1082,43,7,159,Warren,Warren,Warriors,3A-D2,District 12-3A-D2,Orange,Black,#CC4E10,#222222,TRUE
+1083,43,7,159,Woodville,Woodville,Eagles,3A-D2,District 12-3A-D2,Gold,Black,#C8880A,#222222,TRUE
+1084,43,7,160,Anderson-Shiro,Anderson,Fighting Owls,3A-D2,District 13-3A-D2,Midnight Blue,White,#022C66,#FFFFFF,TRUE
+1085,43,7,160,Florence,Florence,Buffaloes,3A-D2,District 13-3A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+1086,43,7,160,Lexington,Lexington,Eagles,3A-D2,District 13-3A-D2,Green,Gold,#00824B,#C8880A,TRUE
+1087,43,7,160,Rogers,Rogers,Eagles,3A-D2,District 13-3A-D2,Gold,Black,#C8880A,#222222,TRUE
+1088,43,7,160,Schulenburg,Schulenburg,Shorthorns,3A-D2,District 13-3A-D2,Orange,Black,#D5350B,#222222,TRUE
+1089,43,7,160,Thrall,Thrall,Tigers,3A-D2,District 13-3A-D2,Purple,White,#5F259F,#FFFFFF,TRUE
+1090,43,7,161,Boling,Boling,Bulldogs,3A-D2,District 14-3A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1091,43,7,161,Brazos,Wallis,Cougars,3A-D2,District 14-3A-D2,Red,Black,#CC0022,#222222,TRUE
+1092,43,7,161,East Bernard,East Bernard,Brahmas,3A-D2,District 14-3A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1093,43,7,161,Industrial,Vanderbilt,Cobras,3A-D2,District 14-3A-D2,Maroon,Gray,#8F0018,#454444,TRUE
+1094,43,7,161,Rice Consolidated,Altair,Raiders,3A-D2,District 14-3A-D2,Royal Blue,Silver,#022C66,#454444,TRUE
+1095,43,7,161,Tidehaven,El Maton,Tigers,3A-D2,District 14-3A-D2,Red,Blue,#CC0022,#034CB2,TRUE
+1096,43,7,161,Van Vleck,Van Vleck,Leopards,3A-D2,District 14-3A-D2,Orange,Black,#CC4E10,#222222,TRUE
+1097,43,7,162,Blanco,Blanco,Panthers,3A-D2,District 15-3A-D2,Royal Blue,Gold,#022C66,#C8880A,TRUE
+1098,43,7,162,Comfort,Comfort,Bobcats,3A-D2,District 15-3A-D2,Blue,Gold,#0033A0,#FFD700,TRUE
+1099,43,7,162,Karnes City,Karnes City,Badgers,3A-D2,District 15-3A-D2,Orange,Black,#CC4E10,#222222,TRUE
+1100,43,7,162,Nixon-Smiley,Nixon,Mustangs,3A-D2,District 15-3A-D2,Red,Blue,#CC0022,#034CB2,TRUE
+1101,43,7,162,Poth,Poth,Pirates,3A-D2,District 15-3A-D2,Gold,Navy Blue,#C8880A,#022C66,TRUE
+1102,43,7,162,Stockdale,Stockdale,Brahmas,3A-D2,District 15-3A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+1103,43,7,162,Young Men's Leadership Academy,San Antonio,Lions,3A-D2,District 15-3A-D2,Purple,Silver,#5F259F,#C0C0C0,TRUE
+1104,43,7,163,Cotulla,Cotulla,Cowboys,3A-D2,District 16-3A-D2,Maroon,Gold,#8F0018,#C8880A,TRUE
+1105,43,7,163,Falfurrias,Falfurrias,Jerseys,3A-D2,District 16-3A-D2,Green,White,#00843D,#FFFFFF,TRUE
+1106,43,7,163,George West,George West,Longhorns,3A-D2,District 16-3A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1107,43,7,163,Hebbronville,Hebbronville,Longhorns,3A-D2,District 16-3A-D2,Gold,Black,#C8880A,#222222,TRUE
+1108,43,7,163,Odem,Odem,Owls,3A-D2,District 16-3A-D2,Royal Blue,Gold,#034CB2,#C8880A,TRUE
+1109,43,7,163,Santa Rosa,Santa Rosa,Warriors,3A-D2,District 16-3A-D2,Gold,Black,#C8880A,#222222,TRUE
+1110,43,8,164,Highland Park,Amarillo,Hornets,2A-D1,District 1-2A-D1,Green,Gold,#00824B,#C8880A,TRUE
+1111,43,8,164,Panhandle,Panhandle,Panthers,2A-D1,District 1-2A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+1112,43,8,164,Sanford-Fritch,Fritch,Eagles,2A-D1,District 1-2A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+1113,43,8,164,Spearman,Spearman,Lynx,2A-D1,District 1-2A-D1,Purple,White,#754ACC,#FFFFFF,TRUE
+1114,43,8,164,Sunray,Sunray,Bobcats,2A-D1,District 1-2A-D1,Blue,Gold,#034CB2,#C8880A,TRUE
+1115,43,8,165,Farwell,Farwell,Steers,2A-D1,District 2-2A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1116,43,8,165,Floydada,Floydada,Whirlwinds,2A-D1,District 2-2A-D1,Green,White,#00824B,#FFFFFF,TRUE
+1117,43,8,165,Hale Center,Hale Center,Owls,2A-D1,District 2-2A-D1,Blue,Gold,#034CB2,#C8880A,TRUE
+1118,43,8,165,Olton,Olton,Mustangs,2A-D1,District 2-2A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+1119,43,8,165,Tulia,Tulia,Hornets,2A-D1,District 2-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1120,43,8,166,Abernathy,Abernathy,Antelopes,2A-D1,District 3-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1121,43,8,166,New Deal,New Deal,Lions,2A-D1,District 3-2A-D1,Green,Gold,#00824B,#C8880A,TRUE
+1122,43,8,166,New Home,New Home,Leopards,2A-D1,District 3-2A-D1,Red,Black,#CC0022,#222222,TRUE
+1123,43,8,166,Post,Post,Antelopes,2A-D1,District 3-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1124,43,8,166,Sundown,Sundown,Roughnecks,2A-D1,District 3-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1125,43,8,167,Ballinger,Ballinger,Bearcats,2A-D1,District 4-2A-D1,Red,Black,#CC0022,#222222,TRUE
+1126,43,8,167,Christoval,Christoval,Cougars,2A-D1,District 4-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1127,43,8,167,Colorado,Colorado City,Wolves,2A-D1,District 4-2A-D1,Red,Black,#CC0022,#222222,TRUE
+1128,43,8,167,Forsan,Forsan,Buffaloes,2A-D1,District 4-2A-D1,Black,White,#222222,#FFFFFF,TRUE
+1129,43,8,167,Ozona,Ozona,Lions,2A-D1,District 4-2A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+1130,43,8,167,Reagan County,Big Lake,Owls,2A-D1,District 4-2A-D1,Blue,Gold,#034CB2,#C8880A,TRUE
+1131,43,8,167,Sonora,Sonora,Broncos,2A-D1,District 4-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1132,43,8,168,Anson,Anson,Tigers,2A-D1,District 5-2A-D1,Red,Black,#CC0022,#222222,TRUE
+1133,43,8,168,Cisco,Cisco,Loboes,2A-D1,District 5-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1134,43,8,168,De Leon,DeLeon,Bearcats,2A-D1,District 5-2A-D1,Maroon,White,#800000,#FFFFFF,TRUE
+1135,43,8,168,Hawley,Hawley,Bearcats,2A-D1,District 5-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1136,43,8,168,Hico,Hico,Tigers,2A-D1,District 5-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1137,43,8,168,Texas Leadership Charter Academy,Abilene,Eagles,2A-D1,District 5-2A-D1,Columbia Blue,Black,#75B2DD,#000000,TRUE
+1138,43,8,169,Alvord,Alvord,Bulldogs,2A-D1,District 6-2A-D1,Vegas Gold,Black,#C8880A,#222222,TRUE
+1139,43,8,169,Chico,Chico,Dragons,2A-D1,District 6-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1140,43,8,169,Muenster,Muenster,Hornets,2A-D1,District 6-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1141,43,8,169,Nocona,Nocona,Indians,2A-D1,District 6-2A-D1,Orange,Black,#D5350B,#222222,TRUE
+1142,43,8,169,Olney,Olney,Cubs,2A-D1,District 6-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1143,43,8,169,Tioga,Tioga,Bulldogs,2A-D1,District 6-2A-D1,Kelly Green,Black,#00824B,#222222,TRUE
+1144,43,8,170,Bangs,Bangs,Dragons,2A-D1,District 7-2A-D1,Green,White,#00824B,#FFFFFF,TRUE
+1145,43,8,170,Brady,Brady,Bulldogs,2A-D1,District 7-2A-D1,Vegas Gold,Black,#C8880A,#222222,TRUE
+1146,43,8,170,Coleman,Coleman,Bluecats,2A-D1,District 7-2A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+1147,43,8,170,Johnson City,Johnson City,Eagles,2A-D1,District 7-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1148,43,8,170,Mason,Mason,Punchers,2A-D1,District 7-2A-D1,Purple,White,#754ACC,#FFFFFF,TRUE
+1149,43,8,170,San Saba,San Saba,Armadillos,2A-D1,District 7-2A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+1150,43,8,171,Axtell,Axtell,Longhorns,2A-D1,District 8-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1151,43,8,171,Bosqueville,Bosqueville,Bulldogs,2A-D1,District 8-2A-D1,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1152,43,8,171,Dawson,Dawson,Bulldogs,2A-D1,District 8-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1153,43,8,171,Italy,Italy,Gladiators,2A-D1,District 8-2A-D1,Old Gold,White,#C8880A,#FFFFFF,TRUE
+1154,43,8,171,Itasca,Itasca,Wampus Cats,2A-D1,District 8-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1155,43,8,171,Riesel,Riesel,Indians,2A-D1,District 8-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1156,43,8,171,Valley Mills,Valley Mills,Eagles,2A-D1,District 8-2A-D1,Forest Green,Gold,#00341E,#C8880A,TRUE
+1157,43,8,172,Cooper,Cooper,Bulldogs,2A-D1,District 9-2A-D1,Maroon,Gray,#8F0018,#454444,TRUE
+1158,43,8,172,Honey Grove,Honey Grove,Warriors,2A-D1,District 9-2A-D1,Orange,White,#CC4E10,#FFFFFF,TRUE
+1159,43,8,172,Rivercrest,Bogata,Rebels,2A-D1,District 9-2A-D1,Blue,Gray,#034CB2,#454444,TRUE
+1160,43,8,172,Tom Bean,Tom Bean,Tomcats,2A-D1,District 9-2A-D1,Orange,Black,#CC4E10,#222222,TRUE
+1161,43,8,172,Trenton,Trenton,Tigers,2A-D1,District 9-2A-D1,Red,Black,#CC0022,#222222,TRUE
+1162,43,8,172,Whitewright,Whitewright,Tigers,2A-D1,District 9-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1163,43,8,172,Wolfe City,Wolfe City,Wolves,2A-D1,District 9-2A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1164,43,8,173,Alba-Golden,Alba,Panthers,2A-D1,District 10-2A-D1,Red,Blue,#CC0022,#034CB2,TRUE
+1165,43,8,173,Carlisle,Price,Indians,2A-D1,District 10-2A-D1,Gold,Blue,#C8880A,#034CB2,TRUE
+1166,43,8,173,Cayuga,Cayuga,Wildcats,2A-D1,District 10-2A-D1,Yellow,Black,#FFC005,#222222,TRUE
+1167,43,8,173,Como-Pickton,Como,Eagles,2A-D1,District 10-2A-D1,Black,White,#222222,#FFFFFF,TRUE
+1168,43,8,173,Frankston,Frankston,Indians,2A-D1,District 10-2A-D1,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1169,43,8,173,Hawkins,Hawkins,Hawks,2A-D1,District 10-2A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+1170,43,8,173,Kerens,Kerens,Bobcats,2A-D1,District 10-2A-D1,Green,Black,#00824B,#222222,TRUE
+1171,43,8,174,Beckville,Beckville,Bearcats,2A-D1,District 11-2A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+1172,43,8,174,Elysian Fields,Elysian Fields,Yellow Jackets,2A-D1,District 11-2A-D1,Orange,White,#F56600,#FFFFFF,TRUE
+1173,43,8,174,Harleton,Harleton,Wildcats,2A-D1,District 11-2A-D1,Green,Gold,#00824B,#C8880A,TRUE
+1174,43,8,174,Ore City,Ore City,Rebels,2A-D1,District 11-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1175,43,8,174,Pewitt,Omaha,Brahmas,2A-D1,District 11-2A-D1,Blue,Gray,#034CB2,#454444,TRUE
+1176,43,8,174,Union Grove,Gladewater,Lions,2A-D1,District 11-2A-D1,Columbia Blue,Navy Blue,#046DFF,#022C66,TRUE
+1177,43,8,174,Waskom,Waskom,Wildcats,2A-D1,District 11-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1178,43,8,175,Garrison,Garrison,Bulldogs,2A-D1,District 12-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1179,43,8,175,Hemphill,Hemphill,Hornets,2A-D1,District 12-2A-D1,Dark Green,White,#005B34,#FFFFFF,TRUE
+1180,43,8,175,Joaquin,Joaquin,Rams,2A-D1,District 12-2A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+1181,43,8,175,San Augustine,San Augustine,Wolves,2A-D1,District 12-2A-D1,Red,Black,#CC0022,#222222,TRUE
+1182,43,8,175,Shelbyville,Shelbyville,Dragons,2A-D1,District 12-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1183,43,8,175,Timpson,Timpson,Bears,2A-D1,District 12-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1184,43,8,176,Bruceville-Eddy,Eddy,Eagles,2A-D1,District 13-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1185,43,8,176,Granger,Granger,Lions,2A-D1,District 13-2A-D1,Purple,Yellow,#754ACC,#FFC005,TRUE
+1186,43,8,176,Hearne,Hearne,Eagles,2A-D1,District 13-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1187,43,8,176,Marlin,Marlin,Bulldogs,2A-D1,District 13-2A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+1188,43,8,176,Moody,Moody,Bearcats,2A-D1,District 13-2A-D1,Green,Gold,#00824B,#C8880A,TRUE
+1189,43,8,176,Rosebud-Lott,Rosebud,Cougars,2A-D1,District 13-2A-D1,Gold,Black,#C8880A,#222222,TRUE
+1190,43,8,176,Thorndale,Thorndale,Bulldogs,2A-D1,District 13-2A-D1,Maroon,Gold,#8F0018,#C8880A,TRUE
+1191,43,8,177,Centerville,Centerville,Tigers,2A-D1,District 14-2A-D1,Orange,Black,#CC4E10,#222222,TRUE
+1192,43,8,177,Corrigan-Camden,Corrigan,Bulldogs,2A-D1,District 14-2A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+1193,43,8,177,Groveton,Groveton,Indians,2A-D1,District 14-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1194,43,8,177,Iola,Iola,Bulldogs,2A-D1,District 14-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1195,43,8,177,Leon,Jewett,Cougars,2A-D1,District 14-2A-D1,Blue,White,#034CB2,#FFFFFF,TRUE
+1196,43,8,177,Lovelady,Lovelady,Lions,2A-D1,District 14-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1197,43,8,177,Normangee,Normangee,Panthers,2A-D1,District 14-2A-D1,Kelly Green,White,#00824B,#FFFFFF,TRUE
+1198,43,8,178,Bloomington,Bloomington,Bobcats,2A-D1,District 15-2A-D1,Kelly Green,White,#00824B,#FFFFFF,TRUE
+1199,43,8,178,Danbury,Danbury,Panthers,2A-D1,District 15-2A-D1,Vegas Gold,Black,#C8880A,#222222,TRUE
+1200,43,8,178,Flatonia,Flatonia,Bulldogs And Lady Dogs,2A-D1,District 15-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1201,43,8,178,Ganado,Ganado,Indians,2A-D1,District 15-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1202,43,8,178,Kenedy,Kenedy,Lions,2A-D1,District 15-2A-D1,Maroon,White,#8F0018,#FFFFFF,TRUE
+1203,43,8,178,Shiner,Shiner,Comanches,2A-D1,District 15-2A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+1204,43,8,178,Weimar,Weimar,Wildcats,2A-D1,District 15-2A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+1205,43,8,179,Banquete,Banquete,Bulldogs,2A-D1,District 16-2A-D1,Green,White,#00824B,#FFFFFF,TRUE
+1206,43,8,179,Dilley,Dilley,Wolves,2A-D1,District 16-2A-D1,Maroon,Silver,#8F0018,#454444,TRUE
+1207,43,8,179,Freer,Freer,Buckaroos,2A-D1,District 16-2A-D1,Royal Blue,Gold,#022C66,#C8880A,TRUE
+1208,43,8,179,Monte Alto,Monte Alto,Blue Devils,2A-D1,District 16-2A-D1,Blue,Gray,#0033A0,#808080,TRUE
+1209,43,8,179,Premont,Premont,Cowboys,2A-D1,District 16-2A-D1,Red,White,#CC0022,#FFFFFF,TRUE
+1210,43,8,179,Refugio,Refugio,Bobcats,2A-D1,District 16-2A-D1,Orange,Black,#CC4E10,#222222,TRUE
+1211,43,8,179,Skidmore-Tynan,Skidmore,Bobcats,2A-D1,District 16-2A-D1,Purple,Gold,#754ACC,#C8880A,TRUE
+1212,43,8,179,Taft,Taft,Greyhounds,2A-D1,District 16-2A-D1,Forest Green,White,#00341E,#FFFFFF,TRUE
+1213,43,9,180,Bovina,Bovina,Mustangs,2A-D2,District 1-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1214,43,9,180,Gruver,Gruver,Greyhounds,2A-D2,District 1-2A-D2,Red,Black,#CC0022,#222222,TRUE
+1215,43,9,180,Stratford,Stratford,Elks,2A-D2,District 1-2A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1216,43,9,180,Vega,Vega,Longhorns,2A-D2,District 1-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1217,43,9,180,West Texas,Stinnett,Comanches,2A-D2,District 1-2A-D2,Scarlet Red,Gold,#CC0022,#C8880A,TRUE
+1218,43,9,181,Morton,Morton,Indians,2A-D2,District 2-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1219,43,9,181,Plains,Plains,Cowboys,2A-D2,District 2-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1220,43,9,181,Ropes,Ropesville,Eagles,2A-D2,District 2-2A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1221,43,9,181,Seagraves,Seagraves,Eagles,2A-D2,District 2-2A-D2,Red,Black,#CC0022,#222222,TRUE
+1222,43,9,181,Smyer,Smyer,Bobcats,2A-D2,District 2-2A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1223,43,9,181,Sudan,Sudan,Hornets,2A-D2,District 2-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1224,43,9,182,Crosbyton,Crosbyton,Chiefs,2A-D2,District 3-2A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1225,43,9,182,Lockney,Lockney,Longhorns,2A-D2,District 3-2A-D2,Red,Black,#CC0022,#222222,TRUE
+1226,43,9,182,Ralls,Ralls,Jackrabbits,2A-D2,District 3-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1227,43,9,182,Roscoe,Roscoe,Plowboys and Plowgirls,2A-D2,District 3-2A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+1228,43,9,182,Tahoka,Tahoka,Bulldogs,2A-D2,District 3-2A-D2,Royal Blue,White,#034CB2,#FFFFFF,TRUE
+1229,43,9,183,Eldorado,Eldorado,Eagles,2A-D2,District 4-2A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1230,43,9,183,Iraan,Iraan,Braves,2A-D2,District 4-2A-D2,Red,Black,#CC0022,#222222,TRUE
+1231,43,9,183,McCamey,McCamey,Badgers,2A-D2,District 4-2A-D2,Orange,Black,#CC4E10,#222222,TRUE
+1232,43,9,183,Van Horn,Van Horn,Eagles,2A-D2,District 4-2A-D2,Red,Gray,#CC0022,#454444,TRUE
+1233,43,9,183,Wink,Wink,Wildcats,2A-D2,District 4-2A-D2,Orange,Black,#D5350B,#222222,TRUE
+1234,43,9,184,Clarendon,Clarendon,Broncos,2A-D2,District 5-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1235,43,9,184,Memphis,Memphis,Cyclones,2A-D2,District 5-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1236,43,9,184,Quanah,Quanah,Indians,2A-D2,District 5-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1237,43,9,184,Shamrock,Shamrock,Fighting Irish,2A-D2,District 5-2A-D2,Green,White,#00843D,#FFFFFF,TRUE
+1238,43,9,184,Wellington,Wellington,Rockets,2A-D2,District 5-2A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1239,43,9,184,Wheeler,Wheeler,Mustangs,2A-D2,District 5-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1240,43,9,185,Archer City,Archer City,Wildcats,2A-D2,District 6-2A-D2,Vegas Gold,Black,#C8880A,#222222,TRUE
+1241,43,9,185,Electra,Electra,Tigers,2A-D2,District 6-2A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1242,43,9,185,Haskell,Haskell,Indians,2A-D2,District 6-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1243,43,9,185,Munday,Munday,Moguls,2A-D2,District 6-2A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1244,43,9,185,Petrolia,Petrolia,Pirates,2A-D2,District 6-2A-D2,Orange,Black,#CC4E10,#222222,TRUE
+1245,43,9,185,Seymour,Seymour,Panthers,2A-D2,District 6-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1246,43,9,185,Windthorst,Windthorst,Trojans,2A-D2,District 6-2A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1247,43,9,186,Albany,Albany,Lions,2A-D2,District 7-2A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1248,43,9,186,Cross Plains,Cross Plains,Buffaloes,2A-D2,District 7-2A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1249,43,9,186,Goldthwaite,Goldthwaite,Eagles,2A-D2,District 7-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1250,43,9,186,Hamlin,Hamlin,Pipers,2A-D2,District 7-2A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1251,43,9,186,Miles,Miles,Bulldogs,2A-D2,District 7-2A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1252,43,9,186,Stamford,Stamford,Bulldogs,2A-D2,District 7-2A-D2,Royal Blue,White,#034CB2,#FFFFFF,TRUE
+1253,43,9,186,Winters,Winters,Blizzards,2A-D2,District 7-2A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1254,43,9,187,Crawford,Crawford,Pirates,2A-D2,District 8-2A-D2,Old Gold,Black,#C8880A,#222222,TRUE
+1255,43,9,187,Frost,Frost,Polar Bears,2A-D2,District 8-2A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1256,43,9,187,Hubbard,Hubbard,Jaguars,2A-D2,District 8-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1257,43,9,187,Mart,Mart,Panthers,2A-D2,District 8-2A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1258,43,9,187,Meridian,Meridian,Yellow Jackets,2A-D2,District 8-2A-D2,Gold,Black,#FFD700,#000000,TRUE
+1259,43,9,187,Santo,Santo,Wildcats,2A-D2,District 8-2A-D2,Kelly Green,White,#00824B,#FFFFFF,TRUE
+1260,43,9,187,Wortham,Wortham,Bulldogs,2A-D2,District 8-2A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1261,43,9,188,Boles,Quinlan,Hornets,2A-D2,District 9-2A-D2,Forest Green,Black,#00341E,#222222,TRUE
+1262,43,9,188,Celeste,Celeste,Blue Devils,2A-D2,District 9-2A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1263,43,9,188,Collinsville,Collinsville,Pirates,2A-D2,District 9-2A-D2,Maroon,Gold,#8F0018,#C8880A,TRUE
+1264,43,9,188,Cumby,Cumby,Trojans,2A-D2,District 9-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1265,43,9,188,Era,Era,Hornets,2A-D2,District 9-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1266,43,9,188,Lindsay,Lindsay,Knights,2A-D2,District 9-2A-D2,Black,White,#222222,#FFFFFF,TRUE
+1267,43,9,189,Big Sandy,Big Sandy,Wildcats,2A-D2,District 10-2A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+1268,43,9,189,Bowie,Simms,Pirates,2A-D2,District 10-2A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+1269,43,9,189,Clarksville,Clarksville,Tigers,2A-D2,District 10-2A-D2,Royal Blue,White,#034CB2,#FFFFFF,TRUE
+1270,43,9,189,Detroit,Detroit,Eagles,2A-D2,District 10-2A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1271,43,9,189,Linden-Kildare,Linden,Tigers,2A-D2,District 10-2A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1272,43,9,189,Maud,Maud,Cardinals,2A-D2,District 10-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1273,43,9,190,Alto,Alto,Yellow Jackets,2A-D2,District 11-2A-D2,Gold,Black,#FFD700,#000000,TRUE
+1274,43,9,190,Cross Roads,Malakoff,Bobcats,2A-D2,District 11-2A-D2,Forest Green,White,#00341E,#FFFFFF,TRUE
+1275,43,9,190,Cushing,Cushing,Bearkats,2A-D2,District 11-2A-D2,Purple,White,#754ACC,#FFFFFF,TRUE
+1276,43,9,190,Grapeland,Grapeland,Sandies,2A-D2,District 11-2A-D2,Maroon,Silver,#8F0018,#454444,TRUE
+1277,43,9,190,Mount Enterprise,Mount Enterprise,Wildcats,2A-D2,District 11-2A-D2,Blue,White,#0033A0,#FFFFFF,TRUE
+1278,43,9,190,Overton,Overton,Mustangs,2A-D2,District 11-2A-D2,Kelly Green,White,#00824B,#FFFFFF,TRUE
+1279,43,9,190,Tenaha,Tenaha,Tigers,2A-D2,District 11-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1280,43,9,191,Colmesneil,Colmesneil,Bulldogs,2A-D2,District 12-2A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1281,43,9,191,Deweyville,Deweyville,Pirates,2A-D2,District 12-2A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1282,43,9,191,Evadale,Evadale,Rebels,2A-D2,District 12-2A-D2,Blue,Gold,#034CB2,#C8880A,TRUE
+1283,43,9,191,Hull-Daisetta,Daisetta,Bobcats,2A-D2,District 12-2A-D2,Red,Black,#CC0022,#222222,TRUE
+1284,43,9,191,Sabine Pass,Sabine Pass,Sharks,2A-D2,District 12-2A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1285,43,9,191,West Hardin,Saratoga,Oilers,2A-D2,District 12-2A-D2,Navy Blue,Gold,#022C66,#C8880A,TRUE
+1286,43,9,191,West Sabine,Pineland,Tigers,2A-D2,District 12-2A-D2,Orange,Black,#CC4E10,#222222,TRUE
+1287,43,9,192,Bartlett,Bartlett,Bulldogs,2A-D2,District 13-2A-D2,Royal Blue,White,#034CB2,#FFFFFF,TRUE
+1288,43,9,192,Bremond,Bremond,Tigers,2A-D2,District 13-2A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1289,43,9,192,Burton,Burton,Panthers,2A-D2,District 13-2A-D2,Red,Black,#CC0022,#222222,TRUE
+1290,43,9,192,Chilton,Chilton,Pirates,2A-D2,District 13-2A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1291,43,9,192,Holland,Holland,Hornets,2A-D2,District 13-2A-D2,Purple,Vegas Gold,#754ACC,#C8880A,TRUE
+1292,43,9,192,Milano,Milano,Eagles,2A-D2,District 13-2A-D2,Maroon,Gold,#8F0018,#C8880A,TRUE
+1293,43,9,192,Snook,Snook,Bluejays,2A-D2,District 13-2A-D2,Blue,White,#034CB2,#FFFFFF,TRUE
+1294,43,9,192,Somerville,Somerville,Yeguas,2A-D2,District 13-2A-D2,Orange,Black,#D5350B,#222222,TRUE
+1295,43,9,193,Brackett,Brackettville,Tigers,2A-D2,District 14-2A-D2,Old Gold,Black,#C8880A,#222222,TRUE
+1296,43,9,193,Center Point,Center Point,Pirates,2A-D2,District 14-2A-D2,Black,White,#222222,#FFFFFF,TRUE
+1297,43,9,193,D'Hanis,D'Hanis,Cowboys,2A-D2,District 14-2A-D2,Purple,Gold,#754ACC,#C8880A,TRUE
+1298,43,9,193,Harper,Harper,Longhorns,2A-D2,District 14-2A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1299,43,9,193,Junction,Junction,Eagles,2A-D2,District 14-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1300,43,9,193,La Pryor,La Pryor,Bulldogs,2A-D2,District 14-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1301,43,9,193,Sabinal,Sabinal,Yellow Jackets,2A-D2,District 14-2A-D2,Purple,Gold,#5F259F,#FFD700,TRUE
+1302,43,9,194,Charlotte,Charlotte,Trojans,2A-D2,District 15-2A-D2,Maroon,Gold,#8F0018,#C8880A,TRUE
+1303,43,9,194,Falls City,Falls City,Beavers,2A-D2,District 15-2A-D2,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1304,43,9,194,Louise,Louise,Hornets,2A-D2,District 15-2A-D2,Royal Blue,Vegas Gold,#034CB2,#C8880A,TRUE
+1305,43,9,194,Pettus,Pettus,War Eagles,2A-D2,District 15-2A-D2,Maroon,Gold,#800000,#FFD700,TRUE
+1306,43,9,194,Three Rivers,Three Rivers,Bulldogs,2A-D2,District 15-2A-D2,Red,White,#CC0022,#FFFFFF,TRUE
+1307,43,9,194,Yorktown,Yorktown,Wildcats,2A-D2,District 15-2A-D2,Gold,Black,#C8880A,#222222,TRUE
+1308,43,9,195,Agua Dulce,Agua Dulce,Longhorns,2A-D2,District 16-2A-D2,Maroon,White,#8F0018,#FFFFFF,TRUE
+1309,43,9,195,Ben Bolt-Palito Blanco,Ben Bolt,Badgers,2A-D2,District 16-2A-D2,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1310,43,9,195,Kaufer,Riviera,Seahawks,2A-D2,District 16-2A-D2,Green,White,#00824B,#FFFFFF,TRUE
+1311,43,9,195,La Villa,La Villa,Cardinals,2A-D2,District 16-2A-D2,Red,Black,#CC0022,#222222,TRUE
+1312,43,9,195,Santa Maria,Santa Maria,Cougars,2A-D2,District 16-2A-D2,Royal Blue,Gold,#022C66,#C8880A,TRUE
+1313,43,9,195,Woodsboro,Woodsboro,Eagles,2A-D2,District 16-2A-D2,Kelly Green,White,#00824B,#FFFFFF,TRUE
+13665,43,5,120,Uplift Hampton Prep,Dallas,Phoenixes,4A-D2,District 5-4A-D2,Navy,Gold,#002D62,#FFC72C,FALSE
+13666,43,7,153,Mesquite PTAA,Mesquite,Panthers,3A-D2,District 6-3A-D2,Royal,White,#0033A0,#FFFFFF,FALSE
+13667,43,9,182,Pathway Academy,Big Spring,Warriors,2A-D2,District 3-2A-D2,Navy,White,#002D62,#FFFFFF,FALSE

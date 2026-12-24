@@ -1,0 +1,51 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+13530,11,1,3168,Hilo,Hilo,Vikings,Division I,HHSAA BIIF I (Division I),Blue,Gold,#003DA5,#FFD700,TRUE
+13531,11,1,3168,Kamehameha Hawaiʻi,Kea'au,Warriors,Division I,HHSAA BIIF I (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+13532,11,1,3168,Kea'au,Kea'au,Cougars,Division I,HHSAA BIIF I (Division I),Navy Blue,Red,#002D62,#C8102E,TRUE
+13533,11,1,3168,Kealakehe,Kailua-Kona,Waveriders,Division I,HHSAA BIIF I (Division I),Blue,Silver,#003DA5,#C0C0C0,TRUE
+13534,11,1,3168,Konawaena,Kealakekua,Wildcats,Division I,HHSAA BIIF I (Division I),Kelly Green,White,#00843D,#FFFFFF,TRUE
+13535,11,1,3168,Waiakea,Hilo,Warriors,Division I,HHSAA BIIF I (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+13536,11,1,3169,'Iolani,Honolulu,Raiders,Division I,HHSAA ILH I (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+13537,11,1,3169,Damien,Honolulu,Monarchs,Division I,HHSAA ILH I (Division I),Purple,Gold,#582C83,#FFD700,TRUE
+13538,11,1,3170,Kapaʻa,Kapa'a,Warriors,Division I,HHSAA KIF (Division I),Green,White,#00843D,#FFFFFF,TRUE
+13539,11,1,3171,Baldwin,Wailuku,Bears,Division I,HHSAA MIL I (Division I),Maroon,Blue,#800000,#003DA5,TRUE
+13540,11,1,3171,Lahainaluna,Lahaina,Lunas,Division I,HHSAA MIL I (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+13541,11,1,3171,Maui,Kahului,Sabers,Division I,HHSAA MIL I (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+13542,11,1,3172,'Aiea,'Aiea,Na Alii,Division I,HHSAA OIA I (Division I),Green,White,#00843D,#FFFFFF,TRUE
+13543,11,1,3172,Farrington,Honolulu,Governors,Division I,HHSAA OIA I (Division I),Maroon,White,#800000,#FFFFFF,TRUE
+13544,11,1,3172,Moanalua,Honolulu,Menehune,Division I,HHSAA OIA I (Division I),Silver,Blue,#C0C0C0,#003DA5,TRUE
+13545,11,1,3172,Nanakuli,Waianae,Golden Hawks,Division I,HHSAA OIA I (Division I),Gold,Black,#FFD700,#000000,TRUE
+13546,11,1,3172,Radford,Honolulu,Rams,Division I,HHSAA OIA I (Division I),Red,Black,#C8102E,#000000,TRUE
+13547,11,1,3172,Roosevelt,Honolulu,Rough Riders,Division I,HHSAA OIA I (Division I),Red,Gold,#C8102E,#FFD700,TRUE
+13548,11,1,3172,Wai'anae,Wai'anae,Sharks,Division I,HHSAA OIA I (Division I),Red,Blue,#C8102E,#003DA5,TRUE
+13549,11,1,3172,Waipahu,Waipahu,Marauders,Division I,HHSAA OIA I (Division I),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13550,11,2,3173,Hawaii Prep,Kamuela,Ka Makani,Division II,HHSAA BIIF II (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+13551,11,2,3173,Honoka'a,Honoka'a,Dragons,Division II,HHSAA BIIF II (Division II),Green,Gold,#00843D,#FFD700,TRUE
+13552,11,2,3173,Ka'u,Pahala,Trojans,Division II,HHSAA BIIF II (Division II),Maroon,White,#800000,#FFFFFF,TRUE
+13553,11,2,3173,Kohala,Kapaau,Cowboys,Division II,HHSAA BIIF II (Division II),Gold,Black,#FFD700,#000000,TRUE
+13554,11,2,3173,Pahoa,Pahoa,Daggers,Division II,HHSAA BIIF II (Division II),Green,White,#008000,#FFFFFF,TRUE
+13555,11,2,3174,Kamehameha Kapālama II,Honolulu,Warriors,Division II,HHSAA ILH II (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+13556,11,2,3174,Pac-Five,Honolulu,Wolfpack,Division II,HHSAA ILH II (Division II),Brown,Orange,#5C4033,#F56600,TRUE
+13557,11,2,3174,Punahou II,Honolulu,Buff n Blue,Division II,HHSAA ILH II (Division II),Blue,Gold,#003DA5,#FFD700,TRUE
+13558,11,2,3175,Kauai,Lihue,Red Raiders,Division II,HHSAA KIF (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+13559,11,2,3175,Waimea,Waimea,Menehunes,Division II,HHSAA KIF (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+13560,11,2,3176,Kamehameha Maui,Pukalani,Warriors,Division II,HHSAA MIL II (Division II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13561,11,2,3176,King Kekaulike,Pukalani,Na Ali'i,Division II,HHSAA MIL II (Division II),Teal,Black,#008C95,#000000,TRUE
+13562,11,2,3176,Kūlanihākoʻi,Kihei,Manta Rays,Division II,HHSAA MIL II (Division II),Silver,Black,#C0C0C0,#000000,TRUE
+13563,11,2,3177,Castle,Kaneohe,Knights,Division II,HHSAA OIA II (Division II),Maroon,Gold,#800000,#FFD700,TRUE
+13564,11,2,3177,Kaimuki,Honolulu,Bulldogs,Division II,HHSAA OIA II (Division II),Green,Gold,#00843D,#FFD700,TRUE
+13565,11,2,3177,Kaiser,Honolulu,Cougars,Division II,HHSAA OIA II (Division II),Blue,Gold,#003DA5,#FFD700,TRUE
+13566,11,2,3177,Kalaheo,Kailua,Mustangs,Division II,HHSAA OIA II (Division II),Orange,Blue,#F56600,#003DA5,TRUE
+13567,11,2,3177,Kalani,Honolulu,Falcons,Division II,HHSAA OIA II (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+13568,11,2,3177,McKinley,Honolulu,Tigers,Division II,HHSAA OIA II (Division II),Gold,Black,#FFD700,#000000,TRUE
+13569,11,2,3177,Pearl City,Pearl City,Chargers,Division II,HHSAA OIA II (Division II),Purple,White,#582C83,#FFFFFF,TRUE
+13570,11,2,3177,Waialua,Waialua,Bulldogs,Division II,HHSAA OIA II (Division II),Scarlet,Gray,#CC0022,#808080,TRUE
+13571,11,3,3178,Kamehameha Kapalama,Honolulu,Warriors,Division Open,HHSAA ILH Open (Division Open),Blue,White,#003DA5,#FFFFFF,TRUE
+13572,11,3,3178,Punahou,Honolulu,Buff n Blue,Division Open,HHSAA ILH Open (Division Open),Blue,Gold,#003DA5,#FFD700,TRUE
+13573,11,3,3178,Saint Louis,Honolulu,Crusaders,Division Open,HHSAA ILH Open (Division Open),Red,Blue,#C8102E,#003DA5,TRUE
+13574,11,3,3179,Campbell,Ewa Beach,Sabers,Division Open,HHSAA OIA Open (Division Open),Orange,Black,#F56600,#000000,TRUE
+13575,11,3,3179,Kahuku,Kahuku,Raiders,Division Open,HHSAA OIA Open (Division Open),Red,White,#C8102E,#FFFFFF,TRUE
+13576,11,3,3179,Kailua,Kailua,Surfriders,Division Open,HHSAA OIA Open (Division Open),Blue,White,#003DA5,#FFFFFF,TRUE
+13577,11,3,3179,Kapolei,Kapolei,Hurricanes,Division Open,HHSAA OIA Open (Division Open),Teal,Black,#008C95,#000000,TRUE
+13578,11,3,3179,Leilehua,Wahiawa,Mighty Mules,Division Open,HHSAA OIA Open (Division Open),Green,Gold,#00843D,#FFD700,TRUE
+13579,11,3,3179,Mililani,Mililani,Trojans,Division Open,HHSAA OIA Open (Division Open),Brown,Gold,#5C4033,#FFD700,TRUE

@@ -1,0 +1,143 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12046,37,1,2827,Amity,Amity,Warriors,3A,OSAA 3A Special District 1 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+12047,37,1,2827,Dayton,Dayton,Pirates,3A,OSAA 3A Special District 1 (3A),Scarlet,Black,#CC0022,#000000,TRUE
+12048,37,1,2827,Horizon Christian,Tualatin,Hawks,3A,OSAA 3A Special District 1 (3A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+12049,37,1,2827,North Marion,Aurora,Huskies,3A,OSAA 3A Special District 1 (3A),Green,White,#00843D,#FFFFFF,TRUE
+12050,37,1,2827,Santiam Christian,Corvallis,Eagles,3A,OSAA 3A Special District 1 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+12051,37,1,2827,Warrenton,Warrenton,Warriors,3A,OSAA 3A Special District 1 (3A),Purple,White,#582C83,#FFFFFF,TRUE
+12052,37,1,2827,Yamhill-Carlton,Yamhill,Tigers,3A,OSAA 3A Special District 1 (3A),Orange,Black,#F56600,#000000,TRUE
+12053,37,1,2828,Blanchet Catholic,Salem,Cavaliers,3A,OSAA 3A Special District 2 (3A),Royal Blue,Silver,#0000FF,#CCCCCC,TRUE
+12054,37,1,2828,Gervais,Gervais,Cougars,3A,OSAA 3A Special District 2 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+12055,37,1,2828,Harrisburg,Harrisburg,Eagles,3A,OSAA 3A Special District 2 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+12056,37,1,2828,Kennedy,Mt. Angel,Trojans,3A,OSAA 3A Special District 2 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+12057,37,1,2828,Newport,Newport,Cubs,3A,OSAA 3A Special District 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+12058,37,1,2828,Salem Academy,Salem,Crusaders,3A,OSAA 3A Special District 2 (3A),Green,White,#00843D,#FFFFFF,TRUE
+12059,37,1,2828,Scio,Scio,Loggers,3A,OSAA 3A Special District 2 (3A),Orange,Black,#F56600,#000000,TRUE
+12060,37,1,2829,Creswell,Creswell,Bulldogs,3A,OSAA 3A Special District 3 (3A),Red,Black,#C8102E,#000000,TRUE
+12061,37,1,2829,Elmira,Elmira,Falcons,3A,OSAA 3A Special District 3 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+12062,37,1,2829,Klamath Union,Klamath Falls,Pelicans,3A,OSAA 3A Special District 3 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+12063,37,1,2829,Madras,Madras,White Buffalos,3A,OSAA 3A Special District 3 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+12064,37,1,2829,Pleasant Hill,Pleasant Hill,Billies,3A,OSAA 3A Special District 3 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+12065,37,1,2829,Sisters,Sisters,Outlaws,3A,OSAA 3A Special District 3 (3A),Black,White,#000000,#FFFFFF,TRUE
+12066,37,1,2830,Brookings-Harbor,Brookings,Bruins,3A,OSAA 3A Special District 4 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+12067,37,1,2830,Coquille,Coquille,Red Devils,3A,OSAA 3A Special District 4 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+12068,37,1,2830,Douglas,Winston,Trojans,3A,OSAA 3A Special District 4 (3A),Red,Gray,#C8102E,#808080,TRUE
+12069,37,1,2830,Siuslaw/Mapleton,Mapleton,Vikings,3A,OSAA 3A Special District 4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+12070,37,1,2830,Sutherlin,Sutherlin,Bulldogs,3A,OSAA 3A Special District 4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+12071,37,1,2831,Burns,Burns,Hilanders,3A,OSAA 3A Special District 5 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+12072,37,1,2831,McLoughlin,Milton-Freewater,Pioneers,3A,OSAA 3A Special District 5 (3A),Red,Black,#C8102E,#000000,TRUE
+12073,37,1,2831,Nyssa,Nyssa,Bulldogs,3A,OSAA 3A Special District 5 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+12074,37,1,2831,Umatilla,Umatilla,Vikings,3A,OSAA 3A Special District 5 (3A),Blue,Orange,#003DA5,#F56600,TRUE
+12075,37,1,2831,Vale,Vale,Vikings,3A,OSAA 3A Special District 5 (3A),Black,White,#000000,#FFFFFF,TRUE
+12076,37,2,2832,Astoria,Astoria,Fishermen,4A,OSAA 4A Special District 1 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12077,37,2,2832,Banks,Banks,Braves,4A,OSAA 4A Special District 1 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+12078,37,2,2832,Scappoose,Scappoose,Indians,4A,OSAA 4A Special District 1 (4A),Orange,Black,#F56600,#000000,TRUE
+12079,37,2,2832,Seaside,Seaside,Seagulls,4A,OSAA 4A Special District 1 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+12080,37,2,2832,Taft,Lincoln City,Tigers,4A,OSAA 4A Special District 1 (4A),Orange,Black,#F56600,#000000,TRUE
+12081,37,2,2832,Tillamook,Tillamook,Cheesemakers,4A,OSAA 4A Special District 1 (4A),Red,Black,#C8102E,#000000,TRUE
+12082,37,2,2832,Woodburn,Woodburn,Bulldogs,4A,OSAA 4A Special District 1 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+12083,37,2,2833,Cascade,Turner,Cougars,4A,OSAA 4A Special District 2 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+12084,37,2,2833,Central,Independence,Panthers,4A,OSAA 4A Special District 2 (4A),Red,Black,#C8102E,#000000,TRUE
+12085,37,2,2833,Estacada,Estacada,Rangers,4A,OSAA 4A Special District 2 (4A),Green,White,#00843D,#FFFFFF,TRUE
+12086,37,2,2833,Gladstone/Riverdale,Gladstone,Gladiators,4A,OSAA 4A Special District 2 (4A),Orange,Black,#F56600,#000000,TRUE
+12087,37,2,2833,Molalla,Molalla,Indians,4A,OSAA 4A Special District 2 (4A),Orange,Black,#F56600,#000000,TRUE
+12088,37,2,2833,Philomath,Philomath,Warriors,4A,OSAA 4A Special District 2 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+12089,37,2,2833,Stayton,Stayton,Eagles,4A,OSAA 4A Special District 2 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+12090,37,2,2834,Cottage Grove,Cottage Grove,Lions,4A,OSAA 4A Special District 3 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+12091,37,2,2834,Junction City,Junction City,Tigers,4A,OSAA 4A Special District 3 (4A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+12092,37,2,2834,Marist,Eugene,Spartans,4A,OSAA 4A Special District 3 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+12093,37,2,2834,Marshfield,Coos Bay,Pirates,4A,OSAA 4A Special District 3 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12094,37,2,2834,North Bend,North Bend,Bulldogs,4A,OSAA 4A Special District 3 (4A),Brown,Athletic Gold,#663300,#FFB107,TRUE
+12095,37,2,2834,South Umpqua,Myrtle Creek,Lancers,4A,OSAA 4A Special District 3 (4A),Gold,Black,#FFD700,#000000,TRUE
+12096,37,2,2834,Sweet Home,Sweet Home,Huskies,4A,OSAA 4A Special District 3 (4A),Green,Gold,#00843D,#FFD700,TRUE
+12097,37,2,2835,Ashland,Ashland,Grizzlies,4A,OSAA 4A Special District 4 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+12098,37,2,2835,Cascade Christian,Medford,Challengers,4A,OSAA 4A Special District 4 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12099,37,2,2835,Henley,Klamath Falls,Hornets,4A,OSAA 4A Special District 4 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+12100,37,2,2835,Hidden Valley,Grants Pass,Mustangs,4A,OSAA 4A Special District 4 (4A),Blue,Orange,#003DA5,#F56600,TRUE
+12101,37,2,2835,Mazama,Klamath Falls,Vikings,4A,OSAA 4A Special District 4 (4A),Blue,Gray,#003DA5,#808080,TRUE
+12102,37,2,2835,North Valley,Grants Pass,Knights,4A,OSAA 4A Special District 4 (4A),Red,Gold,#C8102E,#FFD700,TRUE
+12103,37,2,2835,Phoenix,Phoenix,Pirates,4A,OSAA 4A Special District 4 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+12104,37,2,2836,Baker,Baker City,Bulldogs,4A,OSAA 4A Special District 5 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12105,37,2,2836,La Grande,La Grande,Tigers,4A,OSAA 4A Special District 5 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+12106,37,2,2836,Ontario,Ontario,Tigers,4A,OSAA 4A Special District 5 (4A),Sapphire,Vegas Gold,#0F52BA,#C5B358,TRUE
+12107,37,2,2836,Pendleton,Pendleton,Buckaroos,4A,OSAA 4A Special District 5 (4A),Green,Gold,#00843D,#FFD700,TRUE
+12108,37,2,2836,The Dalles,The Dalles,Riverhawks,4A,OSAA 4A Special District 5 (4A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+12109,37,3,2837,Bend,Bend,Lava Bears,5A,OSAA 5A Intermountain (5A),Midnight Blue,Vegas Gold,#191970,#C5B358,TRUE
+12110,37,3,2837,Caldera,Bend,Wolfpack,5A,OSAA 5A Intermountain (5A),Navy Blue,Orange,#001F4D,#F0572A,TRUE
+12111,37,3,2837,Crook County,Prineville,Cowboys,5A,OSAA 5A Intermountain (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+12112,37,3,2837,Mountain View,Bend,Cougars,5A,OSAA 5A Intermountain (5A),Red,Black,#C8102E,#000000,TRUE
+12113,37,3,2837,Redmond,Redmond,Panthers,5A,OSAA 5A Intermountain (5A),Maroon,Gold,#800000,#FFD700,TRUE
+12114,37,3,2837,Ridgeview,Redmond,Ravens,5A,OSAA 5A Intermountain (5A),Purple,Black,#582C83,#000000,TRUE
+12115,37,3,2837,Summit,Bend,Storm,5A,OSAA 5A Intermountain (5A),Green,Black,#00843D,#000000,TRUE
+12116,37,3,2838,Centennial,Gresham,Eagles,5A,OSAA 5A Special District 1 (5A),Blue,Red,#003DA5,#C8102E,TRUE
+12117,37,3,2838,David Douglas,Portland,Scots,5A,OSAA 5A Special District 1 (5A),Red,Gray,#C8102E,#808080,TRUE
+12118,37,3,2838,Gresham,Gresham,Gophers,5A,OSAA 5A Special District 1 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+12119,37,3,2838,Hood River Valley,Hood River,Eagles,5A,OSAA 5A Special District 1 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+12120,37,3,2838,Sandy,Sandy,Pioneers,5A,OSAA 5A Special District 1 (5A),Red,Black,#C8102E,#000000,TRUE
+12121,37,3,2839,McKay,Salem,Royal Scots,5A,OSAA 5A Special District 2 (5A),Green,Blue,#00843D,#003DA5,TRUE
+12122,37,3,2839,Milwaukie/Milwaukie Academy of the Arts,Milwaukie,Mustangs,5A,OSAA 5A Special District 2 (5A),Maroon,Gold,#800000,#FFD700,TRUE
+12123,37,3,2839,Parkrose,Portland,Broncos,5A,OSAA 5A Special District 2 (5A),Green,Black,#00843D,#000000,TRUE
+12124,37,3,2839,Putnam,Milwaukie,Kingsmen,5A,OSAA 5A Special District 2 (5A),Green,Gold,#00843D,#FFD700,TRUE
+12125,37,3,2839,St. Helens,St. Helens,Lions,5A,OSAA 5A Special District 2 (5A),Yellow,Black,#FFCD00,#000000,TRUE
+12126,37,3,2840,Aloha,Beaverton,Warriors,5A,OSAA 5A Special District 3 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+12127,37,3,2840,Canby,Canby,Cougars,5A,OSAA 5A Special District 3 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+12128,37,3,2840,Forest Grove,Forest Grove,Vikings,5A,OSAA 5A Special District 3 (5A),Maroon,Gold,#800000,#FFD700,TRUE
+12129,37,3,2840,Hillsboro,Hillsboro,Spartans,5A,OSAA 5A Special District 3 (5A),Blue,Red,#003DA5,#C8102E,TRUE
+12130,37,3,2840,Liberty,Hillsboro,Falcons,5A,OSAA 5A Special District 3 (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12131,37,3,2840,Wilsonville,Wilsonville,Wildcats,5A,OSAA 5A Special District 3 (5A),Blue,Gray,#003DA5,#808080,TRUE
+12132,37,3,2841,Corvallis,Corvallis,Spartans,5A,OSAA 5A Special District 4 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+12133,37,3,2841,Crescent Valley,Corvallis,Raiders,5A,OSAA 5A Special District 4 (5A),Red,Gold,#C8102E,#FFD700,TRUE
+12134,37,3,2841,Dallas,Dallas,Dragons,5A,OSAA 5A Special District 4 (5A),Orange,Black,#F56600,#000000,TRUE
+12135,37,3,2841,Lebanon,Lebanon,Warriors,5A,OSAA 5A Special District 4 (5A),Blue,Red,#003DA5,#C8102E,TRUE
+12136,37,3,2841,Silverton,Silverton,Foxes,5A,OSAA 5A Special District 4 (5A),Orange,Black,#F56600,#000000,TRUE
+12137,37,3,2841,South Albany,Albany,Redhawks,5A,OSAA 5A Special District 4 (5A),Red,Gray,#C8102E,#808080,TRUE
+12138,37,3,2841,West Albany,Albany,Bulldogs,5A,OSAA 5A Special District 4 (5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+12139,37,3,2842,Churchill,Eugene,Lancers,5A,OSAA 5A Special District 5 (5A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+12140,37,3,2842,Crater,Central Point,Comets,5A,OSAA 5A Special District 5 (5A),Black,Silver,#000000,#C0C0C0,TRUE
+12141,37,3,2842,Eagle Point,Eagle Point,Eagles,5A,OSAA 5A Special District 5 (5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+12142,37,3,2842,North Eugene,Eugene,Highlanders,5A,OSAA 5A Special District 5 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+12143,37,3,2842,Roseburg,Roseburg,Indians,5A,OSAA 5A Special District 5 (5A),Orange,Black,#F56600,#000000,TRUE
+12144,37,3,2842,Springfield,Springfield,Millers,5A,OSAA 5A Special District 5 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+12145,37,3,2842,Thurston,Springfield,Colts,5A,OSAA 5A Special District 5 (5A),Red,Black,#C8102E,#000000,TRUE
+12146,37,3,2843,La Salle Prep,Milwaukie,Falcons,5A,OSAA Independent (5A),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+12147,37,4,2844,Beaverton,Beaverton,Beavers,6A,OSAA 6A Metro (6A),Orange,Black,#F56600,#000000,TRUE
+12148,37,4,2844,Jesuit,Portland,Crusaders,6A,OSAA 6A Metro (6A),Green,Gold,#00843D,#FFD700,TRUE
+12149,37,4,2844,Mountainside,Beaverton,Mavericks,6A,OSAA 6A Metro (6A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+12150,37,4,2844,Southridge,Beaverton,Skyhawks,6A,OSAA 6A Metro (6A),Red,Gold,#C8102E,#FFD700,TRUE
+12151,37,4,2844,Sunset,Portland,Apollos,6A,OSAA 6A Metro (6A),Purple,White,#582C83,#FFFFFF,TRUE
+12152,37,4,2844,Westview,Portland,Wildcats,6A,OSAA 6A Metro (6A),Blue,Red,#003DA5,#C8102E,TRUE
+12153,37,4,2845,Barlow,Gresham,Bruins,6A,OSAA 6A Mt. Hood (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+12154,37,4,2845,Central Catholic,Portland,Rams,6A,OSAA 6A Mt. Hood (6A),Red,Gold,#C8102E,#FFD700,TRUE
+12155,37,4,2845,Clackamas,Clackamas,Cavaliers,6A,OSAA 6A Mt. Hood (6A),Red,Black,#C8102E,#000000,TRUE
+12156,37,4,2845,Nelson,Happy Valley,Hawks,6A,OSAA 6A Mt. Hood (6A),Black,Silver,#0C0C0C,#949CA3,TRUE
+12157,37,4,2845,Reynolds,Troutdale,Raiders,6A,OSAA 6A Mt. Hood (6A),Green,Silver,#00843D,#C0C0C0,TRUE
+12158,37,4,2846,Century,Hillsboro,Jaguars,6A,OSAA 6A Pacific (6A),Turquoise,Silver,#30D5C8,#C0C0C0,TRUE
+12159,37,4,2846,Glencoe,Hillsboro,Tide,6A,OSAA 6A Pacific (6A),Red,Black,#C8102E,#000000,TRUE
+12160,37,4,2846,McMinnville,McMinnville,Grizzlies,6A,OSAA 6A Pacific (6A),Red,White,#C8102E,#FFFFFF,TRUE
+12161,37,4,2846,Newberg,Newberg,Tigers,6A,OSAA 6A Pacific (6A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+12162,37,4,2846,Sherwood,Sherwood,Bowmen,6A,OSAA 6A Pacific (6A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+12163,37,4,2847,Benson Tech,Portland,Astros,6A,OSAA 6A Portland (6A),Blue,Orange,#003DA5,#F56600,TRUE
+12164,37,4,2847,Cleveland,Portland,Warriors,6A,OSAA 6A Portland (6A),Green,Yellow,#00843D,#FFCD00,TRUE
+12165,37,4,2847,Franklin,Portland,Lightning,6A,OSAA 6A Portland (6A),Maroon,Gray,#800000,#808080,TRUE
+12166,37,4,2847,Grant,Portland,Generals,6A,OSAA 6A Portland (6A),Gray,Blue,#808080,#003DA5,TRUE
+12167,37,4,2847,Ida B. Wells,Portland,Guardians,6A,OSAA 6A Portland (6A),Green,White,#00843D,#FFFFFF,TRUE
+12168,37,4,2847,Jefferson,Portland,Democrats,6A,OSAA 6A Portland (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12169,37,4,2847,Lincoln,Portland,Cardinals,6A,OSAA 6A Portland (6A),Red,White,#C8102E,#FFFFFF,TRUE
+12170,37,4,2847,McDaniel,Portland,Mountain Lions,6A,OSAA 6A Portland (6A),Red,Columbia Blue,#C8102E,#9BCBEB,TRUE
+12171,37,4,2847,Roosevelt,Portland,Roughriders,6A,OSAA 6A Portland (6A),Gold,Black,#FFD700,#000000,TRUE
+12172,37,4,2848,McNary,Keizer,Celtics,6A,OSAA 6A Special District 1 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+12173,37,4,2848,North Salem,Salem,Vikings,6A,OSAA 6A Special District 1 (6A),Red,Black,#C8102E,#000000,TRUE
+12174,37,4,2848,South Salem,Salem,Saxons,6A,OSAA 6A Special District 1 (6A),Blue,Red,#003DA5,#C8102E,TRUE
+12175,37,4,2848,Sprague,Salem,Olympians,6A,OSAA 6A Special District 1 (6A),Orange,Black,#F56600,#000000,TRUE
+12176,37,4,2848,West Salem,Salem,Titans,6A,OSAA 6A Special District 1 (6A),Forest Green,Black,#006341,#000000,TRUE
+12177,37,4,2849,Grants Pass,Grants Pass,Cavemen,6A,OSAA 6A Special District 2 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+12178,37,4,2849,North Medford,Medford,Black Tornado,6A,OSAA 6A Special District 2 (6A),Red,Black,#C8102E,#000000,TRUE
+12179,37,4,2849,Sheldon,Eugene,Irish,6A,OSAA 6A Special District 2 (6A),Green,White,#00843D,#FFFFFF,TRUE
+12180,37,4,2849,South Medford,Medford,Panthers,6A,OSAA 6A Special District 2 (6A),Blue,Black,#003DA5,#000000,TRUE
+12181,37,4,2849,Willamette,Eugene,Wolverines,6A,OSAA 6A Special District 2 (6A),Maroon,Gold,#800000,#FFD700,TRUE
+12182,37,4,2850,Lake Oswego,Lake Oswego,Lakers,6A,OSAA 6A Three Rivers (6A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12183,37,4,2850,Lakeridge,Lake Oswego,Pacers,6A,OSAA 6A Three Rivers (6A),Carolina Blue,Vegas Gold,#7BAFD4,#C5B358,TRUE
+12184,37,4,2850,Oregon City,Oregon City,Pioneers,6A,OSAA 6A Three Rivers (6A),Red,Black,#C8102E,#000000,TRUE
+12185,37,4,2850,Tigard,Tigard,Tigers,6A,OSAA 6A Three Rivers (6A),Green,Black,#00843D,#000000,TRUE
+12186,37,4,2850,Tualatin,Tualatin,Timberwolves,6A,OSAA 6A Three Rivers (6A),Crimson,Black,#9E1B32,#000000,TRUE
+12187,37,4,2850,West Linn,West Linn,Lions,6A,OSAA 6A Three Rivers (6A),Green,Gold,#00843D,#FFD700,TRUE

@@ -411,6 +411,86 @@ button:focus-visible {
   color: #7f95ab;
 }
 
+.more {
+  margin-top: 30px;
+}
+
+.more h2 {
+  margin: 0 0 14px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 156px);
+  gap: 20px;
+}
+
+.tile {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+}
+
+.tile .thumb {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.tile .thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.tile-name {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.tile:focus-visible .thumb::after,
+.tile:focus-visible .tile-name {
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  .tile:hover img {
+    transform: scale(1.12);
+  }
+
+  .tile:hover .thumb::after,
+  .tile:hover .tile-name {
+    opacity: 1;
+  }
+}
+
 .site-footer {
   padding: 20px var(--gutter) max(24px, env(safe-area-inset-bottom));
   text-align: center;
@@ -572,6 +652,10 @@ button:focus-visible {
     font-size: 18px;
   }
 
+  .more h2 {
+    font-size: 16px;
+  }
+
   .bar-actions .pill {
     flex: 1 1 0;
     min-width: 0;
@@ -582,6 +666,15 @@ button:focus-visible {
 
   .slot-row {
     margin-top: 20px;
+  }
+
+  .more {
+    margin-top: 26px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+    gap: 12px;
   }
 
   .site-footer,

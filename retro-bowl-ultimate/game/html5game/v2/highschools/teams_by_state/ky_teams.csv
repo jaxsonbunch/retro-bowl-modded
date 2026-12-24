@@ -1,0 +1,223 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+10712,17,1,2410,Phelps,Phelps,Hornets,Independent,Independent Freelance (Independent),Scarlet,Black,#FF0000,#000000,TRUE
+10713,17,1,2411,Holmes,Covington,Bulldogs,Independent,Independent Independent (Independent),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10714,17,1,2411,Ohio County,Hartford,Eagles,Independent,Independent Independent (Independent),Royal Blue,White,#000080,#FFFFFF,TRUE
+10715,17,1,2411,Thomas Nelson,Bardstown,Generals,Independent,Independent Independent (Independent),Royal Blue,Silver,#000080,#CCCCCC,TRUE
+10716,17,2,2412,Holy Cross,Louisville,Cougars,1A,KHSAA 1A District 2 (1A),Maroon,Gray,#800000,#808080,TRUE
+10717,17,2,2413,Holy Cross,Covington,Indians,1A,KHSAA 1A District 4 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10718,17,2,2414,Berea,Berea,Pirates,1A,KHSAA 1A District 5 (1A),Gold,Black,#FFFF00,#000000,TRUE
+10719,17,2,2415,Ballard Memorial,Barlow,Bombers,1A,KHSAA District 1 (1A),Green,White,#00A000,#FFFFFF,TRUE
+10720,17,2,2415,Caverna,Horse Cave,Colonels,1A,KHSAA District 1 (1A),Purple,White,#663399,#FFFFFF,TRUE
+10721,17,2,2415,Fulton County,Hickman,Pilots,1A,KHSAA District 1 (1A),Columbia Blue,Old Gold,#9BDDFF,#CC9900,TRUE
+10722,17,2,2415,Russellville,Russellville,Panthers,1A,KHSAA District 1 (1A),Old Gold,Black,#CC9900,#000000,TRUE
+10723,17,2,2416,Bethlehem,Bardstown,Eagles,1A,KHSAA District 2 (1A),Old Gold,White,#CC9900,#CCFFFF,TRUE
+10724,17,2,2416,Campbellsville,Campbellsville,Eagles,1A,KHSAA District 2 (1A),Purple,Vegas Gold,#4D1266,#D0BD61,TRUE
+10725,17,2,2416,Kentucky Country Day,Louisville,Bearcats,1A,KHSAA District 2 (1A),Navy Blue,Athletic Gold,#0A5499,#EDB02E,TRUE
+10726,17,2,2417,Bellevue,Bellevue,Tigers,1A,KHSAA District 3 (1A),Old Gold,Black,#CC9900,#000000,TRUE
+10727,17,2,2417,Dayton,Dayton,Greendevils,1A,KHSAA District 3 (1A),Green,White,#008000,#FFFFFF,TRUE
+10728,17,2,2417,Newport,Newport,Wildcats,1A,KHSAA District 3 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10729,17,2,2417,Newport Central Catholic,Newport,Thoroughbreds,1A,KHSAA District 3 (1A),Old Gold,White,#CC9900,#CCFFFF,TRUE
+10730,17,2,2418,Bishop Brossart,Alexandria,Mustangs,1A,KHSAA District 4 (1A),Green,White,#008000,#FFFFFF,TRUE
+10731,17,2,2418,Ludlow,Ludlow,Panthers,1A,KHSAA District 4 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10732,17,2,2418,Trimble County,Bedford,Raiders,1A,KHSAA District 4 (1A),Old Gold,White,#CC9900,#CCFFFF,TRUE
+10733,17,2,2419,Eminence,Eminence,Warriors,1A,KHSAA District 5 (1A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10734,17,2,2419,Frankfort,Frankfort,Panthers,1A,KHSAA District 5 (1A),Orange,Royal Blue,#FF6600,#0000FF,TRUE
+10735,17,2,2419,Sayre,Lexington,Spartans,1A,KHSAA District 5 (1A),Athletic Gold,Vegas Gold,#FDBA2C,#F3D484,TRUE
+10736,17,2,2420,Fairview,Ashland,Eagles,1A,KHSAA District 6 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10737,17,2,2420,Nicholas County,Carlisle,Bluejackets,1A,KHSAA District 6 (1A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10738,17,2,2420,Paris,Paris,Greyhounds,1A,KHSAA District 6 (1A),Orange,Black,#FF6600,#000000,TRUE
+10739,17,2,2420,Raceland,Raceland,Rams,1A,KHSAA District 6 (1A),Orange,Black,#F56600,#000000,TRUE
+10740,17,2,2421,Harlan,Harlan,Dragons,1A,KHSAA District 7 (1A),Green,White,#008000,#FFFFFF,TRUE
+10741,17,2,2421,Lynn Camp,Corbin,Wildcats,1A,KHSAA District 7 (1A),Orange,Black,#FF6600,#000000,TRUE
+10742,17,2,2421,Middlesboro,Middlesboro,Yellowjackets,1A,KHSAA District 7 (1A),Old Gold,White,#CC9900,#FFFFFF,TRUE
+10743,17,2,2421,Pineville,Pineville,Mountain Lions,1A,KHSAA District 7 (1A),Maroon,Old Gold,#800000,#CC9900,TRUE
+10744,17,2,2421,Williamsburg,Williamsburg,Yellow Jackets,1A,KHSAA District 7 (1A),Orange,White,#FF6600,#FFFFFF,TRUE
+10745,17,2,2422,Hazard,Hazard,Bulldogs,1A,KHSAA District 8 (1A),Royal Blue,Old Gold,#000080,#CC9900,TRUE
+10746,17,2,2422,Paintsville,Paintsville,Tigers,1A,KHSAA District 8 (1A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10747,17,2,2422,Pikeville,Pikeville,Panthers,1A,KHSAA District 8 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+10748,17,3,2423,Lexington Christian,Lexington,Eagles,2A,KHSAA 2A District 4 (2A),Royal Blue,Gray,#0033A0,#808080,TRUE
+10749,17,3,2423,Shawnee,Louisville,Golden Eagles,2A,KHSAA 2A District 4 (2A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10750,17,3,2424,St. Henry,Erlanger,Crusaders,2A,KHSAA 2A District 5 (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10751,17,3,2425,Caldwell County,Princeton,Tigers,2A,KHSAA District 1 (2A),Royal Blue,Old Gold,#0000FF,#CC9900,TRUE
+10752,17,3,2425,Crittenden County,Marion,Rockets,2A,KHSAA District 1 (2A),Royal Blue,White,#283891,#FFFFFF,TRUE
+10753,17,3,2425,Fort Campbell,Fort Campbell,Falcons,2A,KHSAA District 1 (2A),Royal Blue,Silver,#0000FF,#CCCCCC,TRUE
+10754,17,3,2425,Mayfield,Mayfield,Cardinals,2A,KHSAA District 1 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+10755,17,3,2425,Todd County Central,Elkton,Rebels,2A,KHSAA District 1 (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10756,17,3,2425,Trigg County,Cadiz,Wildcats,2A,KHSAA District 1 (2A),Black,White,#000000,#FFFFFF,TRUE
+10757,17,3,2426,Fort Knox,Fort Knox,Eagles,2A,KHSAA District 2 (2A),Green,Old Gold,#008000,#CC9900,TRUE
+10758,17,3,2426,Hancock County,Lewisport,Hornets,2A,KHSAA District 2 (2A),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10759,17,3,2426,McLean County,Calhoun,Cougars,2A,KHSAA District 2 (2A),Maroon,Old Gold,#800000,#CC9900,TRUE
+10760,17,3,2426,Owensboro Catholic,Owensboro,Aces,2A,KHSAA District 2 (2A),Green,White,#00843D,#FFFFFF,TRUE
+10761,17,3,2427,Clinton County,Albany,Bulldogs,2A,KHSAA District 3 (2A),White,White,#CCFFFF,#FFFFFF,TRUE
+10762,17,3,2427,Green County,Greensburg,Dragons,2A,KHSAA District 3 (2A),Green,Old Gold,#008000,#CC9900,TRUE
+10763,17,3,2427,Metcalfe County,Edmonton,Hornets,2A,KHSAA District 3 (2A),Maroon,Royal Blue,#800000,#0000FF,TRUE
+10764,17,3,2427,Monroe County,Tompkinsville,Falcons,2A,KHSAA District 3 (2A),Silver,Royal Blue,#CCCCCC,#0000FF,TRUE
+10765,17,3,2427,Somerset,Somerset,Briar Jumpers,2A,KHSAA District 3 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+10766,17,3,2428,Danville,Danville,Admirals,2A,KHSAA District 4 (2A),Royal Blue,White,#034CB2,#FFFFFF,TRUE
+10767,17,3,2428,W.E.B. DuBois Academy,Louisville,Lions,2A,KHSAA District 4 (2A),Gray,Red,#546376,#D42741,TRUE
+10768,17,3,2428,Washington County,Springfield,Commanders,2A,KHSAA District 4 (2A),Royal Blue,Gold,#0000FF,#FFFF00,TRUE
+10769,17,3,2429,Beechwood,Fort Mitchell,Tigers,2A,KHSAA District 5 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+10770,17,3,2429,Bracken County,Brooksville,Polar Bears,2A,KHSAA District 5 (2A),Columbia Blue,Royal Blue,#A5B3CC,#0032A0,TRUE
+10771,17,3,2429,Gallatin County,Warsaw,Wildcats,2A,KHSAA District 5 (2A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10772,17,3,2429,Owen County,Owenton,Rebels,2A,KHSAA District 5 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+10773,17,3,2429,Walton-Verona,Walton,Bearcats,2A,KHSAA District 5 (2A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10774,17,3,2430,Breathitt County,Jackson,Bobcats,2A,KHSAA District 6 (2A),White,White,#CCFFFF,#FFFFFF,TRUE
+10775,17,3,2430,Jackson County,McKee,Generals,2A,KHSAA District 6 (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10776,17,3,2430,Morgan County,West Liberty,Cougars,2A,KHSAA District 6 (2A),Royal Blue,Old Gold,#0000FF,#CC9900,TRUE
+10777,17,3,2430,West Carter,Olive Hill,Comets,2A,KHSAA District 6 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+10778,17,3,2431,Floyd Central,Eastern,Jaguars,2A,KHSAA District 7 (2A),Gray,Red,#546376,#D42741,TRUE
+10779,17,3,2431,Knott County Central,Hindman,Patriots,2A,KHSAA District 7 (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10780,17,3,2431,Leslie County,Hyden,Eagles,2A,KHSAA District 7 (2A),Maroon,Old Gold,#800000,#CC9900,TRUE
+10781,17,3,2431,Martin County,Inez,Cardinals,2A,KHSAA District 7 (2A),Scarlet,Columbia Blue,#FF0000,#9BDDFF,TRUE
+10782,17,3,2431,Prestonsburg,Prestonsburg,Black Cats,2A,KHSAA District 7 (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10783,17,3,2432,Belfry,Belfry,Pirates,2A,KHSAA District 8 (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10784,17,3,2432,Betsy Layne,Betsy Layne,Bobcats,2A,KHSAA District 8 (2A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10785,17,3,2432,East Ridge,Lick Creek,Warriors,2A,KHSAA District 8 (2A),Royal Blue,Columbia Blue,#000080,#9BDDFF,TRUE
+10786,17,3,2432,Pike County Central,Pikeville,Hawks,2A,KHSAA District 8 (2A),Royal Blue,Orange,#0000FF,#FF6600,TRUE
+10787,17,3,2432,Shelby Valley,Pikeville,Wildcats,2A,KHSAA District 8 (2A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10788,17,4,2433,Hopkins County Central,Madisonville,Storm,3A,KHSAA District 1 (3A),Royal Blue,Scarlet,#000080,#FF0000,TRUE
+10789,17,4,2433,Murray,Murray,Tigers,3A,KHSAA District 1 (3A),Old Gold,Black,#D4AF37,#000000,TRUE
+10790,17,4,2433,Union County,Morganfield,Braves,3A,KHSAA District 1 (3A),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+10791,17,4,2433,Webster County,Dixon,Trojans,3A,KHSAA District 1 (3A),Maroon,Old Gold,#800000,#CC9900,TRUE
+10792,17,4,2434,Adair County,Columbia,Indians,3A,KHSAA District 2 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10793,17,4,2434,Butler County,Morgantown,Bears,3A,KHSAA District 2 (3A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10794,17,4,2434,Edmonson County,Brownsville,Wildcats,3A,KHSAA District 2 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10795,17,4,2434,Glasgow,Glasgow,Scotties,3A,KHSAA District 2 (3A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10796,17,4,2434,Hart County,Munfordville,Raiders,3A,KHSAA District 2 (3A),Green,Orange,#008000,#FF6600,TRUE
+10797,17,4,2434,Larue County,Hodgenville,Hawks,3A,KHSAA District 2 (3A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10798,17,4,2435,Central,Louisville,Yellowjackets,3A,KHSAA District 3 (3A),Yellow,Black,#FFCE07,#272926,TRUE
+10799,17,4,2435,Christian Academy-Louisville,Louisville,Centurions,3A,KHSAA District 3 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+10800,17,4,2435,DeSales,Louisville,Colts,3A,KHSAA District 3 (3A),Brown,White,#663300,#FFFFFF,TRUE
+10801,17,4,2435,Western,Louisville,Warriors,3A,KHSAA District 3 (3A),Black,Silver,#0B0B09,#D8D8D6,TRUE
+10802,17,4,2436,Bardstown,Bardstown,Tigers,3A,KHSAA District 4 (3A),Purple,Old Gold,#663399,#CC9900,TRUE
+10803,17,4,2436,Casey County,Liberty,Rebels,3A,KHSAA District 4 (3A),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+10804,17,4,2436,Garrard County,Lancaster,Golden Lions,3A,KHSAA District 4 (3A),Old Gold,Red,#CC9900,#BD2031,TRUE
+10805,17,4,2436,Lexington Catholic,Lexington,Knights,3A,KHSAA District 4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+10806,17,4,2436,Mercer County,Harrodsburg,Titans,3A,KHSAA District 4 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10807,17,4,2437,Bourbon County,Paris,Colonels,3A,KHSAA District 5 (3A),Tan,Burgundy,#CBB778,#5D072B,TRUE
+10808,17,4,2437,Carroll County,Carrollton,Panthers,3A,KHSAA District 5 (3A),Old Gold,Black,#CC9900,#000000,TRUE
+10809,17,4,2437,Henry County,New Castle,Wildcats,3A,KHSAA District 5 (3A),Red,White,#BD2031,#FFFFFF,TRUE
+10810,17,4,2437,Lloyd Memorial,Erlanger,Juggernauts,3A,KHSAA District 5 (3A),Royal Blue,Old Gold,#000080,#CC9900,TRUE
+10811,17,4,2437,Pendleton County,Falmouth,Wildcats,3A,KHSAA District 5 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10812,17,4,2438,Bath County,Owingsville,Wildcats,3A,KHSAA District 6 (3A),Scarlet,Silver,#FE0000,#E7E6E6,TRUE
+10813,17,4,2438,East Carter,Grayson,Raiders,3A,KHSAA District 6 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10814,17,4,2438,Fleming County,Flemingsburg,Panthers,3A,KHSAA District 6 (3A),Old Gold,Black,#CC9900,#000000,TRUE
+10815,17,4,2438,Lewis County,Vanceburg,Lions,3A,KHSAA District 6 (3A),White,White,#CCFFFF,#FFFFFF,TRUE
+10816,17,4,2438,Russell,Russell,Red Devils,3A,KHSAA District 6 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+10817,17,4,2439,Bell County,Pineville,Bobcats,3A,KHSAA District 7 (3A),White,White,#CCFFFF,#FFFFFF,TRUE
+10818,17,4,2439,Clay County,Manchester,Tigers,3A,KHSAA District 7 (3A),Old Gold,Black,#CC9900,#000000,TRUE
+10819,17,4,2439,Knox Central,Barbourville,Panthers,3A,KHSAA District 7 (3A),Royal Blue,Old Gold,#0000FF,#CC9900,TRUE
+10820,17,4,2439,McCreary Central,Stearns,Raiders,3A,KHSAA District 7 (3A),Maroon,Old Gold,#800000,#CC9900,TRUE
+10821,17,4,2439,Rockcastle County,Mt. Vernon,Rockets,3A,KHSAA District 7 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10822,17,4,2440,Estill County,Irvine,Engineers,3A,KHSAA District 8 (3A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10823,17,4,2440,Lawrence County,Louisa,Bulldogs,3A,KHSAA District 8 (3A),Gold,Black,#FFFF00,#000000,TRUE
+10824,17,4,2440,Letcher County Central,Whitesburg,Cougars,3A,KHSAA District 8 (3A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10825,17,4,2440,Magoffin County,Salyersville,Hornets,3A,KHSAA District 8 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+10826,17,4,2440,Powell County,Stanton,Pirates,3A,KHSAA District 8 (3A),Scarlet,Black,#FF0000,#000000,TRUE
+10827,17,5,2441,Blazer,Ashland,Tomcats,4A,KHSAA 4A District 6 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+10828,17,5,2441,Rowan County,Morehead,Vikings,4A,KHSAA 4A District 6 (4A),Green,White,#00824B,#FFFFFF,TRUE
+10829,17,5,2442,Allen County-Scottsville,Scottsville,Patriots,4A,KHSAA District 1 (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10830,17,5,2442,Calloway County,Murray,Lakers,4A,KHSAA District 1 (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10831,17,5,2442,Franklin-Simpson,Franklin,Wildcats,4A,KHSAA District 1 (4A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10832,17,5,2442,Logan County,Russellville,Cougars,4A,KHSAA District 1 (4A),Columbia Blue,Royal Blue,#87D4FB,#010080,TRUE
+10833,17,5,2442,Paducah Tilghman,Paducah,Blue Tornado,4A,KHSAA District 1 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+10834,17,5,2442,Warren East,Bowling Green,Raiders,4A,KHSAA District 1 (4A),Royal Blue,Old Gold,#0000FF,#CC9900,TRUE
+10835,17,5,2443,Elizabethtown,Elizabethtown,Panthers,4A,KHSAA District 2 (4A),Navy Blue,Old Gold,#000033,#CC9914,TRUE
+10836,17,5,2443,John Hardin,Elizabethtown,Bulldogs,4A,KHSAA District 2 (4A),Scarlet,Black,#FF0000,#000000,TRUE
+10837,17,5,2443,Marion County,Lebanon,Knights,4A,KHSAA District 2 (4A),Silver,Maroon,#CCCCCC,#800000,TRUE
+10838,17,5,2443,Nelson County,Bardstown,Cardinals,4A,KHSAA District 2 (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10839,17,5,2443,Taylor County,Campbellsville,Cardinals,4A,KHSAA District 2 (4A),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10840,17,5,2444,Breckinridge County,Harned,Tigers,4A,KHSAA District 3 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+10841,17,5,2444,Doss,Louisville,Dragons,4A,KHSAA District 3 (4A),Athletic Gold,Maroon,#D8A70A,#800001,TRUE
+10842,17,5,2444,North Oldham,Goshen,Mustangs,4A,KHSAA District 3 (4A),Teal,Black,#028482,#000000,TRUE
+10843,17,5,2444,Valley,Louisville,Vikings,4A,KHSAA District 3 (4A),Athletic Gold,Royal Blue,#F0982C,#1E2C85,TRUE
+10844,17,5,2444,Waggener,Louisville,Wildcats,4A,KHSAA District 3 (4A),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10845,17,5,2445,Franklin County,Frankfort,Flyers,4A,KHSAA District 4 (4A),Royal Blue,White,#000080,#FFFFFF,TRUE
+10846,17,5,2445,Grant County,Dry Ridge,Braves,4A,KHSAA District 4 (4A),Royal Blue,Old Gold,#000080,#CC9900,TRUE
+10847,17,5,2445,Shelby County,Shelbyville,Rockets,4A,KHSAA District 4 (4A),Royal Blue,White,#000080,#FFFFFF,TRUE
+10848,17,5,2445,Spencer County,Taylorsville,Bears,4A,KHSAA District 4 (4A),Royal Blue,White,#0314CE,#E6E8F6,TRUE
+10849,17,5,2445,Western Hills,Frankfort,Wolverines,4A,KHSAA District 4 (4A),Green,Silver,#008000,#CCCCCC,TRUE
+10850,17,5,2446,Covington Catholic,Park Hills,Colonels,4A,KHSAA District 5 (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10851,17,5,2446,Harrison County,Cynthiana,Thorobreds,4A,KHSAA District 5 (4A),Maroon,Old Gold,#800000,#CC9900,TRUE
+10852,17,5,2446,Highlands,Fort Thomas,Bluebirds,4A,KHSAA District 5 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+10853,17,5,2446,Mason County,Maysville,Royals,4A,KHSAA District 5 (4A),Royal Blue,Purple,#0217A7,#4A58A5,TRUE
+10854,17,5,2447,Boyd County,Ashland,Lions,4A,KHSAA District 6 (4A),Orange,White,#FF1A00,#FFFFFF,TRUE
+10855,17,5,2447,Greenup County,Greenup,Musketeers,4A,KHSAA District 6 (4A),Green,Athletic Gold,#09AA57,#FCAC00,TRUE
+10856,17,5,2447,Johnson Central,Paintsville,Golden Eagles,4A,KHSAA District 6 (4A),Old Gold,Black,#CC9900,#000000,TRUE
+10857,17,5,2448,Boyle County,Danville,Rebels,4A,KHSAA District 7 (4A),Gold,Black,#FFD700,#000000,TRUE
+10858,17,5,2448,Lincoln County,Stanford,Patriots,4A,KHSAA District 7 (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10859,17,5,2448,Russell County,Russell Springs,Lakers,4A,KHSAA District 7 (4A),Maroon,Black,#A41D21,#23253A,TRUE
+10860,17,5,2448,Wayne County,Monticello,Cardinals,4A,KHSAA District 7 (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10861,17,5,2449,Corbin,Corbin,Redhounds,4A,KHSAA District 8 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+10862,17,5,2449,Harlan County,Harlan,Black Bears,4A,KHSAA District 8 (4A),Red,Black,#BD2031,#000000,TRUE
+10863,17,5,2449,Perry County Central,Hazard,Commodores,4A,KHSAA District 8 (4A),Scarlet,White,#FE0000,#FFFFFF,TRUE
+10864,17,5,2449,Whitley County,Williamsburg,Colonels,4A,KHSAA District 8 (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10865,17,6,2450,Apollo,Owensboro,Eagles,5A,KHSAA District 1 (5A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10866,17,6,2450,Graves County,Mayfield,Eagles,5A,KHSAA District 1 (5A),Royal Blue,Silver,#0000FF,#CCCCCC,TRUE
+10867,17,6,2450,Madisonville-North Hopkins,Madisonville,Maroons,5A,KHSAA District 1 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+10868,17,6,2450,Marshall County,Benton,Marshalls,5A,KHSAA District 1 (5A),Orange,White,#F26722,#FFFFFF,TRUE
+10869,17,6,2450,Muhlenberg County,Greenville,Mustangs,5A,KHSAA District 1 (5A),Carolina Blue,White,#4B9CD3,#FFFFFF,TRUE
+10870,17,6,2450,Owensboro,Owensboro,Red Devils,5A,KHSAA District 1 (5A),Red,Black,#C8102E,#000000,TRUE
+10871,17,6,2451,Barren County,Glasgow,Trojans,5A,KHSAA District 2 (5A),Burgundy,Old Gold,#8C001A,#CC9900,TRUE
+10872,17,6,2451,Bowling Green,Bowling Green,Purples,5A,KHSAA District 2 (5A),Purple,Old Gold,#582C83,#CFB53B,TRUE
+10873,17,6,2451,Grayson County,Leitchfield,Cougars,5A,KHSAA District 2 (5A),Orange,Royal Blue,#FF6600,#000080,TRUE
+10874,17,6,2451,Greenwood,Bowling Green,Gators,5A,KHSAA District 2 (5A),Green,Gold,#008000,#FFFF00,TRUE
+10875,17,6,2451,Warren Central,Bowling Green,Dragons,5A,KHSAA District 2 (5A),Royal Blue,White,#000080,#FFFFFF,TRUE
+10876,17,6,2452,Atherton,Louisville,Ravens,5A,KHSAA District 3 (5A),Cardinal,Old Gold,#C54B8C,#CC9900,TRUE
+10877,17,6,2452,Butler,Louisville,Bears,5A,KHSAA District 3 (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10878,17,6,2452,Iroquois,Louisville,Raiders,5A,KHSAA District 3 (5A),Royal Blue,Columbia Blue,#000080,#9BDDFF,TRUE
+10879,17,6,2452,Seneca,Louisville,Redhawks,5A,KHSAA District 3 (5A),Old Gold,Scarlet,#BF9002,#CD2A28,TRUE
+10880,17,6,2453,Bullitt Central,Shepherdsville,Cougars,5A,KHSAA District 4 (5A),Maroon,Silver,#800000,#CCCCCC,TRUE
+10881,17,6,2453,Fairdale,Fairdale,Bulldogs,5A,KHSAA District 4 (5A),Royal Blue,Old Gold,#000080,#CC9900,TRUE
+10882,17,6,2453,Jeffersontown,Louisville,Chargers,5A,KHSAA District 4 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+10883,17,6,2453,Moore,Louisville,Mustangs,5A,KHSAA District 4 (5A),Royal Blue,Silver,#000080,#CCCCCC,TRUE
+10884,17,6,2453,North Bullitt,Shepherdsville,Eagles,5A,KHSAA District 4 (5A),Green,Old Gold,#008000,#CC9900,TRUE
+10885,17,6,2454,Boone County,Florence,Rebels,5A,KHSAA District 5 (5A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10886,17,6,2454,Conner,Hebron,Cougars,5A,KHSAA District 5 (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10887,17,6,2454,Cooper,Union,Jaguars,5A,KHSAA District 5 (5A),Maroon,Old Gold,#800000,#CC9900,TRUE
+10888,17,6,2454,Dixie Heights,Edgewood,Colonels,5A,KHSAA District 5 (5A),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10889,17,6,2454,Scott,Covington,Eagles,5A,KHSAA District 5 (5A),White,Silver,#CCFFFF,#CCCCCC,TRUE
+10890,17,6,2455,Anderson County,Lawrenceburg,Bearcats,5A,KHSAA District 6 (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10891,17,6,2455,Collins,Shelbyville,Titans,5A,KHSAA District 6 (5A),Columbia Blue,Black,#9BDDFF,#000000,TRUE
+10892,17,6,2455,Scott County,Georgetown,Cardinals,5A,KHSAA District 6 (5A),Red,Blue,#C8102E,#003DA5,TRUE
+10893,17,6,2455,South Oldham,Crestwood,Dragons,5A,KHSAA District 6 (5A),Green,Silver,#228B22,#CCCCCC,TRUE
+10894,17,6,2455,Woodford County,Versailles,Yellowjackets,5A,KHSAA District 6 (5A),Gold,White,#FFD700,#FFFFFF,TRUE
+10895,17,6,2456,East Jessamine,Nicholasville,Jaguars,5A,KHSAA District 7 (5A),Green,Royal Blue,#008000,#0000FF,TRUE
+10896,17,6,2456,Madison Southern,Berea,Eagles,5A,KHSAA District 7 (5A),Royal Blue,Orange,#0000FF,#FF6600,TRUE
+10897,17,6,2456,Montgomery County,Mt. Sterling,Indians,5A,KHSAA District 7 (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10898,17,6,2456,West Jessamine,Nicholasville,Colts,5A,KHSAA District 7 (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10899,17,6,2457,North Laurel,London,Jaguars,5A,KHSAA District 8 (5A),Green,Royal Blue,#00A000,#0000FF,TRUE
+10900,17,6,2457,Pulaski County,Somerset,Maroons,5A,KHSAA District 8 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+10901,17,6,2457,South Laurel,London,Cardinals,5A,KHSAA District 8 (5A),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+10902,17,6,2457,Southwestern,Somerset,Warriors,5A,KHSAA District 8 (5A),Royal Blue,Orange,#0000FF,#FF6600,TRUE
+10903,17,7,2458,Ryle,Union,Raiders,6A,KHSAA 6A District 6 (6A),Orange,Black,#FF6600,#000000,TRUE
+10904,17,7,2459,Christian County,Hopkinsville,Tigers,6A,KHSAA District 1 (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10905,17,7,2459,Henderson County,Henderson,Colonels,6A,KHSAA District 1 (6A),Maroon,White,#800000,#FFFFFF,TRUE
+10906,17,7,2459,McCracken County,Paducah,Mustangs,6A,KHSAA District 1 (6A),Black,Gray,#191919,#767475,TRUE
+10907,17,7,2460,Central Hardin,Cecilia,Bruins,6A,KHSAA District 2 (6A),Navy Blue,Gold,#03497A,#FFE200,TRUE
+10908,17,7,2460,Daviess County,Owensboro,Panthers,6A,KHSAA District 2 (6A),Scarlet,White,#CC0000,#FFFFFF,TRUE
+10909,17,7,2460,Meade County,Brandenburg,Green Waves,6A,KHSAA District 2 (6A),Green,White,#008000,#FFFFFF,TRUE
+10910,17,7,2460,South Warren,Bowling Green,Spartans,6A,KHSAA District 2 (6A),Black,Silver,#000000,#C0C0C0,TRUE
+10911,17,7,2461,DuPont Manual,Louisville,Crimsons,6A,KHSAA District 3 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+10912,17,7,2461,North Hardin,Radcliff,Trojans,6A,KHSAA District 3 (6A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10913,17,7,2461,Pleasure Ridge Park,Louisville,Panthers,6A,KHSAA District 3 (6A),Scarlet,Black,#FF0000,#000000,TRUE
+10914,17,7,2461,St. Xavier,Louisville,Tigers,6A,KHSAA District 3 (6A),Green,Gold,#00843D,#FFD700,TRUE
+10915,17,7,2462,Bullitt East,Mt. Washington,Chargers,6A,KHSAA District 4 (6A),Scarlet,Old Gold,#FF0000,#CC9900,TRUE
+10916,17,7,2462,Fern Creek,Louisville,Tigers,6A,KHSAA District 4 (6A),Orange,Black,#F38B27,#000000,TRUE
+10917,17,7,2462,Male,Louisville,Bulldogs,6A,KHSAA District 4 (6A),Purple,Old Gold,#663399,#CC9900,TRUE
+10918,17,7,2462,Southern,Louisville,Trojans,6A,KHSAA District 4 (6A),Purple,White,#663399,#FFFFFF,TRUE
+10919,17,7,2463,Ballard,Louisville,Bruins,6A,KHSAA District 5 (6A),Maroon,White,#800000,#FFFFFF,TRUE
+10920,17,7,2463,Eastern,Louisville,Eagles,6A,KHSAA District 5 (6A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10921,17,7,2463,Oldham County,Buckner,Colonels,6A,KHSAA District 5 (6A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10922,17,7,2463,Trinity,Louisville,Shamrocks,6A,KHSAA District 5 (6A),Green,White,#00843D,#FFFFFF,TRUE
+10923,17,7,2464,Campbell County,Alexandria,Camels,6A,KHSAA District 6 (6A),Purple,Old Gold,#663399,#CC9900,TRUE
+10924,17,7,2464,Great Crossing,Georgetown,Warhawks,6A,KHSAA District 6 (6A),Green,Navy Blue,#008445,#0E2D52,TRUE
+10925,17,7,2464,Simon Kenton,Independence,Pioneer,6A,KHSAA District 6 (6A),White,White,#CCFFFF,#FFFFFF,TRUE
+10926,17,7,2465,Henry Clay,Lexington,Blue Devils,6A,KHSAA District 7 (6A),Navy Blue,Gold,#0E4075,#FFD600,TRUE
+10927,17,7,2465,Lafayette,Lexington,Generals,6A,KHSAA District 7 (6A),Royal Blue,White,#000562,#FFFFFF,TRUE
+10928,17,7,2465,Paul Laurence Dunbar,Lexington,Bulldogs,6A,KHSAA District 7 (6A),Red,Black,#B31B1B,#000000,TRUE
+10929,17,7,2465,Tates Creek,Lexington,Commodores,6A,KHSAA District 7 (6A),Maroon,White,#800000,#FFFFFF,TRUE
+10930,17,7,2466,Bryan Station,Lexington,Defenders,6A,KHSAA District 8 (6A),Green,Gold,#00843D,#FFD700,TRUE
+10931,17,7,2466,Frederick Douglass,Lexington,Broncos,6A,KHSAA District 8 (6A),Orange,Green,#F56600,#00843D,TRUE
+10932,17,7,2466,George Rogers Clark,Winchester,Cardinals,6A,KHSAA District 8 (6A),Orange,White,#FE2C00,#FFFFFF,TRUE
+10933,17,7,2466,Madison Central,Richmond,Indians,6A,KHSAA District 8 (6A),Red,White,#C8102E,#FFFFFF,TRUE

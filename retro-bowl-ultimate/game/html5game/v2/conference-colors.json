@@ -1,0 +1,1264 @@
+{
+  "season": 2026,
+  "logoRoot": "html5game/logos/conferences/",
+  "byUid": {
+    "2": "FBS_ACC",
+    "3": "FBS_AAC",
+    "4": "FBS_B12",
+    "5": "FBS_B1G",
+    "6": "FBS_CUSA",
+    "7": null,
+    "8": "FBS_MAC",
+    "9": "FBS_MWC",
+    "10": "FBS_P12",
+    "11": "FBS_SEC",
+    "12": "FBS_SBC",
+    "13": "FBS_MWC",
+    "14": "FBS_ACC",
+    "15": "FBS_MAC",
+    "16": "FBS_B1G",
+    "17": "FBS_SEC",
+    "20": "FCS_ASUN",
+    "21": "FCS_BSKY",
+    "22": "FCS_BSOU",
+    "23": "FCS_CAA",
+    "24": "FCS_IVY",
+    "25": "FCS_MEAC",
+    "26": "FCS_MVFC",
+    "27": "FCS_NEC",
+    "28": "FCS_OVC",
+    "29": "FCS_PAT",
+    "30": "FCS_PFL",
+    "31": "FCS_SCON",
+    "32": "FCS_SLND",
+    "33": "FCS_SWAC",
+    "34": "FCS_WAC",
+    "35": "FCS_CAA",
+    "36": "FCS_BSOV",
+    "37": "FCS_UAC",
+    "38": null,
+    "40": "D2_CIAA",
+    "41": "D2_MEC",
+    "42": "D2_NE10",
+    "43": "D2_PSAC",
+    "44": "D2_CAR",
+    "45": "D2_SAC",
+    "46": "D2_SIAC",
+    "47": "D2_GSC",
+    "48": "D2_GLIAC",
+    "49": "D2_GLVC",
+    "50": "D2_GMAC",
+    "51": "D2_NSIC",
+    "52": "D2_GAC",
+    "53": "D2_LSC",
+    "54": "D2_MIAA",
+    "55": "D2_RMAC",
+    "56": null
+  },
+  "conferences": {
+    "FBS_ACC": {
+      "name": "Atlantic Coast Conference",
+      "division": "FBS",
+      "code": "ACC",
+      "status": "current",
+      "logo": "FBS_ACC.png",
+      "primary": "#013CA6",
+      "secondary": "#A5A9AB",
+      "palette": [
+        "#013CA6",
+        "#A5A9AB"
+      ],
+      "colorSource": "logo",
+      "source": "https://theacc.com/images/logos/site/site.png"
+    },
+    "FBS_AAC": {
+      "name": "American Conference",
+      "division": "FBS",
+      "code": "AAC",
+      "status": "current",
+      "logo": "FBS_AAC.png",
+      "primary": "#041E41",
+      "secondary": "#E2231A",
+      "palette": [
+        "#041E41",
+        "#E2231A",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/151.png",
+      "aliases": [
+        "American Athletic Conference"
+      ]
+    },
+    "FBS_B12": {
+      "name": "Big 12 Conference",
+      "division": "FBS",
+      "code": "B12",
+      "status": "current",
+      "logo": "FBS_B12.png",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/4.png"
+    },
+    "FBS_B1G": {
+      "name": "Big Ten Conference",
+      "division": "FBS",
+      "code": "B1G",
+      "status": "current",
+      "logo": "FBS_B1G.png",
+      "primary": "#0085CA",
+      "secondary": "#060606",
+      "palette": [
+        "#0085CA",
+        "#060606"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/5.png"
+    },
+    "FBS_CUSA": {
+      "name": "Conference USA",
+      "division": "FBS",
+      "code": "CUSA",
+      "status": "current",
+      "logo": "FBS_CUSA.png",
+      "primary": "#002539",
+      "secondary": "#E91A46",
+      "palette": [
+        "#002539",
+        "#E91A46"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/12.png"
+    },
+    "FBS_MAC": {
+      "name": "Mid-American Conference",
+      "division": "FBS",
+      "code": "MAC",
+      "status": "current",
+      "logo": "FBS_MAC.png",
+      "primary": "#0C2340",
+      "secondary": "#009C4F",
+      "palette": [
+        "#0C2340",
+        "#009C4F",
+        "#FFFFFF",
+        "#A7A9AC"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/15.png"
+    },
+    "FBS_MWC": {
+      "name": "Mountain West Conference",
+      "division": "FBS",
+      "code": "MWC",
+      "status": "current",
+      "logo": "FBS_MWC.png",
+      "primary": "#6A4C9E",
+      "secondary": "#CDCDCD",
+      "palette": [
+        "#6A4C9E",
+        "#CDCDCD",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/17.png"
+    },
+    "FBS_P12": {
+      "name": "Pac-12 Conference",
+      "division": "FBS",
+      "code": "P12",
+      "status": "current",
+      "logo": "FBS_P12.png",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#000000"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/9.png",
+      "secondarySource": "outline"
+    },
+    "FBS_SEC": {
+      "name": "Southeastern Conference",
+      "division": "FBS",
+      "code": "SEC",
+      "status": "current",
+      "logo": "FBS_SEC.png",
+      "primary": "#002D74",
+      "secondary": "#FFD040",
+      "palette": [
+        "#002D74",
+        "#FFD040",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/8.png",
+      "identityGuide": "https://a.espncdn.com/sec/media/2019/SEC%20Style%20Guide_18-19.pdf#page=3"
+    },
+    "FBS_SBC": {
+      "name": "Sun Belt Conference",
+      "division": "FBS",
+      "code": "SBC",
+      "status": "current",
+      "logo": "FBS_SBC.png",
+      "primary": "#0C2342",
+      "secondary": "#F2A900",
+      "palette": [
+        "#0C2342",
+        "#F2A900",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://sunbeltsports.org/images/logos/site/site.png"
+    },
+    "FCS_BSKY": {
+      "name": "Big Sky Conference",
+      "division": "FCS",
+      "code": "BSKY",
+      "status": "current",
+      "logo": "FCS_BSKY.png",
+      "primary": "#005DAB",
+      "secondary": "#6FCDE4",
+      "palette": [
+        "#005DAB",
+        "#6FCDE4",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/20.png"
+    },
+    "FCS_CAA": {
+      "name": "Coastal Athletic Association",
+      "division": "FCS",
+      "code": "CAA",
+      "status": "current",
+      "logo": "FCS_CAA.png",
+      "primary": "#002263",
+      "secondary": "#2C6ABB",
+      "palette": [
+        "#002263",
+        "#2C6ABB"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/48.png",
+      "aliases": [
+        "Colonial Athletic Association"
+      ]
+    },
+    "FCS_IVY": {
+      "name": "Ivy League",
+      "division": "FCS",
+      "code": "IVY",
+      "status": "current",
+      "logo": "FCS_IVY.png",
+      "primary": "#0F6A37",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#0F6A37"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/22.png",
+      "secondarySource": "outline"
+    },
+    "FCS_MEAC": {
+      "name": "Mid-Eastern Athletic Conference",
+      "division": "FCS",
+      "code": "MEAC",
+      "status": "current",
+      "logo": "FCS_MEAC.png",
+      "primary": "#342A7A",
+      "secondary": "#FDBF57",
+      "palette": [
+        "#342A7A",
+        "#FDBF57",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://meacsports.com/images/logos/site/site.png"
+    },
+    "FCS_MVFC": {
+      "name": "Missouri Valley Football Conference",
+      "division": "FCS",
+      "code": "MVFC",
+      "status": "current",
+      "logo": "FCS_MVFC.png",
+      "primary": "#00457C",
+      "secondary": "#E51937",
+      "palette": [
+        "#00457C",
+        "#E51937",
+        "#AE6A50",
+        "#913320",
+        "#BA7E66",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://valley-football.org/images/logos/site/site.png"
+    },
+    "FCS_NEC": {
+      "name": "Northeast Conference",
+      "division": "FCS",
+      "code": "NEC",
+      "status": "current",
+      "logo": "FCS_NEC.png",
+      "primary": "#006BA3",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#006BA3",
+        "#FFFFFF",
+        "#9C9EA2"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/25.png"
+    },
+    "FCS_OVC": {
+      "name": "Ohio Valley Conference",
+      "division": "FCS",
+      "code": "OVC",
+      "status": "current",
+      "logo": "FCS_OVC.png",
+      "primary": "#A61744",
+      "secondary": "#231F20",
+      "palette": [
+        "#A61744",
+        "#231F20",
+        "#D1AE85",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/26.png"
+    },
+    "FCS_PAT": {
+      "name": "Patriot League",
+      "division": "FCS",
+      "code": "PAT",
+      "status": "current",
+      "logo": "FCS_PAT.png",
+      "primary": "#003976",
+      "secondary": "#FE000C",
+      "palette": [
+        "#003976",
+        "#FE000C",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/27.png"
+    },
+    "FCS_PFL": {
+      "name": "Pioneer Football League",
+      "division": "FCS",
+      "code": "PFL",
+      "status": "current",
+      "logo": "FCS_PFL.png",
+      "primary": "#AA7A59",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#AA7A59"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/28.png",
+      "secondarySource": "outline"
+    },
+    "FCS_SCON": {
+      "name": "Southern Conference",
+      "division": "FCS",
+      "code": "SCON",
+      "status": "current",
+      "logo": "FCS_SCON.png",
+      "primary": "#003DA5",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#003DA5"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/29.png",
+      "secondarySource": "outline"
+    },
+    "FCS_SLND": {
+      "name": "Southland Conference",
+      "division": "FCS",
+      "code": "SLND",
+      "status": "current",
+      "logo": "FCS_SLND.png",
+      "primary": "#000000",
+      "secondary": "#C2A553",
+      "palette": [
+        "#000000",
+        "#C2A553"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/30.png"
+    },
+    "FCS_SWAC": {
+      "name": "Southwestern Athletic Conference",
+      "division": "FCS",
+      "code": "SWAC",
+      "status": "current",
+      "logo": "FCS_SWAC.png",
+      "primary": "#E01821",
+      "secondary": "#000000",
+      "palette": [
+        "#E01821",
+        "#000000",
+        "#FFFFFF",
+        "#B0B0B0"
+      ],
+      "colorSource": "logo",
+      "source": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/31.png"
+    },
+    "FCS_UAC": {
+      "name": "United Athletic Conference",
+      "division": "FCS",
+      "code": "UAC",
+      "status": "current",
+      "logo": "FCS_UAC.png",
+      "primary": "#06205C",
+      "secondary": "#EA0A2A",
+      "palette": [
+        "#06205C",
+        "#EA0A2A",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/uwf.sidearmsports.com/images/responsive_2025/uac-logo.png"
+    },
+    "D2_CIAA": {
+      "name": "Central Intercollegiate Athletic Association",
+      "division": "D2",
+      "code": "CIAA",
+      "status": "current",
+      "logo": "D2_CIAA.png",
+      "primary": "#0055A5",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#0055A5"
+      ],
+      "colorSource": "logo",
+      "source": "https://theciaa.com/images/logos/site/site.png",
+      "secondarySource": "outline"
+    },
+    "D2_MEC": {
+      "name": "Mountain East Conference",
+      "division": "D2",
+      "code": "MEC",
+      "status": "current",
+      "logo": "D2_MEC.png",
+      "primary": "#004B8D",
+      "secondary": "#0F6CB6",
+      "palette": [
+        "#004B8D",
+        "#0F6CB6",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://mountaineast.org/images/logos/site/site.png"
+    },
+    "D2_NE10": {
+      "name": "Northeast-10 Conference",
+      "division": "D2",
+      "code": "NE10",
+      "status": "current",
+      "logo": "D2_NE10.png",
+      "primary": "#1F3D7C",
+      "secondary": "#D2202F",
+      "palette": [
+        "#1F3D7C",
+        "#D2202F"
+      ],
+      "colorSource": "logo",
+      "source": "https://northeast10.org/images/logos/site/site.png"
+    },
+    "D2_PSAC": {
+      "name": "Pennsylvania State Athletic Conference",
+      "division": "D2",
+      "code": "PSAC",
+      "status": "current",
+      "logo": "D2_PSAC.png",
+      "primary": "#013CA6",
+      "secondary": "#A2A9AE",
+      "palette": [
+        "#013CA6",
+        "#A2A9AE",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://psacsports.org/images/logos/site/site.png"
+    },
+    "D2_CAR": {
+      "name": "Conference Carolinas",
+      "division": "D2",
+      "code": "CAR",
+      "status": "current",
+      "logo": "D2_CAR.png",
+      "primary": "#0A1055",
+      "secondary": "#FFB20A",
+      "palette": [
+        "#0A1055",
+        "#FFB20A"
+      ],
+      "colorSource": "logo",
+      "source": "https://conferencecarolinas.com/images/2020/9/9/CC_MONOGRAM_FC.png"
+    },
+    "D2_SAC": {
+      "name": "South Atlantic Conference",
+      "division": "D2",
+      "code": "SAC",
+      "status": "current",
+      "logo": "D2_SAC.png",
+      "primary": "#000000",
+      "secondary": "#FDDA1C",
+      "palette": [
+        "#000000",
+        "#FDDA1C"
+      ],
+      "colorSource": "logo",
+      "source": "https://thesac.com/images/logos/site/site.png"
+    },
+    "D2_SIAC": {
+      "name": "Southern Intercollegiate Athletic Conference",
+      "division": "D2",
+      "code": "SIAC",
+      "status": "current",
+      "logo": "D2_SIAC.png",
+      "primary": "#0A233F",
+      "secondary": "#68B0E1",
+      "palette": [
+        "#0A233F",
+        "#68B0E1",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://thesiac.com/images/logos/site/site.png"
+    },
+    "D2_GSC": {
+      "name": "Gulf South Conference",
+      "division": "D2",
+      "code": "GSC",
+      "status": "current",
+      "logo": "D2_GSC.png",
+      "primary": "#000000",
+      "secondary": "#FFBC00",
+      "palette": [
+        "#000000",
+        "#FFBC00",
+        "#F00830",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://gscsports.org/images/logos/site/site.png"
+    },
+    "D2_GLIAC": {
+      "name": "Great Lakes Intercollegiate Athletic Conference",
+      "division": "D2",
+      "code": "GLIAC",
+      "status": "current",
+      "logo": "D2_GLIAC.png",
+      "primary": "#013469",
+      "secondary": "#5090CD",
+      "palette": [
+        "#013469",
+        "#5090CD",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://gliac.org/images/logos/GLIAC.png"
+    },
+    "D2_GLVC": {
+      "name": "Great Lakes Valley Conference",
+      "division": "D2",
+      "code": "GLVC",
+      "status": "current",
+      "logo": "D2_GLVC.png",
+      "primary": "#005696",
+      "secondary": "#27661C",
+      "palette": [
+        "#005696",
+        "#27661C",
+        "#231F20",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://glvcsports.com/images/logos/site/site.png"
+    },
+    "D2_GMAC": {
+      "name": "Great Midwest Athletic Conference",
+      "division": "D2",
+      "code": "GMAC",
+      "status": "current",
+      "logo": "D2_GMAC.png",
+      "primary": "#005288",
+      "secondary": "#000000",
+      "palette": [
+        "#005288",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://greatmidwestsports.com/images/logos/site/site.png"
+    },
+    "D2_NSIC": {
+      "name": "Northern Sun Intercollegiate Conference",
+      "division": "D2",
+      "code": "NSIC",
+      "status": "current",
+      "logo": "D2_NSIC.png",
+      "primary": "#001561",
+      "secondary": "#F7DD52",
+      "palette": [
+        "#001561",
+        "#F7DD52"
+      ],
+      "colorSource": "logo",
+      "source": "https://northernsun.org/images/logos/site/site.png"
+    },
+    "D2_GAC": {
+      "name": "Great American Conference",
+      "division": "D2",
+      "code": "GAC",
+      "status": "current",
+      "logo": "D2_GAC.png",
+      "primary": "#002A5C",
+      "secondary": "#B5121B",
+      "palette": [
+        "#002A5C",
+        "#B5121B",
+        "#BEC0C2"
+      ],
+      "colorSource": "logo",
+      "source": "https://greatamericanconference.com/images/logos/site/site.png"
+    },
+    "D2_LSC": {
+      "name": "Lone Star Conference",
+      "division": "D2",
+      "code": "LSC",
+      "status": "current",
+      "logo": "D2_LSC.png",
+      "primary": "#16216A",
+      "secondary": "#E31D1A",
+      "palette": [
+        "#16216A",
+        "#E31D1A"
+      ],
+      "colorSource": "logo",
+      "source": "https://lonestarconference.org/images/logos/site/site.png"
+    },
+    "D2_MIAA": {
+      "name": "Mid-America Intercollegiate Athletics Association",
+      "division": "D2",
+      "code": "MIAA",
+      "status": "current",
+      "logo": "D2_MIAA.png",
+      "primary": "#003E7E",
+      "secondary": "#D11241",
+      "palette": [
+        "#003E7E",
+        "#D11241",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://themiaa.com/images/logos/site/site.png"
+    },
+    "D2_RMAC": {
+      "name": "Rocky Mountain Athletic Conference",
+      "division": "D2",
+      "code": "RMAC",
+      "status": "current",
+      "logo": "D2_RMAC.png",
+      "primary": "#192857",
+      "secondary": "#FFC52F",
+      "palette": [
+        "#192857",
+        "#FFC52F",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://rmacsports.org/images/logos/site/site.png"
+    },
+    "D3_ARC": {
+      "name": "American Rivers Conference",
+      "division": "D3",
+      "code": "ARC",
+      "status": "current",
+      "logo": "D3_ARC.png",
+      "primary": "#006CAF",
+      "secondary": "#005C39",
+      "palette": [
+        "#006CAF",
+        "#005C39",
+        "#000000",
+        "#A2B0C2",
+        "#8B9BA4",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://rollrivers.com/images/logos/site/site.png"
+    },
+    "D3_ASC": {
+      "name": "American Southwest Conference",
+      "division": "D3",
+      "code": "ASC",
+      "status": "current",
+      "logo": "D3_ASC.png",
+      "primary": "#004990",
+      "secondary": "#FB0B3F",
+      "palette": [
+        "#004990",
+        "#FB0B3F",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://ascsports.org/images/logos/site/site.png"
+    },
+    "D3_CC": {
+      "name": "Centennial Conference",
+      "division": "D3",
+      "code": "CC",
+      "status": "current",
+      "logo": "D3_CC.png",
+      "primary": "#000000",
+      "secondary": "#C4CFDA",
+      "palette": [
+        "#000000",
+        "#C4CFDA"
+      ],
+      "colorSource": "logo",
+      "source": "https://dbukjj6eu5tsf.cloudfront.net/centennial.org/images/responsive_2023/logo_main.svg"
+    },
+    "D3_CCIW": {
+      "name": "College Conference of Illinois and Wisconsin",
+      "division": "D3",
+      "code": "CCIW",
+      "status": "current",
+      "logo": "D3_CCIW.png",
+      "primary": "#004A98",
+      "secondary": "#020202",
+      "palette": [
+        "#004A98",
+        "#020202"
+      ],
+      "colorSource": "logo",
+      "source": "https://cciw.org/images/logos/site/site.png"
+    },
+    "D3_CNE": {
+      "name": "Conference of New England",
+      "division": "D3",
+      "code": "CNE",
+      "status": "current",
+      "logo": "D3_CNE.png",
+      "primary": "#092041",
+      "secondary": "#A62139",
+      "palette": [
+        "#092041",
+        "#A62139",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://cnesports.org/images/logos/site/site.png",
+      "aliases": [
+        "Commonwealth Coast Conference",
+        "Commonwealth Coast Football"
+      ]
+    },
+    "D3_E8": {
+      "name": "Empire 8 Athletic Conference",
+      "division": "D3",
+      "code": "E8",
+      "status": "current",
+      "logo": "D3_E8.png",
+      "primary": "#006BB7",
+      "secondary": "#FFD51D",
+      "palette": [
+        "#006BB7",
+        "#FFD51D",
+        "#1E1A1B",
+        "#C7C8CA",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://empire8.com/images/logos/site/site.png",
+      "aliases": [
+        "Empire 8"
+      ]
+    },
+    "D3_HCAC": {
+      "name": "Heartland Collegiate Athletic Conference",
+      "division": "D3",
+      "code": "HCAC",
+      "status": "current",
+      "logo": "D3_HCAC.png",
+      "primary": "#002856",
+      "secondary": "#007853",
+      "palette": [
+        "#002856",
+        "#007853",
+        "#758592",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://heartlandconf.org/images/logos/site/site.png"
+    },
+    "D3_LAND": {
+      "name": "Landmark Conference",
+      "division": "D3",
+      "code": "LAND",
+      "status": "current",
+      "logo": "D3_LAND.png",
+      "primary": "#003E7E",
+      "secondary": "#8A1F03",
+      "palette": [
+        "#003E7E",
+        "#8A1F03",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://dbukjj6eu5tsf.cloudfront.net/landmarkconference.org/images/responsive_2021/main/landmark_on-light.svg"
+    },
+    "D3_LL": {
+      "name": "Liberty League",
+      "division": "D3",
+      "code": "LL",
+      "status": "current",
+      "logo": "D3_LL.png",
+      "primary": "#25326F",
+      "secondary": "#B11F26",
+      "palette": [
+        "#25326F",
+        "#B11F26",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://libertyleagueathletics.com/images/logos/site/site.png"
+    },
+    "D3_MASCAC": {
+      "name": "Massachusetts State Collegiate Athletic Conference",
+      "division": "D3",
+      "code": "MASCAC",
+      "status": "current",
+      "logo": "D3_MASCAC.png",
+      "primary": "#003777",
+      "secondary": "#DA0120",
+      "palette": [
+        "#003777",
+        "#DA0120",
+        "#AFB1B0",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://sdv.nyc3.cdn.digitaloceanspaces.com/assets/public/sha256/dc/dc0f7be7746779c2578d500ed9304f29cc7f54ac5d5660810b4f1ed81ab39443.png",
+      "originalSource": "https://mascac.com/assets/Primary_Logo_-_.5x-9-.png"
+    },
+    "D3_MIAA": {
+      "name": "Michigan Intercollegiate Athletic Association",
+      "division": "D3",
+      "code": "MIAA",
+      "status": "current",
+      "logo": "D3_MIAA.png",
+      "primary": "#00494A",
+      "secondary": "#87754B",
+      "palette": [
+        "#00494A",
+        "#87754B",
+        "#000000"
+      ],
+      "colorSource": "logo",
+      "source": "https://miaa.org/images/logos/site/site.png"
+    },
+    "D3_MAC": {
+      "name": "Middle Atlantic Conference",
+      "division": "D3",
+      "code": "MAC",
+      "status": "current",
+      "logo": "D3_MAC.png",
+      "primary": "#263746",
+      "secondary": "#A89F87",
+      "palette": [
+        "#263746",
+        "#A89F87",
+        "#A5BBC3",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://gomacsports.com/images/logos/site/site.png",
+      "aliases": [
+        "Middle Atlantic Conferences"
+      ]
+    },
+    "D3_MWC": {
+      "name": "Midwest Conference",
+      "division": "D3",
+      "code": "MWC",
+      "status": "current",
+      "logo": "D3_MWC.png",
+      "primary": "#231F20",
+      "secondary": "#BA8400",
+      "palette": [
+        "#231F20",
+        "#BA8400",
+        "#A2A9AD"
+      ],
+      "colorSource": "logo",
+      "source": "https://midwestconference.org/images/logos/site/site.png"
+    },
+    "D3_MIAC": {
+      "name": "Minnesota Intercollegiate Athletic Conference",
+      "division": "D3",
+      "code": "MIAC",
+      "status": "current",
+      "logo": "D3_MIAC.png",
+      "primary": "#0076BE",
+      "secondary": "#085B44",
+      "palette": [
+        "#0076BE",
+        "#085B44",
+        "#0095D5",
+        "#BFCDD6",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://miacathletics.com/images/logos/site/site.png"
+    },
+    "D3_NACC": {
+      "name": "Northern Athletics Collegiate Conference",
+      "division": "D3",
+      "code": "NACC",
+      "status": "current",
+      "logo": "D3_NACC.png",
+      "primary": "#B2A77E",
+      "secondary": "#000000",
+      "palette": [
+        "#B2A77E",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "colorSource": "logo-and-guide",
+      "source": "https://dbukjj6eu5tsf.cloudfront.net/naccsports.org/images/responsive_2022/logo_main.svg",
+      "identityGuide": "https://naccsports.org/news/2022/8/9/general-nacc-introduces-updated-visual-identity-website-ahead-of-2022-23-academic-year.aspx"
+    },
+    "D3_NCAC": {
+      "name": "North Coast Athletic Conference",
+      "division": "D3",
+      "code": "NCAC",
+      "status": "current",
+      "logo": "D3_NCAC.png",
+      "primary": "#0054C9",
+      "secondary": "#FF151F",
+      "palette": [
+        "#0054C9",
+        "#FF151F",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://northcoast.org/images/logos/site/site.png"
+    },
+    "D3_NESCAC": {
+      "name": "New England Small College Athletic Conference",
+      "division": "D3",
+      "code": "NESCAC",
+      "status": "current",
+      "logo": "D3_NESCAC.png",
+      "primary": "#006F53",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#006F53"
+      ],
+      "colorSource": "logo",
+      "source": "https://nescac.com/images/logos/site/site.png",
+      "secondarySource": "outline"
+    },
+    "D3_NEWMAC": {
+      "name": "New England Women's and Men's Athletic Conference",
+      "division": "D3",
+      "code": "NEWMAC",
+      "status": "current",
+      "logo": "D3_NEWMAC.png",
+      "primary": "#002D58",
+      "secondary": "#FFFFFF",
+      "palette": [
+        "#002D58",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://newmacsports.com/images/logos/site/site.png"
+    },
+    "D3_NJAC": {
+      "name": "New Jersey Athletic Conference",
+      "division": "D3",
+      "code": "NJAC",
+      "status": "current",
+      "logo": "D3_NJAC.png",
+      "primary": "#0E436B",
+      "secondary": "#AB9B56",
+      "palette": [
+        "#0E436B",
+        "#AB9B56",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://njacsports.com/images/logos/site/site.png"
+    },
+    "D3_NWC": {
+      "name": "Northwest Conference",
+      "division": "D3",
+      "code": "NWC",
+      "status": "current",
+      "logo": "D3_NWC.png",
+      "primary": "#153E35",
+      "secondary": "#9E8959",
+      "palette": [
+        "#153E35",
+        "#9E8959",
+        "#323E48"
+      ],
+      "colorSource": "logo",
+      "source": "https://nwcsports.com/images/logos/site/site.png"
+    },
+    "D3_OAC": {
+      "name": "Ohio Athletic Conference",
+      "division": "D3",
+      "code": "OAC",
+      "status": "current",
+      "logo": "D3_OAC.png",
+      "primary": "#010101",
+      "secondary": "#FDDA24",
+      "palette": [
+        "#010101",
+        "#FDDA24",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Ohio_athletic_conf_logo.png"
+    },
+    "D3_ODAC": {
+      "name": "Old Dominion Athletic Conference",
+      "division": "D3",
+      "code": "ODAC",
+      "status": "current",
+      "logo": "D3_ODAC.png",
+      "primary": "#005AAB",
+      "secondary": "#EC151E",
+      "palette": [
+        "#005AAB",
+        "#EC151E",
+        "#008ED3",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://odaconline.com/images/logos/site/site.png"
+    },
+    "D3_PAC": {
+      "name": "Presidents' Athletic Conference",
+      "division": "D3",
+      "code": "PAC",
+      "status": "current",
+      "logo": "D3_PAC.png",
+      "primary": "#2E3144",
+      "secondary": "#E2D495",
+      "palette": [
+        "#2E3144",
+        "#E2D495",
+        "#43485C",
+        "#000000",
+        "#FFFFFF",
+        "#D6D6D6",
+        "#B6A26F"
+      ],
+      "colorSource": "logo",
+      "source": "https://pacathletics.org/images/logos/site/site.png"
+    },
+    "D3_SAA": {
+      "name": "Southern Athletic Association",
+      "division": "D3",
+      "code": "SAA",
+      "status": "current",
+      "logo": "D3_SAA.png",
+      "primary": "#1226AA",
+      "secondary": "#323E48",
+      "palette": [
+        "#1226AA",
+        "#323E48"
+      ],
+      "colorSource": "logo",
+      "source": "https://dbukjj6eu5tsf.cloudfront.net/saa-sports.com/images/responsive_2024/logo_main.svg"
+    },
+    "D3_SCAC": {
+      "name": "Southern Collegiate Athletic Conference",
+      "division": "D3",
+      "code": "SCAC",
+      "status": "current",
+      "logo": "D3_SCAC.png",
+      "primary": "#0F2B63",
+      "secondary": "#EBA511",
+      "palette": [
+        "#0F2B63",
+        "#EBA511",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/35/SCAC_Icon_WhiteBg_%281%29.png"
+    },
+    "D3_SCIAC": {
+      "name": "Southern California Intercollegiate Athletic Conference",
+      "division": "D3",
+      "code": "SCIAC",
+      "status": "current",
+      "logo": "D3_SCIAC.png",
+      "primary": "#65B2E8",
+      "secondary": "#231F20",
+      "palette": [
+        "#65B2E8",
+        "#231F20",
+        "#FFD24F",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://dbukjj6eu5tsf.cloudfront.net/thesciac.org/images/responsive_2023/logo_main.svg"
+    },
+    "D3_UMAC": {
+      "name": "Upper Midwest Athletic Conference",
+      "division": "D3",
+      "code": "UMAC",
+      "status": "current",
+      "logo": "D3_UMAC.png",
+      "primary": "#000000",
+      "secondary": "#6DD1E7",
+      "palette": [
+        "#000000",
+        "#6DD1E7",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://umacathletics.com/images/logos/site/site.png"
+    },
+    "D3_USAS": {
+      "name": "USA South Athletic Conference",
+      "division": "D3",
+      "code": "USAS",
+      "status": "current",
+      "logo": "D3_USAS.png",
+      "primary": "#081F40",
+      "secondary": "#C5203E",
+      "palette": [
+        "#081F40",
+        "#C5203E",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://usasouth.net/images/logos/USA-South.png"
+    },
+    "D3_WIAC": {
+      "name": "Wisconsin Intercollegiate Athletic Conference",
+      "division": "D3",
+      "code": "WIAC",
+      "status": "current",
+      "logo": "D3_WIAC.png",
+      "primary": "#0055A5",
+      "secondary": "#ED1B2F",
+      "palette": [
+        "#0055A5",
+        "#ED1B2F",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://wiacsports.com/images/logos/site/site.png"
+    },
+    "FCS_BSOV": {
+      "name": "Big South-OVC Football Association",
+      "division": "FCS",
+      "code": "BSOV",
+      "status": "legacy",
+      "logo": "FCS_BSOV.png",
+      "primary": "#A61743",
+      "secondary": "#0082BE",
+      "palette": [
+        "#A61743",
+        "#0082BE",
+        "#ED7624",
+        "#242021",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://ovcsports.com/images/2023/6/7/Big_South_OVC_Logo.jpg",
+      "aliases": [
+        "OVC-Big South Football Association"
+      ],
+      "currentKey": "FCS_OVC",
+      "brandingSource": "https://csusports.com/news/2026/6/18/ovc-announces-return-to-traditional-football-branding-for-2026-season"
+    },
+    "FCS_ASUN": {
+      "name": "ASUN Conference",
+      "division": "FCS",
+      "code": "ASUN",
+      "status": "legacy",
+      "logo": "FCS_ASUN.png",
+      "primary": "#4C4F54",
+      "secondary": "#F4E501",
+      "palette": [
+        "#4C4F54",
+        "#F4E501"
+      ],
+      "colorSource": "logo",
+      "source": "https://asunsports.org/images/logos/site/site.png",
+      "aliases": [
+        "Atlantic Sun Conference"
+      ]
+    },
+    "FCS_BSOU": {
+      "name": "Big South Conference",
+      "division": "FCS",
+      "code": "BSOU",
+      "status": "legacy",
+      "logo": "FCS_BSOU.png",
+      "primary": "#0083C0",
+      "secondary": "#F07622",
+      "palette": [
+        "#0083C0",
+        "#F07622",
+        "#FFFFFF"
+      ],
+      "colorSource": "logo",
+      "source": "https://bigsouthsports.com/images/logos/site/site.png"
+    },
+    "FCS_WAC": {
+      "name": "Western Athletic Conference",
+      "division": "FCS",
+      "code": "WAC",
+      "status": "legacy",
+      "logo": "FCS_WAC.png",
+      "primary": "#99002A",
+      "secondary": "#DAD5CD",
+      "palette": [
+        "#99002A",
+        "#DAD5CD"
+      ],
+      "colorSource": "logo",
+      "source": "https://raw.githubusercontent.com/therookietruther/RTOLogosD2D3NAIA/main/logos/conference/light/WAC.png"
+    }
+  },
+  "independents": {
+    "FBS": {
+      "name": "FBS Independents",
+      "uid": 7,
+      "logo": null
+    },
+    "FCS": {
+      "name": "FCS Independents",
+      "uid": 38,
+      "logo": null
+    },
+    "D2": {
+      "name": "D2 Independents",
+      "uid": 56,
+      "logo": null
+    },
+    "D3": {
+      "name": "D3 Independents",
+      "uid": null,
+      "logo": null
+    }
+  }
+}

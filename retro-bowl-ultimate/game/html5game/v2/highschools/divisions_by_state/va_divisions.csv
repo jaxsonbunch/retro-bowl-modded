@@ -1,0 +1,100 @@
+division_name,state_id,league_id,conf_id
+VA Independent Independent | Eastern Christian,46,1,1022
+VA Independent Independent | Freelance,46,1,1023
+VA Independent Independent | Independent,46,1,1024
+VA Independent Independent | VISAA Freelance,46,1,1025
+VA VHSL Class 1 | Bull Run,46,2,1026
+VA VHSL Class 1 | Cumberland,46,2,1027
+VA VHSL Class 1 | Dogwood,46,2,1028
+VA VHSL Class 1 | Eastern Shore,46,2,1029
+VA VHSL Class 1 | Hogoheegee,46,2,1030
+VA VHSL Class 1 | Independent,46,2,1031
+VA VHSL Class 1 | James River,46,2,1032
+VA VHSL Class 1 | Mountain Empire,46,2,1033
+VA VHSL Class 1 | Northern Neck,46,2,1034
+VA VHSL Class 1 | Pioneer,46,2,1035
+VA VHSL Class 1 | Shenandoah,46,2,1036
+VA VHSL Class 1 | Tri-Rivers,46,2,1037
+VA VHSL Class 2 | Bay Rivers,46,3,1038
+VA VHSL Class 2 | Bull Run,46,3,1039
+VA VHSL Class 2 | Capital,46,3,1040
+VA VHSL Class 2 | Colonial,46,3,1041
+VA VHSL Class 2 | Dogwood,46,3,1042
+VA VHSL Class 2 | Eastern Shore,46,3,1043
+VA VHSL Class 2 | Independent,46,3,1044
+VA VHSL Class 2 | James River,46,3,1045
+VA VHSL Class 2 | Mountain,46,3,1046
+VA VHSL Class 2 | Northern Neck,46,3,1047
+VA VHSL Class 2 | Seminole,46,3,1048
+VA VHSL Class 2 | Shenandoah,46,3,1049
+VA VHSL Class 2 | Southwest,46,3,1050
+VA VHSL Class 2 | Three Rivers,46,3,1051
+VA VHSL Class 2 | Tri-Rivers,46,3,1052
+VA VHSL Class 3 | Battlefield,46,4,1053
+VA VHSL Class 3 | Bay Rivers,46,4,1054
+VA VHSL Class 3 | Blue Ridge,46,4,1055
+VA VHSL Class 3 | Central,46,4,1056
+VA VHSL Class 3 | Eastern,46,4,1057
+VA VHSL Class 3 | Jefferson,46,4,1058
+VA VHSL Class 3 | Mountain,46,4,1059
+VA VHSL Class 3 | Northwestern,46,4,1060
+VA VHSL Class 3 | Peninsula,46,4,1061
+VA VHSL Class 3 | Piedmont,46,4,1062
+VA VHSL Class 3 | River Ridge,46,4,1063
+VA VHSL Class 3 | Seminole,46,4,1064
+VA VHSL Class 3 | Shenandoah,46,4,1065
+VA VHSL Class 3 | Southeastern,46,4,1066
+VA VHSL Class 3 | Three Rivers,46,4,1067
+VA VHSL Class 3 | Valley,46,4,1068
+VA VHSL Class 4 | Battlefield,46,5,1069
+VA VHSL Class 4 | Bay Rivers,46,5,1070
+VA VHSL Class 4 | Capital,46,5,1071
+VA VHSL Class 4 | Catoctin,46,5,1072
+VA VHSL Class 4 | Central,46,5,1073
+VA VHSL Class 4 | Dominion,46,5,1074
+VA VHSL Class 4 | Dulles,46,5,1075
+VA VHSL Class 4 | Eastern,46,5,1076
+VA VHSL Class 4 | Jefferson,46,5,1077
+VA VHSL Class 4 | Northwestern,46,5,1078
+VA VHSL Class 4 | Peninsula,46,5,1079
+VA VHSL Class 4 | Piedmont,46,5,1080
+VA VHSL Class 4 | River Ridge,46,5,1081
+VA VHSL Class 4 | Seminole,46,5,1082
+VA VHSL Class 5 | Beach,46,6,1083
+VA VHSL Class 5 | Blue Ridge,46,6,1084
+VA VHSL Class 5 | Capital,46,6,1085
+VA VHSL Class 5 | Central,46,6,1086
+VA VHSL Class 5 | Colonial,46,6,1087
+VA VHSL Class 5 | Commonwealth,46,6,1088
+VA VHSL Class 5 | Dominion,46,6,1089
+VA VHSL Class 5 | Eastern,46,6,1090
+VA VHSL Class 5 | Jefferson,46,6,1091
+VA VHSL Class 5 | Peninsula,46,6,1092
+VA VHSL Class 5 | Potomac,46,6,1093
+VA VHSL Class 5 | River Ridge,46,6,1094
+VA VHSL Class 5 | Southeastern,46,6,1095
+VA VHSL Class 6 | Beach,46,7,1096
+VA VHSL Class 6 | Cardinal,46,7,1097
+VA VHSL Class 6 | Cedar Run,46,7,1098
+VA VHSL Class 6 | Central,46,7,1099
+VA VHSL Class 6 | Colonial,46,7,1100
+VA VHSL Class 6 | Commonwealth,46,7,1101
+VA VHSL Class 6 | Concorde,46,7,1102
+VA VHSL Class 6 | Dominion,46,7,1103
+VA VHSL Class 6 | Liberty,46,7,1104
+VA VHSL Class 6 | National,46,7,1105
+VA VHSL Class 6 | Patriot,46,7,1106
+VA VHSL Class 6 | Southeastern,46,7,1107
+VA VHSL Class 6 | Western,46,7,1108
+VA VISAA VISAA I | Multistate Interstate Athletic (IAC),46,8,1109
+VA VISAA VISAA I | Multistate Mid-Atlantic Athletic (MAC),46,8,1110
+VA VISAA VISAA I | Multistate Washington Catholic (WCAC Metro),46,8,1111
+VA VISAA VISAA I | VISAA Freelance,46,8,1112
+VA VISAA VISAA I | VISAA TCIS,46,8,1113
+VA VISAA VISAA I | VISAA VPL,46,8,1114
+VA VISAA VISAA II-A | VISAA BRAC,46,9,1115
+VA VISAA VISAA II-A | VISAA Freelance,46,9,1116
+VA VISAA VISAA II-A | VISAA TCIS,46,9,1117
+VA VISAA VISAA II-AA | VISAA BRAC,46,10,1118
+VA VISAA VISAA II-AA | VISAA Freelance,46,10,1119
+VA VISAA VISAA II-AA | VISAA TCIS,46,10,1120

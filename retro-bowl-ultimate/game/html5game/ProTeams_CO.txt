@@ -1,0 +1,33 @@
+uid	name	tla
+1	Arizona	ARI
+2	Atlanta	ATL
+3	Baltimore	BAL
+4	Buffalo	BUF
+5	Carolina	CAR
+6	Chicago	CHI
+7	Cincinnati	CIN
+8	Cleveland	CLE
+9	Dallas	DAL
+10	Denver	DEN
+11	Detroit	DET
+12	Green Bay	GB
+13	Houston	HOU
+14	Indianapolis	IND
+15	Jacksonville	JAX
+16	Kansas City	KC
+17	Las Vegas	LV
+18	Los Angeles	LA
+19	Hollywood	HOL
+20	Miami	MIA
+21	Minnesota	MIN
+22	New England	NE
+23	New Orleans	NO
+24	New York	NY
+25	Brooklyn	BKN
+26	Philadelphia	PHI
+27	Pittsburgh	PIT
+28	San Francisco	SF
+29	Seattle	SEA
+30	Tampa Bay	TB
+31	Tennessee	TEN
+32	Washington	WAS

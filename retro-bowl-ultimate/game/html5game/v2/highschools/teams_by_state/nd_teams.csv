@@ -1,0 +1,58 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12380,34,1,2885,Ellendale/Edgeley/Kulm,Edgeley,Thunder,A,NDHSAA Region 1 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12381,34,1,2885,Hillsboro/Central Valley,Buxton,Valiants,A,NDHSAA Region 1 (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12382,34,1,2885,Lisbon,Lisbon,Broncos,A,NDHSAA Region 1 (A),Red,Gold,#C8102E,#FFD700,TRUE
+12383,34,1,2885,Mayville-Portland-Clifford-Galesburg/Finley-Sharon,Mayville,Patriots,A,NDHSAA Region 1 (A),Royal Blue,Scarlet,#0000FF,#FF0000,TRUE
+12384,34,1,2885,Northern Cass,Hunter,Jaguars,A,NDHSAA Region 1 (A),Gold,Black,#FFD700,#000000,TRUE
+12385,34,1,2885,Oakes,Oakes,Tornadoes,A,NDHSAA Region 1 (A),Orange,Black,#F56600,#000000,TRUE
+12386,34,1,2885,Sargent County,Milnor,Bulldogs,A,NDHSAA Region 1 (A),Navy Blue,Gray,#002D62,#808080,TRUE
+12387,34,1,2885,Valley City,Valley City,Hi-Liners,A,NDHSAA Region 1 (A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+12388,34,1,2886,Carrington,Carrington,Cardinals,A,NDHSAA Region 2 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12389,34,1,2886,Grafton,Grafton,Spoilers,A,NDHSAA Region 2 (A),Maroon,Gold,#800000,#FFD700,TRUE
+12390,34,1,2886,Harvey/Fessenden-Bowdon,Harvey,Hornets,A,NDHSAA Region 2 (A),Purple,Gold,#582C83,#FFD700,TRUE
+12391,34,1,2886,Langdon/Edmore/Munich,Langdon,Cardinals,A,NDHSAA Region 2 (A),Maroon,Black,#800000,#000000,TRUE
+12392,34,1,2886,Park River,Park River,Aggies,A,NDHSAA Region 2 (A),Gold,Black,#FFD700,#000000,TRUE
+12393,34,1,2886,Rugby,Rugby,Panthers,A,NDHSAA Region 2 (A),Orange,Black,#F56600,#000000,TRUE
+12394,34,1,2886,Thompson,Thompson,Tommies,A,NDHSAA Region 2 (A),Forest Green,Gold,#006341,#FFD700,TRUE
+12395,34,1,2886,Turtle Mountain,Belcourt,Braves,A,NDHSAA Region 2 (A),Maroon,Gold,#800000,#FFD700,TRUE
+12396,34,1,2887,Bishop Ryan,Minot,Lions,A,NDHSAA Region 3 (A),Purple,White,#582C83,#FFFFFF,TRUE
+12397,34,1,2887,Bottineau,Bottineau,Stars Braves,A,NDHSAA Region 3 (A),Purple,White,#582C83,#FFFFFF,TRUE
+12398,34,1,2887,Des Lacs-Burlington,Des Lacs,Lakers,A,NDHSAA Region 3 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12399,34,1,2887,Ray/Powers Lake,Ray,Outlaws,A,NDHSAA Region 3 (A),Red,Black,#C8102E,#000000,TRUE
+12400,34,1,2887,South Prairie/Max,Minot,Royals,A,NDHSAA Region 3 (A),Royal Blue,White,#4169E1,#FFFFFF,TRUE
+12401,34,1,2887,Stanley,Stanley,Blue Jays,A,NDHSAA Region 3 (A),Blue,White,#003DA5,#FFFFFF,TRUE
+12402,34,1,2887,Tioga,Tioga,Pirates,A,NDHSAA Region 3 (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12403,34,1,2887,Velva/Garrison/Drake/Anamoose,Velva,Aggies,A,NDHSAA Region 3 (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12404,34,1,2888,Beulah,Beulah,Miners,A,NDHSAA Region 4 (A),Yellow,White,#FFCD00,#FFFFFF,TRUE
+12405,34,1,2888,Bowman County co-op [Bowman/Scranton],Bowman,Bulldogs,A,NDHSAA Region 4 (A),Maroon,White,#800000,#FFFFFF,TRUE
+12406,34,1,2888,Central McLean [Turtle Lake-Mercer/Underwood/McClusky],Turtle Lake,Cougars,A,NDHSAA Region 4 (A),Burnt Orange,Navy Blue,#BF5700,#002D62,TRUE
+12407,34,1,2888,Hazen,Hazen,Bison,A,NDHSAA Region 4 (A),Green,White,#00843D,#FFFFFF,TRUE
+12408,34,1,2888,Heart River co-op [Belfield/South Heart],Belfield,Cougars,A,NDHSAA Region 4 (A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12409,34,1,2888,Killdeer,Killdeer,Cowboys,A,NDHSAA Region 4 (A),Orange,Black,#F56600,#000000,TRUE
+12410,34,1,2888,Shiloh Christian,Bismarck,Skyhawks,A,NDHSAA Region 4 (A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12411,34,1,2888,Southern McLean [Washburn/Wilton/Wing],Washburn,Cardinals,A,NDHSAA Region 4 (A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+12412,34,1,2888,Trinity,Dickinson,Titans,A,NDHSAA Region 4 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12413,34,2,2889,Central Cass,Casselton,Squirrels,AA,NDHSAA East (AA),Red,White,#C8102E,#FFFFFF,TRUE
+12414,34,2,2889,Fargo South,Fargo,Bruins,AA,NDHSAA East (AA),Brown,Gold,#5C4033,#FFD700,TRUE
+12415,34,2,2889,Grand Forks Central,Grand Forks,Knights,AA,NDHSAA East (AA),Maroon,Gray,#800000,#808080,TRUE
+12416,34,2,2889,Kindred,Kindred,Vikings,AA,NDHSAA East (AA),Blue,White,#003DA5,#FFFFFF,TRUE
+12417,34,2,2889,Red River,Grand Forks,Roughriders,AA,NDHSAA East (AA),Red,White,#C8102E,#FFFFFF,TRUE
+12418,34,2,2889,Wahpeton,Wahpeton,Huskies,AA,NDHSAA East (AA),Purple,Gold,#582C83,#FFD700,TRUE
+12419,34,2,2890,Devils Lake,Devils Lake,Firebirds,AA,NDHSAA West (AA),Red,Yellow,#C8102E,#FFCD00,TRUE
+12420,34,2,2890,Dickinson,Dickinson,Midgets,AA,NDHSAA West (AA),Orange,Black,#F56600,#000000,TRUE
+12421,34,2,2890,Jamestown,Jamestown,Bluejays,AA,NDHSAA West (AA),Blue,White,#003DA5,#FFFFFF,TRUE
+12422,34,2,2890,Minot North,Minot,Sentinels,AA,NDHSAA West (AA),Royal Blue,Red,#002D9C,#D42741,TRUE
+12423,34,2,2890,St. Mary's Central,Bismarck,Saints,AA,NDHSAA West (AA),Blue,White,#003DA5,#FFFFFF,TRUE
+12424,34,2,2890,Watford City,Watford City,Wolves,AA,NDHSAA West (AA),Maroon,White,#800000,#FFFFFF,TRUE
+12425,34,3,2891,Fargo Davies,Fargo,Eagles,AAA,NDHSAA East (AAA),Maroon,Gold,#800000,#FFD700,TRUE
+12426,34,3,2891,Fargo North,Fargo,Spartans,AAA,NDHSAA East (AAA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12427,34,3,2891,Horace,Horace,Hawks,AAA,NDHSAA East (AAA),Old Gold,Black,#CFB53B,#000000,TRUE
+12428,34,3,2891,Shanley,Fargo,Deacons,AAA,NDHSAA East (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12429,34,3,2891,Sheyenne,West Fargo,Mustangs,AAA,NDHSAA East (AAA),Royal Blue,Orange,#0033A0,#F56600,TRUE
+12430,34,3,2891,West Fargo,West Fargo,Packers,AAA,NDHSAA East (AAA),Green,White,#00843D,#FFFFFF,TRUE
+12431,34,3,2892,Bismarck,Bismarck,Demons,AAA,NDHSAA West (AAA),Maroon,White,#800000,#FFFFFF,TRUE
+12432,34,3,2892,Century,Bismarck,Patriots,AAA,NDHSAA West (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12433,34,3,2892,Legacy,Bismarck,Sabers,AAA,NDHSAA West (AAA),Gold,Black,#FFD700,#000000,TRUE
+12434,34,3,2892,Mandan,Mandan,Braves,AAA,NDHSAA West (AAA),Black,White,#000000,#FFFFFF,TRUE
+12435,34,3,2892,Minot,Minot,Magicians,AAA,NDHSAA West (AAA),Maroon,Gold,#800000,#FFD700,TRUE
+12436,34,3,2892,Williston,Williston,Coyotes,AAA,NDHSAA West (AAA),Orange,Black,#F56600,#000000,TRUE

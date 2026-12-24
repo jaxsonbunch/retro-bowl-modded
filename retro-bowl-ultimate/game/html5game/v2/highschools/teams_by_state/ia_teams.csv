@@ -1,0 +1,258 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12900,15,1,3003,Alta-Aurelia,Alta,Warriors,1A,IHSAA District 1 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+12901,15,1,3003,Hinton,Hinton,Blackhawks,1A,IHSAA District 1 (1A),Gold,Black,#FFD700,#000000,TRUE
+12902,15,1,3003,Lawton-Bronson,Lawton,Eagles,1A,IHSAA District 1 (1A),Gold,Black,#FFD700,#000000,TRUE
+12903,15,1,3003,Maple Valley-Anthon-Oto/Charter Oak-Ute,Mapleton,Rams,1A,IHSAA District 1 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+12904,15,1,3003,Ridge View,Holstein,Raptors,1A,IHSAA District 1 (1A),Orange,Black,#F56600,#000000,TRUE
+12905,15,1,3003,West Lyon,Inwood,Wildcats,1A,IHSAA District 1 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+12906,15,1,3004,East Sac County,Lake View,Raiders,1A,IHSAA District 2 (1A),Red,Black,#C8102E,#000000,TRUE
+12907,15,1,3004,Emmetsburg,Emmetsburg,E'Hawks,1A,IHSAA District 2 (1A),Gold,White,#FFD700,#FFFFFF,TRUE
+12908,15,1,3004,Northwest Webster,Manson,Cougars,1A,IHSAA District 2 (1A),Navy Blue,Gray,#002D62,#808080,TRUE
+12909,15,1,3004,Pocahontas,Pocahontas,Indians,1A,IHSAA District 2 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+12910,15,1,3004,South Central Calhoun,Lake City,Mustangs,1A,IHSAA District 2 (1A),Purple,Black,#582C83,#000000,TRUE
+12911,15,1,3004,South Hamilton,Jewell,Hawks,1A,IHSAA District 2 (1A),Red,Cranberry,#C8102E,#9E1B34,TRUE
+12912,15,1,3005,Central Springs,Manly,Panthers,1A,IHSAA District 3 (1A),Blue,Black,#003DA5,#000000,TRUE
+12913,15,1,3005,Clarion-Goldfield/DOWS,Clarion,Cowboys,1A,IHSAA District 3 (1A),Carolina Blue,White,#3778B4,#FFFFFF,TRUE
+12914,15,1,3005,Eagle Grove,Eagle Grove,Eagles,1A,IHSAA District 3 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+12915,15,1,3005,Garner-Hayfield/Ventura,Garner,Cardinals,1A,IHSAA District 3 (1A),Red,Black,#C8102E,#000000,TRUE
+12916,15,1,3005,Grundy Center,Grundy Center,Spartans,1A,IHSAA District 3 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+12917,15,1,3005,South Hardin,Eldora,Tigers,1A,IHSAA District 3 (1A),Red,Black,#C8102E,#000000,TRUE
+12918,15,1,3006,Aplington-Parkersburg,Parkersburg,Falcons,1A,IHSAA District 4 (1A),Red,Black,#C8102E,#000000,TRUE
+12919,15,1,3006,Columbus Catholic,Waterloo,Sailors,1A,IHSAA District 4 (1A),Green,White,#00843D,#FFFFFF,TRUE
+12920,15,1,3006,Hudson,Hudson,Pirates,1A,IHSAA District 4 (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12921,15,1,3006,Jesup,Jesup,Hawks,1A,IHSAA District 4 (1A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+12922,15,1,3006,Sumner-Fredericksburg,Sumner,Cougars,1A,IHSAA District 4 (1A),Navy Blue,Hunter Green,#002D62,#154734,TRUE
+12923,15,1,3006,Union,La Porte City,Knights,1A,IHSAA District 4 (1A),Red,Black,#C8102E,#000000,TRUE
+12924,15,1,3007,Beckman,Dyersville,Trailblazers,1A,IHSAA District 5 (1A),Green,Gold,#00843D,#FFD700,TRUE
+12925,15,1,3007,Camanche,Camanche,Indians,1A,IHSAA District 5 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+12926,15,1,3007,Cascade,Cascade,Cougars,1A,IHSAA District 5 (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12927,15,1,3007,Lisbon,Lisbon,Lions,1A,IHSAA District 5 (1A),Red,Black,#C8102E,#000000,TRUE
+12928,15,1,3007,MFL MarMac,Monona,Bulldogs,1A,IHSAA District 5 (1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12929,15,1,3007,Northeast,Goose Lake,Rebels,1A,IHSAA District 5 (1A),Carolina Blue,White,#7BAFD4,#FFFFFF,TRUE
+12930,15,1,3008,Cardinal,Eldon,Comets,1A,IHSAA District 6 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+12931,15,1,3008,Durant,Durant,Wildcats,1A,IHSAA District 6 (1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12932,15,1,3008,Eddyville-Blakesburg-Fremont,Eddyville,Rockets,1A,IHSAA District 6 (1A),Gold,Black,#FFD700,#000000,TRUE
+12933,15,1,3008,Louisa-Muscatine,Letts,Falcons,1A,IHSAA District 6 (1A),Gold,Black,#FFD700,#000000,TRUE
+12934,15,1,3008,Regina,Iowa City,Regals,1A,IHSAA District 6 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+12935,15,1,3008,Sigourney-Keota,Sigourney,Cobras,1A,IHSAA District 6 (1A),Gold,Black,#FFD700,#000000,TRUE
+12936,15,1,3009,Interstate 35,Truro,Roadrunners,1A,IHSAA District 7 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+12937,15,1,3009,Ogden,Ogden,Bulldogs,1A,IHSAA District 7 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12938,15,1,3009,Panorama,Panora,Panthers,1A,IHSAA District 7 (1A),Dark Blue,Light Blue,#002D62,#ADD8E6,TRUE
+12939,15,1,3009,Pleasantville,Pleasantville,Trojans,1A,IHSAA District 7 (1A),Orange,Black,#F56600,#000000,TRUE
+12940,15,1,3009,West Central Valley,Stuart,Wildcats,1A,IHSAA District 7 (1A),Purple,Black,#582C83,#000000,TRUE
+12941,15,1,3009,West Marshall,State Center,Trojans,1A,IHSAA District 7 (1A),Gold,Black,#FFD700,#000000,TRUE
+12942,15,1,3010,Missouri Valley,Missouri Valley,Big Reds,1A,IHSAA District 8 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+12943,15,1,3010,Red Oak,Red Oak,Tigers,1A,IHSAA District 8 (1A),Orange,Black,#F56600,#000000,TRUE
+12944,15,1,3010,Shenandoah,Shenandoah,Mustangs and Fillies,1A,IHSAA District 8 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+12945,15,1,3010,Treynor,Treynor,Cardinals,1A,IHSAA District 8 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+12946,15,1,3010,Tri-Center,Neola,Trojans,1A,IHSAA District 8 (1A),Gold,Black,#FFD700,#000000,TRUE
+12947,15,1,3010,Underwood,Underwood,Eagles,1A,IHSAA District 8 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12948,15,2,3011,Boyden-Hull/Rock Valley,Rock Valley,NIGHTHAWKS,2A,IHSAA District 1 (2A),Blue,Black,#003DA5,#000000,TRUE
+12949,15,2,3011,Central Lyon/George-Little Rock,Rock Rapids,Lions,2A,IHSAA District 1 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+12950,15,2,3011,Cherokee Washington,Cherokee,Braves,2A,IHSAA District 1 (2A),Gold,Black,#FFD700,#000000,TRUE
+12951,15,2,3011,Sheldon,Sheldon,Orabs,2A,IHSAA District 1 (2A),Orange,Black,#F56600,#000000,TRUE
+12952,15,2,3011,Unity Christian,Orange City,Knights,2A,IHSAA District 1 (2A),Teal,Blue,#008C95,#003DA5,TRUE
+12953,15,2,3011,Western Christian,Hull,Wolfpack,2A,IHSAA District 1 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+12954,15,2,3012,Estherville Lincoln Central,Estherville,Midgets and Midgettes,2A,IHSAA District 2 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+12955,15,2,3012,Kuemper,Carroll,Knights,2A,IHSAA District 2 (2A),Red,Gold,#C8102E,#FFD700,TRUE
+12956,15,2,3012,Odebolt Arthur Battle Creek Ida Grove,Ida Grove,Falcons,2A,IHSAA District 2 (2A),Black,Silver,#000000,#C0C0C0,TRUE
+12957,15,2,3012,Okoboji,Milford,Pioneer Pete,2A,IHSAA District 2 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+12958,15,2,3012,Southeast Valley,Gowrie,Warriors,2A,IHSAA District 2 (2A),Teal,Black,#008C95,#000000,TRUE
+12959,15,2,3012,Spirit Lake,Spirit Lake,Indians,2A,IHSAA District 2 (2A),Red,Black,#C8102E,#000000,TRUE
+12960,15,2,3013,Crestwood,Cresco,Cadets,2A,IHSAA District 3 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+12961,15,2,3013,Forest City,Forest City,Indians,2A,IHSAA District 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+12962,15,2,3013,New Hampton,New Hampton,Chickasaws,2A,IHSAA District 3 (2A),Red,Black,#C8102E,#000000,TRUE
+12963,15,2,3013,North Fayette Valley,West Union,TigerHawks,2A,IHSAA District 3 (2A),Powder Blue,White,#B0E0E6,#FFFFFF,TRUE
+12964,15,2,3013,Osage,Osage,Green Devils,2A,IHSAA District 3 (2A),Green,White,#00843D,#FFFFFF,TRUE
+12965,15,2,3013,Waukon,Waukon,Indians,2A,IHSAA District 3 (2A),Orange,Black,#F56600,#000000,TRUE
+12966,15,2,3014,Denver,Denver,Cyclones,2A,IHSAA District 4 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+12967,15,2,3014,Dike-New Hartford,Dike,Wolverines,2A,IHSAA District 4 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12968,15,2,3014,Hampton-Dumont/CAL,Hampton,Bulldogs,2A,IHSAA District 4 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+12969,15,2,3014,Oelwein,Oelwein,Huskies,2A,IHSAA District 4 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+12970,15,2,3014,Roland-Story,Story City,Norsemen,2A,IHSAA District 4 (2A),Red,Black,#C8102E,#000000,TRUE
+12971,15,2,3014,Vinton-Shellsburg,Vinton,Vikings,2A,IHSAA District 4 (2A),Gold,Black,#FFD700,#000000,TRUE
+12972,15,2,3015,Alburnett,Alburnett,Pirates,2A,IHSAA District 5 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+12973,15,2,3015,Anamosa,Anamosa,Raiders,2A,IHSAA District 5 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12974,15,2,3015,Bellevue,Bellevue,Comets,2A,IHSAA District 5 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+12975,15,2,3015,Monticello,Monticello,Panthers,2A,IHSAA District 5 (2A),Red,Black,#C8102E,#000000,TRUE
+12976,15,2,3015,Tipton,Tipton,Tigers,2A,IHSAA District 5 (2A),Gold,Black,#FFD700,#000000,TRUE
+12977,15,2,3015,West Branch,West Branch,Bears,2A,IHSAA District 5 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+12978,15,2,3016,Central Lee,Donnellson,Hawks,2A,IHSAA District 6 (2A),Gold,Black,#FFD700,#000000,TRUE
+12979,15,2,3016,Mediapolis,Mediapolis,Bulldogs,2A,IHSAA District 6 (2A),Orange,Black,#F56600,#000000,TRUE
+12980,15,2,3016,Mid-Prairie,Wellman,Golden Hawks,2A,IHSAA District 6 (2A),Gold,Black,#FFD700,#000000,TRUE
+12981,15,2,3016,West Burlington/Notre Dame,West Burlington,Falcons,2A,IHSAA District 6 (2A),Green,White,#00843D,#FFFFFF,TRUE
+12982,15,2,3016,West Liberty,West Liberty,Comets,2A,IHSAA District 6 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12983,15,2,3016,Wilton,Wilton,Beavers,2A,IHSAA District 6 (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12984,15,2,3017,Albia,Albia,Blue Demons,2A,IHSAA District 7 (2A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+12985,15,2,3017,Centerville,Centerville,Big Reds/Redettes,2A,IHSAA District 7 (2A),Scarlet,Black,#CC0022,#000000,TRUE
+12986,15,2,3017,Pella Christian,Pella,Eagles,2A,IHSAA District 7 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+12987,15,2,3017,Prairie City-Monroe,Monroe,Mustangs,2A,IHSAA District 7 (2A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+12988,15,2,3017,South Tama County,Tama,Trojans,2A,IHSAA District 7 (2A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+12989,15,2,3018,Chariton,Chariton,Chargers,2A,IHSAA District 8 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+12990,15,2,3018,Clarinda,Clarinda,Cardinals,2A,IHSAA District 8 (2A),Cardinal,Black,#9D2235,#000000,TRUE
+12991,15,2,3018,Clarke,Osceola,Indians,2A,IHSAA District 8 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+12992,15,2,3018,Grand View Christian,Des Moines,Thunder,2A,IHSAA District 8 (2A),Green,Black,#00843D,#000000,TRUE
+12993,15,2,3018,Van Meter,Van Meter,Bulldogs,2A,IHSAA District 8 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+12994,15,2,3018,Woodward-Granger,Woodward,Hawks,2A,IHSAA District 8 (2A),Green,Gold,#00843D,#FFD700,TRUE
+12995,15,3,3019,Algona,Algona,Bulldogs,3A,IHSAA District 1 (3A),Red,Black,#C8102E,#000000,TRUE
+12996,15,3,3019,Bishop Heelan Catholic,Sioux City,Crusaders,3A,IHSAA District 1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+12997,15,3,3019,Humboldt,Humboldt,Wildcats,3A,IHSAA District 1 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12998,15,3,3019,MOC-Floyd Valley,Orange City,Dutchmen,3A,IHSAA District 1 (3A),Purple,White,#582C83,#FFFFFF,TRUE
+12999,15,3,3019,Sioux Center,Sioux Center,Warriors,3A,IHSAA District 1 (3A),Orange,Blue,#F56600,#003DA5,TRUE
+13000,15,3,3019,Webster City,Webster City,Lynx,3A,IHSAA District 1 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+13001,15,3,3020,Benton,Van Horne,Bobcats,3A,IHSAA District 2 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13002,15,3,3020,Charles City,Charles City,Comets,3A,IHSAA District 2 (3A),Orange,Black,#F56600,#000000,TRUE
+13003,15,3,3020,Clear Lake,Clear Lake,Lions,3A,IHSAA District 2 (3A),Gold,Black,#FFD700,#000000,TRUE
+13004,15,3,3020,Independence,Independence,Mustangs,3A,IHSAA District 2 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+13005,15,3,3020,Iowa Falls-Alden,Iowa Falls,Cadets,3A,IHSAA District 2 (3A),Gold,Black,#FFD700,#000000,TRUE
+13006,15,3,3020,West Delaware,Manchester,Hawks,3A,IHSAA District 2 (3A),Orange,Black,#F56600,#000000,TRUE
+13007,15,3,3021,Assumption,Davenport,Knights,3A,IHSAA District 3 (3A),Scarlet,Black,#CC0022,#000000,TRUE
+13008,15,3,3021,Center Point-Urbana,Center Point,Pointers,3A,IHSAA District 3 (3A),Gold,Black,#FFD700,#000000,TRUE
+13009,15,3,3021,Central DeWitt,DeWitt,Sabers,3A,IHSAA District 3 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+13010,15,3,3021,Maquoketa,Maquoketa,Cardinals,3A,IHSAA District 3 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+13011,15,3,3021,Mt. Vernon,Mt. Vernon,Mustangs,3A,IHSAA District 3 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+13012,15,3,3021,Wahlert,Dubuque,Eagles,3A,IHSAA District 3 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13013,15,3,3022,Fairfield,Fairfield,Trojans,3A,IHSAA District 4 (3A),Orange,Black,#F56600,#000000,TRUE
+13014,15,3,3022,Fort Madison,Fort Madison,Bloodhounds,3A,IHSAA District 4 (3A),Crimson,Black,#9E1B32,#000000,TRUE
+13015,15,3,3022,Keokuk,Keokuk,Chiefs,3A,IHSAA District 4 (3A),Purple,White,#582C83,#FFFFFF,TRUE
+13016,15,3,3022,Mt. Pleasant,Mt. Pleasant,Panthers,3A,IHSAA District 4 (3A),Maroon,Gold,#800000,#FFD700,TRUE
+13017,15,3,3022,Solon,Solon,Spartans,3A,IHSAA District 4 (3A),Orange,Black,#F56600,#000000,TRUE
+13018,15,3,3022,Washington,Washington,Demons,3A,IHSAA District 4 (3A),Orange,Black,#F56600,#000000,TRUE
+13019,15,3,3023,Des Moines Christian,Des Moines,Lions,3A,IHSAA District 5 (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13020,15,3,3023,Knoxville,Knoxville,Panthers,3A,IHSAA District 5 (3A),Gold,Black,#FFD700,#000000,TRUE
+13021,15,3,3023,Nevada,Nevada,Cubs,3A,IHSAA District 5 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+13022,15,3,3023,Saydel,Des Moines,Eagles,3A,IHSAA District 5 (3A),Green,Gold,#00843D,#FFD700,TRUE
+13023,15,3,3023,Williamsburg,Williamsburg,Raiders,3A,IHSAA District 5 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+13024,15,3,3023,Winterset,Winterset,Huskies,3A,IHSAA District 5 (3A),Gold,Black,#FFD700,#000000,TRUE
+13025,15,3,3024,Atlantic,Atlantic,Trojans,3A,IHSAA District 6 (3A),Gold,Black,#FFD700,#000000,TRUE
+13026,15,3,3024,Carroll,Carroll,Tigers,3A,IHSAA District 6 (3A),Orange,Black,#F56600,#000000,TRUE
+13027,15,3,3024,Creston,Creston,Panthers,3A,IHSAA District 6 (3A),Red,Black,#C8102E,#000000,TRUE
+13028,15,3,3024,Greene County,Jefferson,Rams,3A,IHSAA District 6 (3A),Red,Black,#C8102E,#000000,TRUE
+13029,15,3,3024,Harlan,Harlan,Cyclones,3A,IHSAA District 6 (3A),Red,Black,#C8102E,#000000,TRUE
+13030,15,3,3024,Perry,Perry,Bluejays,3A,IHSAA District 6 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13031,15,4,3025,Fort Dodge,Fort Dodge,Dodgers,4A,IHSAA District 1 (4A),Crimson,Black,#9E1B32,#000000,TRUE
+13032,15,4,3025,Le Mars,Le Mars,Bulldogs,4A,IHSAA District 1 (4A),Red,Black,#C8102E,#000000,TRUE
+13033,15,4,3025,Sergeant Bluff-Luton,Sergeant Bluff,Warriors,4A,IHSAA District 1 (4A),Orange,Black,#F56600,#000000,TRUE
+13034,15,4,3025,Sioux City West,Sioux City,Wolverines,4A,IHSAA District 1 (4A),Green,White,#00843D,#FFFFFF,TRUE
+13035,15,4,3025,Spencer,Spencer,Tigers,4A,IHSAA District 1 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+13036,15,4,3025,Storm Lake,Storm Lake,Tornadoes,4A,IHSAA District 1 (4A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+13037,15,4,3026,Decorah-North Winneshiek,Decorah,Vikings,4A,IHSAA District 2 (4A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+13038,15,4,3026,Mason City,Mason City,Riverhawks,4A,IHSAA District 2 (4A),Red,Black,#C8102E,#000000,TRUE
+13039,15,4,3026,Washington,Cedar Rapids,Warriors,4A,IHSAA District 2 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+13040,15,4,3026,Waterloo East,Waterloo,Trojans,4A,IHSAA District 2 (4A),Orange,Black,#F56600,#000000,TRUE
+13041,15,4,3026,Waverly-Shell Rock,Waverly,Go-Hawks,4A,IHSAA District 2 (4A),Gold,Black,#FFD700,#000000,TRUE
+13042,15,4,3026,Xavier,Cedar Rapids,Saints,4A,IHSAA District 2 (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+13043,15,4,3027,Burlington,Burlington,Grayhounds,4A,IHSAA District 3 (4A),Purple,Gray,#582C83,#808080,TRUE
+13044,15,4,3027,Clinton,Clinton,River Kings,4A,IHSAA District 3 (4A),Red,Black,#C8102E,#000000,TRUE
+13045,15,4,3027,Davenport North,Davenport,Wildcats,4A,IHSAA District 3 (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13046,15,4,3027,Davenport West,Davenport,Falcons,4A,IHSAA District 3 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+13047,15,4,3027,North Scott,Eldridge,Lancers,4A,IHSAA District 3 (4A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+13048,15,4,3027,Western Dubuque,Epworth,Bobcats,4A,IHSAA District 3 (4A),Scarlet,Black,#CC0022,#000000,TRUE
+13049,15,4,3028,Clear Creek-Amana,Tiffin,Clippers,4A,IHSAA District 4 (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13050,15,4,3028,Grinnell,Grinnell,Tigers,4A,IHSAA District 4 (4A),Orange,Black,#F56600,#000000,TRUE
+13051,15,4,3028,Marion,Marion,Wolves,4A,IHSAA District 4 (4A),Red,Gold,#C8102E,#FFD700,TRUE
+13052,15,4,3028,Newton,Newton,Cardinals,4A,IHSAA District 4 (4A),Red,Black,#C8102E,#000000,TRUE
+13053,15,4,3028,Oskaloosa,Oskaloosa,Indians,4A,IHSAA District 4 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+13054,15,4,3028,Pella,Pella,Dutch,4A,IHSAA District 4 (4A),Dark Green,White,#006341,#FFFFFF,TRUE
+13055,15,4,3029,Ballard,Huxley,Bombers,4A,IHSAA District 5 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+13056,15,4,3029,Bondurant-Farrar,Bondurant,Bluejays,4A,IHSAA District 5 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+13057,15,4,3029,Carlisle,Carlisle,Wildcats,4A,IHSAA District 5 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+13058,15,4,3029,Des Moines North,Des Moines,Polar Bears,4A,IHSAA District 5 (4A),Green,Black,#00843D,#000000,TRUE
+13059,15,4,3029,Gilbert,Gilbert,Tigers,4A,IHSAA District 5 (4A),Red,Black,#C8102E,#000000,TRUE
+13060,15,4,3029,North Polk,Alleman,Comets,4A,IHSAA District 5 (4A),Red,Black,#C8102E,#000000,TRUE
+13061,15,4,3030,A-D-M,Adel,Tigers,4A,IHSAA District 6 (4A),Red,Black,#C8102E,#000000,TRUE
+13062,15,4,3030,Boone,Boone,Toreadors,4A,IHSAA District 6 (4A),Red,Green,#C8102E,#00843D,TRUE
+13063,15,4,3030,Denison-Schleswig,Denison,Monarchs,4A,IHSAA District 6 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+13064,15,4,3030,Glenwood,Glenwood,Rams,4A,IHSAA District 6 (4A),Gold,Black,#FFD700,#000000,TRUE
+13065,15,4,3030,Jefferson,Council Bluffs,Yellowjackets,4A,IHSAA District 6 (4A),Orange,White,#F56600,#FFFFFF,TRUE
+13066,15,4,3030,Lewis Central,Council Bluffs,Titans,4A,IHSAA District 6 (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13067,15,5,3031,Des Moines East,Des Moines,Scarlets,5A,IHSAA Group 1 (5A),Red,Black,#C8102E,#000000,TRUE
+13068,15,5,3031,Iowa City,Iowa City,Little Hawks,5A,IHSAA Group 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+13069,15,5,3031,Northwest,Waukee,Wolves,5A,IHSAA Group 1 (5A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+13070,15,5,3031,Norwalk,Norwalk,Warriors,5A,IHSAA Group 1 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+13071,15,5,3031,Ottumwa,Ottumwa,Bulldogs,5A,IHSAA Group 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+13072,15,5,3031,Southeast Polk,Pleasant Hill,Rams,5A,IHSAA Group 1 (5A),Gold,Black,#FFD700,#000000,TRUE
+13073,15,5,3032,Dallas Center-Grimes,Dallas Center,Mustangs,5A,IHSAA Group 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+13074,15,5,3032,Dowling Catholic,West Des Moines,Maroons,5A,IHSAA Group 2 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+13075,15,5,3032,Kennedy,Cedar Rapids,Cougars,5A,IHSAA Group 2 (5A),Green,Gold,#00843D,#FFD700,TRUE
+13076,15,5,3032,Marshalltown,Marshalltown,Bobcats,5A,IHSAA Group 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+13077,15,5,3032,Waterloo West,Waterloo,Wahawks,5A,IHSAA Group 2 (5A),Crimson,Black,#CD0066,#222222,TRUE
+13078,15,5,3032,Waukee,Waukee,Warriors,5A,IHSAA Group 2 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+13079,15,5,3033,Ames,Ames,Little Cyclones,5A,IHSAA Group 3 (5A),Orange,Black,#F56600,#000000,TRUE
+13080,15,5,3033,Ankeny,Ankeny,Hawks,5A,IHSAA Group 3 (5A),Maroon,Gold,#800000,#FFD700,TRUE
+13081,15,5,3033,Johnston,Johnston,Dragons,5A,IHSAA Group 3 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+13082,15,5,3033,Lincoln,Council Bluffs,Lynx,5A,IHSAA Group 3 (5A),Red,Blue,#C8102E,#003DA5,TRUE
+13083,15,5,3033,Roosevelt,Des Moines,Riders,5A,IHSAA Group 3 (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13084,15,5,3033,Sioux City East,Sioux City,Black Raiders,5A,IHSAA Group 3 (5A),Orange,Black,#F56600,#000000,TRUE
+13085,15,5,3034,Ankeny Centennial,Ankeny,Jaguars,5A,IHSAA Group 4 (5A),Maroon,Black,#800000,#000000,TRUE
+13086,15,5,3034,Indianola,Indianola,Indians,5A,IHSAA Group 4 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+13087,15,5,3034,Lincoln,Des Moines,Railsplitters,5A,IHSAA Group 4 (5A),Maroon,Gold,#800000,#FFD700,TRUE
+13088,15,5,3034,Sioux City North,Sioux City,Stars,5A,IHSAA Group 4 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+13089,15,5,3034,Urbandale,Urbandale,J-Hawks,5A,IHSAA Group 4 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+13090,15,5,3034,Valley,West Des Moines,Tigers,5A,IHSAA Group 4 (5A),Orange,Black,#F56600,#000000,TRUE
+13091,15,5,3035,Bettendorf,Bettendorf,Bulldogs,5A,IHSAA Group 5 (5A),Gold,Black,#FFD700,#000000,TRUE
+13092,15,5,3035,Cedar Falls,Cedar Falls,Tigers,5A,IHSAA Group 5 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+13093,15,5,3035,Dubuque Senior,Dubuque,Rams,5A,IHSAA Group 5 (5A),Scarlet,Columbia Blue,#CC0022,#9BCBEB,TRUE
+13094,15,5,3035,Hempstead,Dubuque,Mustangs,5A,IHSAA Group 5 (5A),Green,Gold,#00843D,#FFD700,TRUE
+13095,15,5,3035,Jefferson,Cedar Rapids,J-Hawks,5A,IHSAA Group 5 (5A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+13096,15,5,3035,Prairie,Cedar Rapids,Fighting Hawks,5A,IHSAA Group 5 (5A),Orange,Black,#F56600,#000000,TRUE
+13097,15,5,3036,Davenport Central,Davenport,Blue Devils,5A,IHSAA Group 6 (5A),Blue,Red,#003DA5,#C8102E,TRUE
+13098,15,5,3036,Iowa City West,Iowa City,Trojans,5A,IHSAA Group 6 (5A),Forest Green,Gold,#006341,#FFD700,TRUE
+13099,15,5,3036,Liberty,North Liberty,Lightning,5A,IHSAA Group 6 (5A),Purple,Black,#582C83,#000000,TRUE
+13100,15,5,3036,Linn-Mar,Marion,Lions,5A,IHSAA Group 6 (5A),Red,Black,#C8102E,#000000,TRUE
+13101,15,5,3036,Muscatine,Muscatine,Muskies,5A,IHSAA Group 6 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+13102,15,5,3036,Pleasant Valley,Pleasant Valley,Spartans,5A,IHSAA Group 6 (5A),Blue,Gray,#003DA5,#808080,TRUE
+13103,15,6,3037,Gehlen Catholic,Le Mars,Jays,A,IHSAA District 1 (A),Green,Gold,#00843D,#FFD700,TRUE
+13104,15,6,3037,Hartley-Melvin-Sanborn,Hartley,Hawks,A,IHSAA District 1 (A),Maroon,Gold,#800000,#FFD700,TRUE
+13105,15,6,3037,Marcus-Meriden-Cleghorn/Remsen-Union,Marcus,Eagles,A,IHSAA District 1 (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13106,15,6,3037,Sibley-Ocheyedan,Sibley,Generals,A,IHSAA District 1 (A),Orange,Black,#F56600,#000000,TRUE
+13107,15,6,3037,Sioux Central,Sioux Rapids,Rebels,A,IHSAA District 1 (A),Red,Gray,#C8102E,#808080,TRUE
+13108,15,6,3037,South O'Brien,Paullina,Wolverines,A,IHSAA District 1 (A),Black,Silver,#000000,#C0C0C0,TRUE
+13109,15,6,3037,West Sioux,Hawarden,Falcons,A,IHSAA District 1 (A),Red,White,#C8102E,#FFFFFF,TRUE
+13110,15,6,3038,AGWSR,Ackley,Cougars,A,IHSAA District 2 (A),Purple,Navy Blue,#582C83,#002D62,TRUE
+13111,15,6,3038,BCLUW,Conrad,Comets,A,IHSAA District 2 (A),Gold,Black,#FFD700,#000000,TRUE
+13112,15,6,3038,Belmond-Klemme,Belmond,Broncos,A,IHSAA District 2 (A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+13113,15,6,3038,Lake Mills,Lake Mills,Bulldogs,A,IHSAA District 2 (A),Purple,Gold,#582C83,#FFD700,TRUE
+13114,15,6,3038,Newman Catholic,Mason City,Knights,A,IHSAA District 2 (A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13115,15,6,3038,West Fork,Sheffield,Warhawks,A,IHSAA District 2 (A),Red,Black,#C8102E,#000000,TRUE
+13116,15,6,3038,West Hancock,Britt,Eagles,A,IHSAA District 2 (A),Red,White,#C8102E,#FFFFFF,TRUE
+13117,15,6,3039,Clayton-Ridge,Guttenburg,Eagles,A,IHSAA District 3 (A),Hunter Green,Black,#154734,#000000,TRUE
+13118,15,6,3039,Nashua-Plainfield,Nashua,Huskies,A,IHSAA District 3 (A),Red,Black,#C8102E,#000000,TRUE
+13119,15,6,3039,North Butler,Greene,Bearcats,A,IHSAA District 3 (A),Navy Blue,Maize,#002D62,#FFCB05,TRUE
+13120,15,6,3039,Postville,Postville,Pirates,A,IHSAA District 3 (A),Red,Black,#C8102E,#000000,TRUE
+13121,15,6,3039,South Winneshiek,Calmar,Warriors,A,IHSAA District 3 (A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+13122,15,6,3039,St. Ansgar,St. Ansgar,Saints,A,IHSAA District 3 (A),Red,White,#C8102E,#FFFFFF,TRUE
+13123,15,6,3039,Starmont,Arlington,Stars,A,IHSAA District 3 (A),Gold,Black,#FFD700,#000000,TRUE
+13124,15,6,3040,East Buchanan,Winthrop,Buccaneers,A,IHSAA District 4 (A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+13125,15,6,3040,East Marshall,Le Grand,Mustangs,A,IHSAA District 4 (A),Purple,Gold,#582C83,#FFD700,TRUE
+13126,15,6,3040,Maquoketa Valley,Delhi,Wildcats,A,IHSAA District 4 (A),Gold,Black,#FFD700,#000000,TRUE
+13127,15,6,3040,Midland,Wyoming,Eagles,A,IHSAA District 4 (A),Gold,Black,#FFD700,#000000,TRUE
+13128,15,6,3040,North Cedar,Stanwood,Knights,A,IHSAA District 4 (A),Purple,Teal,#582C83,#008C95,TRUE
+13129,15,6,3040,North Linn,Troy Mills,Lynx,A,IHSAA District 4 (A),Burgundy,White,#800020,#FFFFFF,TRUE
+13130,15,6,3040,Wapsie Valley,Fairbank,Warriors,A,IHSAA District 4 (A),Gold,Black,#FFD700,#000000,TRUE
+13131,15,6,3041,Columbus,Columbus Junction,Wildcats,A,IHSAA District 5 (A),Blue,White,#003DA5,#FFFFFF,TRUE
+13132,15,6,3041,Danville,Danville,Bears,A,IHSAA District 5 (A),Blue,White,#003DA5,#FFFFFF,TRUE
+13133,15,6,3041,Highland,Riverside,Huskies,A,IHSAA District 5 (A),Red,White,#C8102E,#FFFFFF,TRUE
+13134,15,6,3041,Pekin,Packwood,Panthers,A,IHSAA District 5 (A),Red,Black,#C8102E,#000000,TRUE
+13135,15,6,3041,Van Buren County,Keosauqua,Warriors,A,IHSAA District 5 (A),Orange,Black,#F56600,#000000,TRUE
+13136,15,6,3041,Wapello,Wapello,Indians,A,IHSAA District 5 (A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13137,15,6,3042,B-G-M,Brooklyn,Bears,A,IHSAA District 6 (A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+13138,15,6,3042,Colfax-Mingo,Colfax,Tigerhawks,A,IHSAA District 6 (A),Navy Blue,Orange,#002D62,#F56600,TRUE
+13139,15,6,3042,Earlham,Earlham,Cardinals,A,IHSAA District 6 (A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+13140,15,6,3042,Lynnville-Sully,Sully,Hawks,A,IHSAA District 6 (A),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+13141,15,6,3042,Madrid,Madrid,Tigers,A,IHSAA District 6 (A),Orange,Black,#F56600,#000000,TRUE
+13142,15,6,3042,Martensdale-St. Mary's,Martensdale,Blue Devils,A,IHSAA District 6 (A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13143,15,6,3042,North Mahaska,New Sharon,Warhawks,A,IHSAA District 6 (A),Red,White,#C8102E,#FFFFFF,TRUE
+13144,15,6,3043,Adair-Casey/Guthrie Center,Guthrie Center,Chargers,A,IHSAA District 7 (A),Gold,Black,#FFD700,#000000,TRUE
+13145,15,6,3043,AHSTW,Avoca,Vikings,A,IHSAA District 7 (A),Red,White,#C8102E,#FFFFFF,TRUE
+13146,15,6,3043,Mount Ayr,Mount Ayr,Raiders & Raiderettes,A,IHSAA District 7 (A),Red,Black,#C8102E,#000000,TRUE
+13147,15,6,3043,Nodaway Valley,Greenfield,Wolverines,A,IHSAA District 7 (A),Silver,Purple,#C0C0C0,#582C83,TRUE
+13148,15,6,3043,Riverside,Oakland,Bulldogs,A,IHSAA District 7 (A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13149,15,6,3043,Southwest Valley,Corning,Timberwolves,A,IHSAA District 7 (A),Aqua,Black,#00B2A9,#000000,TRUE
+13150,15,6,3044,Akron-Westfield,Akron,Westerners,A,IHSAA District 8 (A),Red,Black,#C8102E,#000000,TRUE
+13151,15,6,3044,IKM/Manning,Manning,Wolves,A,IHSAA District 8 (A),Dark Green,Black,#006341,#000000,TRUE
+13152,15,6,3044,Logan-Magnolia,Logan,Panthers,A,IHSAA District 8 (A),Purple,Gold,#582C83,#FFD700,TRUE
+13153,15,6,3044,St. Albert,Council Bluffs,Falcons,A,IHSAA District 8 (A),Green,Gold,#00843D,#FFD700,TRUE
+13154,15,6,3044,West Monona,Onawa,Spartans,A,IHSAA District 8 (A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+13155,15,6,3044,Westwood,Sloan,Rebels,A,IHSAA District 8 (A),Blue,Gold,#003DA5,#FFD700,TRUE
+13156,15,6,3044,Woodbury Central,Moville,Wildcats,A,IHSAA District 8 (A),Blue,White,#003DA5,#FFFFFF,TRUE

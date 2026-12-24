@@ -1,0 +1,89 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+5661,31,1,1008,Albuquerque,Albuquerque,Bulldogs,6A,NMAA District 1 (6A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5662,31,1,1008,Atrisco Heritage Academy,Albuquerque,Jaguars,6A,NMAA District 1 (6A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5663,31,1,1008,Cleveland,Rio Rancho,The Storm,6A,NMAA District 1 (6A),Aqua,Silver,#00B2A9,#C0C0C0,TRUE
+5664,31,1,1008,Farmington,Farmington,Scorpions,6A,NMAA District 1 (6A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5665,31,1,1008,La Cueva,Albuquerque,Bears,6A,NMAA District 1 (6A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5666,31,1,1008,Rio Rancho,Rio Rancho,Rams,6A,NMAA District 1 (6A),Navy Blue,Hunter Green,#002D62,#154734,TRUE
+5667,31,1,1008,Sandia,Albuquerque,Matadors,6A,NMAA District 1 (6A),Scarlet,Columbia Blue,#CC0022,#9BCBEB,TRUE
+5668,31,1,1008,West Mesa,Albuquerque,Mustangs,6A,NMAA District 1 (6A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+5669,31,1,1009,Carlsbad,Carlsbad,Cavemen,6A,NMAA District 2 (6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5670,31,1,1009,Centennial,Las Cruces,Hawks,6A,NMAA District 2 (6A),Red,Yellow,#C8102E,#FFCD00,TRUE
+5671,31,1,1009,Clovis,Clovis,Wildcats,6A,NMAA District 2 (6A),Purple,White,#582C83,#FFFFFF,TRUE
+5672,31,1,1009,Eldorado,Albuquerque,Eagles,6A,NMAA District 2 (6A),Texas Orange,White,#BF5700,#FFFFFF,TRUE
+5673,31,1,1009,Hobbs,Hobbs,Eagles,6A,NMAA District 2 (6A),Gold,Black,#FFD700,#000000,TRUE
+5674,31,1,1009,Las Cruces,Las Cruces,Bulldawgs,6A,NMAA District 2 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+5675,31,1,1009,Organ Mountain,Las Cruces,Knights,6A,NMAA District 2 (6A),Black,Silver,#000000,#C0C0C0,TRUE
+5676,31,1,1009,Volcano Vista,Albuquerque,Hawks,6A,NMAA District 2 (6A),Platinum,Black,#E5E4E2,#000000,TRUE
+5677,31,2,1010,Capital,Santa Fe,Jaguars,5A,NMAA District 1 (5A),Teal,Black,#008C95,#000000,TRUE
+5678,31,2,1010,Cibola,Albuquerque,Cougars,5A,NMAA District 1 (5A),Gold,Brown,#FFD700,#5C4033,TRUE
+5679,31,2,1010,Highland,Albuquerque,Hornets,5A,NMAA District 1 (5A),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+5680,31,2,1010,Los Alamos,Los Alamos,Hilltoppers,5A,NMAA District 1 (5A),Green,Gold,#00843D,#FFD700,TRUE
+5681,31,2,1010,Los Lunas,Los Lunas,Tigers,5A,NMAA District 1 (5A),Orange,Blue,#F56600,#003DA5,TRUE
+5682,31,2,1010,Miyamura,Gallup,Patriots,5A,NMAA District 1 (5A),Purple,Silver,#582C83,#C0C0C0,TRUE
+5683,31,2,1010,Piedra Vista,Farmington,Panthers,5A,NMAA District 1 (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5684,31,2,1010,Santa Fe,Santa Fe,Demons,5A,NMAA District 1 (5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5685,31,2,1011,Alamogordo,Alamogordo,Tigers,5A,NMAA District 2 (5A),Gold,Black,#FFD700,#000000,TRUE
+5686,31,2,1011,Artesia,Artesia,Bulldogs,5A,NMAA District 2 (5A),Orange,White,#F56600,#FFFFFF,TRUE
+5687,31,2,1011,Chaparral,Chaparral,Lobos,5A,NMAA District 2 (5A),Black,Silver,#000000,#C0C0C0,TRUE
+5688,31,2,1011,Deming,Deming,Wildcats,5A,NMAA District 2 (5A),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+5689,31,2,1011,Gadsden,Anthony,Panthers,5A,NMAA District 2 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+5690,31,2,1011,Goddard,Roswell,Rockets,5A,NMAA District 2 (5A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+5691,31,2,1011,Mayfield,Las Cruces,Trojans,5A,NMAA District 2 (5A),Green,Yellow,#00843D,#FFCD00,TRUE
+5692,31,2,1011,Roswell,Roswell,Coyotes,5A,NMAA District 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+5693,31,3,1012,Bernalillo,Bernalillo,Spartans,4A,NMAA District 1 (4A),Red,Gray,#C8102E,#808080,TRUE
+5694,31,3,1012,Bloomfield,Bloomfield,Bobcats,4A,NMAA District 1 (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5695,31,3,1012,Del Norte,Albuquerque,Knights,4A,NMAA District 1 (4A),Turquoise,Black,#30D5C8,#000000,TRUE
+5696,31,3,1012,Espanola Valley,Espanola,Sundevils,4A,NMAA District 1 (4A),Red,Gold,#C8102E,#FFD700,TRUE
+5697,31,3,1012,Grants,Grants,Pirates,4A,NMAA District 1 (4A),Red,Black,#C8102E,#000000,TRUE
+5698,31,3,1012,Manzano,Albuquerque,Monarchs,4A,NMAA District 1 (4A),Purple,Silver,#582C83,#C0C0C0,TRUE
+5699,31,3,1012,Rio Grande,Albuquerque,Ravens,4A,NMAA District 1 (4A),Red,Black,#C8102E,#000000,TRUE
+5700,31,3,1012,Taos,Taos,Tigers,4A,NMAA District 1 (4A),Orange,Black,#F56600,#000000,TRUE
+5701,31,3,1012,Valley,Albuquerque,Vikings,4A,NMAA District 1 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+5702,31,3,1013,Albuquerque Academy,Albuquerque,Chargers,4A,NMAA District 2 (4A),Red,Black,#C8102E,#000000,TRUE
+5703,31,3,1013,Belen,Belen,Eagles,4A,NMAA District 2 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+5704,31,3,1013,Lovington,Lovington,Wildcats,4A,NMAA District 2 (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5705,31,3,1013,Portales,Portales,Rams,4A,NMAA District 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5706,31,3,1013,Santa Teresa,Santa Teresa,Warriors,4A,NMAA District 2 (4A),Turquoise,Black,#30D5C8,#000000,TRUE
+5707,31,3,1013,St. Pius X,Albuquerque,Sartans,4A,NMAA District 2 (4A),Gold,White,#FFD700,#FFFFFF,TRUE
+5708,31,3,1013,Valencia,Los Lunas,Jaguars,4A,NMAA District 2 (4A),Cherry,Silver,#B01B2E,#C0C0C0,TRUE
+5709,31,4,1014,Aztec,Aztec,Tigers,3A,NMAA District 1 (3A),Orange,Black,#F56600,#000000,TRUE
+5710,31,4,1014,Gallup,Gallup,Bengals,3A,NMAA District 1 (3A),Orange,Black,#F56600,#000000,TRUE
+5711,31,4,1014,Kirtland Central,Kirtland,Broncos,3A,NMAA District 1 (3A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+5712,31,4,1014,Pojoaque Valley,Pojoaque,Elks,3A,NMAA District 1 (3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5713,31,4,1014,Robertson,Las Vegas,Cardinals,3A,NMAA District 1 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5714,31,4,1014,St. Michael's,Santa Fe,Horsemen,3A,NMAA District 1 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5715,31,4,1014,Thoreau,Thoreau,Hawks,3A,NMAA District 1 (3A),Dark Green,Gold,#006341,#FFD700,TRUE
+5716,31,4,1014,West Las Vegas,Las Vegas,Dons,3A,NMAA District 1 (3A),Forest Green,Yellow,#006341,#FFCD00,TRUE
+5717,31,4,1015,Hatch Valley,Hatch,Bears,3A,NMAA District 2 (3A),Scarlet,Black,#CC0022,#000000,TRUE
+5718,31,4,1015,Hope Christian,Albuquerque,Huskies,3A,NMAA District 2 (3A),Hunter Green,Old Gold,#154734,#CFB53B,TRUE
+5719,31,4,1015,Hot Springs,Truth or Consequences,Tigers,3A,NMAA District 2 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+5720,31,4,1015,Moriarty,Moriarty,Pintos,3A,NMAA District 2 (3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5721,31,4,1015,New Mexico Military Institute,Roswell,Colts,3A,NMAA District 2 (3A),Red,Black,#C8102E,#000000,TRUE
+5722,31,4,1015,Ruidoso,Ruidoso,Warriors,3A,NMAA District 2 (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5723,31,4,1015,Silver,Silver City,Slvr Ftg Colts,3A,NMAA District 2 (3A),Silver,Navy Blue,#C0C0C0,#002D62,TRUE
+5724,31,4,1015,Socorro,Socorro,Warriors,3A,NMAA District 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+5725,31,5,1016,Crownpoint,Crownpoint,Eagles,2A,NMAA District 1 (2A),Red,Black,#C8102E,#000000,TRUE
+5726,31,5,1016,Hozho Academy,Gallup,Wolves,2A,NMAA District 1 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5727,31,5,1016,Laguna Acoma,New Laguna,Hawks,2A,NMAA District 1 (2A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5728,31,5,1016,Tohatchi,Tohatchi,Cougars,2A,NMAA District 1 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+5729,31,5,1016,Zuni,Zuni,Thunderbirds,2A,NMAA District 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+5730,31,5,1017,McCurdy,Espanola,Bobcats,2A,NMAA District 2 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+5731,31,5,1017,Raton,Raton,Tigers,2A,NMAA District 2 (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5732,31,5,1017,Santa Rosa,Santa Rosa,Lions,2A,NMAA District 2 (2A),Purple,White,#582C83,#FFFFFF,TRUE
+5733,31,5,1017,Tucumcari,Tucumcari,Rattlers,2A,NMAA District 2 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+5734,31,5,1018,Capitan/Carrizozo/Hondo,Capitan,Tigers,2A,NMAA District 3 (2A),Orange,White,#F56600,#FFFFFF,TRUE
+5735,31,5,1018,Cobre,Bayard,Indians,2A,NMAA District 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5736,31,5,1018,Estancia,Estancia,Bears,2A,NMAA District 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5737,31,5,1018,Legacy Academy,Albuquerque,Silverbacks,2A,NMAA District 3 (2A),Royal Blue,Black,#0033A0,#000000,TRUE
+5738,31,5,1018,Tularosa,Tularosa,Wildcats,2A,NMAA District 3 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+5739,31,5,1019,Dexter,Dexter,Demons,2A,NMAA District 4 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+5740,31,5,1019,Eunice,Eunice,Cardinals,2A,NMAA District 4 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5741,31,5,1019,Jal,Jal,Panthers,2A,NMAA District 4 (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5742,31,5,1019,Loving,Loving,Falcons,2A,NMAA District 4 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5743,31,5,1019,Texico,Texico,Wolverines,2A,NMAA District 4 (2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5744,31,5,1020,Cuba,Cuba,Rams,2A,NMAA District 5 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+5745,31,5,1020,Navajo Prep,Farmington,Fighting Eagles,2A,NMAA District 5 (2A),Turquoise,Black,#30D5C8,#000000,TRUE
+5746,31,5,1020,Newcomb,Newcomb,Skyhawks,2A,NMAA District 5 (2A),Green,Gold,#00843D,#FFD700,TRUE
+5747,31,5,1020,Santa Fe Indian,Santa Fe,Braves,2A,NMAA District 5 (2A),Garnet,Gold,#73000A,#FFD700,TRUE
+5748,31,5,1020,Shiprock,Shiprock,Chieftains,2A,NMAA District 5 (2A),Maroon,White,#800000,#FFFFFF,TRUE

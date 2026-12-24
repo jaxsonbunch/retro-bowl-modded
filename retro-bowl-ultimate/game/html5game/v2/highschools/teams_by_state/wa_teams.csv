@@ -1,0 +1,279 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+11768,47,1,2773,Cascade,Leavenworth,Kodiaks,1A,WIAA 1A Caribou Trail (1A),Scarlet,Gray,#CC0022,#808080,TRUE
+11769,47,1,2773,Chelan,Chelan,Mountain Goats,1A,WIAA 1A Caribou Trail (1A),Forest Green,White,#006341,#FFFFFF,TRUE
+11770,47,1,2773,Omak,Omak,Pioneers,1A,WIAA 1A Caribou Trail (1A),Red,Black,#C8102E,#000000,TRUE
+11771,47,1,2774,Cedar Park Christian,Bothell,Eagles,1A,WIAA 1A Emerald Sound (1A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+11772,47,1,2774,Granite Falls,Granite Falls,Tigers,1A,WIAA 1A Emerald Sound (1A),Orange,Black,#F56600,#000000,TRUE
+11773,47,1,2774,King's,Seattle,Knights,1A,WIAA 1A Emerald Sound (1A),Red,White,#C8102E,#FFFFFF,TRUE
+11774,47,1,2774,South Whidbey,Langley,Falcons,1A,WIAA 1A Emerald Sound (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+11775,47,1,2775,Elma,Elma,Eagles,1A,WIAA 1A Evergreen (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+11776,47,1,2775,Hoquiam,Hoquiam,Grizzlies,1A,WIAA 1A Evergreen (1A),Crimson,Gray,#9E1B32,#808080,TRUE
+11777,47,1,2775,Montesano,Montesano,Bulldogs,1A,WIAA 1A Evergreen (1A),Maroon,Gray,#800000,#808080,TRUE
+11778,47,1,2775,Rochester,Rochester,Warriors,1A,WIAA 1A Evergreen (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+11779,47,1,2775,Tenino,Tenino,Beavers,1A,WIAA 1A Evergreen (1A),Red,Black,#C8102E,#000000,TRUE
+11780,47,1,2776,Colville,Colville,Indians,1A,WIAA 1A Northeast (1A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+11781,47,1,2776,Lakeside,Nine Mile Falls,Eagles,1A,WIAA 1A Northeast (1A),Blue,Green,#003DA5,#00843D,TRUE
+11782,47,1,2776,Medical Lake,Medical Lake,Cardinals,1A,WIAA 1A Northeast (1A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+11783,47,1,2776,Riverside,Chattaroy,Rams,1A,WIAA 1A Northeast (1A),Red,Gray,#C8102E,#808080,TRUE
+11784,47,1,2777,Blaine,Blaine,Borderites,1A,WIAA 1A Northwest (1A),Orange,Black,#F56600,#000000,TRUE
+11785,47,1,2777,Lynden Christian,Lynden,Lyncs,1A,WIAA 1A Northwest (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11786,47,1,2777,Meridian,Bellingham,Trojans,1A,WIAA 1A Northwest (1A),Gold,Black,#FFD700,#000000,TRUE
+11787,47,1,2777,Mt. Baker,Deming,Mountaineers,1A,WIAA 1A Northwest (1A),Red,Black,#C8102E,#000000,TRUE
+11788,47,1,2777,Nooksack Valley,Everson,Pioneers,1A,WIAA 1A Northwest (1A),Purple,White,#582C83,#FFFFFF,TRUE
+11789,47,1,2778,Cashmere,Cashmere,Bulldogs,1A,WIAA 1A South Central (1A),Orange,Black,#F56600,#000000,TRUE
+11790,47,1,2778,College Place,College Place,Hawks,1A,WIAA 1A South Central (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11791,47,1,2778,Connell,Connell,Eagles,1A,WIAA 1A South Central (1A),Purple,Gold,#582C83,#FFD700,TRUE
+11792,47,1,2778,Kiona-Benton,Benton City,Bears,1A,WIAA 1A South Central (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11793,47,1,2778,Naches Valley,Naches,Rangers,1A,WIAA 1A South Central (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+11794,47,1,2778,Royal,Royal City,Knights,1A,WIAA 1A South Central (1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+11795,47,1,2778,Wahluke,Mattawa,Warriors,1A,WIAA 1A South Central (1A),Maroon,Gray,#800000,#808080,TRUE
+11796,47,1,2778,Wapato,Wapato,Wolves,1A,WIAA 1A South Central (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+11797,47,1,2778,Zillah,Zillah,Leopards,1A,WIAA 1A South Central (1A),Orange,Black,#F56600,#000000,TRUE
+11798,47,1,2779,Castle Rock,Castle Rock,Rockets,1A,WIAA 1A Trico (1A),Red,White,#C8102E,#FFFFFF,TRUE
+11799,47,1,2779,Columbia,White Salmon,Bruins,1A,WIAA 1A Trico (1A),Red,White,#C8102E,#FFFFFF,TRUE
+11800,47,1,2779,Fort Vancouver,Vancouver,Trappers,1A,WIAA 1A Trico (1A),Red,White,#C8102E,#FFFFFF,TRUE
+11801,47,1,2779,Kalama,Kalama,Chinooks,1A,WIAA 1A Trico (1A),Orange,Black,#F56600,#000000,TRUE
+11802,47,1,2779,King's Way Christian,Vancouver,Knights,1A,WIAA 1A Trico (1A),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+11803,47,1,2779,La Center,La Center,Wildcats,1A,WIAA 1A Trico (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+11804,47,1,2779,Seton Catholic,Vancouver,Cougars,1A,WIAA 1A Trico (1A),Midnight Blue,Vegas Gold,#191970,#C5B358,TRUE
+11805,47,1,2779,Stevenson,Stevenson,Bulldogs,1A,WIAA 1A Trico (1A),Cardinal,Columbia Blue,#9D2235,#9BCBEB,TRUE
+11806,47,1,2780,Annie Wright,Tacoma,Gators,1A,WIAA 1A/2A Nisqually (1A),Midnight Blue,Gold,#191970,#FFD700,TRUE
+11807,47,1,2780,Bellevue Christian,Clyde Hill,Vikings,1A,WIAA 1A/2A Nisqually (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11808,47,1,2780,Cascade Christian,Puyallup,Cougars,1A,WIAA 1A/2A Nisqually (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11809,47,1,2780,East Jefferson [Port Townsend/Chimacum],Port Townsend,Rivals,1A,WIAA 1A/2A Nisqually (1A),Scarlet,White,#E62117,#FFFFFF,TRUE
+11810,47,1,2780,Klahowya,Silverdale,Eagles,1A,WIAA 1A/2A Nisqually (1A),Green,Black,#00843D,#000000,TRUE
+11811,47,2,2781,East Valley,Yakima,Red Devils,2A,WIAA 2A Central Washington (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11812,47,2,2781,Ellensburg,Ellensburg,Bulldogs,2A,WIAA 2A Central Washington (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11813,47,2,2781,Ephrata,Ephrata,Tigers,2A,WIAA 2A Central Washington (2A),Orange,Black,#F56600,#000000,TRUE
+11814,47,2,2781,Grandview,Grandview,Greyhounds,2A,WIAA 2A Central Washington (2A),Crimson,Gray,#9E1B32,#808080,TRUE
+11815,47,2,2781,Othello,Othello,Huskies,2A,WIAA 2A Central Washington (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11816,47,2,2781,Prosser,Prosser,Mustangs,2A,WIAA 2A Central Washington (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11817,47,2,2781,Quincy,Quincy,Jackrabbits,2A,WIAA 2A Central Washington (2A),Green,Gold,#00843D,#FFD700,TRUE
+11818,47,2,2781,Selah,Selah,Vikings,2A,WIAA 2A Central Washington (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+11819,47,2,2781,Toppenish,Toppenish,Wildcats,2A,WIAA 2A Central Washington (2A),Cardinal,Gray,#9D2235,#808080,TRUE
+11820,47,2,2782,Aberdeen,Aberdeen,Bobcats,2A,WIAA 2A Evergreen (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+11821,47,2,2782,Black Hills,Tumwater,Wolves,2A,WIAA 2A Evergreen (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+11822,47,2,2782,Centralia,Centralia,Tigers,2A,WIAA 2A Evergreen (2A),Orange,Black,#F56600,#000000,TRUE
+11823,47,2,2782,Tumwater,Tumwater,Thunderbirds,2A,WIAA 2A Evergreen (2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+11824,47,2,2782,WF West,Chehalis,Bearcats,2A,WIAA 2A Evergreen (2A),Crimson,Gray,#9E1B32,#808080,TRUE
+11825,47,2,2783,Clarkston,Clarkston,Bantams,2A,WIAA 2A Greater Spokane (2A),Scarlet,Black,#CC0022,#000000,TRUE
+11826,47,2,2783,Deer Park,Deer Park,Stags,2A,WIAA 2A Greater Spokane (2A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+11827,47,2,2783,East Valley,Spokane,Knights,2A,WIAA 2A Greater Spokane (2A),Green,White,#00843D,#FFFFFF,TRUE
+11828,47,2,2783,North Central,Spokane,Wolfpack,2A,WIAA 2A Greater Spokane (2A),Red,Black,#C8102E,#000000,TRUE
+11829,47,2,2783,Pullman,Pullman,Greyhounds,2A,WIAA 2A Greater Spokane (2A),Royal Blue,Gray,#0033A0,#808080,TRUE
+11830,47,2,2783,Rogers,Spokane,Pirates,2A,WIAA 2A Greater Spokane (2A),Purple,Yellow,#582C83,#FFCD00,TRUE
+11831,47,2,2783,West Valley,Spokane,Eagles,2A,WIAA 2A Greater Spokane (2A),Orange,Black,#F56600,#000000,TRUE
+11832,47,2,2784,Columbia River,Vancouver,Rapids,2A,WIAA 2A Greater St. Helens (2A),Purple,Gold,#582C83,#FFD700,TRUE
+11833,47,2,2784,Hockinson,Brush Prairie,Hawks,2A,WIAA 2A Greater St. Helens (2A),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+11834,47,2,2784,Hudson's Bay,Vancouver,Eagles,2A,WIAA 2A Greater St. Helens (2A),Gold,Black,#FFD700,#000000,TRUE
+11835,47,2,2784,Mark Morris,Longview,Monarchs,2A,WIAA 2A Greater St. Helens (2A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+11836,47,2,2784,R.A. Long,Longview,Lumberjacks,2A,WIAA 2A Greater St. Helens (2A),Red,Black,#C8102E,#000000,TRUE
+11837,47,2,2784,Ridgefield,Ridgefield,Spudders,2A,WIAA 2A Greater St. Helens (2A),Orange,Blue,#F56600,#003DA5,TRUE
+11838,47,2,2784,Washougal,Washougal,Panthers,2A,WIAA 2A Greater St. Helens (2A),Orange,Black,#F56600,#000000,TRUE
+11839,47,2,2784,Woodland,Woodland,Beavers,2A,WIAA 2A Greater St. Helens (2A),Green,White,#00843D,#FFFFFF,TRUE
+11840,47,2,2785,Anacortes,Anacortes,Seahawks,2A,WIAA 2A Northwest (2A),Purple,White,#582C83,#FFFFFF,TRUE
+11841,47,2,2785,Archbishop Murphy,Everett,Wildcats,2A,WIAA 2A Northwest (2A),Red,Black,#C8102E,#000000,TRUE
+11842,47,2,2785,Bellingham,Bellingham,Bayhawks,2A,WIAA 2A Northwest (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11843,47,2,2785,Burlington-Edison,Burlington,Tigers,2A,WIAA 2A Northwest (2A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+11844,47,2,2785,Lakewood,Arlington,Cougars,2A,WIAA 2A Northwest (2A),Maroon,Gold,#800000,#FFD700,TRUE
+11845,47,2,2785,Lynden,Lynden,Lions,2A,WIAA 2A Northwest (2A),Green,Gold,#00843D,#FFD700,TRUE
+11846,47,2,2785,Marysville-Pilchuck,Marysville,Tomahawks,2A,WIAA 2A Northwest (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11847,47,2,2785,Sehome,Bellingham,Mariners,2A,WIAA 2A Northwest (2A),Forest Green,Gold,#006341,#FFD700,TRUE
+11848,47,2,2785,Squalicum,Bellingham,Storm,2A,WIAA 2A Northwest (2A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+11849,47,2,2785,Sultan,Sultan,Turks,2A,WIAA 2A Northwest (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+11850,47,2,2786,Bainbridge,Bainbridge Island,Spartans,2A,WIAA 2A Olympic (2A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+11851,47,2,2786,Bremerton,Bremerton,Knights,2A,WIAA 2A Olympic (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+11852,47,2,2786,Kingston,Kingston,Buccaneers,2A,WIAA 2A Olympic (2A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+11853,47,2,2786,North Kitsap,Poulsbo,Vikings,2A,WIAA 2A Olympic (2A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+11854,47,2,2786,North Mason,Belfair,Bulldogs,2A,WIAA 2A Olympic (2A),Blue,Black,#003DA5,#000000,TRUE
+11855,47,2,2786,Olympic,Bremerton,Trojans,2A,WIAA 2A Olympic (2A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+11856,47,2,2786,Port Angeles,Port Angeles,Roughriders,2A,WIAA 2A Olympic (2A),Green,White,#00843D,#FFFFFF,TRUE
+11857,47,2,2786,Sequim,Sequim,Wolves,2A,WIAA 2A Olympic (2A),Purple,Gold,#582C83,#FFD700,TRUE
+11858,47,2,2787,Clover Park,Lakewood,Timberwolves,2A,WIAA 2A South Puget Sound (2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+11859,47,2,2787,Eatonville,Eatonville,Cruisers,2A,WIAA 2A South Puget Sound (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11860,47,2,2787,Fife,Fife,Trojans,2A,WIAA 2A South Puget Sound (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+11861,47,2,2787,Foss,Tacoma,Falcons,2A,WIAA 2A South Puget Sound (2A),Green,Gold,#00843D,#FFD700,TRUE
+11862,47,2,2787,Franklin Pierce,Tacoma,Cardinals,2A,WIAA 2A South Puget Sound (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11863,47,2,2787,Orting,Orting,Cardinals,2A,WIAA 2A South Puget Sound (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11864,47,2,2787,Steilacoom,Steilacoom,Sentinels,2A,WIAA 2A South Puget Sound (2A),Red,Black,#C8102E,#000000,TRUE
+11865,47,2,2787,Washington,Tacoma,Patriots,2A,WIAA 2A South Puget Sound (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+11866,47,2,2788,Cedarcrest,Duvall,Red Wolves,2A,WIAA 2A/3A Kingco - Summit (2A),Crimson,Gray,#9E1B32,#808080,TRUE
+11867,47,2,2788,Evergreen,Seattle,Wolverines,2A,WIAA 2A/3A Kingco - Summit (2A),Dark Green,White,#006341,#FFFFFF,TRUE
+11868,47,2,2788,Foster,Tukwila,Bulldogs,2A,WIAA 2A/3A Kingco - Summit (2A),Purple,White,#582C83,#FFFFFF,TRUE
+11869,47,2,2788,Lindbergh,Renton,Eagles,2A,WIAA 2A/3A Kingco - Summit (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11870,47,2,2788,Renton,Renton,Redhawks,2A,WIAA 2A/3A Kingco - Summit (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11871,47,2,2789,Chief Sealth,Seattle,Seahawks,2A,WIAA 3A Metro - Mountain (2A),Sky Blue,Red,#87CEEB,#C8102E,TRUE
+11872,47,2,2790,Cleveland,Seattle,Eagles,2A,WIAA 3A/4A Metro - Valley (2A),Red,Black,#C8102E,#000000,TRUE
+11873,47,2,2790,Nathan Hale,Seattle,Raiders,2A,WIAA 3A/4A Metro - Valley (2A),Red,White,#C8102E,#FFFFFF,TRUE
+11874,47,3,2791,Asotin,Asotin,Panthers,2B,WIAA 2B Bi-County (2B),Orange,Black,#F56600,#000000,TRUE
+11875,47,3,2791,Chewelah,Chewelah,Cougars,2B,WIAA 2B Bi-County (2B),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11876,47,3,2791,Colfax,Colfax,Bulldogs,2B,WIAA 2B Bi-County (2B),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+11877,47,3,2791,Davenport,Davenport,Gorillas,2B,WIAA 2B Bi-County (2B),Red,White,#C8102E,#FFFFFF,TRUE
+11878,47,3,2791,Freeman,Rockford,Scotties,2B,WIAA 2B Bi-County (2B),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+11879,47,3,2791,Kettle Falls,Kettle Falls,Bulldogs,2B,WIAA 2B Bi-County (2B),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+11880,47,3,2791,Liberty,Spangle,Lancers,2B,WIAA 2B Bi-County (2B),Red,Black,#C8102E,#000000,TRUE
+11881,47,3,2791,Lind-Ritzville/Sprague/Washtucna/Kahlotus,Ritzville,Broncos,2B,WIAA 2B Bi-County (2B),Red,Black,#B4151D,#000000,TRUE
+11882,47,3,2791,Newport,Newport,Grizzlies,2B,WIAA 2B Bi-County (2B),Red,Black,#C8102E,#000000,TRUE
+11883,47,3,2791,Northwest Christian School,Colbert,Crusaders,2B,WIAA 2B Bi-County (2B),Dark Green,Gold,#006341,#FFD700,TRUE
+11884,47,3,2791,Reardan,Reardan,Screaming Eagles,2B,WIAA 2B Bi-County (2B),Maroon,Gray,#800000,#808080,TRUE
+11885,47,3,2792,Adna,Adna,Pirates,2B,WIAA 2B Central - North (2B),Blue,Gold,#003DA5,#FFD700,TRUE
+11886,47,3,2792,Forks,Forks,Spartans,2B,WIAA 2B Central - North (2B),Navy Blue,Gold,#002D62,#FFD700,TRUE
+11887,47,3,2792,Ilwaco,Ilwaco,Fishermen,2B,WIAA 2B Central - North (2B),Blue,Gold,#003DA5,#FFD700,TRUE
+11888,47,3,2792,Napavine,Napavine,Tigers,2B,WIAA 2B Central - North (2B),Orange,Black,#F56600,#000000,TRUE
+11889,47,3,2792,Pe Ell/Willapa Valley,Menlo,Titans,2B,WIAA 2B Central - North (2B),Navy Blue,Red,#002D62,#C8102E,TRUE
+11890,47,3,2792,Raymond/South Bend,Raymond,Ravens,2B,WIAA 2B Central - North (2B),Maroon,Black,#800000,#000000,TRUE
+11891,47,3,2793,Mossyrock,Mossyrock,Vikings,2B,WIAA 2B Central - South (2B),Red,Black,#C8102E,#000000,TRUE
+11892,47,3,2793,Onalaska,Onalaska,Loggers,2B,WIAA 2B Central - South (2B),Purple,Gold,#582C83,#FFD700,TRUE
+11893,47,3,2793,Rainier,Rainier,Mountaineers,2B,WIAA 2B Central - South (2B),Orange,Black,#F56600,#000000,TRUE
+11894,47,3,2793,Toledo,Toledo,Riverhawks,2B,WIAA 2B Central - South (2B),Red,Black,#C8102E,#000000,TRUE
+11895,47,3,2793,Toutle Lake,Toutle,Fighting Ducks,2B,WIAA 2B Central - South (2B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11896,47,3,2794,Brewster,Brewster,Bears,2B,WIAA 2B Central Washington (2B),Red,White,#C8102E,#FFFFFF,TRUE
+11897,47,3,2794,Liberty Bell,Winthrop,Mountain Lions,2B,WIAA 2B Central Washington (2B),Green,White,#00843D,#FFFFFF,TRUE
+11898,47,3,2794,Manson,Manson,Trojans,2B,WIAA 2B Central Washington (2B),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+11899,47,3,2794,Okanogan,Okanogan,Bulldogs,2B,WIAA 2B Central Washington (2B),Crimson,Gray,#9E1B32,#808080,TRUE
+11900,47,3,2794,Tonasket,Tonasket,Tigers,2B,WIAA 2B Central Washington (2B),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+11901,47,3,2795,Columbia,Burbank,Coyotes,2B,WIAA 2B Eastern Washington - East (2B),Purple,Gold,#582C83,#FFD700,TRUE
+11902,47,3,2795,Granger,Granger,Spartans,2B,WIAA 2B Eastern Washington - East (2B),Red,White,#C8102E,#FFFFFF,TRUE
+11903,47,3,2795,River View,Kennewick,Panthers,2B,WIAA 2B Eastern Washington - East (2B),Red,Black,#C8102E,#000000,TRUE
+11904,47,3,2795,Tri-Cities Prep,Pasco,Jaguars,2B,WIAA 2B Eastern Washington - East (2B),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+11905,47,3,2795,Warden,Warden,Cougars,2B,WIAA 2B Eastern Washington - East (2B),Blue,White,#003DA5,#FFFFFF,TRUE
+11906,47,3,2796,Cle Elum-Roslyn,Cle Elum,Warriors,2B,WIAA 2B Eastern Washington - West (2B),Maroon,Gold,#800000,#FFD700,TRUE
+11907,47,3,2796,Goldendale,Goldendale,Timberwolves,2B,WIAA 2B Eastern Washington - West (2B),Purple,Gold,#582C83,#FFD700,TRUE
+11908,47,3,2796,Highland,Cowiche,Scotties,2B,WIAA 2B Eastern Washington - West (2B),Maroon,Gray,#800000,#808080,TRUE
+11909,47,3,2796,Kittitas/Thorp,Kittitas,Coyotes,2B,WIAA 2B Eastern Washington - West (2B),Maroon,Gray,#800000,#808080,TRUE
+11910,47,3,2796,La Salle,Union Gap,Lightning,2B,WIAA 2B Eastern Washington - West (2B),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+11911,47,3,2796,White Swan,White Swan,Cougars,2B,WIAA 2B Eastern Washington - West (2B),Red,White,#C8102E,#FFFFFF,TRUE
+11912,47,3,2797,Coupeville,Coupeville,Wolves,2B,WIAA 2B Northwest (2B),Red,White,#C8102E,#FFFFFF,TRUE
+11913,47,3,2797,Friday Harbor,Friday Harbor,Wolverines,2B,WIAA 2B Northwest (2B),Purple,Gold,#582C83,#FFD700,TRUE
+11914,47,4,2798,Sammamish,Bellevue,Totems,3A,WIAA 2A/3A Kingco - Summit (3A),Red,Black,#C8102E,#000000,TRUE
+11915,47,4,2799,Evergreen,Vancouver,Plainsmen,3A,WIAA 3A Greater St. Helens (3A),Hunter Green,Gold,#154734,#FFD700,TRUE
+11916,47,4,2799,Heritage,Vancouver,Timberwolves,3A,WIAA 3A Greater St. Helens (3A),Purple,Forest Green,#582C83,#006341,TRUE
+11917,47,4,2799,Kelso,Kelso,Hilanders,3A,WIAA 3A Greater St. Helens (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+11918,47,4,2799,Mountain View,Vancouver,Thunder,3A,WIAA 3A Greater St. Helens (3A),Royal Blue,Green,#0033A0,#00843D,TRUE
+11919,47,4,2799,Prairie,Vancouver,Falcons,3A,WIAA 3A Greater St. Helens (3A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+11920,47,4,2799,Shelton,Shelton,Highclimbers,3A,WIAA 3A Greater St. Helens (3A),Red,Black,#C8102E,#000000,TRUE
+11921,47,4,2800,O'Dea,Seattle,Fighting Irish,3A,WIAA 3A Metro - Mountain (3A),Maroon,Gold,#800000,#FFD700,TRUE
+11922,47,4,2800,Roosevelt,Seattle,Roughriders,3A,WIAA 3A Metro - Mountain (3A),Kelly Green,Gold,#00843D,#FFD700,TRUE
+11923,47,4,2800,West Seattle,Seattle,Wildcats,3A,WIAA 3A Metro - Mountain (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+11924,47,4,2801,Auburn Mountainview,Auburn,Lions,3A,WIAA 3A North Puget Sound (3A),Blue,Orange,#003DA5,#F56600,TRUE
+11925,47,4,2801,Decatur,Federal Way,Golden Gators,3A,WIAA 3A North Puget Sound (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+11926,47,4,2801,Enumclaw,Enumclaw,Hornets,3A,WIAA 3A North Puget Sound (3A),Maroon,Gold,#800000,#FFD700,TRUE
+11927,47,4,2801,Federal Way,Federal Way,Eagles,3A,WIAA 3A North Puget Sound (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11928,47,4,2801,Jefferson,Auburn,Raiders,3A,WIAA 3A North Puget Sound (3A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+11929,47,4,2801,Kent-Meridian,Kent,Royals,3A,WIAA 3A North Puget Sound (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11930,47,4,2801,Kentlake,Kent,Falcons,3A,WIAA 3A North Puget Sound (3A),Cardinal,Black,#9D2235,#000000,TRUE
+11931,47,4,2801,Todd Beamer,Federal Way,Titans,3A,WIAA 3A North Puget Sound (3A),Forest Green,Navy Blue,#006341,#002D62,TRUE
+11932,47,4,2801,White River,Buckley,Hornets,3A,WIAA 3A North Puget Sound (3A),Maroon,Gold,#800000,#FFD700,TRUE
+11933,47,4,2802,Bellarmine Prep,Tacoma,Lions,3A,WIAA 3A Puget Sound - Narrows (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+11934,47,4,2802,Central Kitsap,Silverdale,Cougars,3A,WIAA 3A Puget Sound - Narrows (3A),Orange,Black,#F56600,#000000,TRUE
+11935,47,4,2802,Gig Harbor,Gig Harbor,Tides,3A,WIAA 3A Puget Sound - Narrows (3A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+11936,47,4,2802,Lincoln,Tacoma,Abes,3A,WIAA 3A Puget Sound - Narrows (3A),Gold,Black,#FFD700,#000000,TRUE
+11937,47,4,2802,Mount Tahoma,Tacoma,Thunderbirds,3A,WIAA 3A Puget Sound - Narrows (3A),Red,White,#C8102E,#FFFFFF,TRUE
+11938,47,4,2802,Silas,Tacoma,Rams,3A,WIAA 3A Puget Sound - Narrows (3A),Red,White,#C8102E,#FFFFFF,TRUE
+11939,47,4,2803,Capital,Olympia,Cougars,3A,WIAA 3A Puget Sound - Nisqually (3A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+11940,47,4,2803,Lakes,Lakewood,Lancers,3A,WIAA 3A Puget Sound - Nisqually (3A),Orange,Navy Blue,#F56600,#002D62,TRUE
+11941,47,4,2803,North Thurston,Lacey,Rams,3A,WIAA 3A Puget Sound - Nisqually (3A),Purple,White,#582C83,#FFFFFF,TRUE
+11942,47,4,2803,Peninsula,Gig Harbor,Seahawks,3A,WIAA 3A Puget Sound - Nisqually (3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+11943,47,4,2803,River Ridge,Lacey,Hawks,3A,WIAA 3A Puget Sound - Nisqually (3A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+11944,47,4,2803,Timberline,Lacey,Blazers,3A,WIAA 3A Puget Sound - Nisqually (3A),Forest Green,Gold,#006341,#FFD700,TRUE
+11945,47,4,2804,Everett,Everett,Seagulls,3A,WIAA 3A Wesco - Central (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+11946,47,4,2804,Marysville Getchell,Marysville,Chargers,3A,WIAA 3A Wesco - Central (3A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+11947,47,4,2804,Monroe,Monroe,Bearcats,3A,WIAA 3A Wesco - Central (3A),Orange,Black,#F56600,#000000,TRUE
+11948,47,4,2804,Snohomish,Snohomish,Panthers,3A,WIAA 3A Wesco - Central (3A),Red,White,#C8102E,#FFFFFF,TRUE
+11949,47,4,2805,Ferndale,Ferndale,Golden Eagles,3A,WIAA 3A Wesco - North (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+11950,47,4,2805,Mount Vernon,Mount Vernon,Bulldogs,3A,WIAA 3A Wesco - North (3A),Green,White,#00843D,#FFFFFF,TRUE
+11951,47,4,2805,Oak Harbor,Oak Harbor,Wildcats,3A,WIAA 3A Wesco - North (3A),Purple,Gold,#582C83,#FFD700,TRUE
+11952,47,4,2805,Sedro-Woolley,Sedro-Woolley,Cubs,3A,WIAA 3A Wesco - North (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11953,47,4,2805,Stanwood,Stanwood,Spartans,3A,WIAA 3A Wesco - North (3A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+11954,47,4,2806,Edmonds-Woodway,Edmonds,Warriors,3A,WIAA 3A Wesco - South (3A),Purple,Green,#582C83,#00843D,TRUE
+11955,47,4,2806,Lynnwood,Bothell,Royals,3A,WIAA 3A Wesco - South (3A),Gold,Black,#FFD700,#000000,TRUE
+11956,47,4,2806,Meadowdale,Lynnwood,Mavericks,3A,WIAA 3A Wesco - South (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11957,47,4,2806,Mountlake Terrace,Mountlake Terrace,Hawks,3A,WIAA 3A Wesco - South (3A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+11958,47,4,2806,Shorecrest,Seattle,Scots,3A,WIAA 3A Wesco - South (3A),Gold,Forest Green,#FFD700,#006341,TRUE
+11959,47,4,2806,Shorewood,Shoreline,Stormrays,3A,WIAA 3A Wesco - South (3A),Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+11960,47,4,2807,Highline,Burien,Pirates,3A,WIAA 3A/4A Kingco - Crest (3A),Purple,Gold,#582C83,#FFD700,TRUE
+11961,47,4,2807,Inglemoor,Kenmore,Vikings,3A,WIAA 3A/4A Kingco - Crest (3A),Gold,Black,#FFD700,#000000,TRUE
+11962,47,4,2807,Interlake,Bellevue,Saints,3A,WIAA 3A/4A Kingco - Crest (3A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+11963,47,4,2807,Liberty,Issaquah,Patriots,3A,WIAA 3A/4A Kingco - Crest (3A),Royal Blue,Green,#0033A0,#00843D,TRUE
+11964,47,4,2807,Mercer Island,Mercer Island,Islanders,3A,WIAA 3A/4A Kingco - Crest (3A),Maroon,White,#800000,#FFFFFF,TRUE
+11965,47,4,2808,Bellevue,Bellevue,Wolverines,3A,WIAA 3A/4A Kingco - Crown South (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+11966,47,4,2809,Ballard,Seattle,Beavers,3A,WIAA 3A/4A Metro - Sound (3A),Red,Black,#C8102E,#000000,TRUE
+11967,47,4,2809,Bishop Blanchet,Seattle,Bears,3A,WIAA 3A/4A Metro - Sound (3A),Green,Gold,#00843D,#FFD700,TRUE
+11968,47,4,2809,Eastside Catholic,Sammamish,Crusaders,3A,WIAA 3A/4A Metro - Sound (3A),Navy Blue,Orange,#002D62,#F56600,TRUE
+11969,47,4,2809,Rainier Beach,Seattle,Vikings,3A,WIAA 3A/4A Metro - Sound (3A),Orange,Royal Blue,#F56600,#0033A0,TRUE
+11970,47,4,2810,Franklin,Seattle,Quakers,3A,WIAA 3A/4A Metro - Valley (3A),Forest Green,Black,#006341,#000000,TRUE
+11971,47,4,2810,Garfield,Seattle,Bulldogs,3A,WIAA 3A/4A Metro - Valley (3A),Purple,White,#582C83,#FFFFFF,TRUE
+11972,47,4,2810,Ingraham,Seattle,Rams,3A,WIAA 3A/4A Metro - Valley (3A),Blue,Gray,#003DA5,#808080,TRUE
+11973,47,4,2811,Hermiston,Hermiston,Bulldogs,3A,WIAA 3A/4A Mid-Columbia (3A),Purple,Gold,#582C83,#FFD700,TRUE
+11974,47,4,2811,Kennewick,Kennewick,Lions,3A,WIAA 3A/4A Mid-Columbia (3A),Orange,Black,#F56600,#000000,TRUE
+11975,47,4,2811,Sageview,Pasco,Lobos,3A,WIAA 3A/4A Mid-Columbia (3A),Forest Green,Black,#006341,#000000,TRUE
+11976,47,4,2811,Southridge,Kennewick,Suns,3A,WIAA 3A/4A Mid-Columbia (3A),Navy Blue,Maize,#002D62,#FFCB05,TRUE
+11977,47,4,2811,Walla Walla,Walla Walla,Blue Devils,3A,WIAA 3A/4A Mid-Columbia (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11978,47,4,2812,Central Valley,Spokane Valley,Bears,3A,WIAA 4A/3A Greater Spokane (3A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+11979,47,4,2812,Cheney,Cheney,Blackhawks,3A,WIAA 4A/3A Greater Spokane (3A),Red,Black,#C8102E,#000000,TRUE
+11980,47,4,2812,Mt. Spokane,Mead,Wildcats,3A,WIAA 4A/3A Greater Spokane (3A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+11981,47,4,2812,Ridgeline,Liberty Lake,Falcons,3A,WIAA 4A/3A Greater Spokane (3A),Dark Green,Gray,#006341,#808080,TRUE
+11982,47,4,2812,Shadle Park,Spokane,Highlanders,3A,WIAA 4A/3A Greater Spokane (3A),Green,Gold,#00843D,#FFD700,TRUE
+11983,47,4,2812,University,Spokane,Titans,3A,WIAA 4A/3A Greater Spokane (3A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+11984,47,4,2813,Lakeside,Seattle,Lions,3A,WIAA Metro League (3A),Maroon,Gold,#800000,#FFD700,TRUE
+11985,47,4,2813,Seattle Prep,Seattle,Panthers,3A,WIAA Metro League (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+11986,47,5,2814,Cascade,Everett,Bruins,4A,WIAA 3A Wesco - Central (4A),Crimson,Gray,#9E1B32,#808080,TRUE
+11987,47,5,2815,Newport - Bellevue,Bellevue,Knights,4A,WIAA 3A/4A Kingco - Crest (4A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+11988,47,5,2815,Redmond,Redmond,Mustangs,4A,WIAA 3A/4A Kingco - Crest (4A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+11989,47,5,2816,Bothell,Bothell,Cougars,4A,WIAA 3A/4A Kingco - Crown North (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+11990,47,5,2816,Juanita,Kirkland,Ravens,4A,WIAA 3A/4A Kingco - Crown North (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+11991,47,5,2816,Lake Washington,Kirkland,Kangaroos,4A,WIAA 3A/4A Kingco - Crown North (4A),Purple,White,#582C83,#FFFFFF,TRUE
+11992,47,5,2816,North Creek,Bothell,Jaguars,4A,WIAA 3A/4A Kingco - Crown North (4A),Purple,White,#582C83,#FFFFFF,TRUE
+11993,47,5,2816,Woodinville,Woodinville,Falcons,4A,WIAA 3A/4A Kingco - Crown North (4A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+11994,47,5,2817,Eastlake,Sammamish,Wolves,4A,WIAA 3A/4A Kingco - Crown South (4A),Crimson,Silver,#9E1B32,#C0C0C0,TRUE
+11995,47,5,2817,Hazen,Renton,Highlanders,4A,WIAA 3A/4A Kingco - Crown South (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+11996,47,5,2817,Issaquah,Issaquah,Eagles,4A,WIAA 3A/4A Kingco - Crown South (4A),Purple,Gold,#582C83,#FFD700,TRUE
+11997,47,5,2817,Mount Si,Snoqualmie,Wildcats,4A,WIAA 3A/4A Kingco - Crown South (4A),Scarlet,Gray,#CC0022,#808080,TRUE
+11998,47,5,2817,Skyline,Sammamish,Spartans,4A,WIAA 3A/4A Kingco - Crown South (4A),Hunter Green,Silver,#154734,#C0C0C0,TRUE
+11999,47,5,2818,Lincoln,Seattle,Lynx,4A,WIAA 3A/4A Metro - Sound (4A),Red,Black,#C8102E,#000000,TRUE
+12000,47,5,2819,Chiawana,Pasco,Riverhawks,4A,WIAA 3A/4A Mid-Columbia (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12001,47,5,2819,Hanford,Richland,Falcons,4A,WIAA 3A/4A Mid-Columbia (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12002,47,5,2819,Kamiakin,Kennewick,Braves,4A,WIAA 3A/4A Mid-Columbia (4A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+12003,47,5,2819,Pasco,Pasco,Bulldogs,4A,WIAA 3A/4A Mid-Columbia (4A),Purple,White,#582C83,#FFFFFF,TRUE
+12004,47,5,2819,Richland,Richland,Bombers,4A,WIAA 3A/4A Mid-Columbia (4A),Green,Gold,#00843D,#FFD700,TRUE
+12005,47,5,2820,Davis,Yakima,Pirates,4A,WIAA 4A Columbia Basin Big-9 (4A),Orange,Black,#F56600,#000000,TRUE
+12006,47,5,2820,Eastmont,East Wenatchee,Wildcats,4A,WIAA 4A Columbia Basin Big-9 (4A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+12007,47,5,2820,Eisenhower,Yakima,Cadets,4A,WIAA 4A Columbia Basin Big-9 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+12008,47,5,2820,Moses Lake,Moses Lake,Mavericks,4A,WIAA 4A Columbia Basin Big-9 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+12009,47,5,2820,Sunnyside,Sunnyside,Grizzlies,4A,WIAA 4A Columbia Basin Big-9 (4A),Red,Black,#C8102E,#000000,TRUE
+12010,47,5,2820,Wenatchee,Wenatchee,Panthers,4A,WIAA 4A Columbia Basin Big-9 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12011,47,5,2820,West Valley,Yakima,Rams,4A,WIAA 4A Columbia Basin Big-9 (4A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+12012,47,5,2821,Battle Ground,Battle Ground,Tigers,4A,WIAA 4A Greater St. Helens (4A),Orange,Black,#F56600,#000000,TRUE
+12013,47,5,2821,Camas,Camas,Papermakers,4A,WIAA 4A Greater St. Helens (4A),Red,Black,#C8102E,#000000,TRUE
+12014,47,5,2821,Skyview,Vancouver,Storm,4A,WIAA 4A Greater St. Helens (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12015,47,5,2821,Union,Vancouver,Titans,4A,WIAA 4A Greater St. Helens (4A),Red,Black,#C8102E,#000000,TRUE
+12016,47,5,2822,Auburn,Auburn,Trojans,4A,WIAA 4A North Puget Sound (4A),Green,Gold,#00843D,#FFD700,TRUE
+12017,47,5,2822,Auburn Riverside,Auburn,Ravens,4A,WIAA 4A North Puget Sound (4A),Navy Blue,Teal,#002D62,#008C95,TRUE
+12018,47,5,2822,Kennedy Catholic,Burien,Lancers,4A,WIAA 4A North Puget Sound (4A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+12019,47,5,2822,Kentridge,Kent,Chargers,4A,WIAA 4A North Puget Sound (4A),Green,Gold,#00843D,#FFD700,TRUE
+12020,47,5,2822,Kentwood,Covington,Conquerors,4A,WIAA 4A North Puget Sound (4A),Kelly Green,Black,#00843D,#000000,TRUE
+12021,47,5,2822,Mt. Rainier,Des Moines,Rams,4A,WIAA 4A North Puget Sound (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12022,47,5,2822,Stadium,Tacoma,Tigers,4A,WIAA 4A North Puget Sound (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+12023,47,5,2822,Tahoma,Maple Valley,Bears,4A,WIAA 4A North Puget Sound (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12024,47,5,2823,Curtis,University Place,Vikings,4A,WIAA 4A South Puget Sound - North (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+12025,47,5,2823,Emerald Ridge,South Hill,Jaguars,4A,WIAA 4A South Puget Sound - North (4A),Dark Green,Black,#006341,#000000,TRUE
+12026,47,5,2823,Puyallup,Puyallup,Vikings,4A,WIAA 4A South Puget Sound - North (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12027,47,5,2823,Rogers,Puyallup,Rams,4A,WIAA 4A South Puget Sound - North (4A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+12028,47,5,2823,South Kitsap,Port Orchard,Wolves,4A,WIAA 4A South Puget Sound - North (4A),Maroon,White,#800000,#FFFFFF,TRUE
+12029,47,5,2823,Sumner,Sumner,Spartans,4A,WIAA 4A South Puget Sound - North (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12030,47,5,2824,Bethel,Spanaway,Bison,4A,WIAA 4A South Puget Sound - South (4A),Crimson,Gray,#9E1B32,#808080,TRUE
+12031,47,5,2824,Bonney Lake,Bonney Lake,Panthers,4A,WIAA 4A South Puget Sound - South (4A),Teal,Black,#008C95,#000000,TRUE
+12032,47,5,2824,Graham-Kapowsin,Graham,Eagles,4A,WIAA 4A South Puget Sound - South (4A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+12033,47,5,2824,Olympia,Olympia,Bears,4A,WIAA 4A South Puget Sound - South (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+12034,47,5,2824,Spanaway Lake,Spanaway,Sentinels,4A,WIAA 4A South Puget Sound - South (4A),Teal,Black,#008C95,#000000,TRUE
+12035,47,5,2824,Yelm,Yelm,Tornados,4A,WIAA 4A South Puget Sound - South (4A),Red,Black,#C8102E,#000000,TRUE
+12036,47,5,2825,Arlington,Arlington,Eagles,4A,WIAA 4A Wesco (4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+12037,47,5,2825,Glacier Peak,Snohomish,Grizzlies,4A,WIAA 4A Wesco (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12038,47,5,2825,Jackson,Mill Creek,Timberwolves,4A,WIAA 4A Wesco (4A),Dark Green,Black,#006341,#000000,TRUE
+12039,47,5,2825,Kamiak,Mukilteo,Knights,4A,WIAA 4A Wesco (4A),Purple,Silver,#582C83,#C0C0C0,TRUE
+12040,47,5,2825,Lake Stevens,Lake Stevens,Vikings,4A,WIAA 4A Wesco (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12041,47,5,2825,Mariner,Everett,Marauders,4A,WIAA 4A Wesco (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12042,47,5,2826,Ferris,Spokane,Saxons,4A,WIAA 4A/3A Greater Spokane (4A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+12043,47,5,2826,Gonzaga Prep,Spokane,Bullpups,4A,WIAA 4A/3A Greater Spokane (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12044,47,5,2826,Lewis & Clark,Spokane,Tigers,4A,WIAA 4A/3A Greater Spokane (4A),Orange,Black,#F56600,#000000,TRUE
+12045,47,5,2826,Mead,Spokane,Panthers,4A,WIAA 4A/3A Greater Spokane (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE

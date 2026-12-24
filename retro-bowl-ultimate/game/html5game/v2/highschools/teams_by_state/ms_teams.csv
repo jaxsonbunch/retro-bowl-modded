@@ -1,0 +1,271 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+2471,24,1,372,Desoto Central,Southaven,Jaguars,7A,MHSAA Region 1 (7A),Purple,Gold,#582C83,#FFD700,TRUE
+2472,24,1,372,Hernando,Hernando,Tigers,7A,MHSAA Region 1 (7A),Gold,Black,#FFD700,#000000,TRUE
+2473,24,1,372,Horn Lake High,Horn Lake,Eagles,7A,MHSAA Region 1 (7A),Maroon,White,#800000,#FFFFFF,TRUE
+2474,24,1,372,Lewisburg,Olive Branch,Patriots,7A,MHSAA Region 1 (7A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2475,24,1,372,Southaven,Southaven,Chargers,7A,MHSAA Region 1 (7A),Blue,Orange,#003DA5,#F56600,TRUE
+2476,24,1,372,Tupelo,Tupelo,Golden Wave,7A,MHSAA Region 1 (7A),Blue,Gold,#003DA5,#FFD700,TRUE
+2477,24,1,373,Clinton,Clinton,Arrows,7A,MHSAA Region 2 (7A),Red,Black,#C8102E,#000000,TRUE
+2478,24,1,373,Germantown,Madison,Mavericks,7A,MHSAA Region 2 (7A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+2479,24,1,373,Madison Central,Madison,Jaguars,7A,MHSAA Region 2 (7A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+2480,24,1,373,Murrah,Jackson,Mustang,7A,MHSAA Region 2 (7A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+2481,24,1,373,Oxford,Oxford,Chargers,7A,MHSAA Region 2 (7A),Blue,Gold,#003DA5,#FFD700,TRUE
+2482,24,1,373,Starkville,Starkville,Yellow Jacket,7A,MHSAA Region 2 (7A),Gold,Black,#FFD700,#000000,TRUE
+2483,24,1,374,Brandon,Brandon,Bulldogs,7A,MHSAA Region 3 (7A),Red,Black,#C8102E,#000000,TRUE
+2484,24,1,374,Meridian,Meridian,Wildcats,7A,MHSAA Region 3 (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+2485,24,1,374,Northwest Rankin,Flowood,Cougar,7A,MHSAA Region 3 (7A),Gold,Black,#FFD700,#000000,TRUE
+2486,24,1,374,Oak Grove,Hattiesburg,Warriors,7A,MHSAA Region 3 (7A),Gold,Black,#FFD700,#000000,TRUE
+2487,24,1,374,Pearl,Pearl,Pirates,7A,MHSAA Region 3 (7A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2488,24,1,374,Petal,Petal,Panthers,7A,MHSAA Region 3 (7A),Red,White,#C8102E,#FFFFFF,TRUE
+2489,24,1,375,Biloxi,Biloxi,Indians,7A,MHSAA Region 4 (7A),Red,White,#C8102E,#FFFFFF,TRUE
+2490,24,1,375,Diberville Senior High Sch,Biloxi,Warrior,7A,MHSAA Region 4 (7A),Gold,Black,#FFD700,#000000,TRUE
+2491,24,1,375,Gulfport,Gulfport,Admirals,7A,MHSAA Region 4 (7A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+2492,24,1,375,Harrison Central,Gulfport,Red Rebels,7A,MHSAA Region 4 (7A),Red,White,#C8102E,#FFFFFF,TRUE
+2493,24,1,375,Ocean Springs,Ocean Springs,Greyhounds,7A,MHSAA Region 4 (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+2494,24,1,375,St Martin,Ocean Springs,Yellow Jackets,7A,MHSAA Region 4 (7A),Blue,Gold,#003DA5,#FFD700,TRUE
+2495,24,1,375,West Harrison,Gulfport,Hurricanes,7A,MHSAA Region 4 (7A),Green,Orange,#00843D,#F56600,TRUE
+2496,24,2,376,Center Hill,Olive Branch,Mustangs,6A,MHSAA Region 1 (6A),Red,Black,#C8102E,#000000,TRUE
+2497,24,2,376,Grenada High,Grenada,Chargers,6A,MHSAA Region 1 (6A),Red,Blue,#C8102E,#003DA5,TRUE
+2498,24,2,376,Lake Cormorant High,Lake Cormorant,GATORS,6A,MHSAA Region 1 (6A),Green,White,#00843D,#FFFFFF,TRUE
+2499,24,2,376,Olive Branch,Olive Branch,Conquistador,6A,MHSAA Region 1 (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2500,24,2,376,Saltillo,Saltillo,Tigers,6A,MHSAA Region 1 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+2501,24,2,376,South Panola,Batesville,Tigers,6A,MHSAA Region 1 (6A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2502,24,2,377,Callaway,Jackson,Chargers,6A,MHSAA Region 2 (6A),Navy Blue,Orange,#002D62,#F56600,TRUE
+2503,24,2,377,Canton Public,Canton,Tigers,6A,MHSAA Region 2 (6A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2504,24,2,377,Greenville,Greenville,Hornet,6A,MHSAA Region 2 (6A),Gold,Black,#FFD700,#000000,TRUE
+2505,24,2,377,Neshoba Central,Philadelphia,Rockets,6A,MHSAA Region 2 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2506,24,2,377,Ridgeland,Ridgeland,Titans,6A,MHSAA Region 2 (6A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2507,24,2,377,Warren Central,VICKSBURG,VIKINGS,6A,MHSAA Region 2 (6A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+2508,24,2,378,Forest Hill,Jackson,Patriots,6A,MHSAA Region 3 (6A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2509,24,2,378,George County,LUCEDALE,Rebels,6A,MHSAA Region 3 (6A),Maroon,Gold,#800000,#FFD700,TRUE
+2510,24,2,378,Hattiesburg,Hattiesburg,Tigers,6A,MHSAA Region 3 (6A),Purple,Gold,#582C83,#FFD700,TRUE
+2511,24,2,378,Jim Hill,Jackson,Tigers,6A,MHSAA Region 3 (6A),Forest Green,Athletic Gold,#006341,#FFB81C,TRUE
+2512,24,2,378,Terry,Terry,Bulldogs,6A,MHSAA Region 3 (6A),Maroon,Gray,#800000,#808080,TRUE
+2513,24,2,378,West Jones,Laurel,Mustangs,6A,MHSAA Region 3 (6A),Green,Gold,#00843D,#FFD700,TRUE
+2514,24,2,379,Gautier,Gautier,Gators,6A,MHSAA Region 4 (6A),Navy Blue,Athletic Gold,#002D62,#FFB81C,TRUE
+2515,24,2,379,Hancock,Kiln,Hawks,6A,MHSAA Region 4 (6A),Red,Navy Blue,#C8102E,#002D62,TRUE
+2516,24,2,379,Long Beach Senior,Long Beach,Bearcats,6A,MHSAA Region 4 (6A),Maroon,White,#800000,#FFFFFF,TRUE
+2517,24,2,379,Pascagoula,Pascagoula,Panthers,6A,MHSAA Region 4 (6A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+2518,24,2,379,Pearl River Central,Carriere,Blue Devil,6A,MHSAA Region 4 (6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2519,24,2,379,Picayune Memorial,Picayune,Maroon Tide,6A,MHSAA Region 4 (6A),Maroon,White,#800000,#FFFFFF,TRUE
+2520,24,3,380,Caledonia,Caledonia,Cavaliers,5A,MHSAA Region 1 (5A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+2521,24,3,380,Columbus,Columbus,Falcons,5A,MHSAA Region 1 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2522,24,3,380,Lafayette,Oxford,Commodores,5A,MHSAA Region 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+2523,24,3,380,New Hope,Columbus,Trojans,5A,MHSAA Region 1 (5A),Gold,Black,#FFD700,#000000,TRUE
+2524,24,3,380,Pontotoc,Pontotoc,Warriors,5A,MHSAA Region 1 (5A),Gold,Black,#FFD700,#000000,TRUE
+2525,24,3,380,West Point,West Point,Greenwave,5A,MHSAA Region 1 (5A),Green,White,#00843D,#FFFFFF,TRUE
+2526,24,3,381,Cleveland Central,Cleveland,Wolves,5A,MHSAA Region 2 (5A),Purple,Black,#582C83,#000000,TRUE
+2527,24,3,381,Florence,Florence,Eagles,5A,MHSAA Region 2 (5A),Red,Black,#C8102E,#000000,TRUE
+2528,24,3,381,Holmes County Central,Lexington,Jaguar,5A,MHSAA Region 2 (5A),Red,Gold,#C8102E,#FFD700,TRUE
+2529,24,3,381,Lanier,Jackson,Bulldog,5A,MHSAA Region 2 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+2530,24,3,381,Leake Central,Carthage,Gators,5A,MHSAA Region 2 (5A),Orange,Black,#F56600,#000000,TRUE
+2531,24,3,381,Provine,Jackson,Ram,5A,MHSAA Region 2 (5A),Red,Gray,#C8102E,#808080,TRUE
+2532,24,3,381,Vicksburg,Vicksburg,Gators,5A,MHSAA Region 2 (5A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+2533,24,3,382,Brookhaven,Brookhaven,Panthers,5A,MHSAA Region 3 (5A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2534,24,3,382,Laurel,Laurel,Golden Tornadoes,5A,MHSAA Region 3 (5A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+2535,24,3,382,Natchez,Natchez,Bulldogs,5A,MHSAA Region 3 (5A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2536,24,3,382,North Pike Senior,Summit,Jaguars,5A,MHSAA Region 3 (5A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+2537,24,3,382,South Jones,Ellisville,Braves,5A,MHSAA Region 3 (5A),Scarlet,Royal Blue,#FF0000,#000080,TRUE
+2538,24,3,382,Sumrall,Sumrall,Bobcats,5A,MHSAA Region 3 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+2539,24,3,383,East Central,Moss Point,Hornets,5A,MHSAA Region 4 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+2540,24,3,383,Northeast Jones,Laurel,Tigers,5A,MHSAA Region 4 (5A),Gold,Black,#FFD700,#000000,TRUE
+2541,24,3,383,Purvis,Purvis,Tornadoes,5A,MHSAA Region 4 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2542,24,3,383,Stone,Wiggins,Tomcat,5A,MHSAA Region 4 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+2543,24,3,383,Vancleave,Vancleave,Bulldogs,5A,MHSAA Region 4 (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2544,24,3,383,Wayne County,Waynesboro,War Eagles,5A,MHSAA Region 4 (5A),Navy Blue,Orange,#002D62,#F56600,TRUE
+2545,24,4,384,Corinth,Corinth,Warriors,4A,MHSAA Region 1 (4A),Red,Black,#C8102E,#000000,TRUE
+2546,24,4,384,New Albany,New Albany,Bulldogs,4A,MHSAA Region 1 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2547,24,4,384,North Pontotoc,Ecru,Vikings,4A,MHSAA Region 1 (4A),Blue,Orange,#003DA5,#F56600,TRUE
+2548,24,4,384,South Pontotoc,Pontotoc,Cougars,4A,MHSAA Region 1 (4A),Scarlet,Gray,#CC0022,#808080,TRUE
+2549,24,4,384,Tishomingo County,Iuka,Braves,4A,MHSAA Region 1 (4A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+2550,24,4,385,Amory,Amory,Panthers,4A,MHSAA Region 2 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2551,24,4,385,Houston,Houston,Hilltoppers,4A,MHSAA Region 2 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2552,24,4,385,Itawamba Agricultural,Fulton,Indians,4A,MHSAA Region 2 (4A),Gold,Black,#FFD700,#000000,TRUE
+2553,24,4,385,Mooreville,Mooreville,Troopers,4A,MHSAA Region 2 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2554,24,4,385,Shannon,Shannon,Red Raiders,4A,MHSAA Region 2 (4A),Red,Black,#C8102E,#000000,TRUE
+2555,24,4,386,Byhalia High School (9-12),Byhalia,Indians,4A,MHSAA Region 3 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2556,24,4,386,Clarksdale,CLARKSDALE,Wildcats,4A,MHSAA Region 3 (4A),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+2557,24,4,386,Ripley,Ripley,Tigers,4A,MHSAA Region 3 (4A),Gold,Black,#FFD700,#000000,TRUE
+2558,24,4,386,Rosa Fort,Tunica,Lion,4A,MHSAA Region 3 (4A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+2559,24,4,386,Senatobia,Senatobia,Warriors,4A,MHSAA Region 3 (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2560,24,4,387,Gentry,Indianola,Rams,4A,MHSAA Region 4 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2561,24,4,387,Greenwood,Greenwood,Bulldogs,4A,MHSAA Region 4 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2562,24,4,387,Kosciusko Senior,Kosciusko,Whippets,4A,MHSAA Region 4 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2563,24,4,387,Louisville,Louisville,Wildcats,4A,MHSAA Region 4 (4A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+2564,24,4,387,Yazoo City,Yazoo City,Indians,4A,MHSAA Region 4 (4A),Red,Black,#C8102E,#000000,TRUE
+2565,24,4,388,Choctaw Central,CHOCTAW,Warriors,4A,MHSAA Region 5 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2566,24,4,388,Newton County,Decatur,Cougars,4A,MHSAA Region 5 (4A),Orange,Royal Blue,#F56600,#0033A0,TRUE
+2567,24,4,388,Northeast Lauderdale,Meridian,Trojans,4A,MHSAA Region 5 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2568,24,4,388,West Lauderdale,Collinsville,Knights,4A,MHSAA Region 5 (4A),Red,Black,#C8102E,#000000,TRUE
+2569,24,4,389,Forest,Forest,Bearcats,4A,MHSAA Region 6 (4A),Red,Blue,#C8102E,#003DA5,TRUE
+2570,24,4,389,Mendenhall,Mendenhall,Tigers,4A,MHSAA Region 6 (4A),Gold,Black,#FFD700,#000000,TRUE
+2571,24,4,389,Morton,Morton,Panthers,4A,MHSAA Region 6 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2572,24,4,389,Raymond,Raymond,Rangers,4A,MHSAA Region 6 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+2573,24,4,389,Richland,Richland,Rangers,4A,MHSAA Region 6 (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2574,24,4,390,Columbia,Columbia,Wildcats,4A,MHSAA Region 7 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+2575,24,4,390,Lawrence County,Monticello,Cougars,4A,MHSAA Region 7 (4A),Cardinal,Black,#9D2235,#000000,TRUE
+2576,24,4,390,Mccomb,McComb,Tigers,4A,MHSAA Region 7 (4A),Green,Gold,#00843D,#FFD700,TRUE
+2577,24,4,390,Poplarville Jr Sr,Poplarville,Hornets,4A,MHSAA Region 7 (4A),Green,Gold,#00843D,#FFD700,TRUE
+2578,24,4,390,South Pike Senior,Magnolia,Eagles,4A,MHSAA Region 7 (4A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+2579,24,4,391,Bay,BAY SAINT LOUIS,Tigers,4A,MHSAA Region 8 (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2580,24,4,391,Forrest County Agricultural Hi Sch,Brooklyn,Aggies,4A,MHSAA Region 8 (4A),Maroon,Gray,#800000,#808080,TRUE
+2581,24,4,391,Greene County,Leakesville,Wildcats,4A,MHSAA Region 8 (4A),Blue,Gray,#003DA5,#808080,TRUE
+2582,24,4,391,Moss Point,Moss Point,Tigers,4A,MHSAA Region 8 (4A),Navy Blue,Gray,#002D62,#808080,TRUE
+2583,24,4,391,Pass Christian,Pass Christian,Pirates,4A,MHSAA Region 8 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2584,24,5,392,Alcorn Central,Glen,Golden Bears,3A,MHSAA Region 1 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+2585,24,5,392,Belmont School,Belmont,Cardinals,3A,MHSAA Region 1 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2586,24,5,392,Booneville,Booneville,Blue Devils,3A,MHSAA Region 1 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2587,24,5,392,Kossuth,Corinth,Aggie,3A,MHSAA Region 1 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+2588,24,5,392,Mantachie Attendance Center,Mantachie,Mustangs,3A,MHSAA Region 1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2589,24,5,393,Coahoma County Jr/Sr,Clarksdale,Red Panther,3A,MHSAA Region 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2590,24,5,393,Holly Springs,Holly Springs,Hawks,3A,MHSAA Region 2 (3A),Gold,Black,#FFD700,#000000,TRUE
+2591,24,5,393,Independence,Coldwater,Wildcats,3A,MHSAA Region 2 (3A),Red,Black,#C8102E,#000000,TRUE
+2592,24,5,393,North Panola,Sardis,Cougars,3A,MHSAA Region 2 (3A),Gray,Red,#808080,#C8102E,TRUE
+2593,24,5,394,Amanda Elzy,Greenwood,Panther,3A,MHSAA Region 3 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2594,24,5,394,Humphreys County,Belzoni,Cowboys,3A,MHSAA Region 3 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2595,24,5,394,O’Bannon,Greenville,Greenwave,3A,MHSAA Region 3 (3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+2596,24,5,394,Thomas E. Edwards,Ruleville,Tiger,3A,MHSAA Region 3 (3A),Kelly Green,Gold,#00843D,#FFD700,TRUE
+2597,24,5,394,Yazoo County,Yazoo City,Panthers,3A,MHSAA Region 3 (3A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+2598,24,5,395,Aberdeen,Aberdeen,Bulldog,3A,MHSAA Region 4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2599,24,5,395,Choctaw County,Ackerman,Chargers,3A,MHSAA Region 4 (3A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2600,24,5,395,Nettleton,Nettleton,Tigers,3A,MHSAA Region 4 (3A),Red,Navy Blue,#C8102E,#002D62,TRUE
+2601,24,5,395,Noxubee County,Macon,Tigers,3A,MHSAA Region 4 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2602,24,5,395,Winona Secondary School,Winona,Tigers,3A,MHSAA Region 4 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2603,24,5,396,Pisgah,Brandon,Dragons,3A,MHSAA Region 5 (3A),Green,Black,#00843D,#000000,TRUE
+2604,24,5,396,Quitman,Quitman,Panthers,3A,MHSAA Region 5 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2605,24,5,396,Southeast Lauderdale,Meridian,Tigers,3A,MHSAA Region 5 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2606,24,5,396,St. Andrew’s,Ridgeland,Saints,3A,MHSAA Region 5 (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2607,24,5,396,Union,Union,Yellow Jackets,3A,MHSAA Region 5 (3A),Gold,Black,#FFD700,#000000,TRUE
+2608,24,5,397,Jefferson Davis County,Bassfield,Jaguars,3A,MHSAA Region 6 (3A),Blue,Gray,#003DA5,#808080,TRUE
+2609,24,5,397,Magee,Magee,Trojans,3A,MHSAA Region 6 (3A),Red,Gray,#C8102E,#808080,TRUE
+2610,24,5,397,Mclaurin Attendance Center,Florence,Tiger,3A,MHSAA Region 6 (3A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+2611,24,5,397,Raleigh,Raleigh,Lions,3A,MHSAA Region 6 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+2612,24,5,397,Seminary,Seminary,Bulldogs,3A,MHSAA Region 6 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2613,24,5,398,Crystal Springs,Crystal Springs,Tigers,3A,MHSAA Region 7 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2614,24,5,398,Franklin,Meadville,Bulldog,3A,MHSAA Region 7 (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2615,24,5,398,Hazlehurst,Hazlehurst,Indian,3A,MHSAA Region 7 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+2616,24,5,398,Jefferson Co High,Fayette,Tigers,3A,MHSAA Region 7 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2617,24,5,398,Port Gibson,Port Gibson,Blue Waves,3A,MHSAA Region 7 (3A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+2618,24,5,399,Presbyterian Christian School,Hattiesburg,Bobcat,3A,MHSAA Region 8 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2619,24,5,399,St. Patrick,Biloxi,Fighting Irish,3A,MHSAA Region 8 (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2620,24,5,399,St. Stanislaus,Bay St. Louis,Rock-A-Chaws,3A,MHSAA Region 8 (3A),Red,Black,#C8102E,#000000,TRUE
+2621,24,5,399,Tylertown,Tylertown,Chiefs,3A,MHSAA Region 8 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2622,24,5,399,West Marion,FOXWORTH,Trojans,3A,MHSAA Region 8 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2623,24,6,400,Baldwyn,Baldwyn,Bearcats,2A,MHSAA Region 1 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2624,24,6,400,Hamilton,Hamilton,Lions,2A,MHSAA Region 1 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2625,24,6,400,Hatley,Amory,Tigers,2A,MHSAA Region 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+2626,24,6,400,Walnut Attendance Center,Walnut,Wildcats,2A,MHSAA Region 1 (2A),Red,Black,#C8102E,#000000,TRUE
+2627,24,6,401,Bruce,Bruce,Trojans,2A,MHSAA Region 2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+2628,24,6,401,East Union Attendance Center,Blue Springs,Epic Urchins,2A,MHSAA Region 2 (2A),Brown,Gold,#5C4033,#FFD700,TRUE
+2629,24,6,401,Myrtle Attendance Center,Myrtle,Hawk,2A,MHSAA Region 2 (2A),Red,Black,#C8102E,#000000,TRUE
+2630,24,6,401,Strayhorn,Sarah,Mustangs,2A,MHSAA Region 2 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2631,24,6,401,Water Valley,Water Valley,Blue Devils,2A,MHSAA Region 2 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2632,24,6,402,Charleston,Charleston,Tigers,2A,MHSAA Region 3 (2A),Gold,Black,#FFD700,#000000,TRUE
+2633,24,6,402,J.Z. George,North Carrollton,Jaguars,2A,MHSAA Region 3 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+2634,24,6,402,Leland,Leland,Cubs,2A,MHSAA Region 3 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+2635,24,6,402,M. S. Palmer,Marks,Dragon,2A,MHSAA Region 3 (2A),Red,Gold,#C8102E,#FFD700,TRUE
+2636,24,6,402,Northside,Shelby,Gators,2A,MHSAA Region 3 (2A),Blue,Orange,#003DA5,#F56600,TRUE
+2637,24,6,403,East Webster,Maben,Wolverine,2A,MHSAA Region 4 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+2638,24,6,403,Eupora,Eupora,Eagles,2A,MHSAA Region 4 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+2639,24,6,403,Kemper County,DeKalb,Wildcat,2A,MHSAA Region 4 (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2640,24,6,403,Philadelphia,Philadelphia,Tornado,2A,MHSAA Region 4 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2641,24,6,403,Velma Jackson,Camden,Falcons,2A,MHSAA Region 4 (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2642,24,6,404,Lake,Lake,Hornets,2A,MHSAA Region 5 (2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+2643,24,6,404,Newton,Newton,Tigers,2A,MHSAA Region 5 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2644,24,6,404,Pelahatchie Attendance Center,Pelahatchie,Chiefs,2A,MHSAA Region 5 (2A),Red,Black,#C8102E,#000000,TRUE
+2645,24,6,404,Puckett Attendance Center,Brandon,Wolves,2A,MHSAA Region 5 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+2646,24,6,404,Scott Central Attendance Center,Forest,Rebels,2A,MHSAA Region 5 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2647,24,6,405,Bay Springs,Bay Springs,Bulldogs,2A,MHSAA Region 6 (2A),Royal Blue,Green Bay Gold,#0033A0,#FFB612,TRUE
+2648,24,6,405,Clarkdale,MERIDIAN,Bulldogs,2A,MHSAA Region 6 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+2649,24,6,405,Enterprise,Enterprise,Bulldogs,2A,MHSAA Region 6 (2A),Black,White,#000000,#FFFFFF,TRUE
+2650,24,6,405,Heidelberg,Heidelberg,Oiler,2A,MHSAA Region 6 (2A),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+2651,24,6,405,Mize Attendance Center,Mize,Bulldog,2A,MHSAA Region 6 (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2652,24,6,406,Amite County,Liberty,Trojans,2A,MHSAA Region 7 (2A),Gold,Black,#FFD700,#000000,TRUE
+2653,24,6,406,Enterprise School,Brookhaven,Yellowjackets,2A,MHSAA Region 7 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+2654,24,6,406,Loyd Star School,Brookhaven,Hornets,2A,MHSAA Region 7 (2A),Red,Black,#C8102E,#000000,TRUE
+2655,24,6,406,Wesson Attendance Center,Wesson,Cobras,2A,MHSAA Region 7 (2A),Blue,Red,#003DA5,#C8102E,TRUE
+2656,24,6,406,Wilkinson County High,Woodville,Wildcats,2A,MHSAA Region 7 (2A),Kelly Green,Orange,#00843D,#F56600,TRUE
+2657,24,6,407,Collins,Collins,Tigers,2A,MHSAA Region 8 (2A),Green,White,#00843D,#FFFFFF,TRUE
+2658,24,6,407,East Marion,COLUMBIA,Eagles,2A,MHSAA Region 8 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2659,24,6,407,North Forrest,Hattiesburg,Eagles,2A,MHSAA Region 8 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+2660,24,6,407,Perry Central,New Augusta,Bulldogs,2A,MHSAA Region 8 (2A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+2661,24,6,407,Sacred Heart,Hattiesburg,Crusaders,2A,MHSAA Region 8 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+2662,24,7,408,Biggersville,Corinth,Lions,1A,MHSAA Region 1 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+2663,24,7,408,Smithville,Smithville,Seminoles,1A,MHSAA Region 1 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+2664,24,7,408,Thrasher,Booneville,Rebels,1A,MHSAA Region 1 (1A),Red,Blue,#C8102E,#003DA5,TRUE
+2665,24,7,408,Tupelo Christian,Belden,Eagle,1A,MHSAA Region 1 (1A),Red,Navy Blue,#C8102E,#002D62,TRUE
+2666,24,7,409,Ashland Middle-High School,Ashland,Blue Devils,1A,MHSAA Region 2 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2667,24,7,409,Falkner Attendance Center,Falkner,Eagles,1A,MHSAA Region 2 (1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2668,24,7,409,H. W. Byers High School (5-12),Holly Springs,Lions,1A,MHSAA Region 2 (1A),Green,Gold,#00843D,#FFD700,TRUE
+2669,24,7,409,Potts Camp High School (5-12),Potts Camp,Cardinals,1A,MHSAA Region 2 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2670,24,7,410,Calhoun City,Calhoun City,Wildcats,1A,MHSAA Region 3 (1A),Orange,Black,#F56600,#000000,TRUE
+2671,24,7,410,Okolona,Okolona,Chieftains,1A,MHSAA Region 3 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+2672,24,7,410,Vardaman,Vardaman,Rams,1A,MHSAA Region 3 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2673,24,7,410,West Lowndes,Columbus,Panthers,1A,MHSAA Region 3 (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2674,24,7,411,Coffeeville,Coffeeville,Pirate,1A,MHSAA Region 4 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+2675,24,7,411,French Camp,French camp,Panther,1A,MHSAA Region 4 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2676,24,7,411,Leflore County,Itta Bena,Tiger,1A,MHSAA Region 4 (1A),Red,Black,#C8102E,#000000,TRUE
+2677,24,7,411,West Tallahatchie,Webb,Choctaw,1A,MHSAA Region 4 (1A),Green,White,#00843D,#FFFFFF,TRUE
+2678,24,7,412,Ethel Attendance Center,Ethel,Tigers,1A,MHSAA Region 5 (1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2679,24,7,412,Mcadams Attendance Center,Sallis,Bulldogs,1A,MHSAA Region 5 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2680,24,7,412,Nanih Waiya Attendance Center,Louisville,Warriors,1A,MHSAA Region 5 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+2681,24,7,412,Noxapater Attendance Center,Noxapater,Tiger,1A,MHSAA Region 5 (1A),Red,Black,#C8102E,#000000,TRUE
+2682,24,7,412,Sebastopol Attendance Center,SEBASTOPOL,Bobcats,1A,MHSAA Region 5 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2683,24,7,413,Riverside,Avon,Bulldogs,1A,MHSAA Region 6 (1A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2684,24,7,413,Shaw,Shaw,Warriors,1A,MHSAA Region 6 (1A),Maroon,Gold,#800000,#FFD700,TRUE
+2685,24,7,413,Simmons,Hollandale,Blue Devils,1A,MHSAA Region 6 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2686,24,7,413,South Delta,Rolling Fork,Bulldogs,1A,MHSAA Region 6 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+2687,24,7,413,West Bolivar,Rosedale,Eagles,1A,MHSAA Region 6 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2688,24,7,414,Bogue Chitto School,Bogue Chitto,Bobcats,1A,MHSAA Region 7 (1A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2689,24,7,414,Mount Olive Attendance Center,Mount Olive,Pirates,1A,MHSAA Region 7 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+2690,24,7,414,Salem Attendance Center,Tylertown,Wildcats,1A,MHSAA Region 7 (1A),Green,Gold,#00843D,#FFD700,TRUE
+2691,24,7,414,West Lincoln School,Brookhaven,Bears,1A,MHSAA Region 7 (1A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+2692,24,7,415,Lumberton,Lumberton,Panthers,1A,MHSAA Region 8 (1A),Red,Black,#C8102E,#000000,TRUE
+2693,24,7,415,Resurrection,Pascagoula,Eagles,1A,MHSAA Region 8 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+2694,24,7,415,Richton,Richton,Rebels,1A,MHSAA Region 8 (1A),Maroon,Gray,#800000,#808080,TRUE
+2695,24,7,415,Stringer Attendance Center,Stringer,Red Devils,1A,MHSAA Region 8 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+2696,24,7,415,Taylorsville Attendance Center,Taylorsville,Tartars,1A,MHSAA Region 8 (1A),Kelly Green,Cardinal,#00843D,#9D2235,TRUE
+2697,24,8,416,Northpoint Christian School,Southaven,Trojans,DII-AA,TSSAA West Region (DII-AA),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+2698,24,9,417,Kirk Academy,Grenada,Raiders,MAIS-2A,MAIS District 1 (MAIS-2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2699,24,9,417,Lee Academy,Clarksdale,Colts,MAIS-2A,MAIS District 1 (MAIS-2A),Green,White,#008000,#FFFFFF,TRUE
+2700,24,9,417,North Delta,Batesville,Green Waves,MAIS-2A,MAIS District 1 (MAIS-2A),Green,White,#008000,#FFFFFF,TRUE
+2701,24,9,417,Regents,Oxford,Lions,MAIS-2A,MAIS District 1 (MAIS-2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2702,24,9,418,Carroll Academy,Carrollton,Rebels,MAIS-2A,MAIS District 2 (MAIS-2A),Red,White,#C8102E,#FFFFFF,TRUE
+2703,24,9,418,Greenville Christian,Greenville,Saints,MAIS-2A,MAIS District 2 (MAIS-2A),Red,White,#C8102E,#FFFFFF,TRUE
+2704,24,9,418,Indianola Academy,Indianola,Colonels,MAIS-2A,MAIS District 2 (MAIS-2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2705,24,9,418,St. Joseph Catholic,Greenville,Fighting Irish,MAIS-2A,MAIS District 2 (MAIS-2A),Green,White,#00843D,#FFFFFF,TRUE
+2706,24,9,419,Oak Hill Academy,West Point,Raiders,MAIS-2A,MAIS District 3 (MAIS-2A),Red,White,#C8102E,#FFFFFF,TRUE
+2707,24,9,419,Winona Christian,Winona,Stars,MAIS-2A,MAIS District 3 (MAIS-2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2708,24,9,419,Winston Academy,Louisville,Patriots,MAIS-2A,MAIS District 3 (MAIS-2A),Red,White,#C8102E,#FFFFFF,TRUE
+2709,24,9,420,Canton Academy,Canton,Panthers,MAIS-2A,MAIS District 4 (MAIS-2A),Gold,Black,#FFD700,#000000,TRUE
+2710,24,9,420,Centreville Academy,Centreville,Tigers,MAIS-2A,MAIS District 4 (MAIS-2A),Purple,Gold,#800080,#FFD700,TRUE
+2711,24,9,420,Manchester Academy,Yazoo City,Mavericks,MAIS-2A,MAIS District 4 (MAIS-2A),Green,Gold,#00843D,#FFD700,TRUE
+2712,24,10,421,Marshall Academy,Holly Springs,Patriots,MAIS-3A,MAIS District 1 (MAIS-3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+2713,24,10,421,Washington School,Greenville,Generals,MAIS-3A,MAIS District 1 (MAIS-3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2714,24,10,422,Heritage Academy,Columbus,Patriots,MAIS-3A,MAIS District 2 (MAIS-3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+2715,24,10,422,Lamar School,Meridian,Raiders,MAIS-3A,MAIS District 2 (MAIS-3A),Red,White,#C8102E,#FFFFFF,TRUE
+2716,24,10,422,Leake Academy,Madden,Rebels,MAIS-3A,MAIS District 2 (MAIS-3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+2717,24,10,422,Wayne Academy,Waynesboro,Jaguars,MAIS-3A,MAIS District 2 (MAIS-3A),Blue,Red,#003DA5,#C8102E,TRUE
+2718,24,10,423,Central Hinds Academy,Raymond,Cougars,MAIS-3A,MAIS District 3 (MAIS-3A),Green,Gold,#00843D,#FFD700,TRUE
+2719,24,10,423,St. Aloysius,Vicksburg,Flashes,MAIS-3A,MAIS District 3 (MAIS-3A),Purple,Gold,#582C83,#FFD700,TRUE
+2720,24,10,423,Tri-County Academy,Flora,Rebels,MAIS-3A,MAIS District 3 (MAIS-3A),Red,White,#C8102E,#FFFFFF,TRUE
+2721,24,10,424,Adams County Christian,Natchez,Rebels,MAIS-3A,MAIS District 4 (MAIS-3A),Blue,Gray,#003DA5,#808080,TRUE
+2722,24,10,424,Brookhaven Academy,Brookhaven,Cougars,MAIS-3A,MAIS District 4 (MAIS-3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+2723,24,10,424,Cathedral,Natchez,Green Wave,MAIS-3A,MAIS District 4 (MAIS-3A),Green,White,#00843D,#FFFFFF,TRUE
+2724,24,10,424,Clinton Christian Academy,Clinton,Warriors,MAIS-3A,MAIS District 4 (MAIS-3A),Royal Blue,Carolina Blue,#000080,#96B7E0,TRUE
+2725,24,10,425,Amite School Center,Liberty,Rebels,MAIS-3A,MAIS District 5 (MAIS-3A),Red,Blue,#C8102E,#003DA5,TRUE
+2726,24,10,425,Christian Collegiate Academy,Gulfport,Bulldogs,MAIS-3A,MAIS District 5 (MAIS-3A),Blue,Gray,#003DA5,#808080,TRUE
+2727,24,10,425,Columbia Academy,Columbia,Cougars,MAIS-3A,MAIS District 5 (MAIS-3A),Orange,White,#F56600,#FFFFFF,TRUE
+2728,24,11,426,Bayou Academy,Cleveland,Colts,MAIS-4A,MAIS District 1 (MAIS-4A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+2729,24,11,426,Magnolia Heights,Senatobia,Chiefs,MAIS-4A,MAIS District 1 (MAIS-4A),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+2730,24,11,426,Pillow Academy,Greenwood,Mustangs,MAIS-4A,MAIS District 1 (MAIS-4A),Green,Gold,#00843D,#FFD700,TRUE
+2731,24,11,426,St. Joseph Catholic,Madison,Bruins,MAIS-4A,MAIS District 1 (MAIS-4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2732,24,11,426,Starkville Academy,Starkville,Volunteers,MAIS-4A,MAIS District 1 (MAIS-4A),Orange,Blue,#F56600,#003DA5,TRUE
+2733,24,11,427,Hartfield Academy,Flowood,Hawks,MAIS-4A,MAIS District 2 (MAIS-4A),Garnet,Vegas Gold,#73000A,#C5B358,TRUE
+2734,24,11,427,Jackson Academy,Jackson,Raiders,MAIS-4A,MAIS District 2 (MAIS-4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2735,24,11,427,Jackson Prep,Jackson,Patriots,MAIS-4A,MAIS District 2 (MAIS-4A),Red,Blue,#C8102E,#003DA5,TRUE
+2736,24,11,427,Madison-Ridgeland Academy,Madison,Patriots,MAIS-4A,MAIS District 2 (MAIS-4A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+2737,24,11,428,Copiah Academy,Gallman,Colonels,MAIS-4A,MAIS District 3 (MAIS-4A),Red,White,#C8102E,#FFFFFF,TRUE
+2738,24,11,428,East Rankin Academy,Pelahatchie,Patriots,MAIS-4A,MAIS District 3 (MAIS-4A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+2739,24,11,428,Parklane Academy,McComb,Pioneers,MAIS-4A,MAIS District 3 (MAIS-4A),Red,White,#C8102E,#FFFFFF,TRUE
+2740,24,11,428,Simpson Academy,Mendenhall,Cougars,MAIS-4A,MAIS District 3 (MAIS-4A),Blue,Gold,#003DA5,#FFD700,TRUE

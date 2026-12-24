@@ -7,4 +7,11 @@
     <priority>1.0</priority>
     <image:image><image:loc>https://rbmod.tech/assets/og-image.png</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://rbmod.tech/retro-bowl-ultimate/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://rbmod.tech/assets/icons/rbu-icon-512.png</image:loc></image:image>
+  </url>
 </urlset>

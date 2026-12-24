@@ -1,0 +1,22 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+13509,2,1,3165,Bartlett,Anchorage,Golden Bears,Division I,ASAA Cook Inlet (Division I),Blue,Gold,#003DA5,#FFD700,TRUE
+13510,2,1,3165,Bettye Davis East Anchorage,Anchorage,Thunderbirds,Division I,ASAA Cook Inlet (Division I),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+13511,2,1,3165,Colony,Palmer,Knights,Division I,ASAA Cook Inlet (Division I),Green,Black,#00843D,#000000,TRUE
+13512,2,1,3165,Dimond,Anchorage,Lynx,Division I,ASAA Cook Inlet (Division I),Maroon,Gold,#800000,#FFD700,TRUE
+13513,2,1,3165,Juneau-Douglas,Juneau,Crimson Bears,Division I,ASAA Cook Inlet (Division I),Red,Black,#C8102E,#000000,TRUE
+13514,2,1,3165,Service,Anchorage,Cougars,Division I,ASAA Cook Inlet (Division I),Green,Gold,#00843D,#FFD700,TRUE
+13515,2,1,3165,South Anchorage,Anchorage,Wolverines,Division I,ASAA Cook Inlet (Division I),Gold,Black,#FFD700,#000000,TRUE
+13516,2,1,3165,West Anchorage,Anchorage,Eagles,Division I,ASAA Cook Inlet (Division I),Orange,Black,#F56600,#000000,TRUE
+13517,2,2,3166,Chugiak,Chugiak,Mustangs,Division II,ASAA Railbelt (DII) (Division II),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+13518,2,2,3166,Eagle River,Eagle River,Wolves,Division II,ASAA Railbelt (DII) (Division II),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+13519,2,2,3166,Lathrop,Fairbanks,Malemutes,Division II,ASAA Railbelt (DII) (Division II),Purple,Gold,#582C83,#FFD700,TRUE
+13520,2,2,3166,North Pole,North Pole,Patriots,Division II,ASAA Railbelt (DII) (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+13521,2,2,3166,Palmer,Palmer,Moose,Division II,ASAA Railbelt (DII) (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+13522,2,2,3166,Soldotna,Soldotna,Stars,Division II,ASAA Railbelt (DII) (Division II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13523,2,2,3166,Wasilla,Wasilla,Warriors,Division II,ASAA Railbelt (DII) (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+13524,2,2,3166,West Valley,Fairbanks,Wolf Pack,Division II,ASAA Railbelt (DII) (Division II),Red,Gold,#C8102E,#FFD700,TRUE
+13525,2,3,3167,Barrow,Utqiagvik,Whalers,Division III,ASAA Mid Alaska (DIII) (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+13526,2,3,3167,Homer,Homer,Mariners,Division III,ASAA Mid Alaska (DIII) (Division III),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13527,2,3,3167,Houston,Big Lake,Hawks,Division III,ASAA Mid Alaska (DIII) (Division III),Red,Black,#C8102E,#000000,TRUE
+13528,2,3,3167,Kenai Central,Kenai,Kardinals,Division III,ASAA Mid Alaska (DIII) (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+13529,2,3,3167,Redington,Wasilla,Huskies,Division III,ASAA Mid Alaska (DIII) (Division III),Navy Blue,Green,#002D62,#00843D,TRUE

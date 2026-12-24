@@ -1,0 +1,258 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+8425,36,1,1879,Oklahoma City Patriots HomeSchool,Oklahoma City,Patriots,11-man,GPCAC Great Plains Christian (11-man),Red,Navy Blue,#C8102E,#002D62,TRUE
+8426,36,1,1879,Tulsa NOAH HomeSchool,Tulsa,Jaguars,11-man,GPCAC Great Plains Christian (11-man),Royal Blue,Black,#0033A0,#000000,TRUE
+8427,36,2,1880,Guymon,Guymon,Tigers,Independent,Independent Independent (Independent),Orange,Black,#F56600,#000000,TRUE
+8428,36,2,1880,John Marshall,Oklahoma City,Bears,Independent,Independent Independent (Independent),Blue,Red,#003DA5,#C8102E,TRUE
+8429,36,2,1880,Northwest Classen,Oklahoma City,Knights,Independent,Independent Independent (Independent),Purple,Gold,#582C83,#FFD700,TRUE
+8430,36,2,1880,U.S. Grant,Oklahoma City,Generals,Independent,Independent Independent (Independent),Red,Gray,#C8102E,#808080,TRUE
+8431,36,3,1881,Sequoyah,Tahlequah,Indians,2A-I,OSSAA 2A-I District 3 (2A-I),Maroon,Gray,#800000,#808080,TRUE
+8432,36,3,1882,Central,Tulsa,Braves,2A-I,OSSAA 2A-I District 4 (2A-I),Red,White,#C8102E,#FFFFFF,TRUE
+8433,36,3,1882,Sequoyah,Claremore,Eagles,2A-I,OSSAA 2A-I District 4 (2A-I),Blue,Gold,#003DA5,#FFD700,TRUE
+8434,36,3,1883,Bethel,Shawnee,Wildcats,2A-I,OSSAA District 1 (2A-I),Blue,Gold,#003DA5,#FFD700,TRUE
+8435,36,3,1883,Blackwell,Blackwell,Maroons,2A-I,OSSAA District 1 (2A-I),Maroon,White,#800000,#FFFFFF,TRUE
+8436,36,3,1883,Cascia Hall,Tulsa,Commandos,2A-I,OSSAA District 1 (2A-I),Blue,Red,#003DA5,#C8102E,TRUE
+8437,36,3,1883,Chisholm,Enid,Longhorns,2A-I,OSSAA District 1 (2A-I),Red,Columbia Blue,#C8102E,#9BCBEB,TRUE
+8438,36,3,1883,Crooked Oak,Oklahoma City,Ruf-Nex,2A-I,OSSAA District 1 (2A-I),Maroon,White,#800000,#FFFFFF,TRUE
+8439,36,3,1883,Dewey,Dewey,Bulldoggers,2A-I,OSSAA District 1 (2A-I),Cardinal,White,#9D2235,#FFFFFF,TRUE
+8440,36,3,1883,Kiefer,Kiefer,Trojans,2A-I,OSSAA District 1 (2A-I),Red,White,#C8102E,#FFFFFF,TRUE
+8441,36,3,1883,Perry,Perry,Maroons,2A-I,OSSAA District 1 (2A-I),Maroon,White,#800000,#FFFFFF,TRUE
+8442,36,3,1884,Anadarko,Anadarko,Warriors,2A-I,OSSAA District 2 (2A-I),Purple,Gold,#582C83,#FFD700,TRUE
+8443,36,3,1884,Casady,Oklahoma City,Cyclones,2A-I,OSSAA District 2 (2A-I),Midnight Blue,White,#191970,#FFFFFF,TRUE
+8444,36,3,1884,Chandler,Chandler,Lions,2A-I,OSSAA District 2 (2A-I),Red,Blue,#C8102E,#003DA5,TRUE
+8445,36,3,1884,Crossings Christian,Oklahoma City,Knights,2A-I,OSSAA District 2 (2A-I),Scarlet,Black,#CC0022,#000000,TRUE
+8446,36,3,1884,Dickson,Ardmore,Comets,2A-I,OSSAA District 2 (2A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8447,36,3,1884,Lindsay,Lindsay,Leopards,2A-I,OSSAA District 2 (2A-I),Orange,Black,#F56600,#000000,TRUE
+8448,36,3,1884,Little Axe,Norman,Indians,2A-I,OSSAA District 2 (2A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8449,36,3,1884,Washington,Washington,Warriors,2A-I,OSSAA District 2 (2A-I),Red,White,#C8102E,#FFFFFF,TRUE
+8450,36,3,1885,Checotah,Checotah,Wildcats,2A-I,OSSAA District 3 (2A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8451,36,3,1885,Heavener,Heavener,Wolves,2A-I,OSSAA District 3 (2A-I),Purple,Gold,#582C83,#FFD700,TRUE
+8452,36,3,1885,Hugo,Hugo,Buffaloes,2A-I,OSSAA District 3 (2A-I),Gold,Black,#FFD700,#000000,TRUE
+8453,36,3,1885,Lincoln Christian,Tulsa,Bulldogs,2A-I,OSSAA District 3 (2A-I),Crimson,Old Gold,#9E1B32,#CFB53B,TRUE
+8454,36,3,1885,Roland,Roland,Rangers,2A-I,OSSAA District 3 (2A-I),Orange,Black,#F56600,#000000,TRUE
+8455,36,3,1885,Spiro,Spiro,Bulldogs,2A-I,OSSAA District 3 (2A-I),Cherry,White,#B01B2E,#FFFFFF,TRUE
+8456,36,3,1885,Victory Christian,Tulsa,Conquerors,2A-I,OSSAA District 3 (2A-I),Royal Blue,Black,#0033A0,#000000,TRUE
+8457,36,3,1886,Henryetta,Henryetta,Knights,2A-I,OSSAA District 4 (2A-I),Gold,Black,#FFD700,#000000,TRUE
+8458,36,3,1886,Holland Hall,Tulsa,Dutch,2A-I,OSSAA District 4 (2A-I),Cardinal,White,#9D2235,#FFFFFF,TRUE
+8459,36,3,1886,Okmulgee,Okmulgee,Bulldogs,2A-I,OSSAA District 4 (2A-I),Red,Black,#C8102E,#000000,TRUE
+8460,36,3,1886,Rejoice Christian,Owasso,Eagles,2A-I,OSSAA District 4 (2A-I),Blue,Gold,#003DA5,#FFD700,TRUE
+8461,36,3,1886,Sperry,Sperry,Pirates,2A-I,OSSAA District 4 (2A-I),Orange,Black,#F56600,#000000,TRUE
+8462,36,3,1886,Westville,Westville,Yellowjackets,2A-I,OSSAA District 4 (2A-I),Purple,Gold,#582C83,#FFD700,TRUE
+8463,36,4,1887,Keys,Park Hill,Cougars,2A-II,OSSAA 2A-II District 3 (2A-II),Red,Black,#C8102E,#000000,TRUE
+8464,36,4,1887,KIPP Tulsa University Prep,Tulsa,Bulldogs,2A-II,OSSAA 2A-II District 3 (2A-II),Navy Blue,Orange,#002D62,#F56600,TRUE
+8465,36,4,1888,Alva,Alva,Goldbugs,2A-II,OSSAA District 1 (2A-II),Gold,Black,#FFD700,#000000,TRUE
+8466,36,4,1888,Cashion,Cashion,Wildcats,2A-II,OSSAA District 1 (2A-II),Maroon,Gold,#800000,#FFD700,TRUE
+8467,36,4,1888,Christian Heritage,Del City,Crusaders,2A-II,OSSAA District 1 (2A-II),Red,Blue,#C8102E,#003DA5,TRUE
+8468,36,4,1888,Community Christian,Norman,Royals,2A-II,OSSAA District 1 (2A-II),Purple,Gold,#582C83,#FFD700,TRUE
+8469,36,4,1888,Hennessey,Hennessey,Eagles,2A-II,OSSAA District 1 (2A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8470,36,4,1888,Meeker,Meeker,Bulldogs,2A-II,OSSAA District 1 (2A-II),Black,White,#000000,#FFFFFF,TRUE
+8471,36,4,1888,Millwood,Oklahoma City,Falcons,2A-II,OSSAA District 1 (2A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8472,36,4,1888,Newkirk,Newkirk,Tigers,2A-II,OSSAA District 1 (2A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8473,36,4,1889,Antlers,Antlers,Bearcats,2A-II,OSSAA District 2 (2A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8474,36,4,1889,Davis,Davis,Wolves,2A-II,OSSAA District 2 (2A-II),Red,White,#C8102E,#FFFFFF,TRUE
+8475,36,4,1889,Dibble,Dibble,Demons,2A-II,OSSAA District 2 (2A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8476,36,4,1889,Lexington,Lexington,Bulldogs,2A-II,OSSAA District 2 (2A-II),Orange,Black,#F56600,#000000,TRUE
+8477,36,4,1889,Marietta,Marietta,Indians,2A-II,OSSAA District 2 (2A-II),Gold,Black,#FFD700,#000000,TRUE
+8478,36,4,1889,Prague,Prague,Red Devils,2A-II,OSSAA District 2 (2A-II),Red,White,#C8102E,#FFFFFF,TRUE
+8479,36,4,1889,Tishomingo,Tishomingo,Indians,2A-II,OSSAA District 2 (2A-II),Red,White,#C8102E,#FFFFFF,TRUE
+8480,36,4,1889,Valliant,Valliant,Bulldogs,2A-II,OSSAA District 2 (2A-II),Orange,Black,#F56600,#000000,TRUE
+8481,36,4,1890,Adair,Adair,Warriors,2A-II,OSSAA District 3 (2A-II),Green,White,#00843D,#FFFFFF,TRUE
+8482,36,4,1890,Chelsea,Chelsea,Dragons,2A-II,OSSAA District 3 (2A-II),Green,White,#00843D,#FFFFFF,TRUE
+8483,36,4,1890,Chouteau-Mazie,Chouteau,Wildcats,2A-II,OSSAA District 3 (2A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8484,36,4,1890,Kansas,Kansas,Comets,2A-II,OSSAA District 3 (2A-II),Red,White,#C8102E,#FFFFFF,TRUE
+8485,36,4,1890,Salina,Salina,Wildcats,2A-II,OSSAA District 3 (2A-II),Gold,Black,#FFD700,#000000,TRUE
+8486,36,4,1890,Wyandotte,Wyandotte,Bears,2A-II,OSSAA District 3 (2A-II),Black,White,#000000,#FFFFFF,TRUE
+8487,36,4,1891,Atoka,Atoka,Wampus Cats,2A-II,OSSAA District 4 (2A-II),Maroon,White,#800000,#FFFFFF,TRUE
+8488,36,4,1891,Beggs,Beggs,Golden Demons,2A-II,OSSAA District 4 (2A-II),Gold,Black,#FFD700,#000000,TRUE
+8489,36,4,1891,Hartshorne,Hartshorne,Miners,2A-II,OSSAA District 4 (2A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8490,36,4,1891,Holdenville,Holdenville,Wolverines,2A-II,OSSAA District 4 (2A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8491,36,4,1891,Kellyville,Kellyville,Ponies,2A-II,OSSAA District 4 (2A-II),Maroon,Gray,#800000,#808080,TRUE
+8492,36,4,1891,Morris,Morris,Eagles,2A-II,OSSAA District 4 (2A-II),Orange,Black,#F56600,#000000,TRUE
+8493,36,4,1891,Stroud,Stroud,Tigers,2A-II,OSSAA District 4 (2A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8494,36,4,1891,Wilburton,Wilburton,Diggers,2A-II,OSSAA District 4 (2A-II),Purple,White,#582C83,#FFFFFF,TRUE
+8495,36,5,1892,Oklahoma Christian,Edmond,Saints,3A,OSSAA 3A District 1 (3A),Red,Blue,#C8102E,#003DA5,TRUE
+8496,36,5,1893,Webster,Tulsa,Warriors,3A,OSSAA 3A District 4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8497,36,5,1894,Kingfisher,Kingfisher,Yellowjackets,3A,OSSAA District 1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8498,36,5,1894,Marlow,Marlow,Outlaws,3A,OSSAA District 1 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8499,36,5,1894,McLoud,McLoud,Redskins,3A,OSSAA District 1 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+8500,36,5,1894,Mount St. Mary,Oklahoma City,Rockets,3A,OSSAA District 1 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8501,36,5,1894,North Rock Creek,Shawnee,Cougars,3A,OSSAA District 1 (3A),Red,Black,#C8102E,#000000,TRUE
+8502,36,5,1894,Plainview,Ardmore,Indians,3A,OSSAA District 1 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8503,36,5,1894,Purcell,Purcell,Dragons,3A,OSSAA District 1 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8504,36,5,1895,Idabel,Idabel,Warriors,3A,OSSAA District 2 (3A),Red,Black,#C8102E,#000000,TRUE
+8505,36,5,1895,Kingston,Kingston,Redskins,3A,OSSAA District 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8506,36,5,1895,Lone Grove,Lone Grove,Longhorns,3A,OSSAA District 2 (3A),Black,White,#000000,#FFFFFF,TRUE
+8507,36,5,1895,Madill,Madill,Wildcats,3A,OSSAA District 2 (3A),Gold,Black,#FFD700,#000000,TRUE
+8508,36,5,1895,Pauls Valley,Pauls Valley,Panthers,3A,OSSAA District 2 (3A),Red,Black,#C8102E,#000000,TRUE
+8509,36,5,1895,Seminole,Seminole,Chieftains,3A,OSSAA District 2 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8510,36,5,1895,Star-Spencer,Spencer,Bobcats,3A,OSSAA District 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8511,36,5,1895,Sulphur,Sulphur,Bulldogs,3A,OSSAA District 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8512,36,5,1896,Bristow,Bristow,Purple Pirates,3A,OSSAA District 3 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+8513,36,5,1896,Heritage Hall,Oklahoma City,Chargers,3A,OSSAA District 3 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8514,36,5,1896,Inola,Inola,Longhorns,3A,OSSAA District 3 (3A),Gold,Black,#FFD700,#000000,TRUE
+8515,36,5,1896,Locust Grove,Locust Grove,Pirates,3A,OSSAA District 3 (3A),Red,Black,#C8102E,#000000,TRUE
+8516,36,5,1896,Muldrow,Muldrow,Bulldogs,3A,OSSAA District 3 (3A),Red,White,#C41E3A,#FFFFFF,TRUE
+8517,36,5,1896,Perkins-Tryon,Perkins,Demons,3A,OSSAA District 3 (3A),Black,White,#000000,#FFFFFF,TRUE
+8518,36,5,1896,Stigler,Stigler,Panthers,3A,OSSAA District 3 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8519,36,5,1896,Verdigris,Claremore,Cardinals,3A,OSSAA District 3 (3A),Red,Black,#C8102E,#000000,TRUE
+8520,36,5,1897,Berryhill,Tulsa,Chiefs,3A,OSSAA District 4 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8521,36,5,1897,Catoosa,Catoosa,Indians,3A,OSSAA District 4 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8522,36,5,1897,Eufaula,Eufaula,Ironheads,3A,OSSAA District 4 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+8523,36,5,1897,Jay,Jay,Bulldogs,3A,OSSAA District 4 (3A),Gold,Black,#FFD700,#000000,TRUE
+8524,36,5,1897,Jones,Jones,Longhorns,3A,OSSAA District 4 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8525,36,5,1897,Metro Christian,Tulsa,Patriots,3A,OSSAA District 4 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+8526,36,5,1897,Vinita,Vinita,Hornets,3A,OSSAA District 4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8527,36,6,1898,Oologah,Oologah,Mustangs,4A,OSSAA 4A District 3 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8528,36,6,1899,McLain Science & Tech,Tulsa,Titans,4A,OSSAA 4A District 4 (4A),Maroon,Black,#800000,#000000,TRUE
+8529,36,6,1900,Bethany,Bethany,Bronchos,4A,OSSAA District 1 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+8530,36,6,1900,Cache,Cache,Bulldogs,4A,OSSAA District 1 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8531,36,6,1900,Clinton,Clinton,Red Tornadoes,4A,OSSAA District 1 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+8532,36,6,1900,Douglass,Oklahoma City,Trojans,4A,OSSAA District 1 (4A),Orange,Black,#F56600,#000000,TRUE
+8533,36,6,1900,Elk City,Elk City,Elks,4A,OSSAA District 1 (4A),Brown,White,#5C4033,#FFFFFF,TRUE
+8534,36,6,1900,Weatherford,Weatherford,Eagles,4A,OSSAA District 1 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8535,36,6,1900,Woodward,Woodward,Boomers,4A,OSSAA District 1 (4A),Gold,Black,#FFD700,#000000,TRUE
+8536,36,6,1901,Ardmore,Ardmore,Tigers,4A,OSSAA District 2 (4A),Red,White,#C41E3A,#FFFFFF,TRUE
+8537,36,6,1901,Blanchard,Blanchard,Lions,4A,OSSAA District 2 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8538,36,6,1901,Bridge Creek,Blanchard,Bobcats,4A,OSSAA District 2 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8539,36,6,1901,Chickasha,Chickasha,Fightin Chicks,4A,OSSAA District 2 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+8540,36,6,1901,Harrah,Harrah,Panthers,4A,OSSAA District 2 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8541,36,6,1901,Tecumseh,Tecumseh,Savages,4A,OSSAA District 2 (4A),Gold,Black,#FFD700,#000000,TRUE
+8542,36,6,1901,Tuttle,Tuttle,Tigers,4A,OSSAA District 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8543,36,6,1901,Western Heights,Oklahoma City,Jets,4A,OSSAA District 2 (4A),Red,Blue,#C8102E,#003DA5,TRUE
+8544,36,6,1902,Cleveland,Cleveland,Tigers,4A,OSSAA District 3 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+8545,36,6,1902,Cushing,Cushing,Tigers,4A,OSSAA District 3 (4A),Orange,Black,#F56600,#000000,TRUE
+8546,36,6,1902,Fort Gibson,Fort Gibson,Tigers,4A,OSSAA District 3 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8547,36,6,1902,Grove,Grove,Ridgerunners,4A,OSSAA District 3 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8548,36,6,1902,Miami,Miami,Wardogs,4A,OSSAA District 3 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8549,36,6,1902,Skiatook,Skiatook,Bulldogs,4A,OSSAA District 3 (4A),Red,Black,#C8102E,#000000,TRUE
+8550,36,6,1902,Wagoner,Wagoner,Bulldogs,4A,OSSAA District 3 (4A),Red,Black,#C8102E,#000000,TRUE
+8551,36,6,1903,Ada,Ada,Cougars,4A,OSSAA District 4 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8552,36,6,1903,Broken Bow,Broken Bow,Savages,4A,OSSAA District 4 (4A),Gold,Black,#FFD700,#000000,TRUE
+8553,36,6,1903,Hilldale,Muskogee,Hornets,4A,OSSAA District 4 (4A),Red,Black,#C8102E,#000000,TRUE
+8554,36,6,1903,Mannford,Mannford,Pirates,4A,OSSAA District 4 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+8555,36,6,1903,Poteau,Poteau,Pirates,4A,OSSAA District 4 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8556,36,6,1903,Sallisaw,Sallisaw,Black Diamonds,4A,OSSAA District 4 (4A),Orange,Black,#F56600,#000000,TRUE
+8557,36,6,1903,Stilwell,Stilwell,Indians,4A,OSSAA District 4 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8558,36,7,1904,Will Rogers College,Tulsa,Ropers,5A,OSSAA 5A District 3 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+8559,36,7,1905,Edison,Tulsa,Eagles,5A,OSSAA 5A District 4 (5A),Green,White,#00843D,#FFFFFF,TRUE
+8560,36,7,1905,Memorial,Tulsa,Chargers,5A,OSSAA 5A District 4 (5A),Red,Blue,#C8102E,#003DA5,TRUE
+8561,36,7,1906,Carl Albert,Midwest City,Titans,5A,OSSAA District 1 (5A),Red,Gray,#C8102E,#808080,TRUE
+8562,36,7,1906,Duncan,Duncan,Demons,5A,OSSAA District 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8563,36,7,1906,Durant,Durant,Lions,5A,OSSAA District 1 (5A),Red,Blue,#C8102E,#003DA5,TRUE
+8564,36,7,1906,Guthrie,Guthrie,Bluejays,5A,OSSAA District 1 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8565,36,7,1906,Lawton,Lawton,Wolverines,5A,OSSAA District 1 (5A),Red,Black,#C8102E,#000000,TRUE
+8566,36,7,1906,Midwest City,Midwest City,Bombers,5A,OSSAA District 1 (5A),Gold,Black,#FFD700,#000000,TRUE
+8567,36,7,1906,Noble,Noble,Bears,5A,OSSAA District 1 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+8568,36,7,1907,Altus,Altus,Bulldogs,5A,OSSAA District 2 (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8569,36,7,1907,El Reno,El Reno,Indians,5A,OSSAA District 2 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8570,36,7,1907,Elgin,Elgin,Owls,5A,OSSAA District 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8571,36,7,1907,MacArthur,Lawton,Highlanders,5A,OSSAA District 2 (5A),Green,Black,#00843D,#000000,TRUE
+8572,36,7,1907,Newcastle,Newcastle,Racers,5A,OSSAA District 2 (5A),Blue,Black,#003DA5,#000000,TRUE
+8573,36,7,1907,Shawnee,Shawnee,Wolves,5A,OSSAA District 2 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8574,36,7,1907,Southeast,Oklahoma City,Spartans,5A,OSSAA District 2 (5A),Blue,Black,#003DA5,#000000,TRUE
+8575,36,7,1908,Bishop Kelley,Tulsa,Comets,5A,OSSAA District 3 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8576,36,7,1908,Coweta,Coweta,Tigers,5A,OSSAA District 3 (5A),Orange,Black,#F56600,#000000,TRUE
+8577,36,7,1908,Del City,Del City,Eagles,5A,OSSAA District 3 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8578,36,7,1908,East Central,Tulsa,Cardinals,5A,OSSAA District 3 (5A),Red,Black,#C8102E,#000000,TRUE
+8579,36,7,1908,Glenpool,Glenpool,Warriors,5A,OSSAA District 3 (5A),Blue,Gray,#003DA5,#808080,TRUE
+8580,36,7,1908,McAlester,McAlester,Buffaloes,5A,OSSAA District 3 (5A),Gold,Black,#FFD700,#000000,TRUE
+8581,36,7,1908,Sapulpa,Sapulpa,Chieftains,5A,OSSAA District 3 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8582,36,7,1909,Bishop McGuinness,Oklahoma City,Fighting Irish,5A,OSSAA District 4 (5A),Green,White,#00843D,#FFFFFF,TRUE
+8583,36,7,1909,Claremore,Claremore,Zebras,5A,OSSAA District 4 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8584,36,7,1909,Collinsville,Collinsville,Cardinals,5A,OSSAA District 4 (5A),Red,Blue,#C8102E,#003DA5,TRUE
+8585,36,7,1909,Nathan Hale,Tulsa,Rangers,5A,OSSAA District 4 (5A),Navy Blue,Red,#002D62,#C8102E,TRUE
+8586,36,7,1909,Pryor,Pryor,Tigers,5A,OSSAA District 4 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+8587,36,7,1909,Tahlequah,Tahlequah,Tigers,5A,OSSAA District 4 (5A),Orange,White,#F56600,#FFFFFF,TRUE
+8588,36,8,1910,Bixby,Bixby,Spartans,6A-I,OSSAA District 1 (6A-I),Blue,Red,#003DA5,#C8102E,TRUE
+8589,36,8,1910,Broken Arrow,Broken Arrow,Tigers,6A-I,OSSAA District 1 (6A-I),Gold,Black,#FFD700,#000000,TRUE
+8590,36,8,1910,Edmond Memorial,Edmond,Bulldogs,6A-I,OSSAA District 1 (6A-I),Maroon,Gray,#800000,#808080,TRUE
+8591,36,8,1910,Edmond North,Edmond,Huskies,6A-I,OSSAA District 1 (6A-I),Blue,Gray,#003DA5,#808080,TRUE
+8592,36,8,1910,Mustang,Mustang,Broncos,6A-I,OSSAA District 1 (6A-I),Red,White,#C8102E,#FFFFFF,TRUE
+8593,36,8,1910,Norman North,Norman,Timberwolves,6A-I,OSSAA District 1 (6A-I),Green,Silver,#00843D,#C0C0C0,TRUE
+8594,36,8,1910,Southmoore,Moore,SaberCats,6A-I,OSSAA District 1 (6A-I),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+8595,36,8,1910,Westmoore,Oklahoma City,Jaguars,6A-I,OSSAA District 1 (6A-I),Red,Black,#C8102E,#000000,TRUE
+8596,36,8,1911,Deer Creek,Edmond,Antlers,6A-I,OSSAA District 2 (6A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8597,36,8,1911,Edmond Santa Fe,Edmond,Wolves,6A-I,OSSAA District 2 (6A-I),Green,Gray,#00843D,#808080,TRUE
+8598,36,8,1911,Jenks,Jenks,Trojans,6A-I,OSSAA District 2 (6A-I),Maroon,White,#800000,#FFFFFF,TRUE
+8599,36,8,1911,Moore,Moore,Lions,6A-I,OSSAA District 2 (6A-I),Red,Blue,#C8102E,#003DA5,TRUE
+8600,36,8,1911,Owasso,Owasso,Rams,6A-I,OSSAA District 2 (6A-I),Red,Black,#C8102E,#000000,TRUE
+8601,36,8,1911,Union,Tulsa,Redhawks,6A-I,OSSAA District 2 (6A-I),Red,White,#C8102E,#FFFFFF,TRUE
+8602,36,8,1911,Yukon,Yukon,Millers,6A-I,OSSAA District 2 (6A-I),Scarlet,White,#CC0022,#FFFFFF,TRUE
+8603,36,8,1912,Enid,Enid,Pacer Plainsmen,6A-I,OSSAA Freelance (6A-I),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+8604,36,9,1913,Booker T. Washington,Tulsa,Hornets,6A-II,OSSAA 6A-II District 2 (6A-II),Orange,Black,#F56600,#000000,TRUE
+8605,36,9,1914,Choctaw,Choctaw,Yellowjackets,6A-II,OSSAA District 1 (6A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8606,36,9,1914,Eisenhower,Lawton,Eagles,6A-II,OSSAA District 1 (6A-II),Red,Blue,#C8102E,#003DA5,TRUE
+8607,36,9,1914,Norman,Norman,Tigers,6A-II,OSSAA District 1 (6A-II),Orange,Black,#F56600,#000000,TRUE
+8608,36,9,1914,Piedmont,Piedmont,Wildcats,6A-II,OSSAA District 1 (6A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8609,36,9,1914,Putnam City,Oklahoma City,Pirates,6A-II,OSSAA District 1 (6A-II),Orange,Black,#F56600,#000000,TRUE
+8610,36,9,1914,Putnam City North,Oklahoma City,Panthers,6A-II,OSSAA District 1 (6A-II),Gold,White,#FFD700,#FFFFFF,TRUE
+8611,36,9,1914,Putnam City West,Oklahoma City,Patriots,6A-II,OSSAA District 1 (6A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8612,36,9,1915,Bartlesville,Bartlesville,Bruins,6A-II,OSSAA District 2 (6A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8613,36,9,1915,Muskogee,Muskogee,Roughers,6A-II,OSSAA District 2 (6A-II),Green,White,#00843D,#FFFFFF,TRUE
+8614,36,9,1915,Ponca City,Ponca City,Wildcats,6A-II,OSSAA District 2 (6A-II),Blue,Red,#003DA5,#C8102E,TRUE
+8615,36,9,1915,Sand Springs,Sand Springs,Sandites,6A-II,OSSAA District 2 (6A-II),Gold,Black,#FFD700,#000000,TRUE
+8616,36,9,1915,Stillwater,Stillwater,Pioneers,6A-II,OSSAA District 2 (6A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8617,36,9,1916,Capitol Hill,Oklahoma City,Redskins,6A-II,OSSAA Freelance (6A-II),Maroon,White,#800000,#FFFFFF,TRUE
+8618,36,10,1917,Summit Christian Academy,Broken Arrow,Eagles,A-I,OSSAA A-I District 3 (A-I),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+8619,36,10,1918,Crescent,Crescent,Tigers,A-I,OSSAA District 1 (A-I),Orange,Black,#F56600,#000000,TRUE
+8620,36,10,1918,Fairview,Fairview,Yellowjackets,A-I,OSSAA District 1 (A-I),Orange,Black,#F56600,#000000,TRUE
+8621,36,10,1918,Hinton,Hinton,Comets,A-I,OSSAA District 1 (A-I),Red,White,#C8102E,#FFFFFF,TRUE
+8622,36,10,1918,Hooker,Hooker,Bulldogs,A-I,OSSAA District 1 (A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8623,36,10,1918,Merritt,Elk City,Oilers,A-I,OSSAA District 1 (A-I),Orange,Black,#F56600,#000000,TRUE
+8624,36,10,1918,Sayre,Sayre,Eagles,A-I,OSSAA District 1 (A-I),Maroon,White,#800000,#FFFFFF,TRUE
+8625,36,10,1918,Tonkawa,Tonkawa,Buccaneers,A-I,OSSAA District 1 (A-I),Orange,Black,#F56600,#000000,TRUE
+8626,36,10,1918,Watonga,Watonga,Eagles,A-I,OSSAA District 1 (A-I),Red,Black,#C8102E,#000000,TRUE
+8627,36,10,1919,Comanche,Comanche,Indians,A-I,OSSAA District 2 (A-I),Red,White,#C8102E,#FFFFFF,TRUE
+8628,36,10,1919,Frederick,Frederick,Bombers,A-I,OSSAA District 2 (A-I),Scarlet,White,#CC0022,#FFFFFF,TRUE
+8629,36,10,1919,Luther,Luther,Lions,A-I,OSSAA District 2 (A-I),Red,Black,#C8102E,#000000,TRUE
+8630,36,10,1919,Mangum,Mangum,Tigers,A-I,OSSAA District 2 (A-I),Orange,Black,#F56600,#000000,TRUE
+8631,36,10,1919,Minco,Minco,Bulldogs,A-I,OSSAA District 2 (A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8632,36,10,1919,Stratford,Stratford,Bulldogs,A-I,OSSAA District 2 (A-I),Red,Black,#C8102E,#000000,TRUE
+8633,36,10,1919,Walters,Walters,Walters,A-I,OSSAA District 2 (A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8634,36,10,1919,Wynnewood,Wynnewood,Savages,A-I,OSSAA District 2 (A-I),Maroon,White,#800000,#FFFFFF,TRUE
+8635,36,10,1920,Colcord,Colcord,Hornets,A-I,OSSAA District 3 (A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8636,36,10,1920,Commerce,Commerce,Tigers,A-I,OSSAA District 3 (A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8637,36,10,1920,Morrison,Morrison,Wildcats,A-I,OSSAA District 3 (A-I),Red,Black,#C8102E,#000000,TRUE
+8638,36,10,1920,Nowata,Nowata,Ironmen,A-I,OSSAA District 3 (A-I),Maroon,White,#800000,#FFFFFF,TRUE
+8639,36,10,1920,Pawhuska,Pawhuska,Huskies,A-I,OSSAA District 3 (A-I),Orange,Black,#F56600,#000000,TRUE
+8640,36,10,1920,Pawnee,Pawnee,Black Bears,A-I,OSSAA District 3 (A-I),Red,Black,#C8102E,#000000,TRUE
+8641,36,10,1921,Coalgate,Coalgate,Wildcats,A-I,OSSAA District 4 (A-I),Purple,White,#582C83,#FFFFFF,TRUE
+8642,36,10,1921,Haskell,Haskell,Haymakers,A-I,OSSAA District 4 (A-I),Blue,White,#003DA5,#FFFFFF,TRUE
+8643,36,10,1921,Hulbert,Hulbert,Riders,A-I,OSSAA District 4 (A-I),Gold,Black,#FFD700,#000000,TRUE
+8644,36,10,1921,Okemah,Okemah,Panthers,A-I,OSSAA District 4 (A-I),Gold,Black,#FFD700,#000000,TRUE
+8645,36,10,1921,Panama,Panama,Razorbacks,A-I,OSSAA District 4 (A-I),Red,Black,#C8102E,#000000,TRUE
+8646,36,10,1921,Pocola,Pocola,Indians,A-I,OSSAA District 4 (A-I),Maroon,White,#800000,#FFFFFF,TRUE
+8647,36,10,1921,Vian,Vian,Wolverines,A-I,OSSAA District 4 (A-I),Purple,Gold,#582C83,#FFD700,TRUE
+8648,36,10,1921,Warner,Warner,Eagles,A-I,OSSAA District 4 (A-I),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+8649,36,10,1922,Caney Valley,Ramona,Trojans,A-I,OSSAA Freelance (A-I),Red,Black,#C8102E,#000000,TRUE
+8650,36,11,1923,Southwest Covenant,Yukon,Patriots,A-II,OSSAA A-II District 1 (A-II),Blue,Red,#003DA5,#C8102E,TRUE
+8651,36,11,1924,Central,Sallisaw,Tigers,A-II,OSSAA A-II District 3 (A-II),Purple,Gold,#582C83,#FFD700,TRUE
+8652,36,11,1924,Porter,Porter,Pirates,A-II,OSSAA A-II District 3 (A-II),Blue,Red,#003DA5,#C8102E,TRUE
+8653,36,11,1925,Oklahoma Union,South Coffeyville,Cougars,A-II,OSSAA A-II District 4 (A-II),Maroon,Silver,#800000,#C0C0C0,TRUE
+8654,36,11,1926,Apache,Apache,Warriors,A-II,OSSAA District 1 (A-II),Orange,Black,#F56600,#000000,TRUE
+8655,36,11,1926,Carnegie,Carnegie,Wildcats,A-II,OSSAA District 1 (A-II),Red,Black,#C8102E,#000000,TRUE
+8656,36,11,1926,Empire,Duncan,Bulldogs,A-II,OSSAA District 1 (A-II),Red,Black,#C8102E,#000000,TRUE
+8657,36,11,1926,Hobart,Hobart,Bearcats,A-II,OSSAA District 1 (A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8658,36,11,1926,Mooreland,Mooreland,Bearcats,A-II,OSSAA District 1 (A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8659,36,11,1926,Thomas-Fay-Custer,Thomas,Terriers,A-II,OSSAA District 1 (A-II),Green,White,#00843D,#FFFFFF,TRUE
+8660,36,11,1927,Allen,Allen,Mustangs,A-II,OSSAA District 2 (A-II),Old Gold,Black,#CFB53B,#000000,TRUE
+8661,36,11,1927,Canadian,Canadian,Cougars,A-II,OSSAA District 2 (A-II),Green,Gold,#00843D,#FFD700,TRUE
+8662,36,11,1927,Healdton,Healdton,Bulldogs,A-II,OSSAA District 2 (A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8663,36,11,1927,Konawa,Konawa,Tigers,A-II,OSSAA District 2 (A-II),Orange,Black,#F56600,#000000,TRUE
+8664,36,11,1927,Ringling,Ringling,Blue Devils,A-II,OSSAA District 2 (A-II),Blue,Gold,#003DA5,#FFD700,TRUE
+8665,36,11,1927,Wayne,Wayne,Bulldogs,A-II,OSSAA District 2 (A-II),Orange,Black,#F56600,#000000,TRUE
+8666,36,11,1927,Wewoka,Wewoka,Tigers,A-II,OSSAA District 2 (A-II),Orange,Black,#F56600,#000000,TRUE
+8667,36,11,1927,Wilson,Wilson,Eagles,A-II,OSSAA District 2 (A-II),Gold,Black,#FFD700,#000000,TRUE
+8668,36,11,1928,Drumright,Drumright,Tornadoes,A-II,OSSAA District 3 (A-II),Red,White,#C8102E,#FFFFFF,TRUE
+8669,36,11,1928,Gore,Gore,Pirates,A-II,OSSAA District 3 (A-II),Green,White,#00843D,#FFFFFF,TRUE
+8670,36,11,1928,Liberty,Mounds,Tigers,A-II,OSSAA District 3 (A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8671,36,11,1928,Mounds,Mounds,Golden Eagles,A-II,OSSAA District 3 (A-II),Gold,Black,#FFD700,#000000,TRUE
+8672,36,11,1928,Regent Prep,Tulsa,Rams,A-II,OSSAA District 3 (A-II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8673,36,11,1928,Talihina,Talihina,Golden Tigers,A-II,OSSAA District 3 (A-II),Gold,Black,#FFD700,#000000,TRUE
+8674,36,11,1929,Afton,Afton,Eagles,A-II,OSSAA District 4 (A-II),Orange,Black,#F56600,#000000,TRUE
+8675,36,11,1929,Barnsdall,Barnsdall,Panthers,A-II,OSSAA District 4 (A-II),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+8676,36,11,1929,Fairland,Fairland,Owls,A-II,OSSAA District 4 (A-II),Scarlet,White,#CC0022,#FFFFFF,TRUE
+8677,36,11,1929,Hominy,Hominy,Bucks,A-II,OSSAA District 4 (A-II),Purple,White,#582C83,#FFFFFF,TRUE
+8678,36,11,1929,Ketchum,Ketchum,Warriors,A-II,OSSAA District 4 (A-II),Blue,White,#003DA5,#FFFFFF,TRUE
+8679,36,11,1929,Quapaw,Quapaw,Wildcats,A-II,OSSAA District 4 (A-II),Green,Gray,#00843D,#808080,TRUE
+8680,36,11,1929,Woodland,Fairfax,Cougars,A-II,OSSAA District 4 (A-II),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+8681,36,11,1930,Cordell,Cordell,Blue Devils,A-II,OSSAA Freelance (A-II),Blue,White,#003DA5,#FFFFFF,TRUE

@@ -1,0 +1,308 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+2741,18,1,429,Airline,Bossier City,Vikings,5A,LHSAA District 1 (5A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+2742,18,1,429,Benton,Benton,Tigers,5A,LHSAA District 1 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2743,18,1,429,C.E. Byrd,Shreveport,Yellow Jackets,5A,LHSAA District 1 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2744,18,1,429,Captain Shreve,Shreveport,Gators,5A,LHSAA District 1 (5A),Green,Gold,#00843D,#FFD700,TRUE
+2745,18,1,429,Evangel Christian,Shreveport,Eagles,5A,LHSAA District 1 (5A),Blue,Red,#003DA5,#C8102E,TRUE
+2746,18,1,429,Haughton,Haughton,Buccaneers,5A,LHSAA District 1 (5A),Red,Black,#C8102E,#000000,TRUE
+2747,18,1,429,Huntington,Shreveport,Raiders,5A,LHSAA District 1 (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2748,18,1,429,Natchitoches Central,Natchitoches,Chiefs,5A,LHSAA District 1 (5A),Maroon,Gold,#800000,#FFD700,TRUE
+2749,18,1,429,Parkway,Bossier City,Panthers,5A,LHSAA District 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+2750,18,1,430,Alexandria,Alexandria,Trojans,5A,LHSAA District 2 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2751,18,1,430,Ouachita Parish,Monroe,Lions,5A,LHSAA District 2 (5A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+2752,18,1,430,Peabody,Alexandria,Warhorses,5A,LHSAA District 2 (5A),Green,White,#00843D,#FFFFFF,TRUE
+2753,18,1,430,Pineville,Pineville,Rebels,5A,LHSAA District 2 (5A),Cardinal,Gray,#9D2235,#808080,TRUE
+2754,18,1,430,Ruston,Ruston,Bearcats,5A,LHSAA District 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+2755,18,1,430,West Monroe,West Monroe,Rebels,5A,LHSAA District 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+2756,18,1,431,Acadiana,Lafayette,Rams,5A,LHSAA District 3 (5A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+2757,18,1,431,Barbe,Lake Charles,Bucs,5A,LHSAA District 3 (5A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+2758,18,1,431,Lafayette,Lafayette,Mighty Lions,5A,LHSAA District 3 (5A),Green,Black,#00843D,#000000,TRUE
+2759,18,1,431,New Iberia,New Iberia,Yellowjackets,5A,LHSAA District 3 (5A),Gold,Black,#FFD700,#000000,TRUE
+2760,18,1,431,Sam Houston,Lake Charles,Broncos,5A,LHSAA District 3 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2761,18,1,431,Southside,Youngsville,Sharks,5A,LHSAA District 3 (5A),Teal,Navy Blue,#008C95,#002D62,TRUE
+2762,18,1,431,St. Thomas More,Lafayette,Cougars,5A,LHSAA District 3 (5A),Navy Blue,Maroon,#002D62,#800000,TRUE
+2763,18,1,431,Sulphur,Sulphur,Golden Tornados,5A,LHSAA District 3 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+2764,18,1,432,Catholic (Baton Rouge),Baton Rouge,Bears,5A,LHSAA District 4 (5A),Orange,Black,#F56600,#000000,TRUE
+2765,18,1,432,Central (Baton Rouge),Baton Rouge,Wildcats,5A,LHSAA District 4 (5A),Maroon,Silver,#800000,#C0C0C0,TRUE
+2766,18,1,432,Liberty,Baton Rouge,Patriots,5A,LHSAA District 4 (5A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2767,18,1,432,Woodlawn (Baton Rouge),Baton Rouge,Panthers,5A,LHSAA District 4 (5A),Purple,White,#582C83,#FFFFFF,TRUE
+2768,18,1,432,Zachary,Zachary,Broncos,5A,LHSAA District 4 (5A),Red,Columbia Blue,#C8102E,#9BCBEB,TRUE
+2769,18,1,433,Denham Springs,Denham Springs,Yellowjackets,5A,LHSAA District 5 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2770,18,1,433,Dutchtown,Geismar,Griffins,5A,LHSAA District 5 (5A),Purple,Black,#582C83,#000000,TRUE
+2771,18,1,433,East Ascension,Gonzales,Spartans,5A,LHSAA District 5 (5A),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+2772,18,1,433,Live Oak,Watson,Eagles,5A,LHSAA District 5 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+2773,18,1,433,Prairieville,Prairieville,Hurricanes,5A,LHSAA District 5 (5A),Navy Blue,Green,#0F2D52,#61A744,TRUE
+2774,18,1,433,St. Amant,St. Amant,Gators,5A,LHSAA District 5 (5A),Gold,Black,#FFD700,#000000,TRUE
+2775,18,1,433,Walker,Walker,Wildcats,5A,LHSAA District 5 (5A),Green,Gold,#00843D,#FFD700,TRUE
+2776,18,1,434,Covington,Covington,Fighting Lions,5A,LHSAA District 6 (5A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+2777,18,1,434,Fontainebleau,Mandeville,Bulldogs,5A,LHSAA District 6 (5A),Red,Black,#C8102E,#000000,TRUE
+2778,18,1,434,Hammond,Hammond,Tornadoes,5A,LHSAA District 6 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2779,18,1,434,Mandeville,Mandeville,Skippers,5A,LHSAA District 6 (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2780,18,1,434,Northshore,Slidell,Panthers,5A,LHSAA District 6 (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2781,18,1,434,Ponchatoula,Ponchatoula,Green Wave,5A,LHSAA District 6 (5A),Green,White,#00843D,#FFFFFF,TRUE
+2782,18,1,434,Slidell,Slidell,Tigers,5A,LHSAA District 6 (5A),Green,White,#00843D,#FFFFFF,TRUE
+2783,18,1,434,St. Paul's,Covington,Wolves,5A,LHSAA District 6 (5A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2784,18,1,435,Central Lafourche,Raceland,Trojans,5A,LHSAA District 7 (5A),Forest Green,Gold,#006341,#FFD700,TRUE
+2785,18,1,435,Destrehan,Destrehan,Fighting Wildcats,5A,LHSAA District 7 (5A),Garnet,Gray,#73000A,#808080,TRUE
+2786,18,1,435,East St. John,Reserve,Wildcats,5A,LHSAA District 7 (5A),Gold,Black,#FFD700,#000000,TRUE
+2787,18,1,435,H.L. Bourgeois,Gray,Braves,5A,LHSAA District 7 (5A),Silver,Blue,#C0C0C0,#003DA5,TRUE
+2788,18,1,435,Hahnville,Boutte,Tigers,5A,LHSAA District 7 (5A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+2789,18,1,435,Terrebonne,Houma,Tigers,5A,LHSAA District 7 (5A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+2790,18,1,435,Thibodaux,Thibodaux,Tigers,5A,LHSAA District 7 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2791,18,1,436,Ben Franklin,New Orleans,Falcons,5A,LHSAA District 8 (5A),Green,White,#00843D,#FFFFFF,TRUE
+2792,18,1,436,Bonnabel,Kenner,Bruins,5A,LHSAA District 8 (5A),Gold,Black,#FFD700,#000000,TRUE
+2793,18,1,436,East Jefferson,Metairie,Warriors,5A,LHSAA District 8 (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2794,18,1,436,John Ehret,Marrero,Patriots,5A,LHSAA District 8 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+2795,18,1,436,L. W. Higgins,Marrero,Hurricanes,5A,LHSAA District 8 (5A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2796,18,1,436,Riverdale,Jefferson,Rebels,5A,LHSAA District 8 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+2797,18,1,436,Warren Easton,New Orleans,Eagles,5A,LHSAA District 8 (5A),Purple,Old Gold,#582C83,#CFB53B,TRUE
+2798,18,1,436,West Jefferson,Harvey,Buccaneers,5A,LHSAA District 8 (5A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+2799,18,1,437,Archbishop Rummel,Metairie,Raiders,5A,LHSAA District 9 (5A),Cardinal,Columbia Blue,#9D2235,#9BCBEB,TRUE
+2800,18,1,437,Brother Martin,New Orleans,Crusaders,5A,LHSAA District 9 (5A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+2801,18,1,437,Chalmette,Chalmette,Owls,5A,LHSAA District 9 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+2802,18,1,437,Edna Karr,New Orleans,Cougars,5A,LHSAA District 9 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2803,18,1,437,Holy Cross,New Orleans,Tigers,5A,LHSAA District 9 (5A),Old Gold,Navy Blue,#CFB53B,#002D62,TRUE
+2804,18,1,437,Jesuit,New Orleans,Blue Jays,5A,LHSAA District 9 (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2805,18,1,437,John Curtis Christian,River Ridge,Patriots,5A,LHSAA District 9 (5A),Blue,Red,#003DA5,#C8102E,TRUE
+2806,18,1,437,St. Augustine,New Orleans,Purple Knights,5A,LHSAA District 9 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2807,18,2,438,Booker T. Washington (Shreveport),Shreveport,Lions,4A,LHSAA District 1 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2808,18,2,438,Bossier,Bossier City,Bearkats,4A,LHSAA District 1 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2809,18,2,438,Minden,Minden,Crimson Tide,4A,LHSAA District 1 (4A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+2810,18,2,438,North DeSoto,Stonewall,Griffins,4A,LHSAA District 1 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2811,18,2,438,Northwood (Shreveport),Shreveport,Falcons,4A,LHSAA District 1 (4A),Texas Orange,White,#BF5700,#FFFFFF,TRUE
+2812,18,2,438,Southwood,Shreveport,Cowboys,4A,LHSAA District 1 (4A),Orange,Blue,#F56600,#003DA5,TRUE
+2813,18,2,438,Woodlawn (Shreveport),Shreveport,Knights,4A,LHSAA District 1 (4A),Red,Blue,#C8102E,#003DA5,TRUE
+2814,18,2,439,Franklin Parish,Winnsboro,Patriots,4A,LHSAA District 2 (4A),Red,Black,#C8102E,#000000,TRUE
+2815,18,2,439,Neville,Monroe,Tigers,4A,LHSAA District 2 (4A),Gold,Black,#FFD700,#000000,TRUE
+2816,18,2,439,Tioga,Tioga,Indians,4A,LHSAA District 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2817,18,2,439,West Ouachita,West Monroe,Chiefs,4A,LHSAA District 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2818,18,2,439,Wossman,Monroe,Wildcats,4A,LHSAA District 2 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+2819,18,2,440,LaGrange,Lake Charles,Gators,4A,LHSAA District 3 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+2820,18,2,440,Lake Charles College Prep,Lake Charles,Trailblazers,4A,LHSAA District 3 (4A),Red,Gold,#C8102E,#FFD700,TRUE
+2821,18,2,440,Leesville,Leesville,Wampus Cats,4A,LHSAA District 3 (4A),Gold,Black,#FFD700,#000000,TRUE
+2822,18,2,440,North Vermilion,Maurice,Patriots,4A,LHSAA District 3 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2823,18,2,440,Rayne,Rayne,Wolves,4A,LHSAA District 3 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+2824,18,2,441,Acadiana Renaissance Charter,Youngsville,Eagles,4A,LHSAA District 4 (4A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+2825,18,2,441,Lafayette Renaissance Charter Academy,Lafayette,Tigers,4A,LHSAA District 4 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+2826,18,2,441,Northside,Lafayette,Vikings,4A,LHSAA District 4 (4A),Red,Black,#C8102E,#000000,TRUE
+2827,18,2,441,Teurlings Catholic,Lafayette,Rebels,4A,LHSAA District 4 (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2828,18,2,441,Westgate,New Iberia,Tigers,4A,LHSAA District 4 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+2829,18,2,442,Beau Chene,Arnaudville,Gators,4A,LHSAA District 5 (4A),Navy Blue,Burnt Orange,#002D62,#BF5700,TRUE
+2830,18,2,442,Breaux Bridge,Breaux Bridge,Tigers,4A,LHSAA District 5 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2831,18,2,442,Carencro,Lafayette,Bears,4A,LHSAA District 5 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2832,18,2,442,Cecilia,Cecilia,Bulldogs,4A,LHSAA District 5 (4A),Green,Gold,#00843D,#FFD700,TRUE
+2833,18,2,442,Livonia,Livonia,Wildcats,4A,LHSAA District 5 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2834,18,2,442,Opelousas,Opelousas,Fighting Tigers,4A,LHSAA District 5 (4A),Orange,Black,#F56600,#000000,TRUE
+2835,18,2,443,Broadmoor,Baton Rouge,Buccaneers,4A,LHSAA District 6 (4A),Columbia Blue,Scarlet,#9BCBEB,#CC0022,TRUE
+2836,18,2,443,Brusly,Brusly,Panthers,4A,LHSAA District 6 (4A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+2837,18,2,443,Madison Prep,Baton Rouge,Chargers,4A,LHSAA District 6 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+2838,18,2,443,McKinley,Baton Rouge,Panthers,4A,LHSAA District 6 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+2839,18,2,443,Plaquemine,Plaquemine,Green Devils,4A,LHSAA District 6 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2840,18,2,443,Scotlandville,Baton Rouge,Hornets,4A,LHSAA District 6 (4A),Gold,Black,#FFD700,#000000,TRUE
+2841,18,2,443,St. Michael the Archangel,Baton Rouge,Warriors,4A,LHSAA District 6 (4A),Red,Gray,#C8102E,#808080,TRUE
+2842,18,2,443,Tara,Baton Rouge,Trojans,4A,LHSAA District 6 (4A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+2843,18,2,444,Archbishop Hannan,Covington,Hawks,4A,LHSAA District 7 (4A),Navy Blue,Crimson,#002D62,#9E1B32,TRUE
+2844,18,2,444,Franklinton,Franklinton,Demons,4A,LHSAA District 7 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+2845,18,2,444,Lakeshore,Mandeville,Titans,4A,LHSAA District 7 (4A),Black,Silver,#000000,#C0C0C0,TRUE
+2846,18,2,444,Pearl River,Pearl River,Rebels,4A,LHSAA District 7 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2847,18,2,444,Salmen,Slidell,Spartans,4A,LHSAA District 7 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2848,18,2,445,A.J. Ellender,Houma,Patriots,4A,LHSAA District 8 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2849,18,2,445,Assumption,Napoleonville,Mustangs,4A,LHSAA District 8 (4A),Red,Black,#C8102E,#000000,TRUE
+2850,18,2,445,E.D. White,Thibodaux,Cardinals,4A,LHSAA District 8 (4A),Red,Gray,#C8102E,#808080,TRUE
+2851,18,2,445,Morgan City,Morgan City,Tigers,4A,LHSAA District 8 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2852,18,2,445,South Lafourche,Galliano,Tarpons,4A,LHSAA District 8 (4A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+2853,18,2,445,South Terrebonne,Bourg,Gators,4A,LHSAA District 8 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2854,18,2,446,Abramson,New Orleans,Commodores,4A,LHSAA District 9 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2855,18,2,446,Eleanor McMain,New Orleans,Mustangs,4A,LHSAA District 9 (4A),Gold,Black,#FFD700,#000000,TRUE
+2856,18,2,446,George Washington Carver,New Orleans,Rams,4A,LHSAA District 9 (4A),Hunter Green,White,#1A3D24,#F3F5F4,TRUE
+2857,18,2,446,John F. Kennedy,New Orleans,Cougars,4A,LHSAA District 9 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+2858,18,2,446,McDonogh #35,New Orleans,Roneagles,4A,LHSAA District 9 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+2859,18,2,447,Archbishop Shaw,Marrero,Eagles,4A,LHSAA District 10 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2860,18,2,447,Belle Chasse,Belle Chasse,Fighting Cardinals,4A,LHSAA District 10 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2861,18,2,447,Kenner Discovery Health Science,Kenner,Swamp Owls,4A,LHSAA District 10 (4A),Navy Blue,Green,#316397,#74BD43,TRUE
+2862,18,2,447,The Willow School,New Orleans,Lions,4A,LHSAA District 10 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+2863,18,2,447,Young Audiences Charter,Gretna,Yaks,4A,LHSAA District 10 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+2864,18,3,448,Bastrop,Bastrop,Rams,3A,LHSAA District 1 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2865,18,3,448,Carroll,Monroe,Bulldogs,3A,LHSAA District 1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2866,18,3,448,Loyola College Prep,Shreveport,Flyers,3A,LHSAA District 1 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2867,18,3,448,North Webster,Springhill,Knights,3A,LHSAA District 1 (3A),Purple,Black,#582C83,#000000,TRUE
+2868,18,3,448,Sterlington,Sterlington,Panthers,3A,LHSAA District 1 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2869,18,3,449,Buckeye,Buckeye,Panthers,3A,LHSAA District 2 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2870,18,3,449,Bunkie,Bunkie,Panthers,3A,LHSAA District 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2871,18,3,449,Grant,Dry Prong,Cougars,3A,LHSAA District 2 (3A),Maroon,Gold,#800000,#FFD700,TRUE
+2872,18,3,449,Jena,Jena,Giants,3A,LHSAA District 2 (3A),Gold,Black,#FFD700,#000000,TRUE
+2873,18,3,449,Marksville,Marksville,Tigers,3A,LHSAA District 2 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+2874,18,3,450,Baker,Baker,Buffaloes,3A,LHSAA District 3 (3A),Red,Black,#C8102E,#000000,TRUE
+2875,18,3,450,DeRidder,DeRidder,Dragons,3A,LHSAA District 3 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2876,18,3,450,Iowa,Iowa,Yellowjackets,3A,LHSAA District 3 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+2877,18,3,450,Jennings,Jennings,Bulldogs,3A,LHSAA District 3 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+2878,18,3,450,South Beauregard,Longville,Golden Knights,3A,LHSAA District 3 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+2879,18,3,450,St. Louis Catholic,Lake Charles,Saints,3A,LHSAA District 3 (3A),Blue,Orange,#003DA5,#F56600,TRUE
+2880,18,3,450,Washington-Marion,Lake Charles,Chargin' Indians,3A,LHSAA District 3 (3A),Green,Gold,#00843D,#FFD700,TRUE
+2881,18,3,450,Westlake,Westlake,Rams,3A,LHSAA District 3 (3A),Orange,Black,#F56600,#000000,TRUE
+2882,18,3,451,Church Point,Church Point,Bears,3A,LHSAA District 4 (3A),Gold,Black,#FFD700,#000000,TRUE
+2883,18,3,451,Crowley,Crowley,Gent,3A,LHSAA District 4 (3A),Green,Gold,#00843D,#FFD700,TRUE
+2884,18,3,451,Eunice,Eunice,Btlng Bobcats,3A,LHSAA District 4 (3A),Green,White,#00843D,#FFFFFF,TRUE
+2885,18,3,451,Iota,Iota,Bulldogs,3A,LHSAA District 4 (3A),Maroon,Gold,#800000,#FFD700,TRUE
+2886,18,3,451,Mamou,Mamou,Demons,3A,LHSAA District 4 (3A),Green,White,#00843D,#FFFFFF,TRUE
+2887,18,3,451,Northwest,Opelousas,Raiders,3A,LHSAA District 4 (3A),Burgundy,Black,#800020,#000000,TRUE
+2888,18,3,451,Pine Prairie,Pine Prairie,Panthers,3A,LHSAA District 4 (3A),Orange,Black,#F56600,#000000,TRUE
+2889,18,3,451,Ville Platte,Ville Platte,Bulldogs,3A,LHSAA District 4 (3A),Purple,White,#582C83,#FFFFFF,TRUE
+2890,18,3,452,Abbeville,Abbeville,Fighting Wildcats,3A,LHSAA District 5 (3A),Red,Gray,#C8102E,#808080,TRUE
+2891,18,3,452,Erath,Erath,Bobcats,3A,LHSAA District 5 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2892,18,3,452,Kaplan,Kaplan,Pirates,3A,LHSAA District 5 (3A),Gold,Black,#FFD700,#000000,TRUE
+2893,18,3,452,St. Martinville,St. Martinville,Tigers,3A,LHSAA District 5 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+2894,18,3,453,Belaire,Baton Rouge,Bengals,3A,LHSAA District 6 (3A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+2895,18,3,453,Glen Oaks,Baton Rouge,Panthers,3A,LHSAA District 6 (3A),Red,Black,#C8102E,#000000,TRUE
+2896,18,3,453,Helix Mentorship Academy,Baton Rouge,Sharks,3A,LHSAA District 6 (3A),Kelly Green,Carolina Blue,#00843D,#7BAFD4,TRUE
+2897,18,3,453,Istrouma,Baton Rouge,Indians,3A,LHSAA District 6 (3A),Cardinal,Gray,#9D2235,#808080,TRUE
+2898,18,3,454,Collegiate Baton Rouge,Baton Rouge,Dolphins,3A,LHSAA District 7 (3A),Navy Blue,Teal,#002D62,#008C95,TRUE
+2899,18,3,454,Parkview Baptist,Baton Rouge,Eagles,3A,LHSAA District 7 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2900,18,3,454,Port Allen,Port Allen,Pelicans,3A,LHSAA District 7 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2901,18,3,454,University Lab,Baton Rouge,Cubs,3A,LHSAA District 7 (3A),Gold,Black,#FFD700,#000000,TRUE
+2902,18,3,454,West Feliciana,St. Francisville,Saints,3A,LHSAA District 7 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2903,18,3,455,Albany,Albany,Hornets,3A,LHSAA District 8 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+2904,18,3,455,Bogalusa,Bogalusa,Lumberjacks,3A,LHSAA District 8 (3A),Gold,Black,#FFD700,#000000,TRUE
+2905,18,3,455,Jewel Sumner,Kentwood,Cowboys,3A,LHSAA District 8 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2906,18,3,455,Loranger,Loranger,Wolves,3A,LHSAA District 8 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2907,18,3,455,Pope John Paul II,Slidell,Jaguars,3A,LHSAA District 8 (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2908,18,3,456,Berwick,Berwick,Panthers,3A,LHSAA District 9 (3A),Gold,Black,#FFD700,#000000,TRUE
+2909,18,3,456,Lutcher,Lutcher,Bulldogs,3A,LHSAA District 9 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+2910,18,3,456,Patterson,Patterson,Lumberjacks,3A,LHSAA District 9 (3A),Red,Black,#C8102E,#000000,TRUE
+2911,18,3,456,St. Charles,LaPlace,Comets,3A,LHSAA District 9 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2912,18,3,456,St. James,St. James,Wildcats,3A,LHSAA District 9 (3A),Gold,Black,#FFD700,#000000,TRUE
+2913,18,3,456,Vandebilt Catholic,Houma,Terriers,3A,LHSAA District 9 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2914,18,3,457,Booker T. Washington (New Orleans),New Orleans,Lions,3A,LHSAA District 10 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2915,18,3,457,De La Salle,New Orleans,Cavaliers,3A,LHSAA District 10 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+2916,18,3,457,Haynes Academy,Metairie,Yellow Jackets,3A,LHSAA District 10 (3A),Yellow,Black,#FFCD00,#000000,TRUE
+2917,18,3,457,Morris Jeff,New Orleans,Pelicans,3A,LHSAA District 10 (3A),Purple,Green,#582C83,#00843D,TRUE
+2918,18,3,457,Sarah T. Reed,New Orleans,Olympians,3A,LHSAA District 10 (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2919,18,3,458,Jefferson Rise Charter,Harvey,Blazers,3A,LHSAA District 11 (3A),Red,Black,#C8102E,#000000,TRUE
+2920,18,3,458,Lord Beaconsfield Landry,New Orleans,Buccaneers,3A,LHSAA District 11 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2921,18,3,458,Patrick F. Taylor Science and Technology Academy,Westwego,Tigers,3A,LHSAA District 11 (3A),Royal Blue,Gray,#0033A0,#808080,TRUE
+2922,18,3,458,Sophie B. Wright,New Orleans,Warriors,3A,LHSAA District 11 (3A),Teal,Gold,#008C95,#FFD700,TRUE
+2923,18,3,458,Thomas Jefferson,Gretna,Jaguars,3A,LHSAA District 11 (3A),Blue,Black,#003DA5,#000000,TRUE
+2924,18,3,458,Walter L. Cohen,New Orleans,Green Hornets,3A,LHSAA District 11 (3A),Green,White,#00843D,#FFFFFF,TRUE
+2925,18,4,459,Calvary Baptist,Shreveport,Cavaliers,2A,LHSAA District 1 (2A),Green,Gold,#00843D,#FFD700,TRUE
+2926,18,4,459,Green Oaks,Shreveport,Giants,2A,LHSAA District 1 (2A),Green,Gold,#00843D,#FFD700,TRUE
+2927,18,4,459,Homer,Homer,Pelicans,2A,LHSAA District 1 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+2928,18,4,459,Magnolia School of Excellence,Shreveport,Mariners,2A,LHSAA District 1 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2929,18,4,459,North Caddo,Vivian,Titans,2A,LHSAA District 1 (2A),Red,Black,#C8102E,#000000,TRUE
+2930,18,4,460,Beekman Charter,Bastrop,Tigers,2A,LHSAA District 2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+2931,18,4,460,Caldwell Parish,Columbia,Spartans,2A,LHSAA District 2 (2A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+2932,18,4,460,D'Arbonne Woods Charter,Farmerville,Timberwolves,2A,LHSAA District 2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+2933,18,4,460,Oak Grove,Oak Grove,Tigers,2A,LHSAA District 2 (2A),Old Gold,Black,#CFB53B,#000000,TRUE
+2934,18,4,460,Richwood,Monroe,Rams,2A,LHSAA District 2 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2935,18,4,460,Union Parish,Farmerville,Farmers,2A,LHSAA District 2 (2A),Orange,Black,#F56600,#000000,TRUE
+2936,18,4,461,Delhi Charter,Delhi,Gators,2A,LHSAA District 3 (2A),Blue,Orange,#003DA5,#F56600,TRUE
+2937,18,4,461,Ferriday,Ferriday,Trojans,2A,LHSAA District 3 (2A),Gold,Black,#FFD700,#000000,TRUE
+2938,18,4,461,Madison,Tallulah,Jaguars,2A,LHSAA District 3 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+2939,18,4,461,Mangham,Mangham,Dragons,2A,LHSAA District 3 (2A),Purple,White,#582C83,#FFFFFF,TRUE
+2940,18,4,461,Rayville,Rayville,Hornets,2A,LHSAA District 3 (2A),Green,Gold,#00843D,#FFD700,TRUE
+2941,18,4,461,Vidalia,Vidalia,Vikings,2A,LHSAA District 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2942,18,4,462,Lakeside,Sibley,Warriors,2A,LHSAA District 4 (2A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+2943,18,4,462,Mansfield,Mansfield,Wolverines,2A,LHSAA District 4 (2A),Forest Green,White,#006341,#FFFFFF,TRUE
+2944,18,4,462,Many,Many,Tigers,2A,LHSAA District 4 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2945,18,4,462,Red River,Coushatta,Bulldogs,2A,LHSAA District 4 (2A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+2946,18,4,462,Winnfield,Winnfield,Tigers,2A,LHSAA District 4 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2947,18,4,463,DeQuincy,DeQuincy,Tigers,2A,LHSAA District 5 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2948,18,4,463,East Beauregard,DeRidder,Trojans,2A,LHSAA District 5 (2A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+2949,18,4,463,Pickering,Leesville,Red Devils,2A,LHSAA District 5 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2950,18,4,463,Rosepine,Rosepine,Eagles,2A,LHSAA District 5 (2A),Purple,Black,#582C83,#000000,TRUE
+2951,18,4,463,Vinton,Vinton,Lions,2A,LHSAA District 5 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+2952,18,4,464,Avoyelles,Moreauville,Mustangs,2A,LHSAA District 6 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+2953,18,4,464,Holy Savior Menard,Alexandria,Eagles,2A,LHSAA District 6 (2A),Green,Yellow,#00843D,#FFCD00,TRUE
+2954,18,4,464,Oakdale,Oakdale,Warriors,2A,LHSAA District 6 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+2955,18,4,464,Port Barre,Port Barre,Red Devils,2A,LHSAA District 6 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2956,18,4,465,Basile,Ville Platte,Bearcats,2A,LHSAA District 7 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2957,18,4,465,Kinder,Kinder,Yellowjackets,2A,LHSAA District 7 (2A),Gold,Black,#FFD700,#000000,TRUE
+2958,18,4,465,Lake Arthur,Lake Arthur,Tigers,2A,LHSAA District 7 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2959,18,4,465,Notre Dame,Crowley,Pioneers,2A,LHSAA District 7 (2A),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+2960,18,4,465,Welsh,Welsh,Greyhounds,2A,LHSAA District 7 (2A),Red,Black,#C8102E,#000000,TRUE
+2961,18,4,466,Catholic (New Iberia),New Iberia,Panthers,2A,LHSAA District 8 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2962,18,4,466,Delcambre,Delcambre,Panthers,2A,LHSAA District 8 (2A),Orange,Black,#F56600,#000000,TRUE
+2963,18,4,466,Franklin,Franklin,Hornets,2A,LHSAA District 8 (2A),Yellow,Black,#FFCD00,#000000,TRUE
+2964,18,4,466,Lafayette Christian,Lafayette,Knights,2A,LHSAA District 8 (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2965,18,4,466,Loreauville,Loreauville,Tigers,2A,LHSAA District 8 (2A),Gold,Black,#FFD700,#000000,TRUE
+2966,18,4,466,West St. Mary,Baldwin,Wolfpack,2A,LHSAA District 8 (2A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+2967,18,4,467,Donaldsonville,Donaldsonville,Tigers,2A,LHSAA District 9 (2A),Red,Black,#C8102E,#000000,TRUE
+2968,18,4,467,Dunham,Baton Rouge,Tigers,2A,LHSAA District 9 (2A),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+2969,18,4,467,Episcopal,Baton Rouge,Knights,2A,LHSAA District 9 (2A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2970,18,4,467,Northeast,Pride,Vikings,2A,LHSAA District 9 (2A),Royal Blue,Gray,#0033A0,#808080,TRUE
+2971,18,4,467,Slaughter Community Charter,Slaughter,Knights,2A,LHSAA District 9 (2A),Red,Gray,#C8102E,#808080,TRUE
+2972,18,4,467,Springfield,Springfield,Bulldogs,2A,LHSAA District 9 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2973,18,4,468,Amite,Amite,Warriors,2A,LHSAA District 10 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+2974,18,4,468,Independence,Independence,Tigers,2A,LHSAA District 10 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+2975,18,4,468,Northlake Christian,Covington,Wolverines,2A,LHSAA District 10 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+2976,18,4,468,Pine,Franklinton,Raiders,2A,LHSAA District 10 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2977,18,4,468,St. Helena College and Career Academy,Greensburg,Hawks,2A,LHSAA District 10 (2A),Gold,Black,#FFD700,#000000,TRUE
+2978,18,4,468,St. Thomas Aquinas,Hammond,Falcons,2A,LHSAA District 10 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+2979,18,4,469,Covenant Christian,Houma,Lions,2A,LHSAA District 11 (2A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+2980,18,4,469,Fisher,Lafitte,Gators,2A,LHSAA District 11 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+2981,18,4,469,Houma Christian,Houma,Warriors,2A,LHSAA District 11 (2A),Orange,Navy Blue,#F56600,#002D62,TRUE
+2982,18,4,469,Isidore Newman,New Orleans,Greenies,2A,LHSAA District 11 (2A),Green,White,#00843D,#FFFFFF,TRUE
+2983,18,4,469,Metairie Park Country Day,Metairie,Cajuns,2A,LHSAA District 11 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+2984,18,5,470,Arcadia,Arcadia,Hornets,1A,LHSAA District 1 (1A),Gold,Black,#FFD700,#000000,TRUE
+2985,18,5,470,Cedar Creek,Ruston,Cougars,1A,LHSAA District 1 (1A),Forest Green,Gold,#006341,#FFD700,TRUE
+2986,18,5,470,Glenbrook,Minden,Apaches,1A,LHSAA District 1 (1A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+2987,18,5,470,Haynesville,Haynesville,Gldn Tornado,1A,LHSAA District 1 (1A),Gold,Black,#FFD700,#000000,TRUE
+2988,18,5,470,Lincoln Preparatory School,Grambling,Panthers,1A,LHSAA District 1 (1A),Forest Green,Black,#006341,#000000,TRUE
+2989,18,5,470,Plain Dealing,Plain Dealing,Lions,1A,LHSAA District 1 (1A),Red,Black,#C8102E,#000000,TRUE
+2990,18,5,471,Delhi,Delhi,Bears,1A,LHSAA District 2 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2991,18,5,471,General Trass,Lake Providence,Panthers,1A,LHSAA District 2 (1A),Blue,Red,#003DA5,#C8102E,TRUE
+2992,18,5,471,Ouachita Christian,Monroe,Eagles,1A,LHSAA District 2 (1A),Green,Gold,#00843D,#FFD700,TRUE
+2993,18,5,471,St. Frederick,Monroe,Warriors,1A,LHSAA District 2 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2994,18,5,472,Jonesboro-Hodge,Jonesboro,Tigers,1A,LHSAA District 3 (1A),Red,Blue,#C8102E,#003DA5,TRUE
+2995,18,5,472,Lakeview,Campti,Gators,1A,LHSAA District 3 (1A),Forest Green,White,#006341,#FFFFFF,TRUE
+2996,18,5,472,Logansport,Logansport,Tigers,1A,LHSAA District 3 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+2997,18,5,472,Montgomery,Montgomery,Tigers,1A,LHSAA District 3 (1A),Purple,White,#582C83,#FFFFFF,TRUE
+2998,18,5,472,Ringgold,Ringgold,Redskins,1A,LHSAA District 3 (1A),Scarlet,Royal Blue,#CC0022,#0033A0,TRUE
+2999,18,5,472,St. Mary's,Natchitoches,Tigers,1A,LHSAA District 3 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3000,18,5,473,Block,Jonesville,Bears,1A,LHSAA District 4 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+3001,18,5,473,Bolton Academy,Alexandria,Bears,1A,LHSAA District 4 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+3002,18,5,473,Delta Charter,Ferriday,Storm,1A,LHSAA District 4 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+3003,18,5,473,LaSalle,Olla,Tigers,1A,LHSAA District 4 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+3004,18,5,473,Northwood (Lena),Lena,Gators,1A,LHSAA District 4 (1A),Blue,Red,#003DA5,#C8102E,TRUE
+3005,18,5,474,Elton,Elton,Indians,1A,LHSAA District 5 (1A),Maroon,Gold,#800000,#FFD700,TRUE
+3006,18,5,474,Grand Lake,Lake Charles,Hornets,1A,LHSAA District 5 (1A),Maroon,Gold,#800000,#FFD700,TRUE
+3007,18,5,474,Merryville,Merryville,Panthers,1A,LHSAA District 5 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+3008,18,5,474,Oberlin,Oberlin,Fightin Tigers,1A,LHSAA District 5 (1A),Purple,Yellow,#582C83,#FFCD00,TRUE
+3009,18,5,475,Berchmans Academy,Grand Coteau,Saints,1A,LHSAA District 6 (1A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3010,18,5,475,JS Clark Leadership Academy,Opelousas,Bulldogs,1A,LHSAA District 6 (1A),Maroon,Gold,#800000,#FFD700,TRUE
+3011,18,5,475,North Central,Lebeau,Hurricanes,1A,LHSAA District 6 (1A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3012,18,5,475,Opelousas Catholic,Opelousas,Vikings,1A,LHSAA District 6 (1A),Purple,White,#582C83,#FFFFFF,TRUE
+3013,18,5,475,Sacred Heart,Ville Platte,Trojans,1A,LHSAA District 6 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+3014,18,5,475,St. Edmund,Eunice,Bluejays,1A,LHSAA District 6 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3015,18,5,475,Westminster Christian,Opelousas,Crusaders,1A,LHSAA District 6 (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3016,18,5,476,Acadiana Christian,New Iberia,Lions,1A,LHSAA District 7 (1A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3017,18,5,476,Ascension Episcopal,Lafayette,Blue Gators,1A,LHSAA District 7 (1A),Light Blue,Navy Blue,#ADD8E6,#002D62,TRUE
+3018,18,5,476,Centerville,Centerville,Bulldogs,1A,LHSAA District 7 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+3019,18,5,476,Central Catholic,Morgan City,Eagles,1A,LHSAA District 7 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+3020,18,5,476,Gueydan,Gueydan,Bears,1A,LHSAA District 7 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+3021,18,5,476,Hanson Memorial,Franklin,Tigers,1A,LHSAA District 7 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+3022,18,5,476,Highland Baptist,New Iberia,Bears,1A,LHSAA District 7 (1A),Green,Gold,#00843D,#FFD700,TRUE
+3023,18,5,476,Jeanerette,Jeanerette,Tigers,1A,LHSAA District 7 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+3024,18,5,476,Vermilion Catholic,Abbeville,Screaming Eagles,1A,LHSAA District 7 (1A),Maroon,Gray,#800000,#808080,TRUE
+3025,18,5,476,Westminster Christian - Lafayette,Lafayette,Chargers,1A,LHSAA District 7 (1A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+3026,18,5,477,Capitol,Baton Rouge,Golden Lions,1A,LHSAA District 8 (1A),Scarlet,Old Gold,#CC0022,#CFB53B,TRUE
+3027,18,5,477,East Iberville,St. Gabriel,Tigers,1A,LHSAA District 8 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+3028,18,5,477,North Iberville,Rosedale,Bears,1A,LHSAA District 8 (1A),Green,Yellow,#00843D,#FFCD00,TRUE
+3029,18,5,477,Southern Lab,Baton Rouge,Kittens,1A,LHSAA District 8 (1A),Green,Gold,#00843D,#FFD700,TRUE
+3030,18,5,477,St. John,Plaquemine,Eagles,1A,LHSAA District 8 (1A),Old Gold,Navy Blue,#CFB53B,#002D62,TRUE
+3031,18,5,477,Thrive Academy,Baton Rouge,Bulldogs,1A,LHSAA District 8 (1A),Orange,Green,#F56600,#00843D,TRUE
+3032,18,5,477,White Castle,White Castle,Bulldogs,1A,LHSAA District 8 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+3033,18,5,478,Catholic (Pointe Coupee),New Roads,Green Hornets,1A,LHSAA District 9 (1A),Green,White,#00843D,#FFFFFF,TRUE
+3034,18,5,478,Central Private,Central,RedHawks,1A,LHSAA District 9 (1A),Red,Gray,#C8102E,#808080,TRUE
+3035,18,5,478,East Feliciana,Jackson,Tigers,1A,LHSAA District 9 (1A),Orange,Black,#F56600,#000000,TRUE
+3036,18,5,478,Kentwood,Kentwood,Kangaroos,1A,LHSAA District 9 (1A),Orange,Blue,#F56600,#003DA5,TRUE
+3037,18,5,478,Varnado,Angie,Wildcats,1A,LHSAA District 9 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3038,18,5,479,Ascension Catholic,Donaldsonville,Bulldogs,1A,LHSAA District 10 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+3039,18,5,479,Ascension Christian,Gonzales,Lions,1A,LHSAA District 10 (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3040,18,5,479,Riverside Academy,Reserve,Rebels,1A,LHSAA District 10 (1A),Red,Blue,#C8102E,#003DA5,TRUE
+3041,18,5,479,South Plaquemines,Port Sulphur,Hurricanes,1A,LHSAA District 10 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+3042,18,5,479,St. Martin's Episcopal,Metairie,Saints,1A,LHSAA District 10 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+3043,18,5,479,West St. John,Edgard,Rams,1A,LHSAA District 10 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3044,18,6,480,Riverfield Academy,Rayville,Raiders,MAIS-3A,MAIS District 3 (MAIS-3A),Red,White,#C8102E,#FFFFFF,TRUE
+3045,18,6,481,Bowling Green,Franklinton,Buccaneers,MAIS-3A,MAIS District 5 (MAIS-3A),Green,Gold,#008000,#FFD700,TRUE
+3046,18,6,481,Silliman Institute,Clinton,Wildcats,MAIS-3A,MAIS District 5 (MAIS-3A),Green,Gold,#00843D,#FFD700,TRUE
+3047,18,7,482,Oak Forest Academy,Amite,Yellowjackets,MAIS-4A,MAIS District 3 (MAIS-4A),Tan,Black,#A08B60,#000000,TRUE

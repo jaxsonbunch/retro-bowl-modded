@@ -1,0 +1,68 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12276,26,1,2870,Browning,Browning,Runnin Indians,A,MHSA A - Central (A),Red,Black,#C8102E,#000000,TRUE
+12277,26,1,2870,East Helena,East Helena,Vigilantes,A,MHSA A - Central (A),Navy Blue,Gray,#002D62,#808080,TRUE
+12278,26,1,2870,Fergus,Lewistown,Golden Eagles,A,MHSA A - Central (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12279,26,1,2870,Havre,Havre,Blue Ponies,A,MHSA A - Central (A),Blue,White,#003DA5,#FFFFFF,TRUE
+12280,26,1,2870,Laurel,Laurel,Locomotives,A,MHSA A - Central (A),Purple,Gold,#582C83,#FFD700,TRUE
+12281,26,1,2870,Park,Livingston,Rangers,A,MHSA A - Central (A),Purple,Gold,#582C83,#FFD700,TRUE
+12282,26,1,2871,Billings Central Catholic,Billings,Rams,A,MHSA A - East (A),Hunter Green,White,#154734,#FFFFFF,TRUE
+12283,26,1,2871,Custer County,Miles City,Cowboys,A,MHSA A - East (A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12284,26,1,2871,Dawson County,Glendive,Red Devils,A,MHSA A - East (A),Red,White,#C8102E,#FFFFFF,TRUE
+12285,26,1,2871,Hardin,Hardin,Bulldogs,A,MHSA A - East (A),Orange,Black,#F56600,#000000,TRUE
+12286,26,1,2871,Lockwood,Billings,LIONS,A,MHSA A - East (A),Red,Gray,#C8102E,#808080,TRUE
+12287,26,1,2871,Sidney,Sidney,Eagles,A,MHSA A - East (A),Maroon,White,#800000,#FFFFFF,TRUE
+12288,26,1,2872,Bigfork,Bigfork,Vikings and Valkyries,A,MHSA A - Northwest (A),Blue,Scarlet,#003DA5,#CC0022,TRUE
+12289,26,1,2872,Columbia Falls,Columbia Falls,Wildcats,A,MHSA A - Northwest (A),Blue,White,#003DA5,#FFFFFF,TRUE
+12290,26,1,2872,Libby,Libby,Loggers,A,MHSA A - Northwest (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12291,26,1,2872,Polson,Polson,Pirates,A,MHSA A - Northwest (A),Purple,Gold,#582C83,#FFD700,TRUE
+12292,26,1,2872,Ronan,Ronan,Chiefs,A,MHSA A - Northwest (A),Orange,Black,#F56600,#000000,TRUE
+12293,26,1,2872,Whitefish,Whitefish,Bulldogs,A,MHSA A - Northwest (A),Green,Gold,#00843D,#FFD700,TRUE
+12294,26,1,2873,Beaverhead County,Dillon,Beavers,A,MHSA A - Southwest (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12295,26,1,2873,Butte Central Catholic,Butte,Maroons,A,MHSA A - Southwest (A),Maroon,White,#800000,#FFFFFF,TRUE
+12296,26,1,2873,Corvallis,Corvallis,Blue Devils,A,MHSA A - Southwest (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12297,26,1,2873,Frenchtown,Frenchtown,Broncs,A,MHSA A - Southwest (A),Black,Silver,#000000,#C0C0C0,TRUE
+12298,26,1,2873,Hamilton,Hamilton,Broncs,A,MHSA A - Southwest (A),Red,White,#C8102E,#FFFFFF,TRUE
+12299,26,1,2873,Stevensville,Stevensville,Yellowjackets,A,MHSA A - Southwest (A),Yellow,Black,#FFCD00,#000000,TRUE
+12300,26,2,2874,Belgrade,Belgrade,Panthers,AA,MHSA AA - Eastern (AA),Green,White,#00843D,#FFFFFF,TRUE
+12301,26,2,2874,Billings Senior,Billings,Broncs,AA,MHSA AA - Eastern (AA),Orange,Black,#F56600,#000000,TRUE
+12302,26,2,2874,Billings West,Billings,Golden Bears,AA,MHSA AA - Eastern (AA),Gold,Black,#FFD700,#000000,TRUE
+12303,26,2,2874,Bozeman,Bozeman,Hawks,AA,MHSA AA - Eastern (AA),Red,Black,#C8102E,#000000,TRUE
+12304,26,2,2874,Gallatin,Bozeman,Raptors,AA,MHSA AA - Eastern (AA),Royal Blue,Black,#0033A0,#000000,TRUE
+12305,26,2,2874,Great Falls,Great Falls,Bison,AA,MHSA AA - Eastern (AA),Blue,Columbia Blue,#003DA5,#9BCBEB,TRUE
+12306,26,2,2874,Russell,Great Falls,Rustlers,AA,MHSA AA - Eastern (AA),Green,Gold,#00843D,#FFD700,TRUE
+12307,26,2,2874,Skyview,Billings,Falcons,AA,MHSA AA - Eastern (AA),Blue,Silver,#003DA5,#C0C0C0,TRUE
+12308,26,2,2875,Big Sky,Missoula,Eagles,AA,MHSA AA - Western (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+12309,26,2,2875,Butte,Butte,Bulldogs,AA,MHSA AA - Western (AA),Purple,White,#582C83,#FFFFFF,TRUE
+12310,26,2,2875,Capital,Helena,Bruins,AA,MHSA AA - Western (AA),Brown,Gold,#5C4033,#FFD700,TRUE
+12311,26,2,2875,Flathead,Kalispell,Braves,AA,MHSA AA - Western (AA),Orange,Black,#F56600,#000000,TRUE
+12312,26,2,2875,Glacier,Kalispell,Wolfpack,AA,MHSA AA - Western (AA),Navy Blue,Green,#002D62,#00843D,TRUE
+12313,26,2,2875,Helena,Helena,Bengals,AA,MHSA AA - Western (AA),Cardinal,White,#9D2235,#FFFFFF,TRUE
+12314,26,2,2875,Hellgate,Missoula,Knights,AA,MHSA AA - Western (AA),Red,Gold,#C8102E,#FFD700,TRUE
+12315,26,2,2875,Sentinel,Missoula,Spartans,AA,MHSA AA - Western (AA),Purple,Gold,#582C83,#FFD700,TRUE
+12316,26,3,2876,Baker,Baker,Spartans,B,MHSA B - East (B),Maroon,Gold,#800000,#FFD700,TRUE
+12317,26,3,2876,Colstrip,Colstrip,Colts,B,MHSA B - East (B),Green,Gold,#00843D,#FFD700,TRUE
+12318,26,3,2876,Huntley Project,Worden,Red Devils,B,MHSA B - East (B),Red,Black,#C8102E,#000000,TRUE
+12319,26,3,2876,Joliet,Joliet,J Hawks,B,MHSA B - East (B),Kelly Green,White,#00843D,#FFFFFF,TRUE
+12320,26,3,2876,Red Lodge/Belfry/Roberts,Red Lodge,Rams,B,MHSA B - East (B),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12321,26,3,2876,Roundup,Roundup,Panthers,B,MHSA B - East (B),Maroon,White,#800000,#FFFFFF,TRUE
+12322,26,3,2876,Shepherd,Shepherd,Mustangs,B,MHSA B - East (B),Blue,Gold,#003DA5,#FFD700,TRUE
+12323,26,3,2877,Conrad,Conrad,Girls Cowboys,B,MHSA B - North (B),Red,White,#C8102E,#FFFFFF,TRUE
+12324,26,3,2877,Cut Bank,Cut Bank,Wolves,B,MHSA B - North (B),Purple,Gold,#582C83,#FFD700,TRUE
+12325,26,3,2877,Fairfield/Augusta,Fairfield,Eagles,B,MHSA B - North (B),Blue,White,#003DA5,#FFFFFF,TRUE
+12326,26,3,2877,Glasgow/Hinsdale/Nashua,Glasgow,Scotties,B,MHSA B - North (B),Red,White,#C8102E,#FFFFFF,TRUE
+12327,26,3,2877,Malta/Whitewater/Saco/Dodson,Malta,Mustangs,B,MHSA B - North (B),Blue,White,#003DA5,#FFFFFF,TRUE
+12328,26,3,2877,Shelby,Shelby,Coyotes,B,MHSA B - North (B),Maroon,Gold,#800000,#FFD700,TRUE
+12329,26,3,2877,Wolf Point/Frazer/Lustre Christian,Wolf Point,Wolves,B,MHSA B - North (B),Maroon,White,#800000,#FFFFFF,TRUE
+12330,26,3,2878,Broadwater,Townsend,Bulldogs,B,MHSA B - South (B),Blue,White,#003DA5,#FFFFFF,TRUE
+12331,26,3,2878,Columbus,Columbus,Cougars,B,MHSA B - South (B),Green,White,#00843D,#FFFFFF,TRUE
+12332,26,3,2878,Jefferson,Boulder,Panthers,B,MHSA B - South (B),Purple,Gold,#582C83,#FFD700,TRUE
+12333,26,3,2878,Manhattan,Manhattan,Tigers,B,MHSA B - South (B),Orange,Black,#F56600,#000000,TRUE
+12334,26,3,2878,Sweet Grass County,Big Timber,Sheepherders,B,MHSA B - South (B),Blue,White,#003DA5,#FFFFFF,TRUE
+12335,26,3,2878,Three Forks,Three Forks,Wolves,B,MHSA B - South (B),Red,White,#C8102E,#FFFFFF,TRUE
+12336,26,3,2878,Whitehall/Harrison/Willow Creek,Whitehall,Trojans,B,MHSA B - South (B),Purple,Gold,#582C83,#FFD700,TRUE
+12337,26,3,2879,Anaconda,Anaconda,Copperheads,B,MHSA B - West (B),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12338,26,3,2879,Florence-Carlton,Florence,Falcons,B,MHSA B - West (B),Maroon,Gold,#800000,#FFD700,TRUE
+12339,26,3,2879,Lincoln County,Eureka,Lions,B,MHSA B - West (B),Orange,Black,#F56600,#000000,TRUE
+12340,26,3,2879,Loyola-Sacred Heart,Missoula,Rams,B,MHSA B - West (B),Blue,Red,#003DA5,#C8102E,TRUE
+12341,26,3,2879,Powell County,Deer Lodge,Wardens,B,MHSA B - West (B),Blue,Gold,#003DA5,#FFD700,TRUE
+12342,26,3,2879,Thompson Falls,Thompson Falls,Blue Hawks,B,MHSA B - West (B),Blue,Gold,#003DA5,#FFD700,TRUE

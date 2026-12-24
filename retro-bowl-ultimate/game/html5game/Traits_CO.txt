@@ -1,0 +1,17 @@
+uid	name
+1	Leader
+2	Hard Worker
+3	Film Junkie
+4	Competitor
+5	Team Player
+6	Quiet
+7	Confident
+8	Coachable
+9	Tough
+10	Clutch
+11	Showman
+12	Student
+13	Loyal
+14	Hot Head
+15	Easygoing
+16	Perfectionist

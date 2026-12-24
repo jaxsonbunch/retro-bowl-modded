@@ -1,0 +1,30 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+7349,45,1,1500,Bellows Free Academy,St. Albans,Bobwhites,Division I,VPA VIFL (Division I),Green,Gold,#00843D,#FFD700,TRUE
+7350,45,1,1500,Burlington/South Burlington,Burlington,SeaWolves,Division I,VPA VIFL (Division I),Light Blue,Silver,#ADD8E6,#C0C0C0,TRUE
+7351,45,1,1500,Burr & Burton,Manchester,Bulldogs,Division I,VPA VIFL (Division I),Green,Gold,#00843D,#FFD700,TRUE
+7352,45,1,1500,Champlain Valley Union,Hinesburg,The Redhawks,Division I,VPA VIFL (Division I),Red,Black,#C8102E,#000000,TRUE
+7353,45,1,1500,Essex,Essex Junction,Hornets,Division I,VPA VIFL (Division I),Blue,Gold,#003DA5,#FFD700,TRUE
+7354,45,1,1500,Middlebury,Middlebury,Tigers,Division I,VPA VIFL (Division I),Orange,Black,#F56600,#000000,TRUE
+7355,45,1,1500,Mount Anthony,Bennington,Patriots,Division I,VPA VIFL (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+7356,45,1,1500,Mt. Mansfield,Jericho,Cougars,Division I,VPA VIFL (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+7357,45,1,1500,Rutland,Rutland,Ravens,Division I,VPA VIFL (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+7358,45,1,1500,St. Johnsbury Academy,St. Johnsbury,Hilltoppers,Division I,VPA VIFL (Division I),Green,White,#00843D,#FFFFFF,TRUE
+7359,45,2,1501,Brattleboro,Brattleboro,Bears,Division II,VPA VIFL (Division II),Purple,White,#582C83,#FFFFFF,TRUE
+7360,45,2,1501,Colchester,Colchester,Lakers,Division II,VPA VIFL (Division II),Blue,Green,#003DA5,#00843D,TRUE
+7361,45,2,1501,Fair Haven,Fair Haven,Slaters,Division II,VPA VIFL (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7362,45,2,1501,Hartford,White River Junction,Hurricanes,Division II,VPA VIFL (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7363,45,2,1501,Lyndon Institute,Lyndon Center,Vikings,Division II,VPA VIFL (Division II),Maroon,White,#800000,#FFFFFF,TRUE
+7364,45,2,1501,North Country Union,Newport,Falcons,Division II,VPA VIFL (Division II),Maroon,Columbia Blue,#800000,#9BCBEB,TRUE
+7365,45,2,1501,Rice Memorial,South Burlington,Green Knights,Division II,VPA VIFL (Division II),Green,White,#00843D,#FFFFFF,TRUE
+7366,45,2,1501,Spaulding,Barre,Crimson Tide,Division II,VPA VIFL (Division II),Scarlet,Purple,#CC0022,#582C83,TRUE
+7367,45,2,1501,U-32,Montpelier,Raiders,Division II,VPA VIFL (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7368,45,3,1502,Bellows Falls,Bellows Falls,Terriers,Division III,VPA VIFL (Division III),Purple,White,#582C83,#FFFFFF,TRUE
+7369,45,3,1502,Bellows Free Academy/Lamoille,Fairfax,Bullets/Lancers,Division III,VPA VIFL (Division III),Maroon,White,#800000,#FFFFFF,TRUE
+7370,45,3,1502,Mill River,North Clarendon,Minutemen,Division III,VPA VIFL (Division III),Red,Blue,#C8102E,#003DA5,TRUE
+7371,45,3,1502,Milton,Milton,Yellowjackets,Division III,VPA VIFL (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+7372,45,3,1502,Missisquoi Valley,Swanton,Thunderbirds,Division III,VPA VIFL (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+7373,45,3,1502,Mt. Abraham,Bristol,Eagles,Division III,VPA VIFL (Division III),Maroon,White,#800000,#FFFFFF,TRUE
+7374,45,3,1502,Otter Valley,Brandon,Otters,Division III,VPA VIFL (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+7375,45,3,1502,Springfield,Springfield,Cosmos,Division III,VPA VIFL (Division III),Green,White,#00843D,#FFFFFF,TRUE
+7376,45,3,1502,Windsor,Windsor,Yellowjackets,Division III,VPA VIFL (Division III),Hunter Green,Old Gold,#154734,#CFB53B,TRUE
+7377,45,3,1502,Woodstock,Woodstock,Wasps,Division III,VPA VIFL (Division III),Green,White,#00843D,#FFFFFF,TRUE

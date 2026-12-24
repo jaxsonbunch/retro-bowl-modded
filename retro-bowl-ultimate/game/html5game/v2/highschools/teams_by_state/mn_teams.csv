@@ -1,0 +1,290 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12611,23,1,2919,Otter Tail Central co-op [Battle Lake/Henning],Battle Lake,Bulldogs,A,MSHSL Mid Northwest - Central (A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+12612,23,1,2920,Cass Lake-Bena/Bug-O-Nay-Ge-Shig,Cass Lake,Panthers,A,MSHSL Mid Northwest - North Central (A),Maroon,Gray,#800000,#808080,TRUE
+12613,23,1,2920,Park Christian/Synstelien HomeSchool/Pettys HomeSchool,Moorhead,Falcons,A,MSHSL Mid Northwest - North Central (A),Royal Blue,Scarlet,#000080,#FF0000,TRUE
+12614,23,1,2921,Polk County West [Climax/Fisher],Climax,Knights,A,MSHSL Mid Northwest - Valley Plains West (A),Black,Silver,#000000,#C0C0C0,TRUE
+12615,23,1,2921,Red Lake County Central/Red Lake Falls,Oklee,Rebels,A,MSHSL Mid Northwest - Valley Plains West (A),Red,Black,#C8102E,#000000,TRUE
+12616,23,1,2922,Cleveland/Immanuel Lutheran,Cleveland,Clippers,A,MSHSL Mid South - Gold (A),Orange,Black,#FF7F00,#000000,TRUE
+12617,23,1,2922,St. James,St. James,Saints,A,MSHSL Mid South - Gold (A),Red,Black,#C8102E,#000000,TRUE
+12618,23,1,2923,United South Central/Genesis Classical Academy,Wells,Rebels,A,MSHSL Mid South - Green (A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+12619,23,1,2924,Sleepy Eye United,Sleepy Eye,United,A,MSHSL Mid South - Purple (A),Green,Orange,#00843D,#F56600,TRUE
+12620,23,1,2924,Springfield/Comfrey,Springfield,Tigers,A,MSHSL Mid South - Purple (A),Maroon,Gold,#800000,#FFD700,TRUE
+12621,23,1,2925,Braham/Rysdam Academy,Braham,Bombers,A,MSHSL Northeast - Silver (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12622,23,1,2926,Fillmore Central,Harmony,Falcons,A,MSHSL Section 1 (A),Teal,Black,#008C95,#000000,TRUE
+12623,23,1,2926,Lewiston-Altura,Lewiston,Cardinals,A,MSHSL Section 1 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12624,23,1,2926,New Richland-Hartland-Ellendale-Geneva,New Richland,Panthers,A,MSHSL Section 1 (A),Red,Black,#C8102E,#000000,TRUE
+12625,23,1,2926,Southland,Adams,Rebels,A,MSHSL Section 1 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12626,23,1,2927,Gibbon-Fairfax-Winthrop,Winthrop,Thunderbirds,A,MSHSL Section 2 (A),Red,Gold,#C8102E,#FFD700,TRUE
+12627,23,1,2927,Madelia,Madelia,Blackhawks,A,MSHSL Section 2 (A),Orange,Black,#F56600,#000000,TRUE
+12628,23,1,2927,Martin County West,Sherburn,Mavericks,A,MSHSL Section 2 (A),Blue,Black,#003DA5,#000000,TRUE
+12629,23,1,2927,Mayer Lutheran,Mayer,Crusaders,A,MSHSL Section 2 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12630,23,1,2928,B O L D,Olivia,Warriors,A,MSHSL Section 3 (A),Silver,Red,#C0C0C0,#C8102E,TRUE
+12631,23,1,2928,Murray County Central,Slayton,Rebels,A,MSHSL Section 3 (A),Purple,Black,#582C83,#000000,TRUE
+12632,23,1,2928,Russell-Tyler-Ruthton,Tyler,Knights,A,MSHSL Section 3 (A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+12633,23,1,2928,Tracy-Milroy-Balaton,Tracy,Panthers,A,MSHSL Section 3 (A),Red,Blue,#C8102E,#003DA5,TRUE
+12634,23,1,2929,Canby,Canby,Lancers,A,MSHSL Section 4 (A),Blue,Orange,#003DA5,#F56600,TRUE
+12635,23,1,2929,Dawson-Boyd,Dawson,Blackjacks,A,MSHSL Section 4 (A),Gold,Black,#FFD700,#000000,TRUE
+12636,23,1,2929,Lac qui Parle Valley,Madison,Eagles,A,MSHSL Section 4 (A),Red,Black,#C8102E,#000000,TRUE
+12637,23,1,2929,Lakeview,Cottonwood,Lakers,A,MSHSL Section 4 (A),Royal Blue,Black,#0033A0,#000000,TRUE
+12638,23,1,2929,Lester Prairie/Holy Trinity,Lester Prairie,Bulldogs,A,MSHSL Section 4 (A),Maroon,Gold,#800000,#FFD700,TRUE
+12639,23,1,2929,MACCRAY,Clara City,Wolverines,A,MSHSL Section 4 (A),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+12640,23,1,2929,Minneota,Minneota,Vikings,A,MSHSL Section 4 (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12641,23,1,2929,Yellow Medicine East,Granite Falls,Stings,A,MSHSL Section 4 (A),Maroon,Gray,#800000,#808080,TRUE
+12642,23,1,2930,Ashby/Brandon/Evansville,Brandon,Bolts,A,MSHSL Section 5 (A),Navy Blue,White,#1B365D,#FFFFFF,FALSE
+12643,23,1,2930,Belgrade-Brooten-Elrosa,Belgrade,Jaguars,A,MSHSL Section 5 (A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+12644,23,1,2930,Benson,Benson,Braves,A,MSHSL Section 5 (A),Cardinal,Yellow,#9D2235,#FFCD00,TRUE
+12645,23,1,2930,Long Prairie-Grey Eagle,Long Prairie,Thunder,A,MSHSL Section 5 (A),Royal Blue,Black,#0033A0,#000000,TRUE
+12646,23,1,2930,Upsala/Swanville,Upsala,Patriots,A,MSHSL Section 5 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12647,23,1,2930,West Central Area,Barrett,Knights,A,MSHSL Section 5 (A),Red,Black,#C8102E,#000000,TRUE
+12648,23,1,2931,Breckenridge,Breckenridge,Cowboys,A,MSHSL Section 6 (A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+12649,23,1,2931,Browerville/Lafreniere HomeSchool,Browerville,Tigers,A,MSHSL Section 6 (A),Orange,Black,#FF7F00,#000000,TRUE
+12650,23,1,2931,Lake Park-Audubon,Lake Park,Raiders,A,MSHSL Section 6 (A),Red,Black,#C8102E,#000000,TRUE
+12651,23,1,2931,Nevis,Nevis,Tigers,A,MSHSL Section 6 (A),Green,Gold,#00843D,#FFD700,TRUE
+12652,23,1,2931,New York Mills,New York Mills,Eagles,A,MSHSL Section 6 (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12653,23,1,2931,Parkers Prairie,Parkers Prairie,Panthers,A,MSHSL Section 6 (A),Maroon,Gold,#800000,#FFD700,TRUE
+12654,23,1,2931,Pine River-Backus,Pine River,Tigers,A,MSHSL Section 6 (A),Orange,Black,#F56600,#000000,TRUE
+12655,23,1,2931,Walker-Hackensack-Akeley,Walker,Wolves,A,MSHSL Section 6 (A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+12656,23,1,2932,Barnum,Barnum,Bombers,A,MSHSL Section 7 (A),Maroon,Gold,#800000,#FFD700,TRUE
+12657,23,1,2932,Cherry,Iron,Tigers,A,MSHSL Section 7 (A),Orange,Black,#F56600,#000000,TRUE
+12658,23,1,2932,Chisholm,Chisholm,Bluestreaks,A,MSHSL Section 7 (A),Red,Blue,#C8102E,#003DA5,TRUE
+12659,23,1,2932,Deer River,Deer River,Warriors,A,MSHSL Section 7 (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12660,23,1,2932,East Central,Finlayson,Eagles,A,MSHSL Section 7 (A),Royal Blue,Light Blue,#0033A0,#ADD8E6,TRUE
+12661,23,1,2932,Mountain Iron-Buhl,Mountain Iron,Rangers,A,MSHSL Section 7 (A),Red,Gold,#C8102E,#FFD700,TRUE
+12662,23,1,2933,Ada-Borup-West,Ada,Cougars,A,MSHSL Section 8 (A),Red,Black,#C8102E,#000000,TRUE
+12663,23,1,2933,Bagley,Bagley,Flyers,A,MSHSL Section 8 (A),Maroon,Gold,#800000,#FFD700,TRUE
+12664,23,1,2933,Mahnomen/Waubun,Mahnomen,Thunderbirds,A,MSHSL Section 8 (A),Teal,Black,#008C95,#000000,TRUE
+12665,23,1,2933,Red Lake,Red Lake,Warriors,A,MSHSL Section 8 (A),Red,White,#C8102E,#FFFFFF,TRUE
+12666,23,2,2934,Maple Lake/Holy Spirit Academy/Aasen HomeSchool,Maple Lake,Irish,AA,MSHSL Mid Northwest - Gold (AA),Green,Black,#008000,#000000,TRUE
+12667,23,2,2935,Le Sueur-Henderson/Minnesota New Country,Le Sueur,Giants,AA,MSHSL Mid South - Brown (AA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12668,23,2,2936,Blooming Prairie,Blooming Prairie,Blossoms,AA,MSHSL Mid South - Silver (AA),Red,Black,#C8102E,#000000,TRUE
+12669,23,2,2936,St. Clair/Loyola,St. Clair,Spartans,AA,MSHSL Mid South - Silver (AA),Navy Blue,White,#1B365D,#FFFFFF,FALSE
+12670,23,2,2937,Kerkhoven-Murdock-Sunburg,Kerkhoven,Fighting Saints,AA,MSHSL Mid South - Teal (AA),Red,Blue,#C8102E,#003DA5,TRUE
+12671,23,2,2937,Kimball,Kimball,Cubs,AA,MSHSL Mid South - Teal (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+12672,23,2,2937,Paynesville,Paynesville,Bulldogs,AA,MSHSL Mid South - Teal (AA),Green,White,#00843D,#FFFFFF,TRUE
+12673,23,2,2938,Ely/Northeast Range/Vermillion Country,Ely,Timberwolves,AA,MSHSL Northeast - Silver (AA),Scarlet,White,#FF0000,#FFFFFF,TRUE
+12674,23,2,2939,Caledonia,Caledonia,Warriors,AA,MSHSL Section 1 (AA),Vegas Gold,Black,#C5B358,#000000,TRUE
+12675,23,2,2939,Chatfield,Chatfield,Gophers,AA,MSHSL Section 1 (AA),Maroon,White,#800000,#FFFFFF,TRUE
+12676,23,2,2939,Dover-Eyota,Eyota,Eagles,AA,MSHSL Section 1 (AA),Maroon,Gold,#800000,#FFD700,TRUE
+12677,23,2,2939,Rushford-Peterson,Rushford,Trojans,AA,MSHSL Section 1 (AA),Green,Gold,#00843D,#FFD700,TRUE
+12678,23,2,2939,St. Charles,St. Charles,Saints,AA,MSHSL Section 1 (AA),Orange,Black,#F56600,#000000,TRUE
+12679,23,2,2939,Triton,Dodge Center,Cobras,AA,MSHSL Section 1 (AA),Burgundy,Gray,#800020,#808080,TRUE
+12680,23,2,2940,Blue Earth,Blue Earth,Bucs,AA,MSHSL Section 2 (AA),Maroon,Gold,#800000,#FFD700,TRUE
+12681,23,2,2940,Janesville-Waldorf-Pemberton,Janesville,Bulldogs,AA,MSHSL Section 2 (AA),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+12682,23,2,2940,Maple River,Mapleton,Eagles,AA,MSHSL Section 2 (AA),Blue,Green,#003DA5,#00843D,TRUE
+12683,23,2,2940,Medford,Medford,Tigers,AA,MSHSL Section 2 (AA),Maroon,Gold,#800000,#FFD700,TRUE
+12684,23,2,2940,Waterville-Elysian-Morristown,Waterville,Buccaneers,AA,MSHSL Section 2 (AA),Green,Black,#00843D,#000000,TRUE
+12685,23,2,2941,Jackson County Central,Jackson,Huskies,AA,MSHSL Section 3 (AA),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12686,23,2,2941,Lake Crystal-Wellcome Memorial,Lake Crystal,Knights,AA,MSHSL Section 3 (AA),Royal Blue,Gray,#0033A0,#808080,TRUE
+12687,23,2,2941,Minnesota Valley Lutheran,New Ulm,Chargers,AA,MSHSL Section 3 (AA),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+12688,23,2,2941,Pipestone,Pipestone,Arrows,AA,MSHSL Section 3 (AA),Kelly Green,Black,#00843D,#000000,TRUE
+12689,23,2,2941,Sibley East,Arlington,Wolverines,AA,MSHSL Section 3 (AA),Gold,Black,#FFD700,#000000,TRUE
+12690,23,2,2941,Windom,Windom,Eagles,AA,MSHSL Section 3 (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+12691,23,2,2942,Goodhue,Goodhue,Wildcats,AA,MSHSL Section 4 (AA),Purple,White,#582C83,#FFFFFF,TRUE
+12692,23,2,2942,Kenyon-Wanamingo,Kenyon,Knights,AA,MSHSL Section 4 (AA),Red,Black,#C8102E,#000000,TRUE
+12693,23,2,2942,Rush City,Rush City,Tigers,AA,MSHSL Section 4 (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+12694,23,2,2943,Atwater-Cosmos-Grove City,Grove City,Falcons,AA,MSHSL Section 5 (AA),Teal,Black,#008C95,#000000,TRUE
+12695,23,2,2943,Eden Valley-Watkins,Eden Valley,Eagles,AA,MSHSL Section 5 (AA),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12696,23,2,2943,Redwood Valley,Redwood Falls,Cardinals,AA,MSHSL Section 5 (AA),Red,White,#C8102E,#FFFFFF,TRUE
+12697,23,2,2943,St. Cloud Cathedral,St. Cloud,Crusaders,AA,MSHSL Section 5 (AA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12698,23,2,2944,Holdingford,Holdingford,Huskers,AA,MSHSL Section 6 (AA),Forest Green,White,#006341,#FFFFFF,TRUE
+12699,23,2,2944,Menahga,Menahga,Braves,AA,MSHSL Section 6 (AA),Orange,Black,#F56600,#000000,TRUE
+12700,23,2,2944,Osakis,Osakis,Silverstreaks,AA,MSHSL Section 6 (AA),Red,Silver,#C8102E,#C0C0C0,TRUE
+12701,23,2,2944,Pillager,Pillager,Huskies,AA,MSHSL Section 6 (AA),Maroon,Gold,#800000,#FFD700,TRUE
+12702,23,2,2944,Royalton,Royalton,Royals,AA,MSHSL Section 6 (AA),Maroon,Gold,#800000,#FFD700,TRUE
+12703,23,2,2944,Staples-Motley,Staples,Cardinals,AA,MSHSL Section 6 (AA),Cardinal,White,#9D2235,#FFFFFF,TRUE
+12704,23,2,2944,Wadena-Deer Creek,Wadena,Wolverines,AA,MSHSL Section 6 (AA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12705,23,2,2945,Aitkin,Aitkin,Gobblers,AA,MSHSL Section 7 (AA),Red,Black,#C8102E,#000000,TRUE
+12706,23,2,2945,Crosby-Ironton,Crosby,Rangers,AA,MSHSL Section 7 (AA),Maroon,White,#800000,#FFFFFF,TRUE
+12707,23,2,2945,Greenway/Nashwauk-Keewatin,Coleraine,Raiders,AA,MSHSL Section 7 (AA),Kelly Green,White,#00843D,#FFFFFF,TRUE
+12708,23,2,2945,International Falls,International Falls,Broncos,AA,MSHSL Section 7 (AA),Purple,Gold,#582C83,#FFD700,TRUE
+12709,23,2,2945,Mesabi East,Aurora,Giants,AA,MSHSL Section 7 (AA),Red,Black,#C8102E,#000000,TRUE
+12710,23,2,2945,Moose Lake/Willow River,Moose Lake,Rebels,AA,MSHSL Section 7 (AA),Red,Blue,#C8102E,#003DA5,TRUE
+12711,23,2,2946,Barnesville,Barnesville,Trojans,AA,MSHSL Section 8 (AA),Purple,Gold,#582C83,#FFD700,TRUE
+12712,23,2,2946,Crookston,Crookston,Pirates,AA,MSHSL Section 8 (AA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12713,23,2,2946,Frazee,Frazee,Hornets,AA,MSHSL Section 8 (AA),Green,White,#00843D,#FFFFFF,TRUE
+12714,23,2,2946,Hawley,Hawley,Nuggets,AA,MSHSL Section 8 (AA),Maroon,Gold,#800000,#FFD700,TRUE
+12715,23,2,2946,Pelican Rapids,Pelican Rapids,Vikings,AA,MSHSL Section 8 (AA),Orange,Black,#F56600,#000000,TRUE
+12716,23,2,2946,Roseau,Roseau,Rams,AA,MSHSL Section 8 (AA),Green,White,#00843D,#FFFFFF,TRUE
+12717,23,2,2946,Warroad,Warroad,Warriors,AA,MSHSL Section 8 (AA),Gold,Black,#FFD700,#000000,TRUE
+12718,23,2,2947,Cannon Falls/Learning for Life HomeSchool,Cannon Falls,Bombers,AA,MSHSL Southeast Central - Black (AA),Scarlet,White,#E62117,#FFFFFF,TRUE
+12719,23,2,2947,Central,Norwood-Young America,Raiders,AA,MSHSL Southeast Central - Black (AA),Maroon,White,#800000,#FFFFFF,TRUE
+12720,23,2,2947,Randolph/Fit Academy Charter,Randolph,Rockets,AA,MSHSL Southeast Central - Black (AA),Royal Blue,Orange,#0000FF,#FF7F00,TRUE
+12721,23,2,2948,Lourdes,Rochester,Eagles,AA,MSHSL Southeast Central - Yellow (AA),Purple,Gold,#582C83,#FFD700,TRUE
+12722,23,3,2949,Dilworth-Glyndon-Felton,Glyndon,Rebels,AAA,MSHSL Mid Northwest - North (AAA),Black,Silver,#000000,#C0C0C0,TRUE
+12723,23,3,2950,Park Rapids,Park Rapids,Panthers,AAA,MSHSL Mid Northwest - Red (AAA),Orange,Black,#F56600,#000000,TRUE
+12724,23,3,2951,Melrose,Melrose,Dutchmen,AAA,MSHSL Mid West Central - Blue (AAA),Purple,Gold,#582C83,#FFD700,TRUE
+12725,23,3,2952,Holy Family Catholic,Victoria,Fire,AAA,MSHSL Mid West Central - Copper (AAA),Forest Green,Cream,#006341,#FFFDD0,TRUE
+12726,23,3,2953,Apollo,St. Cloud,Eagles,AAA,MSHSL Mid West Central - White (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12727,23,3,2954,Proctor/Maris Academy,Proctor,Rails,AAA,MSHSL Northeast - White (AAA),Green,White,#008000,#FFFFFF,TRUE
+12728,23,3,2955,Lake City,Lake City,Tigers,AAA,MSHSL Section 1 (AAA),Orange,Black,#F56600,#000000,TRUE
+12729,23,3,2955,Pine Island,Pine Island,Panthers,AAA,MSHSL Section 1 (AAA),Maroon,Gold,#800000,#FFD700,TRUE
+12730,23,3,2955,Plainview-Elgin-Millville,Elgin,Bulldogs,AAA,MSHSL Section 1 (AAA),Gold,Black,#FFD700,#000000,TRUE
+12731,23,3,2955,Red Wing,Red Wing,Wingers,AAA,MSHSL Section 1 (AAA),Purple,White,#582C83,#FFFFFF,TRUE
+12732,23,3,2955,Zumbrota-Mazeppa,Zumbrota,Cougars,AAA,MSHSL Section 1 (AAA),Midnight Blue,Gray,#191970,#808080,TRUE
+12733,23,3,2956,Dassel-Cokato,Cokato,Chargers,AAA,MSHSL Section 2 (AAA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12734,23,3,2956,Glencoe-Silver Lake,Glencoe,Panthers,AAA,MSHSL Section 2 (AAA),Purple,Black,#582C83,#000000,TRUE
+12735,23,3,2956,Howard Lake-Waverly-Winsted,Howard Lake,Lakers,AAA,MSHSL Section 2 (AAA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12736,23,3,2956,Jordan,Jordan,Hubmen & Jaguars,AAA,MSHSL Section 2 (AAA),Maroon,Gold,#800000,#FFD700,TRUE
+12737,23,3,2956,Rockford,Rockford,Rockets,AAA,MSHSL Section 2 (AAA),Green,White,#00843D,#FFFFFF,TRUE
+12738,23,3,2956,Watertown-Mayer,Watertown,Royals,AAA,MSHSL Section 2 (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12739,23,3,2957,Albert Lea,Albert Lea,Tigers,AAA,MSHSL Section 3 (AAA),Cherry,Blue,#B01B2E,#003DA5,TRUE
+12740,23,3,2957,Belle Plaine,Belle Plaine,Tigers,AAA,MSHSL Section 3 (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12741,23,3,2957,Luverne,Luverne,Cardinals,AAA,MSHSL Section 3 (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12742,23,3,2957,Waseca,Waseca,Bluejays,AAA,MSHSL Section 3 (AAA),Blue,Gold,#003DA5,#FFD700,TRUE
+12743,23,3,2957,Worthington,Worthington,Trojans,AAA,MSHSL Section 3 (AAA),Red,Black,#C8102E,#000000,TRUE
+12744,23,3,2958,Breck,Minneapolis,Mustangs,AAA,MSHSL Section 4 (AAA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12745,23,3,2958,St. Agnes,St. Paul,Aggies,AAA,MSHSL Section 4 (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12746,23,3,2959,Annandale,Annandale,Cardinals,AAA,MSHSL Section 5 (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12747,23,3,2959,Foley,Foley,Falcons,AAA,MSHSL Section 5 (AAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12748,23,3,2959,Milaca,Milaca,Wolves,AAA,MSHSL Section 5 (AAA),Red,Black,#C8102E,#000000,TRUE
+12749,23,3,2959,Mora,Mora,Mustangs,AAA,MSHSL Section 5 (AAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12750,23,3,2959,Pine City,Pine City,Dragons,AAA,MSHSL Section 5 (AAA),Kelly Green,White,#00843D,#FFFFFF,TRUE
+12751,23,3,2959,Spectrum,Elk River,Sting,AAA,MSHSL Section 5 (AAA),Green,Black,#00843D,#000000,TRUE
+12752,23,3,2960,Albany,Albany,Huskies,AAA,MSHSL Section 6 (AAA),Purple,White,#582C83,#FFFFFF,TRUE
+12753,23,3,2960,Litchfield,Litchfield,Dragons,AAA,MSHSL Section 6 (AAA),Green,White,#00843D,#FFFFFF,TRUE
+12754,23,3,2960,Montevideo,Montevideo,Thunderhawks,AAA,MSHSL Section 6 (AAA),Purple,Gold,#582C83,#FFD700,TRUE
+12755,23,3,2960,New London-Spicer,New London,Wildcats,AAA,MSHSL Section 6 (AAA),Gold,Black,#FFD700,#000000,TRUE
+12756,23,3,2960,Sauk Centre,Sauk Centre,Mainstreeters,AAA,MSHSL Section 6 (AAA),Maroon,White,#800000,#FFFFFF,TRUE
+12757,23,3,2961,Esko,Esko,Eskomos,AAA,MSHSL Section 7 (AAA),Blue,Gold,#003DA5,#FFD700,TRUE
+12758,23,3,2961,Hibbing,Hibbing,Bluejackets,AAA,MSHSL Section 7 (AAA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12759,23,3,2961,Pequot Lakes,Pequot Lakes,Patriots,AAA,MSHSL Section 7 (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12760,23,3,2961,Pierz,Pierz,Pioneers,AAA,MSHSL Section 7 (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12761,23,3,2961,Two Harbors/Marshall/Kelley,Two Harbors,Agates,AAA,MSHSL Section 7 (AAA),Maroon,White,#800000,#FFFFFF,TRUE
+12762,23,3,2962,East Grand Forks,East Grand Forks,Green Wave,AAA,MSHSL Section 8 (AAA),Green,White,#00843D,#FFFFFF,TRUE
+12763,23,3,2962,Minnewaska Area,Glenwood,Lakers,AAA,MSHSL Section 8 (AAA),Blue,Green,#003DA5,#00843D,TRUE
+12764,23,3,2962,Morris Area/Chokio-Alberta,Morris,Tigers,AAA,MSHSL Section 8 (AAA),Orange,Black,#F56600,#000000,TRUE
+12765,23,3,2962,Perham,Perham,Yellowjackets,AAA,MSHSL Section 8 (AAA),Yellow,Black,#FFCD00,#000000,TRUE
+12766,23,3,2962,Thief River Falls,Thief River Falls,Prowlers,AAA,MSHSL Section 8 (AAA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12767,23,3,2963,Camden/FAIR Downtown,Minneapolis,Patriots,AAA,MSHSL Skyway - Blue (AAA),Cardinal,Gray,#A53130,#808080,TRUE
+12768,23,3,2963,North Community,Minneapolis,Polars,AAA,MSHSL Skyway - Blue (AAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12769,23,3,2964,Brooklyn Center/Parnassus Prep,Brooklyn Center,Centaur,AAA,MSHSL Skyway - Orange (AAA),Purple,White,#582C83,#FFFFFF,TRUE
+12770,23,3,2964,Concordia Academy/St. Croix Prep/Hand in Hand Christian Montessori,Roseville,Beacons,AAA,MSHSL Skyway - Orange (AAA),Green,Black,#008000,#000000,TRUE
+12771,23,3,2964,St. Croix Lutheran/New Life Academy/Unity/Meadow Lake Woods Academy,West St. Paul,Crusaders,AAA,MSHSL Skyway - Orange (AAA),Crimson,White,#A9112C,#FFFFFF,TRUE
+12772,23,3,2965,PACT Charter,Ramsey,Panthers,AAA,MSHSL Skyway - Silver (AAA),Red,Black,#C8102E,#000000,TRUE
+12773,23,3,2966,La Crescent,La Crescent,Lancers,AAA,MSHSL Southeast Central (AAA),Green,White,#00843D,#FFFFFF,TRUE
+12774,23,3,2967,Cotter/Hope Lutheran/Riverway/Meinke HomeSchool,Winona,Ramblers,AAA,MSHSL Southeast Central - Blue (AAA),Navy Blue,White,#002366,#FFFFFF,TRUE
+12775,23,3,2968,Fairmont/Martin Luther,Fairmont,Cardinals,AAA,MSHSL Southeast Central - Red (AAA),Red,White,#C41E3A,#FFFFFF,TRUE
+12776,23,3,2968,Tri-City United [Montgomery-Lonsdale/Le Center],Montgomery,Titans,AAA,MSHSL Southeast Central - Red (AAA),Columbia Blue,Silver,#9BCBEB,#C0C0C0,TRUE
+12777,23,4,2969,Denfeld,Duluth,Hunters,AAAA,MSHSL Northeast - Red (AAAA),Maroon,Gold,#800000,#FFD700,TRUE
+12778,23,4,2970,Austin,Austin,Packers,AAAA,MSHSL Section 1 (AAAA),Scarlet,White,#CC0022,#FFFFFF,TRUE
+12779,23,4,2970,Byron,Byron,Bears,AAAA,MSHSL Section 1 (AAAA),Gold,Black,#FFD700,#000000,TRUE
+12780,23,4,2970,Faribault,Faribault,Falcons,AAAA,MSHSL Section 1 (AAAA),Green,White,#00843D,#FFFFFF,TRUE
+12781,23,4,2970,Kasson-Mantorville,Kasson,Komets,AAAA,MSHSL Section 1 (AAAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12782,23,4,2970,Stewartville,Stewartville,Tigers,AAAA,MSHSL Section 1 (AAAA),Maroon,Gold,#800000,#FFD700,TRUE
+12783,23,4,2970,Winona,Winona,Hawks,AAAA,MSHSL Section 1 (AAAA),Orange,Black,#F56600,#000000,TRUE
+12784,23,4,2971,Hutchinson,Hutchinson,Tigers,AAAA,MSHSL Section 2 (AAAA),Yellow,Black,#FFCD00,#000000,TRUE
+12785,23,4,2971,Marshall,Marshall,Tigers,AAAA,MSHSL Section 2 (AAAA),Orange,Black,#F56600,#000000,TRUE
+12786,23,4,2971,New Ulm,New Ulm,Eagles,AAAA,MSHSL Section 2 (AAAA),Purple,White,#582C83,#FFFFFF,TRUE
+12787,23,4,2971,Rocori,Cold Spring,Spartans,AAAA,MSHSL Section 2 (AAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12788,23,4,2971,St. Peter,St. Peter,Saints,AAAA,MSHSL Section 2 (AAAA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12789,23,4,2971,Willmar,Willmar,Cardinals,AAAA,MSHSL Section 2 (AAAA),Cardinal,White,#9D2235,#FFFFFF,TRUE
+12790,23,4,2972,Chisago Lakes Area,Lindstrom,Wildcats,AAAA,MSHSL Section 3 (AAAA),Forest Green,Gold,#006341,#FFD700,TRUE
+12791,23,4,2972,Hill-Murray,Maplewood,Pioneers,AAAA,MSHSL Section 3 (AAAA),Green,White,#00843D,#FFFFFF,TRUE
+12792,23,4,2972,Simley,Inver Grove Heights,Spartans,AAAA,MSHSL Section 3 (AAAA),Columbia Blue,Scarlet,#9BCBEB,#CC0022,TRUE
+12793,23,4,2972,South St. Paul,South St. Paul,Packers,AAAA,MSHSL Section 3 (AAAA),Maroon,White,#800000,#FFFFFF,TRUE
+12794,23,4,2973,Columbia Heights,Columbia Heights,Hylanders,AAAA,MSHSL Section 4 (AAAA),Blue,Gold,#003DA5,#FFD700,TRUE
+12795,23,4,2973,Fridley,Fridley,Tigers,AAAA,MSHSL Section 4 (AAAA),Gold,Black,#FFD700,#000000,TRUE
+12796,23,4,2973,Totino-Grace,Fridley,Eagles,AAAA,MSHSL Section 4 (AAAA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12797,23,4,2974,Academy of Holy Angels,Richfield,Stars,AAAA,MSHSL Section 5 (AAAA),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+12798,23,4,2974,Benilde-St. Margaret's,St. Louis Park,Red Knights,AAAA,MSHSL Section 5 (AAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12799,23,4,2974,DeLaSalle,Minneapolis,Islanders,AAAA,MSHSL Section 5 (AAAA),Gold,Black,#FFD700,#000000,TRUE
+12800,23,4,2974,Richfield,Richfield,Spartans,AAAA,MSHSL Section 5 (AAAA),Cardinal,White,#9D2235,#FFFFFF,TRUE
+12801,23,4,2975,Big Lake,Big Lake,Hornets,AAAA,MSHSL Section 6 (AAAA),Blue,Gold,#003DA5,#FFD700,TRUE
+12802,23,4,2975,Delano,Delano,Tigers,AAAA,MSHSL Section 6 (AAAA),Orange,Black,#F56600,#000000,TRUE
+12803,23,4,2975,Orono,Long Lake,Spartans,AAAA,MSHSL Section 6 (AAAA),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+12804,23,4,2975,Westonka,Mound,White Hawks,AAAA,MSHSL Section 6 (AAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12805,23,4,2975,Zimmerman,Zimmerman,Thunder,AAAA,MSHSL Section 6 (AAAA),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+12806,23,4,2976,Cloquet,Cloquet,Lumberjacks,AAAA,MSHSL Section 7 (AAAA),Purple,White,#582C83,#FFFFFF,TRUE
+12807,23,4,2976,Grand Rapids,Grand Rapids,Thunderhawks,AAAA,MSHSL Section 7 (AAAA),Orange,Black,#F56600,#000000,TRUE
+12808,23,4,2976,Hermantown,Hermantown,Hawks,AAAA,MSHSL Section 7 (AAAA),Blue,Gold,#003DA5,#FFD700,TRUE
+12809,23,4,2976,North Branch,North Branch,Vikings,AAAA,MSHSL Section 7 (AAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12810,23,4,2976,Rock Ridge co-op [Eveleth-Gilbert/Virginia],Eveleth,Wolverines,AAAA,MSHSL Section 7 (AAAA),Green,Black,#00843D,#000000,TRUE
+12811,23,4,2977,Becker,Becker,Bulldogs,AAAA,MSHSL Section 8 (AAAA),Blue,White,#003DA5,#FFFFFF,TRUE
+12812,23,4,2977,Detroit Lakes,Detroit Lakes,Lakers,AAAA,MSHSL Section 8 (AAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12813,23,4,2977,Fergus Falls,Fergus Falls,Otters,AAAA,MSHSL Section 8 (AAAA),Maroon,Gold,#800000,#FFD700,TRUE
+12814,23,4,2977,Little Falls,Little Falls,Flyers,AAAA,MSHSL Section 8 (AAAA),Purple,White,#582C83,#FFFFFF,TRUE
+12815,23,4,2977,Princeton,Princeton,Royal Tigers,AAAA,MSHSL Section 8 (AAAA),Orange,Black,#F56600,#000000,TRUE
+12816,23,4,2978,Roosevelt,Minneapolis,Teddies,AAAA,MSHSL Skyway - Blue (AAAA),Maroon,Gold,#800000,#FFD700,TRUE
+12817,23,4,2979,SMB Wolfpack,Minneapolis,Wolfpack,AAAA,MSHSL Skyway - Gold (AAAA),Blue,Red,#003DA5,#C8102E,TRUE
+12818,23,4,2980,Providence Academy/Heritage Christian Academy/Maranatha Christian Academy/West Lutheran,Plymouth,Lions,AAAA,MSHSL Skyway - Green (AAAA),Scarlet,White,#E62117,#FFFFFF,TRUE
+12819,23,4,2981,St. Anthony Village,Minneapolis,Huskies,AAAA,MSHSL Skyway - Maroon (AAAA),Blue,White,#003DA5,#FFFFFF,TRUE
+12820,23,4,2982,St. Cloud Tech/St. John's Prep,St. Cloud,Tigers,AAAA,MSHSL Skyway - Platinum (AAAA),Orange,Black,#F56600,#000000,TRUE
+12821,23,4,2983,Como Park/Washington Tech,St. Paul,Cougars,AAAA,MSHSL Skyway - Red (AAAA),Gold,Black,#FFD700,#000000,TRUE
+12822,23,4,2983,Johnson,St. Paul,Governors,AAAA,MSHSL Skyway - Red (AAAA),Maroon,White,#800000,#FFFFFF,TRUE
+12823,23,4,2984,Twin Cities Academy/Great River,St. Paul,Tigers,AAAA,MSHSL Skyway - Silver (AAAA),Gold,Black,#FFD700,#000000,TRUE
+12824,23,4,2985,North,North St. Paul,Polars,AAAA,MSHSL Skyway - Yellow (AAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12825,23,5,2986,Jefferson,Bloomington,Jaguars,AAAAA,MSHSL Northstar - East Gold (AAAAA),Columbia Blue,Silver,#9BCBEB,#C0C0C0,TRUE
+12826,23,5,2986,Kennedy,Bloomington,Eagles,AAAAA,MSHSL Northstar - East Gold (AAAAA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12827,23,5,2987,Century,Rochester,Panthers,AAAAA,MSHSL Northstar - South Maroon (AAAAA),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12828,23,5,2987,John Marshall,Rochester,Rockets,AAAAA,MSHSL Northstar - South Maroon (AAAAA),Red,Black,#C8102E,#000000,TRUE
+12829,23,5,2987,Mayo,Rochester,Spartans,AAAAA,MSHSL Northstar - South Maroon (AAAAA),Green,Gold,#00843D,#FFD700,TRUE
+12830,23,5,2988,New Prague,New Prague,Trojans,AAAAA,MSHSL Section 1 (AAAAA),Cardinal,Black,#9D2235,#000000,TRUE
+12831,23,5,2988,Northfield,Northfield,Raiders,AAAAA,MSHSL Section 1 (AAAAA),Maroon,Gold,#800000,#FFD700,TRUE
+12832,23,5,2988,Owatonna,Owatonna,Huskies,AAAAA,MSHSL Section 1 (AAAAA),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+12833,23,5,2989,Chanhassen,Chanhassen,Storm,AAAAA,MSHSL Section 2 (AAAAA),Royal Blue,Old Gold,#000080,#D4AF37,TRUE
+12834,23,5,2989,Chaska,Chaska,Hawks,AAAAA,MSHSL Section 2 (AAAAA),Purple,Gold,#582C83,#FFD700,TRUE
+12835,23,5,2989,Mankato East,Mankato,Cougars,AAAAA,MSHSL Section 2 (AAAAA),Gold,Black,#FFD700,#000000,TRUE
+12836,23,5,2989,Mankato West,Mankato,Scarlets,AAAAA,MSHSL Section 2 (AAAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12837,23,5,2989,Waconia,Waconia,Wildcats,AAAAA,MSHSL Section 2 (AAAAA),Purple,Gold,#582C83,#FFD700,TRUE
+12838,23,5,2990,Apple Valley,Apple Valley,Eagles,AAAAA,MSHSL Section 3 (AAAAA),Brown,Gold,#5C4033,#FFD700,TRUE
+12839,23,5,2990,Burnsville,Burnsville,Blaze,AAAAA,MSHSL Section 3 (AAAAA),Gold,Black,#FFD700,#000000,TRUE
+12840,23,5,2990,Hastings,Hastings,Raiders,AAAAA,MSHSL Section 3 (AAAAA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12841,23,5,2990,St. Thomas Academy,Mendota Heights,Cadets,AAAAA,MSHSL Section 3 (AAAAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12842,23,5,2990,Two Rivers,Mendota Heights,Warriors,AAAAA,MSHSL Section 3 (AAAAA),Red,Gold,#C8102E,#FFD700,TRUE
+12843,23,5,2991,Cretin-Derham Hall,St. Paul,Raiders,AAAAA,MSHSL Section 4 (AAAAA),Purple,Gold,#582C83,#FFD700,TRUE
+12844,23,5,2991,Mahtomedi,Mahtomedi,Zephyrs,AAAAA,MSHSL Section 4 (AAAAA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12845,23,5,2991,St. Paul Central,St. Paul,Minutemen,AAAAA,MSHSL Section 4 (AAAAA),Red,Black,#C8102E,#000000,TRUE
+12846,23,5,2991,Tartan,Oakdale,Titans,AAAAA,MSHSL Section 4 (AAAAA),Blue,Silver,#003DA5,#C0C0C0,TRUE
+12847,23,5,2992,Minneapolis Southwest,Minneapolis,Lakers,AAAAA,MSHSL Section 5 (AAAAA),Purple,White,#582C83,#FFFFFF,TRUE
+12848,23,5,2992,St. Louis Park,St. Louis Park,Orioles,AAAAA,MSHSL Section 5 (AAAAA),Orange,White,#F56600,#FFFFFF,TRUE
+12849,23,5,2993,Buffalo,Buffalo,Bison,AAAAA,MSHSL Section 6 (AAAAA),Purple,White,#582C83,#FFFFFF,TRUE
+12850,23,5,2993,Irondale,New Brighton,Knights,AAAAA,MSHSL Section 6 (AAAAA),Maroon,Gold,#800000,#FFD700,TRUE
+12851,23,5,2993,Park Center,Brooklyn Park,Pirates,AAAAA,MSHSL Section 6 (AAAAA),Green,Gold,#00843D,#FFD700,TRUE
+12852,23,5,2993,Robbinsdale Armstrong,Plymouth,Falcons,AAAAA,MSHSL Section 6 (AAAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12853,23,5,2993,Robbinsdale Cooper,New Hope,Hawks,AAAAA,MSHSL Section 6 (AAAAA),Orange,Blue,#F56600,#003DA5,TRUE
+12854,23,5,2993,Spring Lake Park,Spring Lake Park,Panthers,AAAAA,MSHSL Section 6 (AAAAA),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+12855,23,5,2994,Cambridge-Isanti,Cambridge,Bluejackets,AAAAA,MSHSL Section 7 (AAAAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12856,23,5,2994,Duluth East,Duluth,Greyhounds,AAAAA,MSHSL Section 7 (AAAAA),Red,Gray,#C8102E,#808080,TRUE
+12857,23,5,2994,Elk River,Elk River,Elks,AAAAA,MSHSL Section 7 (AAAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12858,23,5,2994,Monticello,Monticello,Magic,AAAAA,MSHSL Section 7 (AAAAA),Red,Black,#C8102E,#000000,TRUE
+12859,23,5,2994,St. Francis,St. Francis,Saints,AAAAA,MSHSL Section 7 (AAAAA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12860,23,5,2995,Alexandria,Alexandria,Cardinals,AAAAA,MSHSL Section 8 (AAAAA),Red,Black,#C8102E,#000000,TRUE
+12861,23,5,2995,Bemidji,Bemidji,Lumberjacks,AAAAA,MSHSL Section 8 (AAAAA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12862,23,5,2995,Brainerd,Brainerd,Warriors,AAAAA,MSHSL Section 8 (AAAAA),Blue,White,#003DA5,#FFFFFF,TRUE
+12863,23,5,2995,Sartell-St. Stephen,Sartell,Sabres,AAAAA,MSHSL Section 8 (AAAAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12864,23,5,2995,Sauk Rapids-Rice,Sauk Rapids,Storm,AAAAA,MSHSL Section 8 (AAAAA),Green,Gold,#00843D,#FFD700,TRUE
+12865,23,5,2996,Washburn,Minneapolis,Millers,AAAAA,MSHSL Skyway - Blue (AAAAA),Blue,Orange,#003DA5,#F56600,TRUE
+12866,23,5,2997,Harding/Humboldt/Open World Learning,St. Paul,Knighthawks,AAAAA,MSHSL Skyway - Red (AAAAA),Maroon,Orange,#800000,#F56600,TRUE
+12867,23,5,2997,Highland Park,St. Paul,Scots,AAAAA,MSHSL Skyway - Red (AAAAA),Scarlet,White,#CC0022,#FFFFFF,TRUE
+12868,23,6,2998,East Ridge,Woodbury,Raptors,AAAAAA,MSHSL Metro - East (AAAAAA),Gold,Black,#FFD700,#000000,TRUE
+12869,23,6,2998,Forest Lake,Forest Lake,Rangers,AAAAAA,MSHSL Metro - East (AAAAAA),Maroon,Gold,#800000,#FFD700,TRUE
+12870,23,6,2998,Mounds View,Arden Hills,Mustangs,AAAAAA,MSHSL Metro - East (AAAAAA),Green,White,#00843D,#FFFFFF,TRUE
+12871,23,6,2998,Stillwater,Stillwater,Ponies,AAAAAA,MSHSL Metro - East (AAAAAA),Red,Black,#C8102E,#000000,TRUE
+12872,23,6,2998,White Bear Lake,White Bear Lake,Bears,AAAAAA,MSHSL Metro - East (AAAAAA),Orange,White,#F56600,#FFFFFF,TRUE
+12873,23,6,2998,Woodbury,Woodbury,Royals,AAAAAA,MSHSL Metro - East (AAAAAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12874,23,6,2999,Coon Rapids,Coon Rapids,Cardinals,AAAAAA,MSHSL Metro - Maroon (AAAAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12875,23,6,2999,Eastview,Apple Valley,Lightning,AAAAAA,MSHSL Metro - Maroon (AAAAAA),Blue,Black,#003DA5,#000000,TRUE
+12876,23,6,2999,Hopkins,Minnetonka,Royals,AAAAAA,MSHSL Metro - Maroon (AAAAAA),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+12877,23,6,2999,Park,Cottage Grove,Wolfpack,AAAAAA,MSHSL Metro - Maroon (AAAAAA),Forest Green,White,#006341,#FFFFFF,TRUE
+12878,23,6,2999,Roseville,Roseville,Silver Fox,AAAAAA,MSHSL Metro - Maroon (AAAAAA),Black,Silver,#000000,#C0C0C0,TRUE
+12879,23,6,3000,Andover,Andover,Huskies,AAAAAA,MSHSL Metro - North (AAAAAA),Gold,Black,#FFD700,#000000,TRUE
+12880,23,6,3000,Anoka,Anoka,Tornadoes,AAAAAA,MSHSL Metro - North (AAAAAA),Maroon,White,#800000,#FFFFFF,TRUE
+12881,23,6,3000,Blaine,Blaine,Bengals,AAAAAA,MSHSL Metro - North (AAAAAA),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+12882,23,6,3000,Centennial,Circle Pines,Cougars,AAAAAA,MSHSL Metro - North (AAAAAA),Scarlet,White,#CC0022,#FFFFFF,TRUE
+12883,23,6,3000,Champlin Park,Champlin,Rebels,AAAAAA,MSHSL Metro - North (AAAAAA),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12884,23,6,3000,Osseo,Osseo,Orioles,AAAAAA,MSHSL Metro - North (AAAAAA),Orange,Black,#F56600,#000000,TRUE
+12885,23,6,3000,Rogers,Rogers,Royals,AAAAAA,MSHSL Metro - North (AAAAAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12886,23,6,3001,Eagan,Eagan,Wildcats,AAAAAA,MSHSL Metro - South (AAAAAA),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+12887,23,6,3001,Farmington,Farmington,Tigers,AAAAAA,MSHSL Metro - South (AAAAAA),Orange,Black,#F56600,#000000,TRUE
+12888,23,6,3001,Lakeville North,Lakeville,Panthers,AAAAAA,MSHSL Metro - South (AAAAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12889,23,6,3001,Lakeville South,Lakeville,Cougars,AAAAAA,MSHSL Metro - South (AAAAAA),Cardinal,Gold,#9D2235,#FFD700,TRUE
+12890,23,6,3001,Prior Lake,Prior Lake,Lakers,AAAAAA,MSHSL Metro - South (AAAAAA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12891,23,6,3001,Rosemount,Rosemount,Irish,AAAAAA,MSHSL Metro - South (AAAAAA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12892,23,6,3001,Shakopee,Shakopee,Sabers,AAAAAA,MSHSL Metro - South (AAAAAA),Red,White,#C8102E,#FFFFFF,TRUE
+12893,23,6,3002,Eden Prairie,Eden Prairie,Eagles,AAAAAA,MSHSL Metro - West (AAAAAA),Scarlet,Black,#CC0022,#000000,TRUE
+12894,23,6,3002,Edina,Edina,Hornets,AAAAAA,MSHSL Metro - West (AAAAAA),Green,White,#00843D,#FFFFFF,TRUE
+12895,23,6,3002,Maple Grove,Maple Grove,Crimson,AAAAAA,MSHSL Metro - West (AAAAAA),Crimson,Gold,#9E1B32,#FFD700,TRUE
+12896,23,6,3002,Minnetonka,Minnetonka,Skippers,AAAAAA,MSHSL Metro - West (AAAAAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12897,23,6,3002,Moorhead,Moorhead,Spuds,AAAAAA,MSHSL Metro - West (AAAAAA),Orange,Black,#F56600,#000000,TRUE
+12898,23,6,3002,St. Michael-Albertville,Albertville,Knights,AAAAAA,MSHSL Metro - West (AAAAAA),Blue,Gold,#003DA5,#FFD700,TRUE
+12899,23,6,3002,Wayzata,Plymouth,Trojans,AAAAAA,MSHSL Metro - West (AAAAAA),Royal Blue,Gold,#0033A0,#FFD700,TRUE

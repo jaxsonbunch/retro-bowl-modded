@@ -1,0 +1,36 @@
+division_name,state_id,league_id,conf_id
+MD IAC IAC | Interstate Athletic,20,1,1121
+MD Independent Independent | Eastern Christian,20,2,1122
+MD Independent Independent | Freelance,20,2,1123
+MD Independent Independent | Independent,20,2,1124
+MD MAC MAC | Mid-Atlantic Athletic,20,3,1125
+MD MIAA Independent | Independent,20,4,1126
+MD MIAA MIAA A | MIAA A,20,5,1127
+MD MIAA MIAA B | MIAA B,20,6,1128
+MD MIAA MIAA B | MIAA Independent,20,6,1129
+MD MPSSAA 1A | Class 1A East,20,7,1130
+MD MPSSAA 1A | Class 1A North,20,7,1131
+MD MPSSAA 1A | Class 1A South,20,7,1132
+MD MPSSAA 1A | Class 1A West,20,7,1133
+MD MPSSAA 2A | Class 2A East,20,8,1134
+MD MPSSAA 2A | Class 2A North,20,8,1135
+MD MPSSAA 2A | Class 2A South,20,8,1136
+MD MPSSAA 2A | Class 2A West,20,8,1137
+MD MPSSAA 2A/1A | Class 2A1A East,20,9,1138
+MD MPSSAA 2A/1A | Class 2A1A North,20,9,1139
+MD MPSSAA 2A/1A | Class 2A1A South,20,9,1140
+MD MPSSAA 2A/1A | Class 2A1A West,20,9,1141
+MD MPSSAA 3A | Class 3A East,20,10,1142
+MD MPSSAA 3A | Class 3A North,20,10,1143
+MD MPSSAA 3A | Class 3A South,20,10,1144
+MD MPSSAA 3A | Class 3A West,20,10,1145
+MD MPSSAA 4A | Class 4A East,20,11,1146
+MD MPSSAA 4A | Class 4A North,20,11,1147
+MD MPSSAA 4A | Class 4A South,20,11,1148
+MD MPSSAA 4A | Class 4A West,20,11,1149
+MD MPSSAA 4A/3A | Class 4A3A East,20,12,1150
+MD MPSSAA 4A/3A | Class 4A3A North,20,12,1151
+MD MPSSAA 4A/3A | Class 4A3A South,20,12,1152
+MD MPSSAA 4A/3A | Class 4A3A West,20,12,1153
+MD WCAC Capital | Capital,20,13,1154
+MD WCAC Metro | Metro,20,14,1155

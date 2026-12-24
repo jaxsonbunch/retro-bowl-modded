@@ -1,0 +1,25 @@
+uid	Subject	Unknown	Unspecified	HBU	Ivy	Military	Religious
+0	Business	2	2	2	2	2	2
+1	Biology	2	2	2	2	2	2
+2	Communications	2	2	2	2	2	2
+3	Psychology	2	2	2	2	2	2
+4	Engineering	2	2	2	2	2	2
+5	Kinesiology	2	2	2	2	2	2
+6	Sociology	2	2	2	2	2	2
+7	Criminal Justice	2	2	2	2	2	2
+8	Marketing	2	2	2	2	2	2
+9	Finance	2	2	2	2	2	2
+10	Economics	2	2	2	5	2	2
+11	History	2	2	2	2	2	2
+12	Political Science	2	2	2	2	2	2
+13	Computer Science	2	2	2	2	2	2
+14	Education	2	2	2	2	2	2
+15	Nursing	2	2	2	2	2	2
+16	Sport Management	2	2	2	2	2	2
+17	English	2	2	2	2	2	2
+18	Mathematics	2	2	2	2	2	2
+19	Journalism	2	2	2	2	2	2
+20	Theology	2	2	2	2	2	8
+21	Aerospace	2	2	2	2	8	2
+22	Architecture	2	2	2	2	2	2
+23	Agriculture	2	2	2	2	2	2

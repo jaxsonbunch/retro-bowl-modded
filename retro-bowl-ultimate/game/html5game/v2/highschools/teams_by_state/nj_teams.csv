@@ -1,0 +1,342 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+7476,30,1,1517,The Pennington School,Pennington,Red Hawks,Independent Prep,Independent Prep Freelance (Independent Prep),Red,Black,#C8102E,#000000,TRUE
+7477,30,1,1518,Newark Academy,Livingston,Minutemen,Independent Prep,Independent Prep Independent (Independent Prep),Red,Black,#C8102E,#000000,TRUE
+7478,30,1,1519,Blair Academy,Blairstown,Bucs,Independent Prep,Independent Prep Mid-Atlantic Prep (Independent Prep),Blue,White,#003DA5,#FFFFFF,TRUE
+7479,30,1,1519,Lawrenceville School,Lawrenceville,Big Red,Independent Prep,Independent Prep Mid-Atlantic Prep (Independent Prep),Red,White,#C8102E,#FFFFFF,TRUE
+7480,30,1,1519,Peddie,Hightstown,Falcons,Independent Prep,Independent Prep Mid-Atlantic Prep (Independent Prep),Blue,Gold,#003DA5,#FFD700,TRUE
+7481,30,1,1520,Hun,Princeton,Raiders,Independent Prep,Independent Prep NEPSAC Freelance (Independent Prep),Red,Black,#C8102E,#000000,TRUE
+7482,30,2,1521,St. Joseph,Metuchen,Falcons,Non-Public Group A,NJSIAA Big Central - American Gold (Non-Public Group A),Green,White,#00843D,#FFFFFF,TRUE
+7483,30,2,1522,Bergen Catholic,Oradell,Crusaders,Non-Public Group A,NJSIAA Super - United Red (Non-Public Group A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+7484,30,2,1522,Don Bosco Prep,Ramsey,Ironmen,Non-Public Group A,NJSIAA Super - United Red (Non-Public Group A),Maroon,White,#800000,#FFFFFF,TRUE
+7485,30,2,1522,St. Joseph Regional,Montvale,Green Knights,Non-Public Group A,NJSIAA Super - United Red (Non-Public Group A),Green,Gold,#00843D,#FFD700,TRUE
+7486,30,2,1522,St. Peter's Prep,Jersey City,Marauders,Non-Public Group A,NJSIAA Super - United Red (Non-Public Group A),Maroon,Silver,#800000,#C0C0C0,TRUE
+7487,30,2,1523,Delbarton,Morristown,Green Wave,Non-Public Group A,NJSIAA Super - United White (Non-Public Group A),Green,White,#00843D,#FFFFFF,TRUE
+7488,30,2,1523,Seton Hall Prep,West Orange,Pirates,Non-Public Group A,NJSIAA Super - United White (Non-Public Group A),Blue,White,#003DA5,#FFFFFF,TRUE
+7489,30,2,1524,St. Augustine Prep,Richland,Hermits,Non-Public Group A,NJSIAA West Jersey - American (Non-Public Group A),Blue,White,#003DA5,#FFFFFF,TRUE
+7490,30,3,1525,St. Thomas Aquinas,Edison,Trojans,Non-Public Group B,NJSIAA Big Central - National Silver (Non-Public Group B),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7491,30,3,1526,Notre Dame,Lawrenceville,Irish,Non-Public Group B,NJSIAA Independent (Non-Public Group B),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+7492,30,3,1527,Montclair Kimberley Academy,Montclair,Cougars,Non-Public Group B,NJSIAA Metropolitan Independent (Non-Public Group B),Blue,White,#003DA5,#FFFFFF,TRUE
+7493,30,3,1527,Morristown-Beard,Morristown,Crimson,Non-Public Group B,NJSIAA Metropolitan Independent (Non-Public Group B),Red,Black,#C8102E,#000000,TRUE
+7494,30,3,1527,The Pingry School,Martinsville,Big Blue,Non-Public Group B,NJSIAA Metropolitan Independent (Non-Public Group B),Blue,White,#003DA5,#FFFFFF,TRUE
+7495,30,3,1528,St. Mary,Rutherford,Gaels,Non-Public Group B,NJSIAA North Jersey - Patriot (Non-Public Group B),Blue,White,#003DA5,#FFFFFF,TRUE
+7496,30,3,1529,Red Bank Catholic,Red Bank,Caseys,Non-Public Group B,NJSIAA Shore - A North (Non-Public Group B),Green,Gold,#00843D,#FFD700,TRUE
+7497,30,3,1529,St. John-Vianney,Holmdel,Lancers,Non-Public Group B,NJSIAA Shore - A North (Non-Public Group B),Gold,Black,#FFD700,#000000,TRUE
+7498,30,3,1530,Donovan Catholic,Toms River,Griffins,Non-Public Group B,NJSIAA Shore - A South (Non-Public Group B),Blue,White,#003DA5,#FFFFFF,TRUE
+7499,30,3,1531,Morris Catholic,Denville,Crusaders,Non-Public Group B,NJSIAA Super - American Blue (Non-Public Group B),Blue,White,#003DA5,#FFFFFF,TRUE
+7500,30,3,1532,Immaculata,Somerville,Spartans,Non-Public Group B,NJSIAA Super - Independent (Non-Public Group B),Blue,White,#003DA5,#FFFFFF,TRUE
+7501,30,3,1533,Hudson Catholic,Jersey City,Hawks,Non-Public Group B,NJSIAA Super - Patriot White (Non-Public Group B),Gold,Black,#FFD700,#000000,TRUE
+7502,30,3,1534,Paramus Catholic,Paramus,Knght Paladins,Non-Public Group B,NJSIAA Super - United Red (Non-Public Group B),Gold,Black,#FFD700,#000000,TRUE
+7503,30,3,1535,DePaul Catholic,Wayne,Spartans,Non-Public Group B,NJSIAA Super - United White (Non-Public Group B),Green,White,#00843D,#FFFFFF,TRUE
+7504,30,3,1535,Pope John XXIII,Sparta,Lions,Non-Public Group B,NJSIAA Super - United White (Non-Public Group B),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7505,30,3,1536,Holy Spirit,Absecon,Spartans,Non-Public Group B,NJSIAA West Jersey - Classic (Non-Public Group B),Blue,Gold,#003DA5,#FFD700,TRUE
+7506,30,3,1537,Paul VI,Haddonfield,Eagles,Non-Public Group B,NJSIAA West Jersey - Constitution (Non-Public Group B),Blue,White,#003DA5,#FFFFFF,TRUE
+7507,30,3,1538,St. Joseph,Hammonton,Wildcats,Non-Public Group B,NJSIAA West Jersey - Liberty (Non-Public Group B),Red,White,#C8102E,#FFFFFF,TRUE
+7508,30,3,1539,Bishop Eustace Prep,Pennsauken,Crusaders,Non-Public Group B,NJSIAA West Jersey - National (Non-Public Group B),Black,White,#000000,#FFFFFF,TRUE
+7509,30,3,1540,Camden Catholic,Cherry Hill,Fighting Irish,Non-Public Group B,NJSIAA West Jersey - Patriot (Non-Public Group B),Green,White,#00843D,#FFFFFF,TRUE
+7510,30,3,1541,Holy Cross,Delran,Lancers,Non-Public Group B,NJSIAA West Jersey - Royal (Non-Public Group B),Maroon,Gray,#800000,#808080,TRUE
+7511,30,3,1542,Gloucester Catholic,Gloucester City,Rams,Non-Public Group B,NJSIAA West Jersey - United (Non-Public Group B),Maroon,Gold,#800000,#FFD700,TRUE
+7512,30,4,1543,Brearley,Kenilworth,Bears,North Group 1,NJSIAA Big Central - Freedom Gold (North Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7513,30,4,1543,Dayton,Springfield,Bulldogs,North Group 1,NJSIAA Big Central - Freedom Gold (North Group 1),Blue,Orange,#003DA5,#F56600,TRUE
+7514,30,4,1543,Roselle Park,Roselle Park,Panthers,North Group 1,NJSIAA Big Central - Freedom Gold (North Group 1),Cardinal,White,#9D2235,#FFFFFF,TRUE
+7515,30,4,1544,Belvidere,Belvidere,County Seaters,North Group 1,NJSIAA Big Central - Freedom Silver (North Group 1),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7516,30,4,1544,Dunellen,Dunellen,Destroyers,North Group 1,NJSIAA Big Central - Freedom Silver (North Group 1),Blue,Scarlet,#003DA5,#CC0022,TRUE
+7517,30,4,1544,Middlesex,Middlesex,Bluejays,North Group 1,NJSIAA Big Central - Freedom Silver (North Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7518,30,4,1545,Pompton Lakes,Pompton Lakes,Cardinals,North Group 1,NJSIAA North Jersey - Liberty (North Group 1),Cardinal,White,#9D2235,#FFFFFF,TRUE
+7519,30,4,1546,Butler,Butler,Bulldogs,North Group 1,NJSIAA North Jersey - Meadowlands (North Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7520,30,4,1546,Hasbrouck Heights,Hasbrouck Heights,Aviators,North Group 1,NJSIAA North Jersey - Meadowlands (North Group 1),Orange,Black,#F56600,#000000,TRUE
+7521,30,4,1546,Hawthorne,Hawthorne,Bears,North Group 1,NJSIAA North Jersey - Meadowlands (North Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7522,30,4,1546,New Milford,New Milford,Knights,North Group 1,NJSIAA North Jersey - Meadowlands (North Group 1),Green,White,#00843D,#FFFFFF,TRUE
+7523,30,4,1546,North Arlington,North Arlington,Vikings,North Group 1,NJSIAA North Jersey - Meadowlands (North Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7524,30,4,1546,Saddle Brook,Saddle Brook,Falcons,North Group 1,NJSIAA North Jersey - Meadowlands (North Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7525,30,4,1546,Secaucus,Secaucus,Patriots,North Group 1,NJSIAA North Jersey - Meadowlands (North Group 1),Red,White,#C8102E,#FFFFFF,TRUE
+7526,30,4,1547,Bogota,Bogota,Buccaneers,North Group 1,NJSIAA North Jersey - Patriot (North Group 1),Purple,Gold,#582C83,#FFD700,TRUE
+7527,30,4,1547,Park Ridge,Park Ridge,Owls,North Group 1,NJSIAA North Jersey - Patriot (North Group 1),Maroon,White,#800000,#FFFFFF,TRUE
+7528,30,4,1547,Wallington,Wallington,Panthers,North Group 1,NJSIAA North Jersey - Patriot (North Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7529,30,4,1547,Weehawken,Weehawken,Indians,North Group 1,NJSIAA North Jersey - Patriot (North Group 1),Red,Black,#C8102E,#000000,TRUE
+7530,30,4,1547,Wood-Ridge,Wood-Ridge,Blue Devils,North Group 1,NJSIAA North Jersey - Patriot (North Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7531,30,4,1548,Newton,Newton,Braves,North Group 1,NJSIAA Super - American Blue (North Group 1),Maroon,White,#800000,#FFFFFF,TRUE
+7532,30,4,1549,Mountain Lakes,Mountain Lakes,Lakers,North Group 1,NJSIAA Super - American White (North Group 1),Blue,Orange,#003DA5,#F56600,TRUE
+7533,30,4,1550,Kittatinny Regional,Newton,Cougars,North Group 1,NJSIAA Super - National Blue (North Group 1),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7534,30,4,1550,North Warren Regional,Blairstown,Patriots,North Group 1,NJSIAA Super - National Blue (North Group 1),Blue,Red,#003DA5,#C8102E,TRUE
+7535,30,4,1550,Wallkill Valley,Hamburg,Rangers,North Group 1,NJSIAA Super - National Blue (North Group 1),Black,Silver,#000000,#C0C0C0,TRUE
+7536,30,4,1551,Cedar Grove,Cedar Grove,Panthers,North Group 1,NJSIAA Super - National Red (North Group 1),Gold,Black,#FFD700,#000000,TRUE
+7537,30,4,1551,Glen Ridge,Glen Ridge,Ridgers,North Group 1,NJSIAA Super - National Red (North Group 1),Red,White,#C8102E,#FFFFFF,TRUE
+7538,30,4,1551,Verona,Verona,Hillbillies,North Group 1,NJSIAA Super - National Red (North Group 1),Maroon,White,#800000,#FFFFFF,TRUE
+7539,30,4,1552,Boonton,Boonton,Bombers,North Group 1,NJSIAA Super - National White (North Group 1),Red,Black,#C8102E,#000000,TRUE
+7540,30,4,1552,Hopatcong,Hopatcong,Chiefs,North Group 1,NJSIAA Super - National White (North Group 1),Green,White,#00843D,#FFFFFF,TRUE
+7541,30,4,1552,Kinnelon,Kinnelon,Colts,North Group 1,NJSIAA Super - National White (North Group 1),Green,Gold,#00843D,#FFD700,TRUE
+7542,30,4,1552,Whippany Park,Whippany,Wildcats,North Group 1,NJSIAA Super - National White (North Group 1),Cardinal,White,#9D2235,#FFFFFF,TRUE
+7543,30,5,1553,Hillside,Hillside,Comets,North Group 2,NJSIAA Big Central - Patriot Gold (North Group 2),Maroon,Gray,#800000,#808080,TRUE
+7544,30,5,1553,Voorhees,Glen Gardner,Vikings,North Group 2,NJSIAA Big Central - Patriot Gold (North Group 2),Scarlet,Gold,#CC0022,#FFD700,TRUE
+7545,30,5,1554,New Providence,New Providence,Pioneers,North Group 2,NJSIAA Big Central - Patriot Silver (North Group 2),Green,White,#00843D,#FFFFFF,TRUE
+7546,30,5,1555,Bernards,Bernardsville,Mountaineers,North Group 2,NJSIAA Big Central - United Silver (North Group 2),Red,White,#C8102E,#FFFFFF,TRUE
+7547,30,5,1556,Becton,East Rutherford,Wildcats,North Group 2,NJSIAA North Jersey - Colonial (North Group 2),Maroon,White,#800000,#FFFFFF,TRUE
+7548,30,5,1556,Lodi,Lodi,Rams,North Group 2,NJSIAA North Jersey - Colonial (North Group 2),Blue,Orange,#003DA5,#F56600,TRUE
+7549,30,5,1556,Lyndhurst,Lyndhurst,Golden Bears,North Group 2,NJSIAA North Jersey - Colonial (North Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7550,30,5,1556,Manchester Regional,Haledon,Falcons,North Group 2,NJSIAA North Jersey - Colonial (North Group 2),Red,White,#C8102E,#FFFFFF,TRUE
+7551,30,5,1557,Cresskill/Emerson,Cresskill,Cougars,North Group 2,NJSIAA North Jersey - Liberty (North Group 2),Gold,Black,#FFD700,#000000,TRUE
+7552,30,5,1557,Elmwood Park,Elmwood Park,Crusaders,North Group 2,NJSIAA North Jersey - Liberty (North Group 2),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7553,30,5,1557,Glen Rock,Glen Rock,Panthers,North Group 2,NJSIAA North Jersey - Liberty (North Group 2),Scarlet,Black,#CC0022,#000000,TRUE
+7554,30,5,1557,Rutherford,Rutherford,Bulldogs,North Group 2,NJSIAA North Jersey - Liberty (North Group 2),Blue,White,#003DA5,#FFFFFF,TRUE
+7555,30,5,1557,Waldwick/Midland Park,Waldwick,Warriors,North Group 2,NJSIAA North Jersey - Liberty (North Group 2),Blue,White,#003DA5,#FFFFFF,TRUE
+7556,30,5,1558,Hackettstown,Hackettstown,Tigers,North Group 2,NJSIAA Super - American Blue (North Group 2),Orange,Black,#F56600,#000000,TRUE
+7557,30,5,1558,High Point,Sussex,Wildcats,North Group 2,NJSIAA Super - American Blue (North Group 2),Red,Gray,#C8102E,#808080,TRUE
+7558,30,5,1558,Jefferson Township,Oak Ridge,Falcons,North Group 2,NJSIAA Super - American Blue (North Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7559,30,5,1558,Vernon,Vernon,Vikings,North Group 2,NJSIAA Super - American Blue (North Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7560,30,5,1559,Dumont,Dumont,Huskies,North Group 2,NJSIAA Super - American Red (North Group 2),Brown,Orange,#5C4033,#F56600,TRUE
+7561,30,5,1559,Lakeland Regional,Wanaque,Lancers,North Group 2,NJSIAA Super - American Red (North Group 2),Scarlet,Gray,#CC0022,#808080,TRUE
+7562,30,5,1559,Mahwah,Mahwah,Thunderbirds,North Group 2,NJSIAA Super - American Red (North Group 2),Blue,Gray,#003DA5,#808080,TRUE
+7563,30,5,1559,Ramsey,Ramsey,Rams,North Group 2,NJSIAA Super - American Red (North Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7564,30,5,1559,Westwood,Washington Township,Cardinals,North Group 2,NJSIAA Super - American Red (North Group 2),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7565,30,5,1560,Caldwell,West Caldwell,Chiefs,North Group 2,NJSIAA Super - American White (North Group 2),Blue,White,#003DA5,#FFFFFF,TRUE
+7566,30,5,1560,Hanover Park,East Hanover,Hornets,North Group 2,NJSIAA Super - American White (North Group 2),Gold,Black,#FFD700,#000000,TRUE
+7567,30,5,1560,Madison,Madison,Dodgers,North Group 2,NJSIAA Super - American White (North Group 2),Maroon,White,#800000,#FFFFFF,TRUE
+7568,30,5,1560,Pequannock,Pompton Plains,Golden Panthers,North Group 2,NJSIAA Super - American White (North Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7569,30,5,1561,Pascack Hills,Montvale,Cowboys,North Group 2,NJSIAA Super - Ivy White (North Group 2),Brown,White,#5C4033,#FFFFFF,TRUE
+7570,30,5,1561,Ridgefield Park,Ridgefield Park,Scarlets,North Group 2,NJSIAA Super - Ivy White (North Group 2),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7571,30,5,1562,Lenape Valley,Stanhope,Patriots,North Group 2,NJSIAA Super - National Blue (North Group 2),Blue,Red,#003DA5,#C8102E,TRUE
+7572,30,5,1562,Sussex County Tech,Sparta,Mustangs,North Group 2,NJSIAA Super - National Blue (North Group 2),Green,Gold,#00843D,#FFD700,TRUE
+7573,30,5,1563,Hoboken,Hoboken,Redwings,North Group 2,NJSIAA Super - National Red (North Group 2),Red,White,#C8102E,#FFFFFF,TRUE
+7574,30,5,1564,Indian Hills,Oakland,Braves,North Group 2,NJSIAA Super - National White (North Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7575,30,5,1564,Parsippany,Parsippany,Redhawks,North Group 2,NJSIAA Super - National White (North Group 2),Red,Gray,#C8102E,#808080,TRUE
+7576,30,6,1565,Somerville,Somerville,Pioneers,North Group 3,NJSIAA Big Central - Liberty Silver (North Group 3),Orange,Black,#F56600,#000000,TRUE
+7577,30,6,1566,North Plainfield,North Plainfield,Canucks,North Group 3,NJSIAA Big Central - Patriot Gold (North Group 3),Maroon,White,#800000,#FFFFFF,TRUE
+7578,30,6,1567,Cranford,Cranford,Cougars,North Group 3,NJSIAA Big Central - United Gold (North Group 3),Blue,Gold,#003DA5,#FFD700,TRUE
+7579,30,6,1568,South Plainfield,South Plainfield,Tigers,North Group 3,NJSIAA Big Central - United Silver (North Group 3),Green,White,#00843D,#FFFFFF,TRUE
+7580,30,6,1569,Holmdel,Holmdel,Hornets,North Group 3,NJSIAA Shore - A North (North Group 3),Blue,Gray,#003DA5,#808080,TRUE
+7581,30,6,1570,Matawan Regional,Aberdeen,Husky,North Group 3,NJSIAA Shore - B North (North Group 3),Maroon,Silver,#800000,#C0C0C0,TRUE
+7582,30,6,1571,Dover,Dover,Tigers,North Group 3,NJSIAA Super - Ivy Gold (North Group 3),Orange,Black,#F56600,#000000,TRUE
+7583,30,6,1572,Dwight Morrow,Englewood,Maroon Raiders,North Group 3,NJSIAA Super - Ivy White (North Group 3),Maroon,White,#800000,#FFFFFF,TRUE
+7584,30,6,1572,Fort Lee,Fort Lee,Bridgemen,North Group 3,NJSIAA Super - Ivy White (North Group 3),Orange,Black,#F56600,#000000,TRUE
+7585,30,6,1572,NV - Demarest,Demarest,Norsemen,North Group 3,NJSIAA Super - Ivy White (North Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7586,30,6,1573,Morris Hills,Rockaway,Scarlet Knights,North Group 3,NJSIAA Super - Liberty Blue (North Group 3),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7587,30,6,1573,Warren Hills Regional,Washington,Blue Streaks,North Group 3,NJSIAA Super - Liberty Blue (North Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7588,30,6,1573,West Morris Mendham,Mendham,Minutemen,North Group 3,NJSIAA Super - Liberty Blue (North Group 3),Blue,Red,#003DA5,#C8102E,TRUE
+7589,30,6,1574,Montville,Montville,Mustangs,North Group 3,NJSIAA Super - Liberty Gold (North Group 3),Green,White,#00843D,#FFFFFF,TRUE
+7590,30,6,1574,Parsippany Hills,Parsippany,Vikings,North Group 3,NJSIAA Super - Liberty Gold (North Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7591,30,6,1574,Passaic Valley,Little Falls,Hornets,North Group 3,NJSIAA Super - Liberty Gold (North Group 3),Green,White,#00843D,#FFFFFF,TRUE
+7592,30,6,1574,Sparta,Sparta,Spartans,North Group 3,NJSIAA Super - Liberty Gold (North Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7593,30,6,1574,West Milford,West Milford,Highlanders,North Group 3,NJSIAA Super - Liberty Gold (North Group 3),Gold,Black,#FFD700,#000000,TRUE
+7594,30,6,1575,NV - Old Tappan,Old Tappan,Knights,North Group 3,NJSIAA Super - Liberty Red (North Group 3),Blue,Gold,#003DA5,#FFD700,TRUE
+7595,30,6,1575,Wayne Hills,Wayne,Patriots,North Group 3,NJSIAA Super - Liberty Red (North Group 3),Maroon,White,#800000,#FFFFFF,TRUE
+7596,30,6,1575,Wayne Valley,Wayne,Indians,North Group 3,NJSIAA Super - Liberty Red (North Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7597,30,6,1576,West Morris Central,Chester,Wolfpack,North Group 3,NJSIAA Super - Liberty White (North Group 3),Blue,Gray,#003DA5,#808080,TRUE
+7598,30,6,1577,Paramus,Paramus,Spartans,North Group 3,NJSIAA Super - Patriot Blue (North Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7599,30,6,1577,Pascack Valley,Hillsdale,Indians,North Group 3,NJSIAA Super - Patriot Blue (North Group 3),Green,White,#00843D,#FFFFFF,TRUE
+7600,30,6,1577,River Dell,Oradell,Golden Hawks,North Group 3,NJSIAA Super - Patriot Blue (North Group 3),Gold,Black,#FFD700,#000000,TRUE
+7601,30,6,1578,Weequahic,Newark,Indians,North Group 3,NJSIAA Super - Patriot Red (North Group 3),Orange,Brown,#F56600,#5C4033,TRUE
+7602,30,6,1578,West Essex,North Caldwell,Knights,North Group 3,NJSIAA Super - Patriot Red (North Group 3),Red,White,#C8102E,#FFFFFF,TRUE
+7603,30,6,1579,Lincoln,Jersey City,Lions,North Group 3,NJSIAA Super - Patriot White (North Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7604,30,6,1579,Shabazz,Newark,Bulldogs,North Group 3,NJSIAA Super - Patriot White (North Group 3),Gold,Black,#FFD700,#000000,TRUE
+7605,30,6,1579,Snyder,Jersey City,Tigers,North Group 3,NJSIAA Super - Patriot White (North Group 3),Orange,Black,#F56600,#000000,TRUE
+7606,30,6,1579,West Side,Newark,Roughriders,North Group 3,NJSIAA Super - Patriot White (North Group 3),Green,White,#00843D,#FFFFFF,TRUE
+7607,30,7,1580,Ridge,Basking Ridge,Red Devil,North Group 4,NJSIAA Big Central - American Silver (North Group 4),Green,White,#00843D,#FFFFFF,TRUE
+7608,30,7,1581,Colonia,Colonia,Patriots,North Group 4,NJSIAA Big Central - Liberty Gold (North Group 4),Blue,Gold,#003DA5,#FFD700,TRUE
+7609,30,7,1581,Rahway,Rahway,Indians,North Group 4,NJSIAA Big Central - Liberty Gold (North Group 4),Red,Black,#C8102E,#000000,TRUE
+7610,30,7,1581,Woodbridge,Woodbridge,Barrons,North Group 4,NJSIAA Big Central - Liberty Gold (North Group 4),Red,Black,#C8102E,#000000,TRUE
+7611,30,7,1582,Montgomery,Skillman,Cougars,North Group 4,NJSIAA Big Central - Liberty Silver (North Group 4),Green,Gold,#00843D,#FFD700,TRUE
+7612,30,7,1582,North Hunterdon,Annandale,Lions,North Group 4,NJSIAA Big Central - Liberty Silver (North Group 4),Green,Gold,#00843D,#FFD700,TRUE
+7613,30,7,1582,Watchung Hills Regional,Warren,Warriors,North Group 4,NJSIAA Big Central - Liberty Silver (North Group 4),Brown,Gold,#5C4033,#FFD700,TRUE
+7614,30,7,1583,North Brunswick,North Brunswick,Raiders,North Group 4,NJSIAA Big Central - National Silver (North Group 4),Blue,Gold,#003DA5,#FFD700,TRUE
+7615,30,7,1584,Carteret,Carteret,Ramblers,North Group 4,NJSIAA Big Central - United Gold (North Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7616,30,7,1584,Scotch Plains-Fanwood,Scotch Plains,Raiders,North Group 4,NJSIAA Big Central - United Gold (North Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7617,30,7,1584,Summit,Summit,Hilltoppers,North Group 4,NJSIAA Big Central - United Gold (North Group 4),Maroon,Gold,#800000,#FFD700,TRUE
+7618,30,7,1585,Kennedy Memorial,Iselin,Mustangs,North Group 4,NJSIAA Big Central - United Silver (North Group 4),Green,White,#00843D,#FFFFFF,TRUE
+7619,30,7,1586,Garfield,Garfield,Boilermakers,North Group 4,NJSIAA North Jersey - Colonial (North Group 4),Purple,Gold,#582C83,#FFD700,TRUE
+7620,30,7,1586,Palisades Park/Leonia,Palisades Park,Tigers,North Group 4,NJSIAA North Jersey - Colonial (North Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7621,30,7,1587,Middletown North,Middletown,Lions,North Group 4,NJSIAA Shore - B North (North Group 4),Orange,Black,#F56600,#000000,TRUE
+7622,30,7,1587,Middletown South,Middletown,Eagles,North Group 4,NJSIAA Shore - B North (North Group 4),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7623,30,7,1588,Hackensack,Hackensack,Comets,North Group 4,NJSIAA Super - Freedom Blue (North Group 4),Blue,Gold,#003DA5,#FFD700,TRUE
+7624,30,7,1589,Belleville,Belleville,Buccaneers,North Group 4,NJSIAA Super - Ivy Gold (North Group 4),Blue,Gold,#003DA5,#FFD700,TRUE
+7625,30,7,1589,Bergenfield,Bergenfield,Bears,North Group 4,NJSIAA Super - Ivy Gold (North Group 4),Red,Black,#C8102E,#000000,TRUE
+7626,30,7,1589,Millburn,Millburn,Millers,North Group 4,NJSIAA Super - Ivy Gold (North Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7627,30,7,1590,Ferris,Jersey City,Bulldogs,North Group 4,NJSIAA Super - Ivy Red (North Group 4),Green,Gold,#00843D,#FFD700,TRUE
+7628,30,7,1591,Tenafly,Tenafly,Tigers,North Group 4,NJSIAA Super - Ivy White (North Group 4),Orange,Black,#F56600,#000000,TRUE
+7629,30,7,1592,Randolph,Randolph,Rams,North Group 4,NJSIAA Super - Liberty Blue (North Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7630,30,7,1592,Roxbury,Succasunna,Gaels,North Group 4,NJSIAA Super - Liberty Blue (North Group 4),Blue,Gold,#003DA5,#FFD700,TRUE
+7631,30,7,1593,Northern Highlands,Allendale,Highlanders,North Group 4,NJSIAA Super - Liberty Red (North Group 4),Red,Black,#C8102E,#000000,TRUE
+7632,30,7,1594,Chatham,Chatham,Cougars,North Group 4,NJSIAA Super - Liberty White (North Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7633,30,7,1594,Morris Knolls,Rockaway,Golden Eagles,North Group 4,NJSIAA Super - Liberty White (North Group 4),Green,Gold,#00843D,#FFD700,TRUE
+7634,30,7,1594,Mount Olive,Flanders,Marauders,North Group 4,NJSIAA Super - Liberty White (North Group 4),Scarlet,Gold,#CC0022,#FFD700,TRUE
+7635,30,7,1595,Fair Lawn,Fair Lawn,Cutters,North Group 4,NJSIAA Super - Patriot Blue (North Group 4),Crimson,Gray,#9E1B32,#808080,TRUE
+7636,30,7,1595,Teaneck,Teaneck,Highwaymen,North Group 4,NJSIAA Super - Patriot Blue (North Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7637,30,7,1596,Newark Central,Newark,Blue Devils,North Group 4,NJSIAA Super - Patriot Red (North Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7638,30,7,1596,Nutley,Nutley,Raiders,North Group 4,NJSIAA Super - Patriot Red (North Group 4),Maroon,Gray,#800000,#808080,TRUE
+7639,30,7,1596,Orange,Orange,Tornadoes,North Group 4,NJSIAA Super - Patriot Red (North Group 4),Orange,Black,#F56600,#000000,TRUE
+7640,30,8,1597,Elizabeth,Elizabeth,Minutemen,North Group 5,NJSIAA Big Central - American Gold (North Group 5),Scarlet,Black,#CC0022,#000000,TRUE
+7641,30,8,1597,Union,Union,Farmers,North Group 5,NJSIAA Big Central - American Gold (North Group 5),Maroon,White,#800000,#FFFFFF,TRUE
+7642,30,8,1597,Westfield,Westfield,Blue Devils,North Group 5,NJSIAA Big Central - American Gold (North Group 5),Blue,White,#003DA5,#FFFFFF,TRUE
+7643,30,8,1598,Bridgewater-Raritan,Bridgewater,Panthers,North Group 5,NJSIAA Big Central - American Silver (North Group 5),Scarlet,Black,#CC0022,#000000,TRUE
+7644,30,8,1598,Phillipsburg,Phillipsburg,Stateliners,North Group 5,NJSIAA Big Central - American Silver (North Group 5),Garnet,Gray,#73000A,#808080,TRUE
+7645,30,8,1599,J.P. Stevens,Edison,Hawks,North Group 5,NJSIAA Big Central - Freedom Gold (North Group 5),Green,Gold,#00843D,#FFD700,TRUE
+7646,30,8,1600,Linden,Linden,Tigers,North Group 5,NJSIAA Big Central - Liberty Gold (North Group 5),Orange,Black,#F56600,#000000,TRUE
+7647,30,8,1600,Plainfield,Plainfield,Cardinals,North Group 5,NJSIAA Big Central - Liberty Gold (North Group 5),Blue,Scarlet,#003DA5,#CC0022,TRUE
+7648,30,8,1601,Piscataway,Piscataway,Chiefs,North Group 5,NJSIAA Big Central - National Gold (North Group 5),Gold,Black,#FFD700,#000000,TRUE
+7649,30,8,1602,Franklin,Somerset,Warriors,North Group 5,NJSIAA Big Central - National Silver (North Group 5),Blue,Gold,#003DA5,#FFD700,TRUE
+7650,30,8,1603,Perth Amboy,Perth Amboy,Panthers,North Group 5,NJSIAA Big Central - Patriot Silver (North Group 5),Red,White,#C8102E,#FFFFFF,TRUE
+7651,30,8,1604,Clifton,Clifton,Mustangs,North Group 5,NJSIAA Super - Freedom Blue (North Group 5),Maroon,Gray,#800000,#808080,TRUE
+7652,30,8,1604,Eastside,Paterson,Ghosts,North Group 5,NJSIAA Super - Freedom Blue (North Group 5),Blue,Orange,#003DA5,#F56600,TRUE
+7653,30,8,1604,Passaic,Passaic,Indians,North Group 5,NJSIAA Super - Freedom Blue (North Group 5),Blue,Scarlet,#003DA5,#CC0022,TRUE
+7654,30,8,1604,Ridgewood,Ridgewood,The Maroons,North Group 5,NJSIAA Super - Freedom Blue (North Group 5),Maroon,White,#800000,#FFFFFF,TRUE
+7655,30,8,1605,Bayonne,Bayonne,Bees,North Group 5,NJSIAA Super - Freedom Red (North Group 5),Maroon,White,#800000,#FFFFFF,TRUE
+7656,30,8,1605,Columbia,Maplewood,Cougars,North Group 5,NJSIAA Super - Freedom Red (North Group 5),Red,Black,#C8102E,#000000,TRUE
+7657,30,8,1605,Irvington,Irvington,Blue Knights,North Group 5,NJSIAA Super - Freedom Red (North Group 5),Blue,White,#003DA5,#FFFFFF,TRUE
+7658,30,8,1605,Passaic County Tech,Wayne,Bulldogs,North Group 5,NJSIAA Super - Freedom Red (North Group 5),Blue,Black,#003DA5,#000000,TRUE
+7659,30,8,1605,Union City,Union City,Soaring Eagles,North Group 5,NJSIAA Super - Freedom Red (North Group 5),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7660,30,8,1606,Barringer,Newark,Blue Bears,North Group 5,NJSIAA Super - Freedom White (North Group 5),Blue,White,#003DA5,#FFFFFF,TRUE
+7661,30,8,1606,Bloomfield,Bloomfield,Bengals,North Group 5,NJSIAA Super - Freedom White (North Group 5),Scarlet,Gray,#CC0022,#808080,TRUE
+7662,30,8,1606,East Orange Campus,East Orange,Jaguars,North Group 5,NJSIAA Super - Freedom White (North Group 5),Red,Blue,#C8102E,#003DA5,TRUE
+7663,30,8,1606,Livingston,Livingston,Lancers,North Group 5,NJSIAA Super - Freedom White (North Group 5),Green,White,#00843D,#FFFFFF,TRUE
+7664,30,8,1606,Montclair,Montclair,Mounties,North Group 5,NJSIAA Super - Freedom White (North Group 5),Blue,White,#003DA5,#FFFFFF,TRUE
+7665,30,8,1606,West Orange,West Orange,Mountaineers,North Group 5,NJSIAA Super - Freedom White (North Group 5),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+7666,30,8,1607,Bergen Tech,Hackensack,Knights,North Group 5,NJSIAA Super - Ivy Gold (North Group 5),Gold,Black,#FFD700,#000000,TRUE
+7667,30,8,1607,Kennedy,Paterson,Knights,North Group 5,NJSIAA Super - Ivy Gold (North Group 5),Red,Black,#C8102E,#000000,TRUE
+7668,30,8,1608,Cliffside Park/Ridgefield Memorial,Cliffside Park,Red Raiders,North Group 5,NJSIAA Super - Ivy Red (North Group 5),Red,Black,#C8102E,#000000,TRUE
+7669,30,8,1608,Dickinson,Jersey City,Rams,North Group 5,NJSIAA Super - Ivy Red (North Group 5),Maroon,White,#800000,#FFFFFF,TRUE
+7670,30,8,1608,Kearny,Kearny,Kardinals,North Group 5,NJSIAA Super - Ivy Red (North Group 5),Red,Black,#C8102E,#000000,TRUE
+7671,30,8,1608,Memorial,West New York,Tigers,North Group 5,NJSIAA Super - Ivy Red (North Group 5),Orange,Black,#F56600,#000000,TRUE
+7672,30,8,1608,North Bergen,North Bergen,Bruins,North Group 5,NJSIAA Super - Ivy Red (North Group 5),Scarlet,Gold,#CC0022,#FFD700,TRUE
+7673,30,8,1609,Ramapo,Franklin Lakes,Raiders,North Group 5,NJSIAA Super - Liberty Red (North Group 5),Green,White,#00843D,#FFFFFF,TRUE
+7674,30,8,1610,Morristown,Morristown,Colonials,North Group 5,NJSIAA Super - Liberty White (North Group 5),Maroon,White,#800000,#FFFFFF,TRUE
+7675,30,8,1611,Eastside,Camden,Tigers,North Group 5,NJSIAA West Jersey - Freedom (North Group 5),Orange,Black,#F56600,#000000,TRUE
+7676,30,9,1612,Highland Park,Highland Park,Owls,South Group 1,NJSIAA Big Central - Freedom Gold (South Group 1),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7677,30,9,1613,Bound Brook,Bound Brook,Crusaders,South Group 1,NJSIAA Big Central - Freedom Silver (South Group 1),Red,White,#C8102E,#FFFFFF,TRUE
+7678,30,9,1613,Manville,Manville,Mustangs,South Group 1,NJSIAA Big Central - Freedom Silver (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7679,30,9,1613,South Hunterdon,Lambertville,Eagles,South Group 1,NJSIAA Big Central - Freedom Silver (South Group 1),Blue,Gray,#003DA5,#808080,TRUE
+7680,30,9,1614,Delaware Valley,Frenchtown,Terriers,South Group 1,NJSIAA Big Central - Patriot Gold (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7681,30,9,1615,Shore Regional,West Long Branch,Blue Devils,South Group 1,NJSIAA Shore - B North (South Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7682,30,9,1616,Keansburg,Keansburg,Titans,South Group 1,NJSIAA Shore - C South (South Group 1),Blue,Orange,#003DA5,#F56600,TRUE
+7683,30,9,1616,Keyport/Hudson Regional,Keyport,Raiders,South Group 1,NJSIAA Shore - C South (South Group 1),Red,White,#C8102E,#FFFFFF,TRUE
+7684,30,9,1616,New Egypt,New Egypt,Warriors,South Group 1,NJSIAA Shore - C South (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7685,30,9,1616,Point Pleasant Beach,Point Pleasant Beach,Garnet Gulls,South Group 1,NJSIAA Shore - C South (South Group 1),Red,White,#C8102E,#FFFFFF,TRUE
+7686,30,9,1617,Asbury Park,Asbury Park,Blue Bishops,South Group 1,NJSIAA Shore - D North (South Group 1),Blue,Black,#003DA5,#000000,TRUE
+7687,30,9,1618,Burlington City,Burlington,Blue Devils,South Group 1,NJSIAA West Jersey - Diamond (South Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7688,30,9,1618,Paulsboro,Paulsboro,Red Raiders,South Group 1,NJSIAA West Jersey - Diamond (South Group 1),Red,White,#C8102E,#FFFFFF,TRUE
+7689,30,9,1618,Pennsville Memorial,Pennsville,Eagles,South Group 1,NJSIAA West Jersey - Diamond (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7690,30,9,1618,Salem,Salem,Rams,South Group 1,NJSIAA West Jersey - Diamond (South Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7691,30,9,1618,Schalick,Pittsgrove,Cougars,South Group 1,NJSIAA West Jersey - Diamond (South Group 1),Green,Gold,#00843D,#FFD700,TRUE
+7692,30,9,1619,Buena,Buena,Chiefs,South Group 1,NJSIAA West Jersey - Independence (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7693,30,9,1619,Clayton,Clayton,Clippers,South Group 1,NJSIAA West Jersey - Independence (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7694,30,9,1619,Penns Grove,Carneys Point,Red Devils,South Group 1,NJSIAA West Jersey - Independence (South Group 1),Red,White,#C8102E,#FFFFFF,TRUE
+7695,30,9,1619,Pitman,Pitman,Panthers,South Group 1,NJSIAA West Jersey - Independence (South Group 1),Orange,Black,#F56600,#000000,TRUE
+7696,30,9,1619,Woodbury,Woodbury,Thundering Herd,South Group 1,NJSIAA West Jersey - Independence (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7697,30,9,1619,Woodstown,Woodstown,Wolverines,South Group 1,NJSIAA West Jersey - Independence (South Group 1),Blue,Orange,#003DA5,#F56600,TRUE
+7698,30,9,1620,Audubon,Audubon,Green Wave,South Group 1,NJSIAA West Jersey - National (South Group 1),Green,Gold,#00843D,#FFD700,TRUE
+7699,30,9,1620,Gateway Regional,Woodbury Heights,Gators,South Group 1,NJSIAA West Jersey - National (South Group 1),Blue,White,#003DA5,#FFFFFF,TRUE
+7700,30,9,1621,Florence Township Memorial,Florence,Flashes,South Group 1,NJSIAA West Jersey - Patriot (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7701,30,9,1621,KIPP Cooper Norcross,Camden,Titans,South Group 1,NJSIAA West Jersey - Patriot (South Group 1),Gray,Red,#546376,#D42741,TRUE
+7702,30,9,1621,Maple Shade,Maple Shade,Wildcats,South Group 1,NJSIAA West Jersey - Patriot (South Group 1),Blue,Gold,#003DA5,#FFD700,TRUE
+7703,30,9,1621,Riverside,Riverside,Rams,South Group 1,NJSIAA West Jersey - Patriot (South Group 1),Maroon,White,#800000,#FFFFFF,TRUE
+7704,30,9,1622,Haddon Township,Westmont,Hawks,South Group 1,NJSIAA West Jersey - United (South Group 1),Red,Silver,#C8102E,#C0C0C0,TRUE
+7705,30,9,1622,Palmyra,Palmyra,Panthers,South Group 1,NJSIAA West Jersey - United (South Group 1),Red,White,#C8102E,#FFFFFF,TRUE
+7706,30,9,1622,Wildwood,Wildwood,Warriors,South Group 1,NJSIAA West Jersey - United (South Group 1),Maroon,White,#800000,#FFFFFF,TRUE
+7707,30,10,1623,South River,South River,Rams,South Group 2,NJSIAA Big Central - Freedom Gold (South Group 2),Maroon,Gray,#800000,#808080,TRUE
+7708,30,10,1624,Johnson,Clark,Crusaders,South Group 2,NJSIAA Big Central - Patriot Silver (South Group 2),Blue,White,#003DA5,#FFFFFF,TRUE
+7709,30,10,1624,Metuchen,Metuchen,Bulldogs,South Group 2,NJSIAA Big Central - Patriot Silver (South Group 2),Blue,White,#003DA5,#FFFFFF,TRUE
+7710,30,10,1624,Roselle,Roselle,Rams,South Group 2,NJSIAA Big Central - Patriot Silver (South Group 2),Red,Gray,#C8102E,#808080,TRUE
+7711,30,10,1624,Spotswood,Spotswood,Chargers,South Group 2,NJSIAA Big Central - Patriot Silver (South Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7712,30,10,1625,Governor Livingston,Berkeley Heights,Highlanders,South Group 2,NJSIAA Big Central - United Silver (South Group 2),Blue,Red,#003DA5,#C8102E,TRUE
+7713,30,10,1626,Rumson-Fair Haven,Rumson,Bulldogs,South Group 2,NJSIAA Shore - A North (South Group 2),Purple,White,#582C83,#FFFFFF,TRUE
+7714,30,10,1626,Wall Township,Wall,Knights,South Group 2,NJSIAA Shore - A North (South Group 2),Blue,Red,#003DA5,#C8102E,TRUE
+7715,30,10,1627,Point Pleasant Boro,Point Pleasant,Panthers,South Group 2,NJSIAA Shore - A South (South Group 2),Gold,Black,#FFD700,#000000,TRUE
+7716,30,10,1628,Manasquan,Manasquan,Warriors,South Group 2,NJSIAA Shore - B North (South Group 2),Blue,Gray,#003DA5,#808080,TRUE
+7717,30,10,1629,Ocean Township,Oakhurst,Spartans,South Group 2,NJSIAA Shore - C North (South Group 2),Blue,Scarlet,#003DA5,#CC0022,TRUE
+7718,30,10,1629,Raritan,Hazlet,Rockets,South Group 2,NJSIAA Shore - C North (South Group 2),Green,Gray,#00843D,#808080,TRUE
+7719,30,10,1630,Manchester Township,Lakehurst,Hawks,South Group 2,NJSIAA Shore - D North (South Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7720,30,10,1630,Monmouth Regional,Tinton Falls,Falcons,South Group 2,NJSIAA Shore - D North (South Group 2),Gold,Black,#FFD700,#000000,TRUE
+7721,30,10,1631,Glassboro,Glassboro,Bulldogs,South Group 2,NJSIAA West Jersey - Classic (South Group 2),Maroon,Gold,#800000,#FFD700,TRUE
+7722,30,10,1632,Haddonfield,Haddonfield,Bulldawgs,South Group 2,NJSIAA West Jersey - Colonial (South Group 2),Red,Black,#C8102E,#000000,TRUE
+7723,30,10,1633,West Deptford,Westville,Eagles,South Group 2,NJSIAA West Jersey - Constitution (South Group 2),Green,White,#00843D,#FFFFFF,TRUE
+7724,30,10,1633,Willingboro,Willingboro,Chimeras,South Group 2,NJSIAA West Jersey - Constitution (South Group 2),Blue,Scarlet,#003DA5,#CC0022,TRUE
+7725,30,10,1634,Overbrook,Pine Hill,Rams,South Group 2,NJSIAA West Jersey - Diamond (South Group 2),Blue,Orange,#003DA5,#F56600,TRUE
+7726,30,10,1635,Gloucester City,Gloucester City,Lions,South Group 2,NJSIAA West Jersey - Freedom (South Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7727,30,10,1636,Lower Cape May,Cape May,Tigers,South Group 2,NJSIAA West Jersey - Memorial (South Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7728,30,10,1637,Collingswood,Collingswood,Panthers,South Group 2,NJSIAA West Jersey - National (South Group 2),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+7729,30,10,1637,Haddon Heights,Haddon Heights,Garnets,South Group 2,NJSIAA West Jersey - National (South Group 2),Scarlet,Gold,#CC0022,#FFD700,TRUE
+7730,30,10,1637,Sterling,Somerdale,Silver Knights,South Group 2,NJSIAA West Jersey - National (South Group 2),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7731,30,10,1638,Bordentown,Bordentown,Scotties,South Group 2,NJSIAA West Jersey - Patriot (South Group 2),Gold,White,#FFD700,#FFFFFF,TRUE
+7732,30,10,1639,Mastery,Camden,Warrior,South Group 2,NJSIAA West Jersey - Royal (South Group 2),Gray,Red,#546376,#D42741,TRUE
+7733,30,10,1640,Lindenwold,Lindenwold,Lions,South Group 2,NJSIAA West Jersey - United (South Group 2),Blue,Gold,#003DA5,#FFD700,TRUE
+7734,30,10,1640,Middle Township,Cape May Court House,Panthers,South Group 2,NJSIAA West Jersey - United (South Group 2),Orange,Black,#F56600,#000000,TRUE
+7735,30,11,1641,Allentown,Allentown,Redbirds,South Group 3,NJSIAA Independent (South Group 3),Red,Black,#C8102E,#000000,TRUE
+7736,30,11,1641,Ewing,Trenton,Blue Devils,South Group 3,NJSIAA Independent (South Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7737,30,11,1641,Hopewell Valley Central,Pennington,Bulldogs,South Group 3,NJSIAA Independent (South Group 3),Vegas Gold,Black,#C5B358,#000000,TRUE
+7738,30,11,1641,Lawrence,Lawrenceville,Cardinals,South Group 3,NJSIAA Independent (South Group 3),Red,White,#C8102E,#FFFFFF,TRUE
+7739,30,11,1641,Nottingham,Hamilton,Northstars,South Group 3,NJSIAA Independent (South Group 3),Blue,Gold,#003DA5,#FFD700,TRUE
+7740,30,11,1641,Robbinsville,Robbinsville,Ravens,South Group 3,NJSIAA Independent (South Group 3),Red,Black,#C8102E,#000000,TRUE
+7741,30,11,1642,Brick Township,Brick,Dragons,South Group 3,NJSIAA Shore - B South (South Group 3),Kelly Green,White,#00843D,#FFFFFF,TRUE
+7742,30,11,1642,Lacey Township,Lanoka Harbor,Lions,South Group 3,NJSIAA Shore - B South (South Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7743,30,11,1642,Pinelands Regional,Tuckerton,Wildcats,South Group 3,NJSIAA Shore - B South (South Group 3),Green,Gold,#00843D,#FFD700,TRUE
+7744,30,11,1643,Neptune,Neptune,Neptune,South Group 3,NJSIAA Shore - C North (South Group 3),Red,Black,#C8102E,#000000,TRUE
+7745,30,11,1643,Red Bank Regional,Little Silver,Bucs,South Group 3,NJSIAA Shore - C North (South Group 3),Maroon,White,#800000,#FFFFFF,TRUE
+7746,30,11,1644,Lakewood,Lakewood,Piners,South Group 3,NJSIAA Shore - C South (South Group 3),Blue,White,#003DA5,#FFFFFF,TRUE
+7747,30,11,1645,Barnegat,Barnegat,Bengals,South Group 3,NJSIAA Shore - D North (South Group 3),Orange,Black,#F56600,#000000,TRUE
+7748,30,11,1646,Camden,Camden,Panthers,South Group 3,NJSIAA West Jersey - Classic (South Group 3),Purple,Gold,#582C83,#FFD700,TRUE
+7749,30,11,1646,Mainland Regional,Linwood,Mustangs,South Group 3,NJSIAA West Jersey - Classic (South Group 3),Green,White,#00843D,#FFFFFF,TRUE
+7750,30,11,1646,Ocean City,Ocean City,Red Raiders,South Group 3,NJSIAA West Jersey - Classic (South Group 3),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7751,30,11,1647,Burlington Township,Burlington,Falcons,South Group 3,NJSIAA West Jersey - Colonial (South Group 3),Gold,White,#FFD700,#FFFFFF,TRUE
+7752,30,11,1647,Delsea,Franklinville,Crusaders,South Group 3,NJSIAA West Jersey - Colonial (South Group 3),Red,White,#C8102E,#FFFFFF,TRUE
+7753,30,11,1647,Pleasantville,Pleasantville,Greyhounds,South Group 3,NJSIAA West Jersey - Colonial (South Group 3),Maroon,White,#800000,#FFFFFF,TRUE
+7754,30,11,1648,Delran,Delran,Bears,South Group 3,NJSIAA West Jersey - Constitution (South Group 3),Brown,Gold,#5C4033,#FFD700,TRUE
+7755,30,11,1648,Seneca,Tabernacle,Golden Eagles,South Group 3,NJSIAA West Jersey - Constitution (South Group 3),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+7756,30,11,1649,Cinnaminson,Cinnaminson,Pirates,South Group 3,NJSIAA West Jersey - Freedom (South Group 3),Red,Black,#C8102E,#000000,TRUE
+7757,30,11,1649,Triton,Runnemede,Mustangs,South Group 3,NJSIAA West Jersey - Freedom (South Group 3),Blue,Scarlet,#003DA5,#CC0022,TRUE
+7758,30,11,1650,Highland Regional,Blackwood,Tartans,South Group 3,NJSIAA West Jersey - Liberty (South Group 3),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+7759,30,11,1650,Timber Creek Regional,Erial,Chargers,South Group 3,NJSIAA West Jersey - Liberty (South Group 3),Navy Blue,Gray,#002D62,#808080,TRUE
+7760,30,11,1651,Oakcrest,Mays Landing,Falcons,South Group 3,NJSIAA West Jersey - Memorial (South Group 3),Blue,Gray,#003DA5,#808080,TRUE
+7761,30,11,1652,Deptford,Deptford,Spartans,South Group 3,NJSIAA West Jersey - Royal (South Group 3),Gold,Black,#FFD700,#000000,TRUE
+7762,30,11,1652,Pemberton,Pemberton,Hornets,South Group 3,NJSIAA West Jersey - Royal (South Group 3),Green,White,#00843D,#FFFFFF,TRUE
+7763,30,12,1653,Hamilton,Hamilton,Hornets,South Group 4,NJSIAA Independent (South Group 4),Orange,Black,#F56600,#000000,TRUE
+7764,30,12,1653,Hightstown,Hightstown,Rams,South Group 4,NJSIAA Independent (South Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7765,30,12,1653,Princeton,Princeton,Tigers,South Group 4,NJSIAA Independent (South Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7766,30,12,1653,Steinert,Hamilton,Spartans,South Group 4,NJSIAA Independent (South Group 4),Green,White,#00843D,#FFFFFF,TRUE
+7767,30,12,1654,Brick Memorial,Brick,Mustangs,South Group 4,NJSIAA Shore - A South (South Group 4),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+7768,30,12,1655,Central Regional,Bayville,Golden Eagles,South Group 4,NJSIAA Shore - B South (South Group 4),Maroon,Gold,#800000,#FFD700,TRUE
+7769,30,12,1655,Toms River East,Toms River,Raiders,South Group 4,NJSIAA Shore - B South (South Group 4),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+7770,30,12,1655,Toms River South,Toms River,Indians,South Group 4,NJSIAA Shore - B South (South Group 4),Maroon,White,#800000,#FFFFFF,TRUE
+7771,30,12,1656,Howell,Farmingdale,Rebels,South Group 4,NJSIAA Shore - C North (South Group 4),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7772,30,12,1656,Marlboro,Marlboro,Mustangs,South Group 4,NJSIAA Shore - C North (South Group 4),Blue,Gold,#003DA5,#FFD700,TRUE
+7773,30,12,1657,Freehold Boro,Freehold,Colonials,South Group 4,NJSIAA Shore - C South (South Group 4),Blue,Gold,#003DA5,#FFD700,TRUE
+7774,30,12,1658,Colts Neck,Colts Neck,Cougars,South Group 4,NJSIAA Shore - D North (South Group 4),Green,Garnet,#00843D,#73000A,TRUE
+7775,30,12,1658,Long Branch,Long Branch,Green Wave,South Group 4,NJSIAA Shore - D North (South Group 4),Green,White,#00843D,#FFFFFF,TRUE
+7776,30,12,1659,Atlantic City,Atlantic City,Vikings,South Group 4,NJSIAA West Jersey - American (South Group 4),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7777,30,12,1659,Millville,Millville,Thunderbolts,South Group 4,NJSIAA West Jersey - American (South Group 4),Blue,Orange,#003DA5,#F56600,TRUE
+7778,30,12,1659,Winslow Township,Atco,Eagles,South Group 4,NJSIAA West Jersey - American (South Group 4),Green,White,#00843D,#FFFFFF,TRUE
+7779,30,12,1660,Cedar Creek,Egg Harbor City,Pirates,South Group 4,NJSIAA West Jersey - Classic (South Group 4),Maroon,Forest Green,#800000,#006341,TRUE
+7780,30,12,1661,Shawnee,Medford,Renegades,South Group 4,NJSIAA West Jersey - Colonial (South Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7781,30,12,1662,Northern Burlington,Columbus,Greyhounds,South Group 4,NJSIAA West Jersey - Continental (South Group 4),Blue,Gray,#003DA5,#808080,TRUE
+7782,30,12,1662,Pennsauken,Pennsauken,Indians,South Group 4,NJSIAA West Jersey - Continental (South Group 4),Red,White,#C8102E,#FFFFFF,TRUE
+7783,30,12,1663,Cherry Hill West,Cherry Hill,Lions,South Group 4,NJSIAA West Jersey - Freedom (South Group 4),Purple,White,#582C83,#FFFFFF,TRUE
+7784,30,12,1663,Moorestown,Moorestown,Quakers,South Group 4,NJSIAA West Jersey - Freedom (South Group 4),Yellow,Black,#FFCD00,#000000,TRUE
+7785,30,12,1664,Bridgeton,Bridgeton,Bulldogs,South Group 4,NJSIAA West Jersey - Liberty (South Group 4),Maroon,White,#800000,#FFFFFF,TRUE
+7786,30,12,1664,Cumberland,Seabrook,Colts,South Group 4,NJSIAA West Jersey - Liberty (South Group 4),Gold,Orange,#FFD700,#F56600,TRUE
+7787,30,12,1665,Absegami,Galloway,Braves,South Group 4,NJSIAA West Jersey - Memorial (South Group 4),Vegas Gold,Brown,#C5B358,#5C4033,TRUE
+7788,30,12,1665,Hammonton,Hammonton,Blue Devils,South Group 4,NJSIAA West Jersey - Memorial (South Group 4),Blue,White,#003DA5,#FFFFFF,TRUE
+7789,30,12,1666,Clearview,Mullica Hill,Pioneers,South Group 4,NJSIAA West Jersey - Royal (South Group 4),Green,Gold,#00843D,#FFD700,TRUE
+7790,30,13,1667,Hillsborough,Hillsborough,Raiders,South Group 5,NJSIAA Big Central - American Silver (South Group 5),Scarlet,Gold,#CC0022,#FFD700,TRUE
+7791,30,13,1668,Hunterdon Central,Flemington,Red Devils,South Group 5,NJSIAA Big Central - Liberty Silver (South Group 5),Red,Black,#C8102E,#000000,TRUE
+7792,30,13,1669,East Brunswick,East Brunswick,Bears,South Group 5,NJSIAA Big Central - National Gold (South Group 5),Green,White,#00843D,#FFFFFF,TRUE
+7793,30,13,1669,Monroe Township,Monroe Township,Falcons,South Group 5,NJSIAA Big Central - National Gold (South Group 5),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+7794,30,13,1669,Old Bridge,Old Bridge,Knights,South Group 5,NJSIAA Big Central - National Gold (South Group 5),Blue,Purple,#003DA5,#582C83,TRUE
+7795,30,13,1669,South Brunswick,Monmouth Junction,Vikings,South Group 5,NJSIAA Big Central - National Gold (South Group 5),Gold,Black,#FFD700,#000000,TRUE
+7796,30,13,1670,Edison,Edison,Eagles,South Group 5,NJSIAA Big Central - National Silver (South Group 5),Scarlet,Gold,#CC0022,#FFD700,TRUE
+7797,30,13,1670,Sayreville,Parlin,Bombers,South Group 5,NJSIAA Big Central - National Silver (South Group 5),Blue,Gray,#003DA5,#808080,TRUE
+7798,30,13,1671,New Brunswick,New Brunswick,Zebra,South Group 5,NJSIAA Big Central - Patriot Gold (South Group 5),Blue,White,#003DA5,#FFFFFF,TRUE
+7799,30,13,1672,Trenton Central,Trenton,Tornadoes,South Group 5,NJSIAA Independent (South Group 5),Red,Black,#C8102E,#000000,TRUE
+7800,30,13,1673,Manalapan,Englishtown,Braves,South Group 5,NJSIAA Shore - A North (South Group 5),Red,White,#C8102E,#FFFFFF,TRUE
+7801,30,13,1674,Jackson Township,Jackson,Jaguars,South Group 5,NJSIAA Shore - A South (South Group 5),Red,Black,#C8102E,#000000,TRUE
+7802,30,13,1674,Southern Regional,Manahawkin,Rams,South Group 5,NJSIAA Shore - A South (South Group 5),Gold,Black,#FFD700,#000000,TRUE
+7803,30,13,1674,Toms River North,Toms River,Mariners,South Group 5,NJSIAA Shore - A South (South Group 5),Blue,Gold,#003DA5,#FFD700,TRUE
+7804,30,13,1675,Freehold Township,Freehold,Patriots,South Group 5,NJSIAA Shore - B North (South Group 5),Blue,Yellow,#003DA5,#FFCD00,TRUE
+7805,30,13,1676,Kingsway,Woolwich Township,Dragons,South Group 5,NJSIAA West Jersey - American (South Group 5),Red,Black,#C8102E,#000000,TRUE
+7806,30,13,1676,Washington Township,Sewell,Minutemen,South Group 5,NJSIAA West Jersey - American (South Group 5),Blue,Red,#003DA5,#C8102E,TRUE
+7807,30,13,1677,Cherokee,Marlton,Chiefs,South Group 5,NJSIAA West Jersey - Colonial (South Group 5),Brown,Orange,#5C4033,#F56600,TRUE
+7808,30,13,1677,Rancocas Valley,Mt. Holly,Red Devils,South Group 5,NJSIAA West Jersey - Colonial (South Group 5),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7809,30,13,1678,Cherry Hill East,Cherry Hill,Cougars,South Group 5,NJSIAA West Jersey - Continental (South Group 5),Red,White,#C8102E,#FFFFFF,TRUE
+7810,30,13,1678,Eastern,Voorhees,Vikings,South Group 5,NJSIAA West Jersey - Continental (South Group 5),Blue,Scarlet,#003DA5,#CC0022,TRUE
+7811,30,13,1678,Lenape,Medford,Indians,South Group 5,NJSIAA West Jersey - Continental (South Group 5),Red,Gray,#C8102E,#808080,TRUE
+7812,30,13,1678,Williamstown,Williamstown,Braves,South Group 5,NJSIAA West Jersey - Continental (South Group 5),Blue,White,#003DA5,#FFFFFF,TRUE
+7813,30,13,1679,Vineland,Vineland,Fighting Clan,South Group 5,NJSIAA West Jersey - Liberty (South Group 5),Red,Gray,#C8102E,#808080,TRUE
+7814,30,13,1680,Atlantic County Institute of Technology,Mays Landing,Red Hawks,South Group 5,NJSIAA West Jersey - Memorial (South Group 5),Gold,Black,#FFD700,#000000,TRUE
+7815,30,13,1680,Egg Harbor Township,Egg Harbor Township,Eagles,South Group 5,NJSIAA West Jersey - Memorial (South Group 5),Black,Silver,#000000,#C0C0C0,TRUE
+7816,30,13,1681,West Windsor-Plainsboro North/South,Princeton Junction,Pirates,South Group 5,NJSIAA West Jersey - Royal (South Group 5),Green,Gold,#00843D,#FFD700,TRUE

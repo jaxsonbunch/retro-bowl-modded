@@ -1,0 +1,769 @@
+Team,First Name,Last Name,Age,Position,Skill1,Skill2,Speed,Stamina,PotSkill1,PotSkill2,PotSpeed,PotStamina,Tone,Team UID
+Buffalo Bills,Josh,Allen,30,QB,10,10,8,9,10,10,8,9,2,900000
+Buffalo Bills,James,Cook III,26,RB,9,8,9,9,10,9,10,10,0,900000
+Buffalo Bills,DJ,Moore,29,WR,9,5,9,8,9,5,9,8,0,900000
+Buffalo Bills,Khalil,Shakir,26,WR,8,6,8,7,9,7,9,8,1,900000
+Buffalo Bills,Keon,Coleman,23,WR,7,5,8,6,9,7,9,8,0,900000
+Buffalo Bills,Dalton,Kincaid,26,TE,9,5,7,7,10,6,8,8,2,900000
+Buffalo Bills,Dion,Dawkins,32,OL,8,9,5,7,8,9,5,7,0,900000
+Buffalo Bills,Spencer,Brown,28,OL,7,8,4,6,7,8,4,6,2,900000
+Buffalo Bills,Connor,McGovern,28,OL,7,7,3,7,7,7,3,7,2,900000
+Buffalo Bills,Austin,Corbett,30,OL,6,6,3,5,6,6,3,5,2,900000
+Buffalo Bills,Lloyd,Cushenberry,28,OL,5,6,3,6,5,6,3,6,0,900000
+Buffalo Bills,Greg,Rousseau,26,DL,10,8,7,8,10,9,8,9,0,900000
+Buffalo Bills,Ed,Oliver,28,DL,7,7,6,6,7,7,6,6,0,900000
+Buffalo Bills,Deone,Walker,22,DL,6,6,2,6,8,8,3,8,0,900000
+Buffalo Bills,Bradley,Chubb,30,DL,6,7,7,5,6,7,7,5,0,900000
+Buffalo Bills,Dorian,Williams,25,OLB,7,4,8,6,8,5,9,7,0,900000
+Buffalo Bills,Kaleb,Elarms-Orr,23,OLB,5,4,8,5,7,6,9,7,0,900000
+Buffalo Bills,Terrel,Bernard,27,MLB,9,6,7,7,10,7,8,8,1,900000
+Buffalo Bills,Christian,Benford,25,DB,7,4,8,8,8,5,9,9,0,900000
+Buffalo Bills,Davison,Igbinosun,22,DB,6,3,9,8,8,5,10,10,0,900000
+Buffalo Bills,Amani,Hooker,28,S,7,6,8,8,7,6,8,8,1,900000
+Buffalo Bills,Cole,Bishop,23,S,6,5,9,8,8,7,10,10,2,900000
+Buffalo Bills,Tyler,Bass,29,K,4,8,7,4,4,8,7,4,2,900000
+Buffalo Bills,Tommy,Doman Jr,24,P,5,7,5,5,6,8,6,6,2,900000
+Miami Dolphins,Malik,Willis,27,QB,4,7,8,4,5,8,9,5,0,900001
+Miami Dolphins,De'Von,Achane,24,RB,9,6,10,7,10,7,10,8,0,900001
+Miami Dolphins,Caleb,Douglas,22,WR,6,4,9,7,8,6,10,9,0,900001
+Miami Dolphins,Malik,Washington,25,WR,6,3,8,6,7,4,9,7,0,900001
+Miami Dolphins,Jalen,Tolbert,27,WR,6,3,9,6,7,4,10,7,0,900001
+Miami Dolphins,Greg,Dulcich,26,TE,6,3,7,6,7,4,8,7,2,900001
+Miami Dolphins,Aaron,Brewer,28,OL,9,8,4,7,9,8,4,7,0,900001
+Miami Dolphins,Patrick,Paul,24,OL,6,7,3,6,7,8,4,7,0,900001
+Miami Dolphins,Kadyn,Proctor,21,OL,6,7,2,5,8,9,3,7,0,900001
+Miami Dolphins,Austin,Jackson,27,OL,4,6,4,5,5,7,5,6,0,900001
+Miami Dolphins,Christian,Haynes,26,OL,4,6,4,4,5,7,5,5,0,900001
+Miami Dolphins,Zach,Sieler,30,DL,8,7,5,6,8,7,5,6,2,900001
+Miami Dolphins,Chop,Robinson,23,DL,7,6,8,6,9,8,9,8,0,900001
+Miami Dolphins,Joshua,Uche,27,DL,6,6,7,5,7,7,8,6,0,900001
+Miami Dolphins,Kenneth,Grant,22,DL,6,7,3,3,8,9,4,5,0,900001
+Miami Dolphins,Jordyn,Brooks,28,OLB,10,7,8,7,10,7,8,7,0,900001
+Miami Dolphins,Willie,Gay Jr,28,OLB,5,5,7,5,5,5,7,5,0,900001
+Miami Dolphins,Jacob,Rodriguez,23,MLB,8,6,8,6,10,8,9,8,2,900001
+Miami Dolphins,Chris,Johnson,21,DB,6,4,9,8,8,6,10,10,0,900001
+Miami Dolphins,Darrell,Baker Jr,28,DB,6,3,9,7,6,3,9,7,0,900001
+Miami Dolphins,Michael,Taaffe,23,S,4,4,8,7,6,6,9,9,2,900001
+Miami Dolphins,Dante,Trader Jr,23,S,4,4,7,6,6,6,8,8,1,900001
+Miami Dolphins,Daniel,Carlson,31,K,5,8,3,4,5,8,3,4,2,900001
+Miami Dolphins,Bradley,Pinion,32,P,6,7,3,5,6,7,3,5,2,900001
+New England Patriots,Drake,Maye,24,QB,8,9,8,6,9,10,9,7,2,900002
+New England Patriots,Rhamondre,Stevenson,28,RB,7,8,8,6,7,8,8,6,0,900002
+New England Patriots,A.J.,Brown,29,WR,9,7,9,7,9,7,9,7,0,900002
+New England Patriots,Romeo,Doubs,26,WR,8,4,9,7,9,5,10,8,0,900002
+New England Patriots,DeMario,Douglas,25,WR,8,4,9,7,9,5,10,8,0,900002
+New England Patriots,Hunter,Henry,31,TE,9,4,7,9,9,4,7,9,2,900002
+New England Patriots,Mike,Onwenu,28,OL,8,8,2,7,8,8,2,7,0,900002
+New England Patriots,Will,Campbell,22,OL,8,7,4,7,10,9,5,9,2,900002
+New England Patriots,Morgan,Moses,35,OL,7,7,2,7,7,7,2,7,0,900002
+New England Patriots,Alijah,Vera-Tucker,27,OL,7,8,5,6,8,9,6,7,1,900002
+New England Patriots,Caleb,Lomu,21,OL,5,6,4,6,7,8,5,8,2,900002
+New England Patriots,Milton,Williams,27,DL,8,9,6,6,9,10,7,7,0,900002
+New England Patriots,Harold,Landry III,30,DL,7,6,7,7,7,6,7,7,1,900002
+New England Patriots,DaQuan,Jones,34,DL,7,7,3,5,7,7,3,5,0,900002
+New England Patriots,Gabe,Jacas,22,DL,6,7,7,6,8,9,8,8,0,900002
+New England Patriots,Christian,Elliss,27,OLB,9,7,8,5,10,8,9,6,1,900002
+New England Patriots,Namdi,Obiazor,24,OLB,3,4,8,5,4,5,9,6,1,900002
+New England Patriots,Robert,Spillane,30,MLB,9,5,8,7,9,5,8,7,2,900002
+New England Patriots,Christian,Gonzalez,24,DB,10,6,10,10,10,7,10,10,1,900002
+New England Patriots,Carlton,Davis III,29,DB,9,5,8,8,9,5,8,8,0,900002
+New England Patriots,Kevin,Byard III,33,S,7,6,8,9,7,6,8,9,0,900002
+New England Patriots,Craig,Woodson,25,S,7,5,9,8,8,6,10,9,0,900002
+New England Patriots,Andres,Borregales,23,K,5,7,5,4,7,9,6,6,1,900002
+New England Patriots,Mitch,Wishnowsky,34,P,6,7,7,4,6,7,7,4,2,900002
+New York Jets,Geno,Smith,35,QB,5,6,7,6,5,6,7,6,0,900003
+New York Jets,Breece,Hall,25,RB,8,7,9,8,9,8,10,9,0,900003
+New York Jets,Garrett,Wilson,26,WR,10,5,9,8,10,6,10,9,0,900003
+New York Jets,Adonai,Mitchell,23,WR,8,3,9,7,10,5,10,9,0,900003
+New York Jets,Omar,Cooper Jr,22,WR,6,5,9,6,8,7,10,8,0,900003
+New York Jets,Kenyon,Sadiq,21,TE,6,5,9,6,8,7,10,8,1,900003
+New York Jets,Joe,Tippmann,25,OL,8,8,4,6,9,9,5,7,2,900003
+New York Jets,Armand,Membou,22,OL,7,8,4,6,9,10,5,8,0,900003
+New York Jets,Dylan,Parham,27,OL,6,7,4,6,7,8,5,7,0,900003
+New York Jets,Olu,Fashanu,23,OL,6,7,3,5,8,9,4,7,0,900003
+New York Jets,Josh,Myers,28,OL,5,7,1,5,5,7,1,5,2,900003
+New York Jets,David,Bailey,23,DL,8,8,8,6,10,10,9,8,0,900003
+New York Jets,T'Vondre,Sweat,25,DL,8,8,2,3,9,9,3,4,0,900003
+New York Jets,Will,McDonald IV,27,DL,7,6,6,5,8,7,7,6,0,900003
+New York Jets,David,Onyemata,33,DL,7,7,4,4,7,7,4,4,0,900003
+New York Jets,Jamien,Sherwood,26,OLB,7,5,7,7,8,6,8,8,0,900003
+New York Jets,Troy,Reeder,31,OLB,4,5,8,4,4,5,8,4,1,900003
+New York Jets,Demario,Davis,37,MLB,9,8,8,7,9,8,8,7,0,900003
+New York Jets,Brandon,Stephens,28,DB,6,4,8,8,6,4,8,8,0,900003
+New York Jets,Azareye'h,Thomas,22,DB,7,4,7,7,9,6,8,9,1,900003
+New York Jets,Minkah,Fitzpatrick,29,S,9,7,9,9,9,7,9,9,0,900003
+New York Jets,Dane,Belton,25,S,7,4,9,8,8,5,10,9,1,900003
+New York Jets,Jason,Sanders,30,K,6,7,5,4,6,7,5,4,2,900003
+New York Jets,Austin,McNamara,25,P,6,7,5,4,7,8,6,5,2,900003
+Denver Broncos,Bo,Nix,26,QB,5,7,8,6,6,8,9,7,2,900004
+Denver Broncos,Jonah,Coleman,23,RB,7,6,8,6,9,8,9,8,0,900004
+Denver Broncos,Jaylen,Waddle,27,WR,8,5,10,8,9,6,10,9,0,900004
+Denver Broncos,Courtland,Sutton,30,WR,8,6,8,7,8,6,8,7,0,900004
+Denver Broncos,Troy,Franklin,23,WR,7,4,9,7,9,6,10,9,0,900004
+Denver Broncos,Evan,Engram,31,TE,7,5,7,6,7,5,7,6,1,900004
+Denver Broncos,Garett,Bolles,34,OL,10,9,4,9,10,9,4,9,2,900004
+Denver Broncos,Quinn,Meinerz,27,OL,10,10,5,8,10,10,6,9,2,900004
+Denver Broncos,Mike,McGlinchey,31,OL,6,7,3,7,6,7,3,7,2,900004
+Denver Broncos,Luke,Wattenberg,28,OL,6,6,2,6,6,6,2,6,2,900004
+Denver Broncos,Ben,Powers,29,OL,5,6,3,5,5,6,3,5,2,900004
+Denver Broncos,Nik,Bonitto,26,DL,10,10,8,6,10,10,9,7,0,900004
+Denver Broncos,Zach,Allen,29,DL,9,8,5,8,9,8,5,8,2,900004
+Denver Broncos,Jonathon,Cooper,28,DL,8,7,7,6,8,7,7,6,0,900004
+Denver Broncos,D.J.,Jones,31,DL,6,7,4,4,6,7,4,4,0,900004
+Denver Broncos,Justin,Strnad,30,OLB,7,5,8,5,7,5,8,5,1,900004
+Denver Broncos,Jordan,Turner,24,OLB,2,4,6,4,3,5,7,5,0,900004
+Denver Broncos,Alex,Singleton,32,MLB,10,6,7,7,10,6,7,7,2,900004
+Denver Broncos,Pat,Surtain II,26,DB,10,8,10,10,10,9,10,10,0,900004
+Denver Broncos,Ja'Quan,McMillian,26,DB,8,3,8,8,9,4,9,9,0,900004
+Denver Broncos,Talanoa,Hufanga,26,S,9,6,8,9,10,7,9,10,1,900004
+Denver Broncos,Brandon,Jones,28,S,8,5,8,8,8,5,8,8,0,900004
+Denver Broncos,Wil,Lutz,32,K,6,9,3,3,6,9,3,3,2,900004
+Denver Broncos,Jeremy,Crawshaw,25,P,8,8,5,4,9,9,6,5,2,900004
+Kansas City Chiefs,Patrick,Mahomes,30,QB,9,9,7,9,9,9,7,9,1,900005
+Kansas City Chiefs,Kenneth,Walker,25,RB,9,10,9,9,10,10,10,10,0,900005
+Kansas City Chiefs,Rashee,Rice,26,WR,9,6,8,8,10,7,9,9,0,900005
+Kansas City Chiefs,Josh,Downs,25,WR,9,4,8,7,10,5,9,8,0,900005
+Kansas City Chiefs,Xavier,Worthy,23,WR,7,4,10,7,9,6,10,9,0,900005
+Kansas City Chiefs,Travis,Kelce,36,TE,10,7,7,9,10,7,7,9,2,900005
+Kansas City Chiefs,Creed,Humphrey,28,OL,10,9,4,9,10,9,4,9,2,900005
+Kansas City Chiefs,Trey,Smith,27,OL,9,10,4,7,10,10,5,8,0,900005
+Kansas City Chiefs,Josh,Simmons,23,OL,6,7,5,6,8,9,6,8,0,900005
+Kansas City Chiefs,Kingsley,Suamataia,23,OL,5,7,5,5,7,9,6,7,1,900005
+Kansas City Chiefs,Jaylon,Moore,28,OL,5,6,1,4,5,6,1,4,0,900005
+Kansas City Chiefs,Chris,Jones,32,DL,9,9,4,7,9,9,4,7,0,900005
+Kansas City Chiefs,George,Karlaftis,25,DL,8,7,6,6,9,8,7,7,2,900005
+Kansas City Chiefs,R Mason,Thomas,22,DL,7,6,7,5,9,8,8,7,0,900005
+Kansas City Chiefs,Peter,Woods,21,DL,6,7,5,4,8,9,6,6,1,900005
+Kansas City Chiefs,Drue,Tranquill,31,OLB,10,7,8,8,10,7,8,8,2,900005
+Kansas City Chiefs,Jeffrey,Bassa,23,OLB,4,3,7,5,6,5,8,7,0,900005
+Kansas City Chiefs,Nick,Bolton,26,MLB,8,6,8,7,9,7,9,8,0,900005
+Kansas City Chiefs,Mansoor,Delane,22,DB,8,4,9,9,10,6,10,10,0,900005
+Kansas City Chiefs,Nohl,Williams,23,DB,7,4,8,9,9,6,9,10,0,900005
+Kansas City Chiefs,Alohi,Gilman,28,S,6,5,8,8,6,5,8,8,1,900005
+Kansas City Chiefs,Chamarri,Conner,26,S,5,5,8,7,6,6,9,8,0,900005
+Kansas City Chiefs,Justin,Tucker,37,K,5,8,4,4,5,8,4,4,2,900005
+Kansas City Chiefs,Matt,Araiza,26,P,5,8,6,4,6,9,7,5,2,900005
+Los Angeles Chargers,Justin,Herbert,28,QB,5,7,8,6,5,7,8,6,2,900006
+Los Angeles Chargers,Omarion,Hampton,23,RB,7,7,8,6,9,9,9,8,0,900006
+Los Angeles Chargers,Ladd,McConkey,24,WR,8,4,9,8,9,5,10,9,2,900006
+Los Angeles Chargers,Quentin,Johnston,24,WR,7,5,9,6,8,6,10,7,0,900006
+Los Angeles Chargers,Tre',Harris,24,WR,6,4,8,6,7,5,9,7,0,900006
+Los Angeles Chargers,David,Njoku,30,TE,7,5,7,6,7,5,7,6,1,900006
+Los Angeles Chargers,Rashawn,Slater,27,OL,9,9,4,7,10,10,5,8,0,900006
+Los Angeles Chargers,Joe,Alt,23,OL,8,9,4,7,10,10,5,9,0,900006
+Los Angeles Chargers,Tyler,Biadasz,28,OL,6,6,4,7,6,6,4,7,2,900006
+Los Angeles Chargers,Jake,Slaughter,23,OL,4,6,3,5,6,8,4,7,2,900006
+Los Angeles Chargers,Cole,Strange,28,OL,4,6,4,4,4,6,4,4,2,900006
+Los Angeles Chargers,Khalil,Mack,35,DL,8,8,7,7,8,8,7,7,0,900006
+Los Angeles Chargers,Akheem,Mesidor,25,DL,7,7,7,5,8,8,8,6,0,900006
+Los Angeles Chargers,Tuli,Tuipulotu,23,DL,7,7,5,5,9,9,6,7,1,900006
+Los Angeles Chargers,Teair,Tart,29,DL,7,7,3,4,7,7,3,4,0,900006
+Los Angeles Chargers,Daiyan,Henley,26,OLB,8,5,8,7,9,6,9,8,0,900006
+Los Angeles Chargers,Del'Shawn,Phillips,29,OLB,6,5,8,4,6,5,8,4,0,900006
+Los Angeles Chargers,Denzel,Perryman,33,MLB,6,6,6,6,6,6,6,6,0,900006
+Los Angeles Chargers,Donte,Jackson,30,DB,7,3,9,10,7,3,9,10,0,900006
+Los Angeles Chargers,Tarheeb,Still,24,DB,7,4,8,8,8,5,9,9,0,900006
+Los Angeles Chargers,Derwin,James Jr,30,S,9,8,8,9,9,8,8,9,0,900006
+Los Angeles Chargers,Tony,Jefferson,34,S,7,7,8,7,7,7,8,7,0,900006
+Los Angeles Chargers,Cameron,Dicker,26,K,7,8,5,4,8,9,6,5,2,900006
+Los Angeles Chargers,JK,Scott,30,P,6,8,5,6,6,8,5,6,2,900006
+Las Vegas Raiders,Fernando,Mendoza,23,QB,4,6,7,5,6,8,8,7,2,900007
+Las Vegas Raiders,Ashton,Jeanty,22,RB,7,7,9,7,9,9,10,9,0,900007
+Las Vegas Raiders,Tre,Tucker,25,WR,7,4,10,7,8,5,10,8,0,900007
+Las Vegas Raiders,Jalen,Nailor,27,WR,8,4,8,5,9,5,9,6,0,900007
+Las Vegas Raiders,Jack,Bech,23,WR,7,4,8,5,9,6,9,7,2,900007
+Las Vegas Raiders,Brock,Bowers,23,TE,10,8,8,10,10,10,9,10,2,900007
+Las Vegas Raiders,Kolton,Miller,30,OL,9,9,5,8,9,9,5,8,2,900007
+Las Vegas Raiders,Tyler,Linderbaum,26,OL,8,8,5,8,9,9,6,9,2,900007
+Las Vegas Raiders,Jackson,Powers-Johnson,23,OL,6,7,3,5,8,9,4,7,2,900007
+Las Vegas Raiders,Trey,Zuhn III,23,OL,4,6,4,5,6,8,5,7,2,900007
+Las Vegas Raiders,DJ,Glaze,24,OL,5,6,2,4,6,7,3,5,0,900007
+Las Vegas Raiders,Maxx,Crosby,29,DL,10,9,7,10,10,9,7,10,2,900007
+Las Vegas Raiders,Malcolm,Koonce,28,DL,7,7,7,4,7,7,7,4,0,900007
+Las Vegas Raiders,Kwity,Paye,27,DL,7,6,7,5,8,7,8,6,0,900007
+Las Vegas Raiders,Keyron,Crawford,22,DL,6,6,6,5,8,8,7,7,0,900007
+Las Vegas Raiders,Quay,Walker,26,OLB,7,6,8,6,8,7,9,7,0,900007
+Las Vegas Raiders,Cody,Lindenberg,24,OLB,3,3,6,4,4,4,7,5,2,900007
+Las Vegas Raiders,Nakobe,Dean,25,MLB,8,5,8,6,9,6,9,7,0,900007
+Las Vegas Raiders,Taron,Johnson,30,DB,8,3,9,10,8,3,9,10,1,900007
+Las Vegas Raiders,Eric,Stokes,27,DB,6,3,10,9,7,4,10,10,0,900007
+Las Vegas Raiders,Jeremy,Chinn,28,S,6,6,9,8,6,6,9,8,0,900007
+Las Vegas Raiders,Treydan,Stukes,24,S,5,4,9,8,6,5,10,9,1,900007
+Las Vegas Raiders,Matt,Gay,32,K,5,8,4,4,5,8,4,4,2,900007
+Las Vegas Raiders,A.J.,Cole,30,P,7,9,4,4,7,9,4,4,2,900007
+Baltimore Ravens,Lamar,Jackson,29,QB,9,9,10,8,9,9,10,8,0,900008
+Baltimore Ravens,Derrick,Henry,32,RB,9,9,9,9,9,9,9,9,0,900008
+Baltimore Ravens,Zay,Flowers,25,WR,10,6,9,9,10,7,10,10,0,900008
+Baltimore Ravens,Rashod,Bateman,26,WR,7,4,8,7,8,5,9,8,0,900008
+Baltimore Ravens,Ja'Kobi,Lane,22,WR,6,3,8,6,8,5,9,8,0,900008
+Baltimore Ravens,Mark,Andrews,30,TE,7,6,8,8,7,6,8,8,2,900008
+Baltimore Ravens,Ronnie,Stanley,32,OL,8,9,3,6,8,9,3,6,0,900008
+Baltimore Ravens,Ryan,Neuzil,29,OL,7,7,3,8,7,7,3,8,2,900008
+Baltimore Ravens,Roger,Rosengarten,24,OL,6,6,5,6,7,7,6,7,2,900008
+Baltimore Ravens,Vega,Ioane,22,OL,6,7,1,5,8,9,2,7,1,900008
+Baltimore Ravens,John,Simpson,29,OL,5,7,3,5,5,7,3,5,0,900008
+Baltimore Ravens,Nnamdi,Madubuike,28,DL,10,9,6,6,10,9,6,6,0,900008
+Baltimore Ravens,Trey,Hendrickson,31,DL,9,8,7,7,9,8,7,7,1,900008
+Baltimore Ravens,Calais,Campbell,40,DL,8,7,4,5,8,7,4,5,0,900008
+Baltimore Ravens,Travis,Jones,26,DL,7,8,4,4,8,9,5,5,0,900008
+Baltimore Ravens,Trenton,Simpson,25,OLB,7,7,9,5,8,8,10,6,0,900008
+Baltimore Ravens,Teddye,Buchanan,23,OLB,5,5,7,5,7,7,8,7,1,900008
+Baltimore Ravens,Roquan,Smith,29,MLB,10,7,7,9,10,7,7,9,0,900008
+Baltimore Ravens,Nate,Wiggins,23,DB,8,3,10,10,10,5,10,10,0,900008
+Baltimore Ravens,Marlon,Humphrey,30,DB,6,6,9,9,6,6,9,9,0,900008
+Baltimore Ravens,Kyle,Hamilton,25,S,9,8,8,8,10,9,9,9,1,900008
+Baltimore Ravens,Malaki,Starks,22,S,5,5,8,8,7,7,9,10,0,900008
+Baltimore Ravens,Tyler,Loop,25,K,7,8,4,4,8,9,5,5,2,900008
+Baltimore Ravens,Ryan,Eckley,22,P,4,7,5,4,6,9,6,6,2,900008
+Cincinnati Bengals,Joe,Burrow,29,QB,10,9,7,10,10,9,7,10,2,900009
+Cincinnati Bengals,Chase,Brown,26,RB,7,6,9,7,8,7,10,8,1,900009
+Cincinnati Bengals,Ja'Marr,Chase,26,WR,10,10,10,10,10,10,10,10,0,900009
+Cincinnati Bengals,Tee,Higgins,27,WR,10,6,8,8,10,7,9,9,0,900009
+Cincinnati Bengals,Andrei,Iosivas,26,WR,6,4,9,6,7,5,10,7,1,900009
+Cincinnati Bengals,Mike,Gesicki,30,TE,8,5,7,7,8,5,7,7,2,900009
+Cincinnati Bengals,Amarius,Mims,23,OL,8,8,3,7,10,10,4,9,0,900009
+Cincinnati Bengals,Orlando,Brown Jr,30,OL,5,8,1,6,5,8,1,6,0,900009
+Cincinnati Bengals,Dalton,Risner,31,OL,6,7,3,5,6,7,3,5,2,900009
+Cincinnati Bengals,Ted,Karras,33,OL,5,6,3,6,5,6,3,6,2,900009
+Cincinnati Bengals,Dylan,Fairchild,23,OL,4,6,4,5,6,8,5,7,2,900009
+Cincinnati Bengals,Dexter,Lawrence II,28,DL,10,9,6,7,10,9,6,7,0,900009
+Cincinnati Bengals,Jonathan,Allen,31,DL,8,8,4,7,8,8,4,7,0,900009
+Cincinnati Bengals,Boye,Mafe,27,DL,9,8,8,6,10,9,9,7,0,900009
+Cincinnati Bengals,Cashius,Howell,23,DL,6,6,7,6,8,8,8,8,0,900009
+Cincinnati Bengals,Barrett,Carter,23,OLB,6,5,7,6,8,7,8,8,0,900009
+Cincinnati Bengals,Oren,Burks,31,OLB,4,4,8,5,4,4,8,5,0,900009
+Cincinnati Bengals,Demetrius,Knight Jr,26,MLB,6,5,7,5,7,6,8,6,0,900009
+Cincinnati Bengals,DJ,Turner II,25,DB,9,2,10,10,10,3,10,10,0,900009
+Cincinnati Bengals,Dax,Hill,25,DB,6,4,9,8,7,5,10,9,0,900009
+Cincinnati Bengals,Jordan,Battle,25,S,6,6,8,7,7,7,9,8,0,900009
+Cincinnati Bengals,Bryan,Cook,26,S,6,6,8,7,7,7,9,8,0,900009
+Cincinnati Bengals,Evan,McPherson,27,K,9,8,4,4,10,9,5,5,2,900009
+Cincinnati Bengals,Ryan,Rehkow,27,P,5,8,3,4,6,9,4,5,2,900009
+Cleveland Browns,Deshaun,Watson,30,QB,6,6,7,5,6,6,7,5,0,900010
+Cleveland Browns,Quinshon,Judkins,22,RB,7,6,8,7,9,8,9,9,0,900010
+Cleveland Browns,KC,Concepcion Jr,21,WR,7,5,9,7,9,7,10,9,0,900010
+Cleveland Browns,Jerry,Jeudy,27,WR,7,5,9,7,8,6,10,8,0,900010
+Cleveland Browns,Denzel,Boston,22,WR,7,4,8,6,9,6,9,8,1,900010
+Cleveland Browns,Harold,Fannin Jr,22,TE,7,6,7,8,9,8,8,10,0,900010
+Cleveland Browns,Spencer,Fano,21,OL,6,8,5,6,8,10,6,8,1,900010
+Cleveland Browns,Elgton,Jenkins,30,OL,6,8,4,6,6,8,4,6,0,900010
+Cleveland Browns,Tytus,Howard,30,OL,6,7,4,6,6,7,4,6,0,900010
+Cleveland Browns,Zion,Johnson,26,OL,6,7,2,6,7,8,3,7,0,900010
+Cleveland Browns,Austin,Barber,23,OL,6,6,3,5,8,8,4,7,2,900010
+Cleveland Browns,Jared,Verse,25,DL,7,7,8,7,8,8,9,8,0,900010
+Cleveland Browns,Mason,Graham,22,DL,8,7,5,5,10,9,6,7,2,900010
+Cleveland Browns,Maliek,Collins,31,DL,6,7,3,5,6,7,3,5,0,900010
+Cleveland Browns,Isaiah,McGuire,25,DL,7,7,6,3,8,8,7,4,0,900010
+Cleveland Browns,Quincy,Williams,30,OLB,9,6,8,7,9,6,8,7,0,900010
+Cleveland Browns,Jeremiah,Owusu-Koramoah,26,OLB,8,5,8,7,9,6,9,8,0,900010
+Cleveland Browns,Carson,Schwesinger,23,MLB,9,7,8,7,10,9,9,9,2,900010
+Cleveland Browns,Denzel,Ward,29,DB,10,8,9,10,10,8,9,10,0,900010
+Cleveland Browns,Tyson,Campbell,26,DB,7,3,9,9,8,4,10,10,0,900010
+Cleveland Browns,Grant,Delpit,27,S,7,5,8,8,8,6,9,9,0,900010
+Cleveland Browns,Emmanuel,McNeil-Warren,22,S,6,5,8,7,8,7,9,9,0,900010
+Cleveland Browns,Andre,Szmyt,27,K,6,8,4,4,7,9,5,5,2,900010
+Cleveland Browns,Corey,Bojorquez,29,P,6,8,3,5,6,8,3,5,1,900010
+Pittsburgh Steelers,Mason,Rudolph,31,QB,6,6,4,1,6,6,4,1,2,900011
+Pittsburgh Steelers,Jaylen,Warren,27,RB,9,8,8,6,10,9,9,7,0,900011
+Pittsburgh Steelers,DK,Metcalf,28,WR,8,6,9,6,8,6,9,6,0,900011
+Pittsburgh Steelers,Michael,Pittman,28,WR,7,5,8,7,7,5,8,7,1,900011
+Pittsburgh Steelers,Germie,Bernard,22,WR,6,4,9,7,8,6,10,9,0,900011
+Pittsburgh Steelers,Pat,Freiermuth,27,TE,7,5,7,7,8,6,8,8,2,900011
+Pittsburgh Steelers,Zach,Frazier,25,OL,9,9,2,7,10,10,3,8,2,900011
+Pittsburgh Steelers,Mason,McCormick,26,OL,7,7,3,6,8,8,4,7,2,900011
+Pittsburgh Steelers,Troy,Fautanu,25,OL,6,7,4,5,7,8,5,6,1,900011
+Pittsburgh Steelers,Max,Iheanachor,22,OL,5,7,5,5,7,9,6,7,0,900011
+Pittsburgh Steelers,Gennings,Dunker,23,OL,4,6,2,5,6,8,3,7,2,900011
+Pittsburgh Steelers,T.J.,Watt,31,DL,10,10,7,8,10,10,7,8,2,900011
+Pittsburgh Steelers,Cam,Heyward,37,DL,10,9,5,8,10,9,5,8,0,900011
+Pittsburgh Steelers,Alex,Highsmith,29,DL,9,7,7,7,9,7,7,7,0,900011
+Pittsburgh Steelers,Derrick,Harmon,23,DL,6,7,4,5,8,9,5,7,0,900011
+Pittsburgh Steelers,Payton,Wilson,26,OLB,8,6,9,5,9,7,10,6,2,900011
+Pittsburgh Steelers,Cole,Holcomb,30,OLB,6,4,8,7,6,4,8,7,2,900011
+Pittsburgh Steelers,Patrick,Queen,27,MLB,7,6,8,6,8,7,9,7,0,900011
+Pittsburgh Steelers,Jamel,Dean,29,DB,10,5,9,9,10,5,9,9,0,900011
+Pittsburgh Steelers,Sean,Murphy-Bunting,29,DB,6,4,8,8,6,4,8,8,0,900011
+Pittsburgh Steelers,Jalen,Ramsey,31,S,9,8,9,9,9,8,9,9,0,900011
+Pittsburgh Steelers,DeShon,Elliott,29,S,7,5,8,7,7,5,8,7,0,900011
+Pittsburgh Steelers,Chris,Boswell,35,K,9,8,4,5,9,8,4,5,2,900011
+Pittsburgh Steelers,Cameron,Johnston,34,P,4,7,5,4,4,7,5,4,2,900011
+Houston Texans,C.J.,Stroud,24,QB,9,9,6,6,10,10,7,7,0,900012
+Houston Texans,David,Montgomery,29,RB,7,7,8,6,7,7,8,6,0,900012
+Houston Texans,Nico,Collins,27,WR,10,7,9,7,10,8,10,8,0,900012
+Houston Texans,Tank,Dell,26,WR,8,3,9,8,9,4,10,9,0,900012
+Houston Texans,Jayden,Higgins,23,WR,7,4,8,7,9,6,9,9,1,900012
+Houston Texans,Dalton,Schultz,30,TE,9,5,7,9,9,5,7,9,2,900012
+Houston Texans,Braden,Smith,30,OL,6,8,2,6,6,8,2,6,2,900012
+Houston Texans,Trent,Brown,33,OL,6,8,3,5,6,8,3,5,0,900012
+Houston Texans,Ed,Ingram,27,OL,6,7,4,5,7,8,5,6,0,900012
+Houston Texans,Keylan,Rutledge,22,OL,5,6,4,5,7,8,5,7,2,900012
+Houston Texans,Wyatt,Teller,31,OL,4,7,4,5,4,7,4,5,2,900012
+Houston Texans,Will,Anderson Jr,24,DL,10,10,8,8,10,10,9,9,0,900012
+Houston Texans,Danielle,Hunter,31,DL,9,8,8,8,9,8,8,8,0,900012
+Houston Texans,Jadeveon,Clowney,33,DL,8,7,6,5,8,7,6,5,0,900012
+Houston Texans,Sheldon,Rankins,32,DL,7,7,5,5,7,7,5,5,0,900012
+Houston Texans,Henry,To'oTo'o,25,OLB,7,4,7,6,8,5,8,7,1,900012
+Houston Texans,E.J.,Speed,31,OLB,6,5,8,6,6,5,8,6,1,900012
+Houston Texans,Azeez,Al-Shaair,29,MLB,8,7,7,6,8,7,7,6,0,900012
+Houston Texans,Derek,Stingley Jr,25,DB,10,6,9,10,10,7,10,10,0,900012
+Houston Texans,Kamari,Lassiter,23,DB,9,4,9,9,10,6,10,10,0,900012
+Houston Texans,Reed,Blankenship,27,S,6,4,8,8,7,5,9,9,2,900012
+Houston Texans,Calen,Bullock,23,S,6,4,8,8,8,6,9,10,0,900012
+Houston Texans,Ka'imi,Fairbairn,32,K,7,8,6,5,7,8,6,5,1,900012
+Houston Texans,Kai,Kroeger,24,P,5,7,6,4,6,8,7,5,2,900012
+Indianapolis Colts,Anthony,Richardson Sr,24,QB,4,8,8,1,5,9,9,2,0,900013
+Indianapolis Colts,Jonathan,Taylor,27,RB,8,8,9,9,9,9,10,10,0,900013
+Indianapolis Colts,Alec,Pierce,26,WR,9,5,9,7,10,6,10,8,2,900013
+Indianapolis Colts,Ashton,Dulin,29,WR,6,3,9,6,6,3,9,6,0,900013
+Indianapolis Colts,Laquon,Treadwell,31,WR,6,4,7,4,6,4,7,4,0,900013
+Indianapolis Colts,Tyler,Warren,24,TE,7,6,7,7,8,7,8,8,2,900013
+Indianapolis Colts,Bernhard,Raimann,28,OL,8,8,3,6,8,8,3,6,2,900013
+Indianapolis Colts,Tanor,Bortolini,24,OL,7,7,4,7,8,8,5,8,2,900013
+Indianapolis Colts,Matt,Goncalves,25,OL,6,6,2,6,7,7,3,7,2,900013
+Indianapolis Colts,Jalen,Farmer,22,OL,3,6,5,5,5,8,6,7,0,900013
+Indianapolis Colts,Jalen,Travis,24,OL,4,6,3,4,5,7,4,5,1,900013
+Indianapolis Colts,Grover,Stewart,32,DL,8,7,4,6,8,7,4,6,0,900013
+Indianapolis Colts,Laiatu,Latu,25,DL,7,6,7,6,8,7,8,7,0,900013
+Indianapolis Colts,Adetomiwa,Adebawore,25,DL,7,7,8,4,8,8,9,5,0,900013
+Indianapolis Colts,Arden,Key,30,DL,7,6,6,4,7,6,6,4,0,900013
+Indianapolis Colts,Bryce,Boettcher,24,OLB,5,4,8,5,6,5,9,6,2,900013
+Indianapolis Colts,Jaylon,Carlies,24,OLB,4,5,8,4,5,6,9,5,0,900013
+Indianapolis Colts,Akeem,Davis-Gaither,28,MLB,7,5,7,5,7,5,7,5,0,900013
+Indianapolis Colts,Sauce,Gardner,25,DB,9,5,9,10,10,6,10,10,0,900013
+Indianapolis Colts,Charvarius,Ward Sr,30,DB,10,4,8,9,10,4,8,9,0,900013
+Indianapolis Colts,Camryn,Bynum,28,S,7,5,8,8,7,5,8,8,1,900013
+Indianapolis Colts,A.J.,Haulcy,22,S,5,5,8,7,7,7,9,9,0,900013
+Indianapolis Colts,Spencer,Shrader,27,K,8,9,3,4,9,10,4,5,2,900013
+Indianapolis Colts,Rigoberto,Sanchez,31,P,8,8,3,5,8,8,3,5,2,900013
+Jacksonville Jaguars,Trevor,Lawrence,26,QB,8,8,8,7,9,9,9,8,2,900014
+Jacksonville Jaguars,Bhayshul,Tuten,24,RB,7,7,10,7,8,8,10,8,0,900014
+Jacksonville Jaguars,Parker,Washington,24,WR,9,6,9,7,10,7,10,8,1,900014
+Jacksonville Jaguars,Jakobi,Meyers,29,WR,9,4,8,7,9,4,8,7,0,900014
+Jacksonville Jaguars,Brian,Thomas Jr,23,WR,7,4,10,8,9,6,10,10,0,900014
+Jacksonville Jaguars,Brenton,Strange,25,TE,7,5,7,7,8,6,8,8,0,900014
+Jacksonville Jaguars,Walker,Little,27,OL,7,7,2,5,8,8,3,6,2,900014
+Jacksonville Jaguars,Ezra,Cleveland,28,OL,6,7,5,6,6,7,5,6,2,900014
+Jacksonville Jaguars,Anton,Harrison,24,OL,6,7,4,6,7,8,5,7,0,900014
+Jacksonville Jaguars,Robert,Hainsey,28,OL,5,6,2,5,5,6,2,5,2,900014
+Jacksonville Jaguars,Patrick,Mekari,29,OL,4,6,4,5,4,6,4,5,2,900014
+Jacksonville Jaguars,Josh,Hines-Allen,29,DL,9,8,8,7,9,8,8,7,0,900014
+Jacksonville Jaguars,Jordan,Davis,26,DL,7,9,6,4,8,10,7,5,0,900014
+Jacksonville Jaguars,Travon,Walker,25,DL,7,7,8,5,8,8,9,6,0,900014
+Jacksonville Jaguars,Davon,Godchaux,31,DL,6,6,3,5,6,6,3,5,0,900014
+Jacksonville Jaguars,Ventrell,Miller,27,OLB,6,6,7,5,7,7,8,6,0,900014
+Jacksonville Jaguars,Dennis,Gardeck,32,OLB,6,5,7,5,6,5,7,5,2,900014
+Jacksonville Jaguars,Foyesade,Oluokun,31,MLB,9,6,8,8,9,6,8,8,0,900014
+Jacksonville Jaguars,Travis,Hunter,23,DB,8,5,9,10,10,7,10,10,0,900014
+Jacksonville Jaguars,Jourdan,Lewis,31,DB,8,5,8,7,8,5,8,7,0,900014
+Jacksonville Jaguars,Jessie,Bates III,29,S,10,8,8,10,10,8,8,10,1,900014
+Jacksonville Jaguars,Antonio,Johnson,24,S,8,5,8,7,9,6,9,8,0,900014
+Jacksonville Jaguars,Cam,Little,23,K,7,8,4,4,9,10,5,6,2,900014
+Jacksonville Jaguars,Logan,Cooke,31,P,5,7,4,5,5,7,4,5,2,900014
+Tennessee Titans,Cam,Ward,24,QB,5,7,6,6,6,8,7,7,0,900015
+Tennessee Titans,Tony,Pollard,29,RB,9,6,8,7,9,6,8,7,0,900015
+Tennessee Titans,Wan'Dale,Robinson,25,WR,8,4,9,8,9,5,10,9,0,900015
+Tennessee Titans,Carnell,Tate,21,WR,8,5,9,7,10,7,10,9,0,900015
+Tennessee Titans,Calvin,Ridley,31,WR,7,4,9,7,7,4,9,7,0,900015
+Tennessee Titans,Gunnar,Helm,23,TE,6,3,5,6,8,5,6,8,2,900015
+Tennessee Titans,Peter,Skoronski,25,OL,7,8,3,6,8,9,4,7,2,900015
+Tennessee Titans,JC,Latham,23,OL,7,8,2,5,9,10,3,7,0,900015
+Tennessee Titans,Dan,Moore Jr,27,OL,4,6,2,5,5,7,3,6,0,900015
+Tennessee Titans,Fernando,Carmona Jr,24,OL,4,6,2,4,5,7,3,5,1,900015
+Tennessee Titans,Austin,Schlottmann,30,OL,4,6,3,3,4,6,3,3,2,900015
+Tennessee Titans,John,Franklin-Myers,29,DL,7,7,5,5,7,7,5,5,0,900015
+Tennessee Titans,Keldric,Faulk,21,DL,7,7,7,4,9,9,8,6,0,900015
+Tennessee Titans,Jacob,Martin,30,DL,6,6,7,5,6,6,7,5,0,900015
+Tennessee Titans,Jermaine,Johnson II,27,DL,6,7,7,4,7,8,8,5,0,900015
+Tennessee Titans,Anthony,Hill Jr.,21,OLB,7,5,8,6,9,7,9,8,0,900015
+Tennessee Titans,James,Williams Sr,23,OLB,3,5,7,4,5,7,8,6,0,900015
+Tennessee Titans,Cedric,Gray,23,MLB,8,6,7,6,10,8,8,8,0,900015
+Tennessee Titans,Cor'Dale,Flott,25,DB,8,2,9,8,9,3,10,9,0,900015
+Tennessee Titans,Alontae,Taylor,27,DB,5,5,10,8,6,6,10,9,0,900015
+Tennessee Titans,Tony,Adams,27,S,5,5,8,7,6,6,9,8,0,900015
+Tennessee Titans,Kevin,Winston Jr,22,S,5,6,8,6,7,8,9,8,0,900015
+Tennessee Titans,Joey,Slye,30,K,5,8,4,4,5,8,4,4,2,900015
+Tennessee Titans,Tommy,Townsend,29,P,5,8,6,5,5,8,6,5,2,900015
+Dallas Cowboys,Dak,Prescott,33,QB,9,8,7,8,9,8,7,8,0,900016
+Dallas Cowboys,Javonte,Williams,26,RB,8,8,8,7,9,9,9,8,0,900016
+Dallas Cowboys,CeeDee,Lamb,27,WR,10,9,9,10,10,10,10,10,0,900016
+Dallas Cowboys,George,Pickens,25,WR,10,5,9,8,10,6,10,9,0,900016
+Dallas Cowboys,Ryan,Flournoy,26,WR,8,5,9,5,9,6,10,6,0,900016
+Dallas Cowboys,Jake,Ferguson,27,TE,7,4,6,7,8,5,7,8,2,900016
+Dallas Cowboys,Tyler,Smith,25,OL,8,9,4,7,9,10,5,8,0,900016
+Dallas Cowboys,Tyler,Booker,22,OL,7,9,1,6,9,10,2,8,0,900016
+Dallas Cowboys,Tyler,Guyton,24,OL,8,7,3,5,9,8,4,6,0,900016
+Dallas Cowboys,Cooper,Beebe,25,OL,7,7,4,5,8,8,5,6,2,900016
+Dallas Cowboys,Terence,Steele,29,OL,5,6,4,5,5,6,4,5,0,900016
+Dallas Cowboys,Quinnen,Williams,28,DL,10,10,7,8,10,10,7,8,0,900016
+Dallas Cowboys,Malachi,Lawrence,23,DL,7,7,8,4,9,9,9,6,0,900016
+Dallas Cowboys,Donovan,Ezeiruaku,22,DL,7,6,7,5,9,8,8,7,0,900016
+Dallas Cowboys,Rashan,Gary,28,DL,7,6,7,5,7,6,7,5,0,900016
+Dallas Cowboys,Jaishawn,Barham,22,OLB,5,5,8,6,7,7,9,8,0,900016
+Dallas Cowboys,Dee,Winters,25,OLB,5,5,8,5,6,6,9,6,0,900016
+Dallas Cowboys,DeMarvion,Overshown,26,MLB,6,5,8,6,7,6,9,7,0,900016
+Dallas Cowboys,Joey,Porter Jr,26,DB,8,6,8,9,9,7,9,10,0,900016
+Dallas Cowboys,Cobie,Durant,28,DB,7,3,9,9,7,3,9,9,1,900016
+Dallas Cowboys,Jalen,Thompson,28,S,8,4,8,9,8,4,8,9,0,900016
+Dallas Cowboys,Caleb,Downs,21,S,6,7,8,7,8,9,9,9,0,900016
+Dallas Cowboys,Brandon,Aubrey,31,K,7,9,6,4,7,9,6,4,2,900016
+Dallas Cowboys,Bryan,Anger,37,P,7,7,4,5,7,7,4,5,2,900016
+New York Giants,Jaxson,Dart,23,QB,6,6,7,6,8,8,8,8,2,900017
+New York Giants,Cam,Skattebo,24,RB,6,8,7,7,7,9,8,8,2,900017
+New York Giants,Malik,Nabers,23,WR,9,6,10,8,10,8,10,10,0,900017
+New York Giants,Darnell,Mooney,28,WR,7,3,8,7,7,3,8,7,0,900017
+New York Giants,Malachi,Fields,23,WR,6,5,8,6,8,7,9,8,0,900017
+New York Giants,Isaiah,Likely,26,TE,10,6,8,8,10,7,9,9,0,900017
+New York Giants,Andrew,Thomas,27,OL,10,10,3,8,10,10,4,9,0,900017
+New York Giants,Jermaine,Eluemunor,31,OL,7,8,3,6,7,8,3,6,1,900017
+New York Giants,Francis,Mauigoa,21,OL,6,7,3,5,8,9,4,7,1,900017
+New York Giants,Jon,Runyan,29,OL,5,6,4,6,5,6,4,6,2,900017
+New York Giants,Aaron,Stinnie,32,OL,4,5,3,4,4,5,3,4,2,900017
+New York Giants,Brian,Burns,28,DL,9,7,8,8,9,7,8,8,0,900017
+New York Giants,Abdul,Carter,22,DL,9,7,8,7,10,9,9,9,0,900017
+New York Giants,D.J.,Reader,32,DL,8,8,3,5,8,8,3,5,0,900017
+New York Giants,Kayvon,Thibodeaux,25,DL,7,6,8,5,8,7,9,6,0,900017
+New York Giants,Arvell,Reese,21,OLB,9,8,8,6,10,10,9,8,0,900017
+New York Giants,Jack,Kelly,23,OLB,4,3,8,5,6,5,9,7,2,900017
+New York Giants,Tremaine,Edmunds,28,MLB,7,6,7,6,7,6,7,6,0,900017
+New York Giants,Deonte,Banks,25,DB,7,5,10,9,8,6,10,10,0,900017
+New York Giants,Greg,Newsome II,26,DB,6,4,9,9,7,5,10,10,0,900017
+New York Giants,Jevon,Holland,26,S,8,6,9,9,9,7,10,10,0,900017
+New York Giants,Ar'Darius,Washington,26,S,7,4,7,7,8,5,8,8,0,900017
+New York Giants,Dominic,Zvada,22,K,5,8,4,4,7,10,5,6,2,900017
+New York Giants,Jordan,Stout,28,P,5,8,7,5,5,8,7,5,2,900017
+Philadelphia Eagles,Jalen,Hurts,28,QB,6,6,8,7,6,6,8,7,0,900018
+Philadelphia Eagles,Saquon,Barkley,29,RB,8,7,10,9,8,7,10,9,0,900018
+Philadelphia Eagles,DeVonta,Smith,27,WR,10,6,9,10,10,7,10,10,0,900018
+Philadelphia Eagles,Dontayvion,Wicks,25,WR,8,5,8,5,9,6,9,6,0,900018
+Philadelphia Eagles,Makai,Lemon,22,WR,6,5,8,7,8,7,9,9,1,900018
+Philadelphia Eagles,Dallas,Goedert,31,TE,9,7,7,8,9,7,7,8,2,900018
+Philadelphia Eagles,Jordan,Mailata,29,OL,8,9,5,8,8,9,5,8,1,900018
+Philadelphia Eagles,Landon,Dickerson,27,OL,6,8,2,6,7,9,3,7,2,900018
+Philadelphia Eagles,Tyler,Steen,26,OL,5,7,2,5,6,8,3,6,0,900018
+Philadelphia Eagles,Markel,Bell,22,OL,5,6,2,4,7,8,3,6,0,900018
+Philadelphia Eagles,Ajani,Cornelius,24,OL,4,5,2,4,5,6,3,5,0,900018
+Philadelphia Eagles,Jalen,Carter,25,DL,7,9,6,7,8,10,7,8,0,900018
+Philadelphia Eagles,Jonathan,Greenard,29,DL,8,7,7,5,8,7,7,5,0,900018
+Philadelphia Eagles,Nolan,Smith Jr,25,DL,8,7,8,5,9,8,9,6,0,900018
+Philadelphia Eagles,Moro,Ojomo,25,DL,6,7,4,5,7,8,5,6,0,900018
+Philadelphia Eagles,Zack,Baun,29,OLB,10,8,8,8,10,8,8,8,2,900018
+Philadelphia Eagles,Jeremiah,Trotter Jr,23,OLB,6,5,5,4,8,7,6,6,0,900018
+Philadelphia Eagles,Jihaad,Campbell,22,MLB,7,6,8,6,9,8,9,8,0,900018
+Philadelphia Eagles,Quinyon,Mitchell,25,DB,9,6,9,9,10,7,10,10,0,900018
+Philadelphia Eagles,Cooper,DeJean,23,DB,7,5,9,8,9,7,10,10,2,900018
+Philadelphia Eagles,Kenny,Moore II,31,S,6,4,8,8,6,4,8,8,0,900018
+Philadelphia Eagles,Marcus,Epps,30,S,4,5,8,8,4,5,8,8,1,900018
+Philadelphia Eagles,Jake,Elliott,31,K,7,8,5,4,7,8,5,4,2,900018
+Philadelphia Eagles,Braden,Mann,28,P,6,8,5,5,6,8,5,5,2,900018
+Washington Commanders,Jayden,Daniels,25,QB,7,8,9,6,8,9,10,7,0,900019
+Washington Commanders,Jacory,Croskey-Merritt,25,RB,8,6,9,6,9,7,10,7,0,900019
+Washington Commanders,Terry,McLaurin,30,WR,10,6,10,8,10,6,10,8,0,900019
+Washington Commanders,Stefon,Diggs,32,WR,8,5,8,8,8,5,8,8,0,900019
+Washington Commanders,Antonio,Williams,22,WR,7,5,9,7,9,7,10,9,1,900019
+Washington Commanders,Chigoziem,Okonkwo,26,TE,7,4,8,7,8,5,9,8,0,900019
+Washington Commanders,Laremy,Tunsil,32,OL,9,9,4,8,9,9,4,8,0,900019
+Washington Commanders,Sam,Cosmi,27,OL,9,8,5,8,10,9,6,9,2,900019
+Washington Commanders,Brandon,Coleman,25,OL,6,6,4,5,7,7,5,6,0,900019
+Washington Commanders,Andrew,Wylie,32,OL,6,6,3,5,6,6,3,5,2,900019
+Washington Commanders,Josh,Conerly Jr,22,OL,5,6,4,5,7,8,5,7,0,900019
+Washington Commanders,Daron,Payne,29,DL,7,8,5,6,7,8,5,6,0,900019
+Washington Commanders,Odafe,Oweh,27,DL,7,7,8,5,8,8,9,6,0,900019
+Washington Commanders,Dorance,Armstrong,29,DL,7,6,5,6,7,6,5,6,0,900019
+Washington Commanders,Charles,Omenihu,29,DL,7,6,4,4,7,6,4,4,0,900019
+Washington Commanders,Frankie,Luvu,29,OLB,7,6,7,7,7,6,7,7,1,900019
+Washington Commanders,Jordan,Magee,25,OLB,4,4,8,5,5,5,9,6,0,900019
+Washington Commanders,Sonny,Styles,21,MLB,8,6,8,6,10,8,9,8,0,900019
+Washington Commanders,Amik,Robertson,28,DB,8,4,8,8,8,4,8,8,0,900019
+Washington Commanders,Trey,Amos,24,DB,7,3,9,8,8,4,10,9,0,900019
+Washington Commanders,Nick,Cross,24,S,6,6,9,8,7,7,10,9,0,900019
+Washington Commanders,Quan,Martin,26,S,6,5,8,7,7,6,9,8,0,900019
+Washington Commanders,Drew,Stevens,22,K,5,7,4,4,7,9,5,6,2,900019
+Washington Commanders,Tress,Way,36,P,4,8,4,4,4,8,4,4,2,900019
+Arizona Cardinals,Gardner,Minshew II,30,QB,6,6,6,3,6,6,6,3,2,900020
+Arizona Cardinals,Tyler,Allgeier,26,RB,7,7,7,6,8,8,8,7,1,900020
+Arizona Cardinals,Michael,Wilson,26,WR,9,6,8,6,10,7,9,7,0,900020
+Arizona Cardinals,Kendrick,Bourne,31,WR,7,4,8,6,7,4,8,6,0,900020
+Arizona Cardinals,Reggie,Virgil,22,WR,6,3,8,5,8,5,9,7,0,900020
+Arizona Cardinals,Trey,McBride,26,TE,10,10,8,10,10,10,9,10,2,900020
+Arizona Cardinals,Paris,Johnson Jr,25,OL,9,8,4,6,10,9,5,7,0,900020
+Arizona Cardinals,Hjalte,Froholdt,30,OL,7,7,4,7,7,7,4,7,2,900020
+Arizona Cardinals,Isaac,Seumalo,32,OL,6,7,3,6,6,7,3,6,1,900020
+Arizona Cardinals,Chase,Bisontis,22,OL,5,7,4,5,7,9,5,7,1,900020
+Arizona Cardinals,Jedrick,Wills Jr,27,OL,5,7,4,4,6,8,5,5,1,900020
+Arizona Cardinals,Josh,Sweat,29,DL,8,7,7,6,8,7,7,6,0,900020
+Arizona Cardinals,Walter,Nolen III,22,DL,7,7,6,4,9,9,7,6,0,900020
+Arizona Cardinals,Zaven,Collins,27,DL,7,6,8,4,8,7,9,5,1,900020
+Arizona Cardinals,Darius,Robinson,24,DL,5,6,4,4,6,7,5,5,0,900020
+Arizona Cardinals,Cody,Simon,24,OLB,5,4,8,5,6,5,9,6,1,900020
+Arizona Cardinals,Karson,Sharar,23,OLB,4,3,8,5,6,5,9,7,2,900020
+Arizona Cardinals,Mack,Wilson Sr,28,MLB,8,6,7,6,8,6,7,6,0,900020
+Arizona Cardinals,Will,Johnson,23,DB,6,5,8,7,8,7,9,9,0,900020
+Arizona Cardinals,Kei'Trel,Clark,25,DB,5,3,9,8,6,4,10,9,0,900020
+Arizona Cardinals,Budda,Baker,30,S,7,7,8,9,7,7,8,9,0,900020
+Arizona Cardinals,Andrew,Wingard,29,S,6,5,8,7,6,5,8,7,2,900020
+Arizona Cardinals,Chad,Ryland,26,K,6,7,4,4,7,8,5,5,2,900020
+Arizona Cardinals,Blake,Gillikin,28,P,5,8,4,3,5,8,4,3,2,900020
+Los Angeles Rams,Matthew,Stafford,38,QB,10,10,5,8,10,10,5,8,2,900021
+Los Angeles Rams,Kyren,Williams,26,RB,8,8,8,8,9,9,9,9,0,900021
+Los Angeles Rams,Puka,Nacua,25,WR,10,9,9,10,10,10,10,10,2,900021
+Los Angeles Rams,Davante,Adams,33,WR,10,6,9,9,10,6,9,9,0,900021
+Los Angeles Rams,Tutu,Atwell,26,WR,8,2,9,7,9,3,10,8,0,900021
+Los Angeles Rams,Tyler,Higbee,33,TE,6,4,6,7,6,4,6,7,2,900021
+Los Angeles Rams,Kevin,Dotson,29,OL,8,10,3,7,8,10,3,7,0,900021
+Los Angeles Rams,Alaric,Jackson,28,OL,8,7,2,7,8,7,2,7,1,900021
+Los Angeles Rams,Steve,Avila,26,OL,8,7,2,6,9,8,3,7,1,900021
+Los Angeles Rams,Coleman,Shelton,31,OL,7,7,4,6,7,7,4,6,2,900021
+Los Angeles Rams,Beaux,Limmer,25,OL,5,6,2,4,6,7,3,5,2,900021
+Los Angeles Rams,Myles,Garrett,30,DL,10,10,7,10,10,10,7,10,0,900021
+Los Angeles Rams,Aaron,Donald,35,DL,10,10,7,7,10,10,7,7,0,900021
+Los Angeles Rams,Kobie,Turner,27,DL,8,8,4,6,9,9,5,7,0,900021
+Los Angeles Rams,Byron,Young,28,DL,8,7,9,7,8,7,9,7,0,900021
+Los Angeles Rams,Omar,Speights,25,OLB,7,6,7,5,8,7,8,6,0,900021
+Los Angeles Rams,Grant,Stuard,27,OLB,3,4,7,3,4,5,8,4,2,900021
+Los Angeles Rams,Nate,Landman,27,MLB,8,6,6,7,9,7,7,8,2,900021
+Los Angeles Rams,Trent,McDuffie,25,DB,10,9,9,10,10,10,10,10,1,900021
+Los Angeles Rams,Jaylen,Watson,27,DB,8,4,9,8,9,5,10,9,0,900021
+Los Angeles Rams,Quentin,Lake,27,S,8,4,8,9,9,5,9,10,0,900021
+Los Angeles Rams,Kam,Curl,27,S,7,5,8,9,8,6,9,10,0,900021
+Los Angeles Rams,Brandon,McManus,35,K,6,8,5,3,6,8,5,3,2,900021
+Los Angeles Rams,Ethan,Evans,25,P,7,8,3,4,8,9,4,5,2,900021
+San Francisco 49ers,Brock,Purdy,26,QB,10,10,7,8,10,10,8,9,2,900022
+San Francisco 49ers,Christian,McCaffrey,30,RB,10,9,8,10,10,9,8,10,2,900022
+San Francisco 49ers,Mike,Evans,33,WR,10,7,8,8,10,7,8,8,1,900022
+San Francisco 49ers,Keenan,Allen,34,WR,8,5,8,7,8,5,8,7,0,900022
+San Francisco 49ers,Deebo,Samuel Sr,30,WR,6,7,9,6,6,7,9,6,0,900022
+San Francisco 49ers,George,Kittle,32,TE,10,9,8,10,10,9,8,10,2,900022
+San Francisco 49ers,Trent,Williams,38,OL,10,10,5,9,10,10,5,9,0,900022
+San Francisco 49ers,Dominick,Puni,26,OL,8,8,1,7,9,9,2,8,1,900022
+San Francisco 49ers,Colton,McKivitz,30,OL,8,8,4,7,8,8,4,7,2,900022
+San Francisco 49ers,Jake,Brendel,33,OL,6,7,3,7,6,7,3,7,2,900022
+San Francisco 49ers,Jarrett,Patterson,27,OL,4,6,1,4,5,7,2,5,2,900022
+San Francisco 49ers,Nick,Bosa,28,DL,10,9,6,7,10,9,6,7,2,900022
+San Francisco 49ers,DeForest,Buckner,32,DL,9,8,6,7,9,8,6,7,0,900022
+San Francisco 49ers,Osa,Odighizuwa,28,DL,7,6,5,6,7,6,5,6,0,900022
+San Francisco 49ers,Mykel,Williams,22,DL,6,7,6,5,8,9,7,7,0,900022
+San Francisco 49ers,Dre,Greenlaw,29,OLB,8,7,7,7,8,7,7,7,0,900022
+San Francisco 49ers,Nick,Martin,23,OLB,5,4,8,5,7,6,9,7,0,900022
+San Francisco 49ers,Fred,Warner,29,MLB,10,10,8,10,10,10,8,10,0,900022
+San Francisco 49ers,Deommodore,Lenoir,26,DB,7,5,8,8,8,6,9,9,0,900022
+San Francisco 49ers,Renardo,Green,25,DB,7,4,8,7,8,5,9,8,0,900022
+San Francisco 49ers,Ji'Ayir,Brown,26,S,6,5,7,7,7,6,8,8,0,900022
+San Francisco 49ers,Malik,Mustapha,24,S,6,6,8,6,7,7,9,7,0,900022
+San Francisco 49ers,Eddy,Pineiro,30,K,7,8,5,3,7,8,5,3,2,900022
+San Francisco 49ers,Corliss,Waitman,31,P,6,8,3,4,6,8,3,4,0,900022
+Seattle Seahawks,Sam,Darnold,29,QB,7,8,6,5,7,8,6,5,2,900023
+Seattle Seahawks,Zach,Charbonnet,25,RB,8,7,8,6,9,8,9,7,1,900023
+Seattle Seahawks,Jaxon,Smith-Njigba,24,WR,10,10,9,10,10,10,10,10,0,900023
+Seattle Seahawks,Cooper,Kupp,33,WR,8,4,8,8,8,4,8,8,2,900023
+Seattle Seahawks,Rashid,Shaheed,28,WR,7,4,10,7,7,4,10,7,0,900023
+Seattle Seahawks,A.J.,Barner,24,TE,6,4,5,7,7,5,6,8,2,900023
+Seattle Seahawks,Quenton,Nelson,30,OL,10,10,4,8,10,10,4,8,2,900023
+Seattle Seahawks,Abraham,Lucas,27,OL,7,7,4,7,8,8,5,8,1,900023
+Seattle Seahawks,Charles,Cross,25,OL,8,7,4,6,9,8,5,7,0,900023
+Seattle Seahawks,Grey,Zabel,24,OL,5,6,4,6,6,7,5,7,2,900023
+Seattle Seahawks,Jalen,Sundell,26,OL,4,6,2,5,5,7,3,6,2,900023
+Seattle Seahawks,Leonard,Williams,32,DL,9,8,5,7,9,8,5,7,0,900023
+Seattle Seahawks,DeMarcus,Lawrence,34,DL,9,8,7,6,9,8,7,6,0,900023
+Seattle Seahawks,Byron,Murphy II,23,DL,8,8,5,6,10,10,6,8,0,900023
+Seattle Seahawks,Jarran,Reed,33,DL,7,6,4,5,7,6,4,5,0,900023
+Seattle Seahawks,Drake,Thomas,26,OLB,8,5,6,5,9,6,7,6,2,900023
+Seattle Seahawks,Tyrice,Knight,25,OLB,6,6,7,5,7,7,8,6,0,900023
+Seattle Seahawks,Ernest,Jones IV,26,MLB,9,6,8,7,10,7,9,8,0,900023
+Seattle Seahawks,Devon,Witherspoon,25,DB,10,7,9,10,10,8,10,10,0,900023
+Seattle Seahawks,Josh,Jobe,28,DB,7,4,8,7,7,4,8,7,0,900023
+Seattle Seahawks,Nick,Emmanwori,22,S,8,7,9,8,10,9,10,10,0,900023
+Seattle Seahawks,Julian,Love,28,S,8,5,8,9,8,5,8,9,0,900023
+Seattle Seahawks,Jason,Myers,35,K,9,8,3,4,9,8,3,4,2,900023
+Seattle Seahawks,Michael,Dickson,30,P,9,8,5,5,9,8,5,5,2,900023
+Chicago Bears,Caleb,Williams,24,QB,9,10,9,8,10,10,10,9,0,900024
+Chicago Bears,D'Andre,Swift,27,RB,8,7,8,8,9,8,9,9,0,900024
+Chicago Bears,Rome,Odunze,24,WR,9,5,9,8,10,6,10,9,0,900024
+Chicago Bears,Luther,Burden III,22,WR,8,6,9,7,10,8,10,9,0,900024
+Chicago Bears,Kalif,Raymond,32,WR,7,4,9,6,7,4,9,6,1,900024
+Chicago Bears,Colston,Loveland,22,TE,7,5,7,8,9,7,8,10,2,900024
+Chicago Bears,Joe,Thuney,33,OL,10,9,4,9,10,9,4,9,2,900024
+Chicago Bears,Darnell,Wright,25,OL,10,10,4,7,10,10,5,8,0,900024
+Chicago Bears,Jonah,Jackson,29,OL,7,7,3,7,7,7,3,7,1,900024
+Chicago Bears,Garrett,Bradbury,31,OL,4,7,5,6,4,7,5,6,2,900024
+Chicago Bears,Braxton,Jones,27,OL,5,7,4,4,6,8,5,5,0,900024
+Chicago Bears,Jeffery,Simmons,29,DL,10,10,5,9,10,10,5,9,0,900024
+Chicago Bears,Montez,Sweat,29,DL,8,6,8,6,8,6,8,6,0,900024
+Chicago Bears,Grady,Jarrett,33,DL,7,8,4,5,7,8,4,5,0,900024
+Chicago Bears,Austin,Booker,23,DL,7,6,6,4,9,8,7,6,1,900024
+Chicago Bears,Devin,Bush,28,OLB,9,7,8,7,9,7,8,7,0,900024
+Chicago Bears,D'Marco,Jackson,28,OLB,5,4,8,5,5,4,8,5,0,900024
+Chicago Bears,T.J.,Edwards,30,MLB,8,6,7,7,8,6,7,7,0,900024
+Chicago Bears,Jaylon,Johnson,27,DB,9,5,8,9,10,6,9,10,0,900024
+Chicago Bears,Kyler,Gordon,26,DB,7,5,8,8,8,6,9,9,1,900024
+Chicago Bears,Cam,Lewis,29,S,6,5,8,7,6,5,8,7,0,900024
+Chicago Bears,Dillon,Thieneman,22,S,5,5,9,8,7,7,10,10,2,900024
+Chicago Bears,Cairo,Santos,34,K,6,8,4,4,6,8,4,4,2,900024
+Chicago Bears,Tory,Taylor,29,P,5,8,6,4,5,8,6,4,2,900024
+Detroit Lions,Jared,Goff,31,QB,9,8,4,7,9,8,4,7,2,900025
+Detroit Lions,Jahmyr,Gibbs,24,RB,10,9,10,10,10,10,10,10,0,900025
+Detroit Lions,Amon-Ra,St. Brown,26,WR,10,8,8,10,10,9,9,10,0,900025
+Detroit Lions,Jameson,Williams,25,WR,8,6,10,9,9,7,10,10,0,900025
+Detroit Lions,Isaac,TeSlaa,24,WR,7,4,9,5,8,5,10,6,2,900025
+Detroit Lions,Sam,LaPorta,25,TE,10,7,7,8,10,8,8,9,2,900025
+Detroit Lions,Penei,Sewell,25,OL,10,10,4,9,10,10,5,10,1,900025
+Detroit Lions,Tate,Ratledge,25,OL,7,7,4,6,8,8,5,7,2,900025
+Detroit Lions,Blake,Miller,22,OL,6,7,4,5,8,9,5,7,2,900025
+Detroit Lions,Christian,Mahogany,25,OL,5,7,3,5,6,8,4,6,1,900025
+Detroit Lions,Cade,Mays,27,OL,6,6,2,4,7,7,3,5,2,900025
+Detroit Lions,Aidan,Hutchinson,26,DL,10,8,7,9,10,9,8,10,2,900025
+Detroit Lions,Alim,McNeill,26,DL,8,9,4,6,9,10,5,7,0,900025
+Detroit Lions,Tyleik,Williams,23,DL,7,8,5,3,9,10,6,5,0,900025
+Detroit Lions,Derrick,Moore,23,DL,7,7,6,4,9,9,7,6,0,900025
+Detroit Lions,Derrick,Barnes,27,OLB,6,6,7,5,7,7,8,6,0,900025
+Detroit Lions,Malcolm,Rodriguez,27,OLB,6,5,7,5,7,6,8,6,2,900025
+Detroit Lions,Bobby,Wagner,36,MLB,9,7,7,8,9,7,7,8,0,900025
+Detroit Lions,D.J.,Reed,29,DB,8,2,8,10,8,2,8,10,0,900025
+Detroit Lions,Roger,McCreary,26,DB,6,4,8,8,7,5,9,9,0,900025
+Detroit Lions,Brian,Branch,24,S,9,7,8,9,10,8,9,10,0,900025
+Detroit Lions,Kerby,Joseph,25,S,9,6,8,9,10,7,9,10,0,900025
+Detroit Lions,Jake,Bates,27,K,6,8,4,3,7,9,5,4,2,900025
+Detroit Lions,Jack,Fox,30,P,6,8,8,5,6,8,8,5,2,900025
+Green Bay Packers,Jordan,Love,27,QB,9,9,7,7,10,10,8,8,1,900026
+Green Bay Packers,Josh,Jacobs,28,RB,8,7,8,7,8,7,8,7,0,900026
+Green Bay Packers,Christian,Watson,27,WR,10,7,10,7,10,8,10,8,1,900026
+Green Bay Packers,Matthew,Golden,23,WR,9,5,10,8,10,7,10,10,0,900026
+Green Bay Packers,Jayden,Reed,26,WR,8,4,9,7,9,5,10,8,0,900026
+Green Bay Packers,Tucker,Kraft,25,TE,8,7,8,8,9,8,9,9,2,900026
+Green Bay Packers,Zach,Bako-Bewele,27,OL,9,7,4,7,10,8,5,8,0,900026
+Green Bay Packers,Kevin,Zeitler,36,OL,6,7,4,6,6,7,4,6,2,900026
+Green Bay Packers,Jordan,Morgan,25,OL,5,7,4,5,6,8,5,6,0,900026
+Green Bay Packers,Laken,Tomlinson,34,OL,5,6,3,5,5,6,3,5,0,900026
+Green Bay Packers,Aaron,Banks,28,OL,5,6,1,4,5,6,1,4,0,900026
+Green Bay Packers,Micah,Parsons,27,DL,10,10,8,9,10,10,9,10,0,900026
+Green Bay Packers,Lukas,Van Ness,25,DL,8,8,7,5,9,9,8,6,2,900026
+Green Bay Packers,Javon,Hargrave,33,DL,7,7,4,5,7,7,4,5,0,900026
+Green Bay Packers,Devonte,Wyatt,28,DL,6,7,6,5,6,7,6,5,0,900026
+Green Bay Packers,Edgerrin,Cooper,24,OLB,7,5,8,7,8,6,9,8,0,900026
+Green Bay Packers,Isaiah,McDuffie,27,OLB,8,5,8,5,9,6,9,6,1,900026
+Green Bay Packers,Zaire,Franklin,30,MLB,6,5,7,7,6,5,7,7,0,900026
+Green Bay Packers,Keisean,Nixon,29,DB,7,3,9,9,7,3,9,9,0,900026
+Green Bay Packers,Carrington,Valentine,24,DB,7,3,9,8,8,4,10,9,0,900026
+Green Bay Packers,Xavier,McKinney,27,S,10,7,8,9,10,8,9,10,0,900026
+Green Bay Packers,Evan,Williams,25,S,10,6,7,8,10,7,8,9,1,900026
+Green Bay Packers,Trey,Smack,23,K,5,8,4,3,7,10,5,5,2,900026
+Green Bay Packers,Daniel,Whelan,27,P,5,8,5,3,6,9,6,4,2,900026
+Minnesota Vikings,Kirk,Cousins,38,QB,7,7,3,6,7,7,3,6,2,900027
+Minnesota Vikings,Aaron,Jones Sr,31,RB,7,6,8,7,7,6,8,7,0,900027
+Minnesota Vikings,Justin,Jefferson,27,WR,10,8,9,10,10,9,10,10,0,900027
+Minnesota Vikings,Jordan,Addison,24,WR,9,4,8,8,10,5,9,9,0,900027
+Minnesota Vikings,Tai,Felton,23,WR,5,3,9,6,7,5,10,8,0,900027
+Minnesota Vikings,T.J.,Hockenson,29,TE,8,6,7,7,8,6,7,7,2,900027
+Minnesota Vikings,Christian,Darrisaw,27,OL,9,9,4,7,10,10,5,8,0,900027
+Minnesota Vikings,Brian,O'Neill,30,OL,8,8,5,8,8,8,5,8,2,900027
+Minnesota Vikings,Will,Fries,28,OL,6,7,1,5,6,7,1,5,2,900027
+Minnesota Vikings,Donovan,Jackson,23,OL,5,7,3,5,7,9,4,7,0,900027
+Minnesota Vikings,Blake,Brandel,29,OL,5,7,3,3,5,7,3,3,2,900027
+Minnesota Vikings,Andrew,Van Ginkel,31,DL,8,7,7,7,8,7,7,7,2,900027
+Minnesota Vikings,Jalen,Redmond,27,DL,9,7,6,6,10,8,7,7,0,900027
+Minnesota Vikings,Dallas,Turner,23,DL,7,7,8,7,9,9,9,9,0,900027
+Minnesota Vikings,Kyle,Van Noy,35,DL,7,5,6,7,7,5,6,7,0,900027
+Minnesota Vikings,Eric,Wilson,31,OLB,7,5,8,6,7,5,8,6,0,900027
+Minnesota Vikings,Jake,Golday,23,OLB,6,5,8,5,8,7,9,7,2,900027
+Minnesota Vikings,Blake,Cashman,30,MLB,10,8,8,7,10,8,8,7,2,900027
+Minnesota Vikings,Byron,Murphy Jr,28,DB,9,6,9,10,9,6,9,10,1,900027
+Minnesota Vikings,Isaiah,Rodgers,28,DB,9,4,10,10,9,4,10,10,0,900027
+Minnesota Vikings,Harrison,Smith,37,S,7,7,7,9,7,7,7,9,2,900027
+Minnesota Vikings,Josh,Metellus,28,S,6,6,8,8,6,6,8,8,0,900027
+Minnesota Vikings,Will,Reichard,25,K,9,8,5,4,10,9,6,5,2,900027
+Minnesota Vikings,Brett,Thorson,26,P,4,7,4,4,5,8,5,5,1,900027
+Atlanta Falcons,Michael,Penix Jr,26,QB,5,6,7,4,6,7,8,5,2,900028
+Atlanta Falcons,Bijan,Robinson,24,RB,10,9,10,10,10,10,10,10,0,900028
+Atlanta Falcons,Drake,London,25,WR,10,8,8,8,10,9,9,9,1,900028
+Atlanta Falcons,Jahan,Dotson,26,WR,7,4,9,7,8,5,10,8,0,900028
+Atlanta Falcons,Olamide,Zaccheaus,29,WR,6,3,8,6,6,3,8,6,0,900028
+Atlanta Falcons,Kyle,Pitts Sr,25,TE,8,4,8,7,9,5,9,8,0,900028
+Atlanta Falcons,Chris,Lindstrom,29,OL,10,9,5,8,10,9,5,8,2,900028
+Atlanta Falcons,Jake,Matthews,34,OL,7,8,3,8,7,8,3,8,2,900028
+Atlanta Falcons,Matthew,Bergeron,26,OL,7,7,2,5,8,8,3,6,1,900028
+Atlanta Falcons,Jawaan,Taylor,28,OL,5,6,2,6,5,6,2,6,0,900028
+Atlanta Falcons,Andrew,Vorhees,27,OL,3,8,2,3,4,9,3,4,2,900028
+Atlanta Falcons,Gervon,Dexter Sr,24,DL,8,7,5,5,9,8,6,6,0,900028
+Atlanta Falcons,James,Pearce Jr,22,DL,7,7,8,5,9,9,9,7,0,900028
+Atlanta Falcons,Jalon,Walker,22,DL,8,7,7,4,10,9,8,6,0,900028
+Atlanta Falcons,Za'Darius,Smith,33,DL,6,7,6,5,6,7,6,5,0,900028
+Atlanta Falcons,Kendal,Daniels,23,OLB,6,4,7,5,8,6,8,7,0,900028
+Atlanta Falcons,JD,Bertrand,26,OLB,5,4,7,4,6,5,8,5,2,900028
+Atlanta Falcons,Divine,Deablo,28,MLB,7,6,8,5,7,6,8,5,0,900028
+Atlanta Falcons,A.J.,Terrell Jr,27,DB,10,4,9,10,10,5,10,10,0,900028
+Atlanta Falcons,Avieon,Terrell,21,DB,6,4,8,7,8,6,9,9,1,900028
+Atlanta Falcons,Xavier,Watts,24,S,6,4,7,8,7,5,8,9,1,900028
+Atlanta Falcons,Sydney,Brown,26,S,4,5,8,6,5,6,9,7,1,900028
+Atlanta Falcons,Jake,Moody,26,K,3,7,2,3,4,8,3,4,2,900028
+Atlanta Falcons,Jake,Bailey,29,P,7,7,6,4,7,7,6,4,2,900028
+Carolina Panthers,Bryce,Young,25,QB,8,8,8,6,9,9,9,7,1,900029
+Carolina Panthers,Chuba,Hubbard,27,RB,10,8,9,8,10,9,10,9,1,900029
+Carolina Panthers,Tetairoa,McMillan,23,WR,9,6,8,9,10,8,9,10,1,900029
+Carolina Panthers,Jalen,Coker,24,WR,9,5,9,6,10,6,10,7,1,900029
+Carolina Panthers,Xavier,Legette,25,WR,6,5,9,5,7,6,10,6,0,900029
+Carolina Panthers,Darren,Waller,33,TE,7,5,8,7,7,5,8,7,0,900029
+Carolina Panthers,Damien,Lewis,29,OL,9,8,3,7,9,8,3,7,0,900029
+Carolina Panthers,Taylor,Moton,32,OL,7,7,3,7,7,7,3,7,0,900029
+Carolina Panthers,Robert,Hunt,30,OL,6,7,2,7,6,7,2,7,1,900029
+Carolina Panthers,Ikem,Ekwonu,25,OL,6,8,4,5,7,9,5,6,0,900029
+Carolina Panthers,Rasheed,Walker,26,OL,6,7,2,5,7,8,3,6,0,900029
+Carolina Panthers,Derrick,Brown,28,DL,10,10,5,8,10,10,5,8,0,900029
+Carolina Panthers,Jaelan,Phillips,27,DL,7,7,8,7,8,8,9,8,1,900029
+Carolina Panthers,Lee,Hunter,24,DL,6,7,2,4,7,8,3,5,0,900029
+Carolina Panthers,Tershawn,Wharton,28,DL,6,6,5,5,6,6,5,5,0,900029
+Carolina Panthers,Devin,Lloyd,27,OLB,9,7,7,7,10,8,8,8,0,900029
+Carolina Panthers,Tyrel,Dodson,28,OLB,7,6,8,5,7,6,8,5,0,900029
+Carolina Panthers,Bobby,Okereke,30,MLB,7,5,8,8,7,5,8,8,0,900029
+Carolina Panthers,Jaycee,Horn,26,DB,9,5,9,9,10,6,10,10,0,900029
+Carolina Panthers,Mike,Jackson,29,DB,8,4,8,8,8,4,8,8,0,900029
+Carolina Panthers,Tre'von,Moehrig,27,S,6,6,8,8,7,7,9,9,0,900029
+Carolina Panthers,Zakee,Wheatley,24,S,6,4,8,7,7,5,9,8,0,900029
+Carolina Panthers,Ryan,Fitzgerald,26,K,6,7,4,4,7,8,5,5,2,900029
+Carolina Panthers,Sam,Martin,36,P,5,7,5,4,5,7,5,4,2,900029
+New Orleans Saints,Tyler,Shough,26,QB,7,8,8,4,8,9,9,5,2,900030
+New Orleans Saints,Travis,Etienne Jr,27,RB,8,6,9,7,9,7,10,8,0,900030
+New Orleans Saints,Chris,Olave,26,WR,10,6,9,9,10,7,10,10,1,900030
+New Orleans Saints,Devaughn,Vele,28,WR,8,4,8,6,8,4,8,6,1,900030
+New Orleans Saints,Jordyn,Tyson,22,WR,6,5,8,6,8,7,9,8,1,900030
+New Orleans Saints,Juwan,Johnson,29,TE,7,5,7,7,7,5,7,7,0,900030
+New Orleans Saints,Erik,McCoy,29,OL,8,8,4,7,8,8,4,7,1,900030
+New Orleans Saints,Cesar,Ruiz,27,OL,6,7,5,6,7,8,6,7,0,900030
+New Orleans Saints,Kelvin,Banks Jr,22,OL,6,6,3,6,8,8,4,8,0,900030
+New Orleans Saints,David,Edwards,29,OL,6,6,3,6,6,6,3,6,2,900030
+New Orleans Saints,Taliese,Fuaga,24,OL,5,7,3,5,6,8,4,6,1,900030
+New Orleans Saints,Chase,Young,27,DL,10,9,7,6,10,10,8,7,1,900030
+New Orleans Saints,Cameron,Jordan,37,DL,7,7,5,5,7,7,5,5,0,900030
+New Orleans Saints,Carl,Granderson,29,DL,8,6,7,5,8,6,7,5,0,900030
+New Orleans Saints,Christen,Miller,22,DL,7,7,3,3,9,9,4,5,0,900030
+New Orleans Saints,Kaden,Elliss,31,OLB,8,6,7,7,8,6,7,7,2,900030
+New Orleans Saints,Isaiah,Stalbird,26,OLB,3,3,8,5,4,4,9,6,0,900030
+New Orleans Saints,Pete,Werner,28,MLB,6,5,7,6,6,5,7,6,2,900030
+New Orleans Saints,Martin,Emerson Jr,25,DB,6,4,8,8,7,5,9,9,0,900030
+New Orleans Saints,Kool-Aid,McKinstry,23,DB,6,2,8,9,8,4,9,10,0,900030
+New Orleans Saints,Jordan,Howden,26,S,6,5,8,7,7,6,9,8,0,900030
+New Orleans Saints,Jonas,Sanker,23,S,5,4,8,8,7,6,9,10,1,900030
+New Orleans Saints,Charlie,Smyth,25,K,5,7,4,3,6,8,5,4,2,900030
+New Orleans Saints,Ryan,Wright,26,P,6,7,6,4,7,8,7,5,2,900030
+Tampa Bay Buccaneers,Baker,Mayfield,31,QB,4,7,8,6,4,7,8,6,2,900031
+Tampa Bay Buccaneers,Bucky,Irving,24,RB,10,7,8,8,10,8,9,9,0,900031
+Tampa Bay Buccaneers,Emeka,Egbuka,23,WR,8,4,8,7,10,6,9,9,1,900031
+Tampa Bay Buccaneers,Chris,Godwin Jr,30,WR,8,5,8,6,8,5,8,6,0,900031
+Tampa Bay Buccaneers,Jalen,McMillan,24,WR,7,4,8,5,8,5,9,6,1,900031
+Tampa Bay Buccaneers,Cade,Otton,27,TE,6,3,6,8,7,4,7,9,2,900031
+Tampa Bay Buccaneers,Tristan,Wirfs,27,OL,10,9,5,8,10,10,6,9,1,900031
+Tampa Bay Buccaneers,Luke,Goedeke,27,OL,8,7,2,6,9,8,3,7,2,900031
+Tampa Bay Buccaneers,Graham,Barton,24,OL,6,6,4,7,7,7,5,8,2,900031
+Tampa Bay Buccaneers,Cody,Mauch,27,OL,7,7,3,5,8,8,4,6,2,900031
+Tampa Bay Buccaneers,Ben,Bredeson,28,OL,5,7,3,4,5,7,3,4,2,900031
+Tampa Bay Buccaneers,Vita,Vea,31,DL,9,10,6,7,9,10,6,7,0,900031
+Tampa Bay Buccaneers,Yaya,Diaby,27,DL,7,6,8,6,8,7,9,7,0,900031
+Tampa Bay Buccaneers,Rueben,Bain Jr,21,DL,6,7,7,5,8,9,8,7,0,900031
+Tampa Bay Buccaneers,A'Shawn,Robinson,31,DL,7,6,2,5,7,6,2,5,0,900031
+Tampa Bay Buccaneers,Alex,Anzalone,31,OLB,7,6,8,6,7,6,8,6,2,900031
+Tampa Bay Buccaneers,Christian,Rozeboom,29,OLB,6,4,6,5,6,4,6,5,2,900031
+Tampa Bay Buccaneers,Josiah,Trotter,21,MLB,8,6,8,5,10,8,9,7,2,900031
+Tampa Bay Buccaneers,Zyon,McCollum,27,DB,8,4,9,9,9,5,10,10,1,900031
+Tampa Bay Buccaneers,Jacob,Parrish,22,DB,7,5,9,8,9,7,10,10,1,900031
+Tampa Bay Buccaneers,Antoine,Winfield Jr,28,S,10,6,9,10,10,6,9,10,0,900031
+Tampa Bay Buccaneers,Tykee,Smith,25,S,7,5,8,7,8,6,9,8,0,900031
+Tampa Bay Buccaneers,Chase,McLaughlin,30,K,7,9,4,4,7,9,4,4,2,900031
+Tampa Bay Buccaneers,Riley,Dixon,33,P,6,7,5,5,6,7,5,5,2,900031

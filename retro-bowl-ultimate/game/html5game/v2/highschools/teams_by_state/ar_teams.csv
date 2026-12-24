@@ -1,0 +1,191 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+8898,4,1,1993,East Poinsett County,Lepanto,Warriors,2A,AAA 2A Region 2 (2A),Black,White,#000000,#FFFFFF,TRUE
+8899,4,1,1993,Lee,Marianna,Trojans,2A,AAA 2A Region 2 (2A),Gold,Black,#FFD700,#000000,TRUE
+8900,4,1,1994,Bigelow,Bigelow,Panthers,2A,AAA 2A-1 (2A),Black,White,#000000,#FFFFFF,TRUE
+8901,4,1,1994,Hackett,Hackett,Hornets,2A,AAA 2A-1 (2A),Gold,Black,#FFD700,#000000,TRUE
+8902,4,1,1994,Hector,Hector,Wildcats,2A,AAA 2A-1 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8903,4,1,1994,Magnet Cove,Malvern,Panthers,2A,AAA 2A-1 (2A),Orange,Black,#F56600,#000000,TRUE
+8904,4,1,1994,Mount Ida,Mount Ida,Lions,2A,AAA 2A-1 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+8905,4,1,1994,Mountain Pine,Mountain Pine,Red Devils,2A,AAA 2A-1 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8906,4,1,1994,Mountainburg,Mountainburg,Dragons,2A,AAA 2A-1 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8907,4,1,1995,Clarendon,Clarendon,Lions,2A,AAA 2A-2 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8908,4,1,1995,Cross County,Cherry Valley,Thunderbirds,2A,AAA 2A-2 (2A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+8909,4,1,1995,Des Arc,Des Arc,Eagles,2A,AAA 2A-2 (2A),Green,White,#00843D,#FFFFFF,TRUE
+8910,4,1,1995,Earle,Earle,Bulldogs,2A,AAA 2A-2 (2A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+8911,4,1,1995,Marked Tree,Marked Tree,Indians,2A,AAA 2A-2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8912,4,1,1995,McCrory,McCrory,Jaguars,2A,AAA 2A-2 (2A),Orange,Black,#F56600,#000000,TRUE
+8913,4,1,1996,Dierks,Dierks,Outlaws,2A,AAA 2A-3 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8914,4,1,1996,Foreman,Foreman,Gator Arkansas,2A,AAA 2A-3 (2A),Maroon,White,#800000,#FFFFFF,TRUE
+8915,4,1,1996,Gurdon,Gurdon,Go-Devils,2A,AAA 2A-3 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+8916,4,1,1996,Junction City,Junction City,Dragons,2A,AAA 2A-3 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+8917,4,1,1996,Mineral Springs,Mineral Springs,Hornets,2A,AAA 2A-3 (2A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+8918,4,1,1996,Murfreesboro,Murfreesboro,Rattlers,2A,AAA 2A-3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8919,4,1,1996,Spring Hill,Hope,Bears,2A,AAA 2A-3 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8920,4,1,1997,Baptist Prep,Little Rock,Eagles,2A,AAA 2A-4 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8921,4,1,1997,Bearden,Bearden,Bears,2A,AAA 2A-4 (2A),Black,White,#000000,#FFFFFF,TRUE
+8922,4,1,1997,Carlisle,Carlisle,Bison,2A,AAA 2A-4 (2A),Gold,Black,#FFD700,#000000,TRUE
+8923,4,1,1997,England,England,Lions,2A,AAA 2A-4 (2A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+8924,4,1,1997,Episcopal,Little Rock,Wildcats,2A,AAA 2A-4 (2A),Hunter Green,White,#154734,#FFFFFF,TRUE
+8925,4,1,1997,Hampton,Hampton,Bulldogs,2A,AAA 2A-4 (2A),Gold,Black,#FFD700,#000000,TRUE
+8926,4,1,1997,Hazen,Hazen,Hornets,2A,AAA 2A-4 (2A),Purple,White,#582C83,#FFFFFF,TRUE
+8927,4,1,1997,Poyen,Poyen,Indians,2A,AAA 2A-4 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+8928,4,2,1998,Harmony Grove,Camden,Hornets,3A,AAA 3A Region 7 (3A),Gold,Black,#FFD700,#000000,TRUE
+8929,4,2,1999,Central,West Helena,Cougars,3A,AAA 3A Region 8 (3A),Scarlet,Royal Blue,#CC0022,#0033A0,TRUE
+8930,4,2,1999,Lakeside,Lake Village,Beavers,3A,AAA 3A Region 8 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8931,4,2,2000,Cedarville,Cedarville,Pirates,3A,AAA 3A-1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8932,4,2,2000,Charleston,Charleston,Tigers,3A,AAA 3A-1 (3A),Gold,Black,#FFD700,#000000,TRUE
+8933,4,2,2000,Greenland,Greenland,Pirates,3A,AAA 3A-1 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8934,4,2,2000,Lavaca,Lavaca,Golden Arrows,3A,AAA 3A-1 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+8935,4,2,2000,Mansfield,Mansfield,Tigers,3A,AAA 3A-1 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8936,4,2,2000,Paris,Paris,Eagles,3A,AAA 3A-1 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8937,4,2,2000,West Fork,West Fork,Tigers,3A,AAA 3A-1 (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+8938,4,2,2001,Marshall,Marshall,Bobcats,3A,AAA 3A-2 (3A),Black,White,#000000,#FFFFFF,TRUE
+8939,4,2,2001,Melbourne,Melbourne,Bearkatz,3A,AAA 3A-2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8940,4,2,2001,Mountain View,Mountain View,Yellowjackets,3A,AAA 3A-2 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8941,4,2,2001,Newport,Newport,Greyhounds,3A,AAA 3A-2 (3A),Orange,Black,#F56600,#000000,TRUE
+8942,4,2,2001,Quitman,Quitman,Bulldogs,3A,AAA 3A-2 (3A),Gold,Black,#FFD700,#000000,TRUE
+8943,4,2,2001,Riverview,Searcy,Raiders,3A,AAA 3A-2 (3A),Purple,Silver,#582C83,#C0C0C0,TRUE
+8944,4,2,2001,Salem,Salem,Greyhounds,3A,AAA 3A-2 (3A),Gold,Black,#FFD700,#000000,TRUE
+8945,4,2,2001,Yellville-Summit,Yellville,Panthers,3A,AAA 3A-2 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8946,4,2,2002,Harrisburg,Harrisburg,Hornets,3A,AAA 3A-3 (3A),Orange,Black,#F56600,#000000,TRUE
+8947,4,2,2002,Hoxie,Hoxie,Mustangs,3A,AAA 3A-3 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8948,4,2,2002,Manila,Manila,Lions,3A,AAA 3A-3 (3A),Gold,Black,#FFD700,#000000,TRUE
+8949,4,2,2002,Osceola,Osceola,Seminoles,3A,AAA 3A-3 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+8950,4,2,2002,Palestine-Wheatley,Palestine,Patriots,3A,AAA 3A-3 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+8951,4,2,2002,Piggott,Piggott,Mohawks,3A,AAA 3A-3 (3A),Red,Black,#C8102E,#000000,TRUE
+8952,4,2,2002,Rivercrest,Wilson,Colts,3A,AAA 3A-3 (3A),Red,Gray,#C8102E,#808080,TRUE
+8953,4,2,2002,Walnut Ridge,Walnut Ridge,Bobcats,3A,AAA 3A-3 (3A),Orange,Black,#F56600,#000000,TRUE
+8954,4,2,2003,Atkins,Atkins,Red Devils,3A,AAA 3A-4 (3A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+8955,4,2,2003,Conway Christian,Conway,Eagles,3A,AAA 3A-4 (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8956,4,2,2003,Cutter-Morning Star,Hot Springs National Park,Eagles,3A,AAA 3A-4 (3A),Red,Black,#C8102E,#000000,TRUE
+8957,4,2,2003,Danville,Danville,Little Johns,3A,AAA 3A-4 (3A),Green,White,#00843D,#FFFFFF,TRUE
+8958,4,2,2003,Glen Rose,Malvern,Beavers,3A,AAA 3A-4 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8959,4,2,2003,Jessieville,Jessieville,Lions,3A,AAA 3A-4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8960,4,2,2003,Perryville,Perryville,Mustangs,3A,AAA 3A-4 (3A),Maroon,Gray,#800000,#808080,TRUE
+8961,4,2,2003,Two Rivers,Ola,Gators,3A,AAA 3A-4 (3A),Blue,Orange,#003DA5,#F56600,TRUE
+8962,4,2,2004,Bismarck,Bismarck,Lions,3A,AAA 3A-7 (3A),Royal Blue,Gray,#0033A0,#808080,TRUE
+8963,4,2,2004,Centerpoint,Amity,Knights,3A,AAA 3A-7 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+8964,4,2,2004,Cossatot River,Cove,Eagles,3A,AAA 3A-7 (3A),Black,Silver,#000000,#C0C0C0,TRUE
+8965,4,2,2004,Horatio,Horatio,Lions,3A,AAA 3A-7 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8966,4,2,2004,Parkers Chapel,El Dorado,Trojans,3A,AAA 3A-7 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8967,4,2,2004,Prescott,Prescott,Curley Wolves,3A,AAA 3A-7 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+8968,4,2,2004,Smackover,Smackover,Buckaroos,3A,AAA 3A-7 (3A),Black,White,#000000,#FFFFFF,TRUE
+8969,4,2,2005,Barton,Lexa,Bears,3A,AAA 3A-8 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+8970,4,2,2005,Drew Central,Monticello,Pirates,3A,AAA 3A-8 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8971,4,2,2005,Dumas,Dumas,Bobcats,3A,AAA 3A-8 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+8972,4,2,2005,Fordyce,Fordyce,Redbugs,3A,AAA 3A-8 (3A),Red,Black,#C8102E,#000000,TRUE
+8973,4,2,2005,McGehee,McGehee,Owls,3A,AAA 3A-8 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8974,4,2,2005,Rison,Rison,Wildcats,3A,AAA 3A-8 (3A),Gold,Black,#FFD700,#000000,TRUE
+8975,4,3,2006,Central Arkansas Christian,North Little Rock,Mustangs,4A,AAA 4A Region 2 (4A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+8976,4,3,2006,Harmony Grove,Benton,Cardinals,4A,AAA 4A Region 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8977,4,3,2007,Southside,Batesville,Southerners,4A,AAA 4A Region 3 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+8978,4,3,2007,Westside,Jonesboro,Warriors,4A,AAA 4A Region 3 (4A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+8979,4,3,2008,Berryville,Berryville,Bobcats,4A,AAA 4A-1 (4A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+8980,4,3,2008,Elkins,Elkins,Elks,4A,AAA 4A-1 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+8981,4,3,2008,Gentry,Gentry,Pioneers,4A,AAA 4A-1 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8982,4,3,2008,Gravette,Gravette,Lions,4A,AAA 4A-1 (4A),Orange,Black,#F56600,#000000,TRUE
+8983,4,3,2008,Green Forest,Green Forest,Tigers,4A,AAA 4A-1 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8984,4,3,2008,Huntsville,Huntsville,Eagles,4A,AAA 4A-1 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8985,4,3,2008,Lincoln,Lincoln,Wolves,4A,AAA 4A-1 (4A),Burgundy,White,#800020,#FFFFFF,TRUE
+8986,4,3,2008,Prairie Grove,Prairie Grove,Tigers,4A,AAA 4A-1 (4A),Gold,Black,#FFD700,#000000,TRUE
+8987,4,3,2009,Bald Knob,Bald Knob,Bulldogs,4A,AAA 4A-2 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8988,4,3,2009,Bauxite,Bauxite,Miners,4A,AAA 4A-2 (4A),Black,Gray,#000000,#808080,TRUE
+8989,4,3,2009,Clinton,Clinton,Yellowjackets,4A,AAA 4A-2 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+8990,4,3,2009,Heber Springs,Heber Springs,Panthers,4A,AAA 4A-2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8991,4,3,2009,Lonoke,Lonoke,Jackrabbits,4A,AAA 4A-2 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+8992,4,3,2009,Mayflower,Mayflower,Eagles,4A,AAA 4A-2 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+8993,4,3,2010,Blytheville,Blytheville,Chickasaws,4A,AAA 4A-3 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8994,4,3,2010,Forrest City,Forrest City,Mustangs,4A,AAA 4A-3 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8995,4,3,2010,Gosnell,Gosnell,Pirates,4A,AAA 4A-3 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8996,4,3,2010,Highland,Hardy,Rebels,4A,AAA 4A-3 (4A),Red,Gray,#C8102E,#808080,TRUE
+8997,4,3,2010,Pocahontas,Pocahontas,Redskins,4A,AAA 4A-3 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8998,4,3,2010,Trumann,Trumann,Wildcats,4A,AAA 4A-3 (4A),Old Gold,Black,#CFB53B,#000000,TRUE
+8999,4,3,2011,Booneville,Booneville,Bearcats,4A,AAA 4A-4 (4A),Purple,Old Gold,#582C83,#CFB53B,TRUE
+9000,4,3,2011,Dover,Dover,Pirates,4A,AAA 4A-4 (4A),Black,White,#000000,#FFFFFF,TRUE
+9001,4,3,2011,Lamar,Lamar,Warriors,4A,AAA 4A-4 (4A),Orange,Black,#F56600,#000000,TRUE
+9002,4,3,2011,Mena,Mena,Bearcats,4A,AAA 4A-4 (4A),Red,Black,#C8102E,#000000,TRUE
+9003,4,3,2011,Ozark,Ozark,Hillbillies,4A,AAA 4A-4 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+9004,4,3,2011,Pottsville,Pottsville,Apaches,4A,AAA 4A-4 (4A),Gold,Black,#FFD700,#000000,TRUE
+9005,4,3,2011,Subiaco Academy,Subiaco,Trojans,4A,AAA 4A-4 (4A),Orange,Navy Blue,#F56600,#002D62,TRUE
+9006,4,3,2011,Waldron,Waldron,Bulldogs,4A,AAA 4A-4 (4A),Orange,Black,#F56600,#000000,TRUE
+9007,4,3,2012,Arkadelphia,Arkadelphia,Badgers,4A,AAA 4A-7 (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9008,4,3,2012,Ashdown,Ashdown,Panthers,4A,AAA 4A-7 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+9009,4,3,2012,Fouke,Fouke,Panthers,4A,AAA 4A-7 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+9010,4,3,2012,Fountain Lake,Hot Springs National Park,Cobras,4A,AAA 4A-7 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+9011,4,3,2012,Genoa Central,Texarkana,Dragons,4A,AAA 4A-7 (4A),Green,White,#00843D,#FFFFFF,TRUE
+9012,4,3,2012,Hope,Hope,Bobcats,4A,AAA 4A-7 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+9013,4,3,2012,Malvern,Malvern,Leopards,4A,AAA 4A-7 (4A),Orange,Black,#F56600,#000000,TRUE
+9014,4,3,2012,Nashville,Nashville,Scrappers,4A,AAA 4A-7 (4A),Orange,Black,#F56600,#000000,TRUE
+9015,4,3,2013,Crossett,Crossett,Eagles,4A,AAA 4A-8 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+9016,4,3,2013,DeWitt,DeWitt,Dragons,4A,AAA 4A-8 (4A),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+9017,4,3,2013,Hamburg,Hamburg,Lions,4A,AAA 4A-8 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+9018,4,3,2013,Monticello,Monticello,Billies,4A,AAA 4A-8 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+9019,4,3,2013,Star City,Star City,Bulldogs,4A,AAA 4A-8 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+9020,4,3,2013,Stuttgart,Stuttgart,Ricebirds,4A,AAA 4A-8 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+9021,4,3,2013,Warren,Warren,Lumberjacks,4A,AAA 4A-8 (4A),Orange,Black,#F56600,#000000,TRUE
+9022,4,3,2013,Watson Chapel,Pine Bluff,Wildcats,4A,AAA 4A-8 (4A),Gold,Black,#FFD700,#000000,TRUE
+9023,4,4,2014,Mills University Studies,Little Rock,Comets,5A,AAA 5A Central (5A),Green,Gold,#00843D,#FFD700,TRUE
+9024,4,4,2014,Parkview,Little Rock,Patriots,5A,AAA 5A Central (5A),Red,White,#C8102E,#FFFFFF,TRUE
+9025,4,4,2015,Greene County Tech,Paragould,Golden Eagles,5A,AAA 5A East (5A),Green,Gold,#00843D,#FFD700,TRUE
+9026,4,4,2016,Lakeside,Hot Springs,Rams,5A,AAA 5A South (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+9027,4,4,2017,Beebe,Beebe,Badgers,5A,AAA 5A-CENTRAL (5A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+9028,4,4,2017,Greenbrier,Greenbrier,Panthers,5A,AAA 5A-CENTRAL (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+9029,4,4,2017,Jacksonville,Jacksonville,Titans,5A,AAA 5A-CENTRAL (5A),Red,White,#C8102E,#FFFFFF,TRUE
+9030,4,4,2017,Maumelle,Maumelle,Hornets,5A,AAA 5A-CENTRAL (5A),Scarlet,Black,#CC0022,#000000,TRUE
+9031,4,4,2017,Robinson,Little Rock,Senators,5A,AAA 5A-CENTRAL (5A),Gold,Black,#FFD700,#000000,TRUE
+9032,4,4,2017,Vilonia,Vilonia,Eagles,5A,AAA 5A-CENTRAL (5A),Red,White,#C8102E,#FFFFFF,TRUE
+9033,4,4,2018,Batesville,Batesville,Pioneers,5A,AAA 5A-EAST (5A),Orange,Black,#F56600,#000000,TRUE
+9034,4,4,2018,Brookland,Brookland,Bearcats,5A,AAA 5A-EAST (5A),Red,Black,#C8102E,#000000,TRUE
+9035,4,4,2018,Harding Academy,Searcy,Wildcats,5A,AAA 5A-EAST (5A),Red,White,#C8102E,#FFFFFF,TRUE
+9036,4,4,2018,Nettleton,Jonesboro,Raiders,5A,AAA 5A-EAST (5A),Gold,Black,#FFD700,#000000,TRUE
+9037,4,4,2018,Paragould,Paragould,Rams,5A,AAA 5A-EAST (5A),Blue,Red,#003DA5,#C8102E,TRUE
+9038,4,4,2018,Valley View,Jonesboro,Blazers,5A,AAA 5A-EAST (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+9039,4,4,2018,Wynne,Wynne,Yellowjackets,5A,AAA 5A-EAST (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+9040,4,4,2019,Arkansas,Texarkana,Razorbacks,5A,AAA 5A-SOUTH (5A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+9041,4,4,2019,Camden Fairview,Camden,Cardinals,5A,AAA 5A-SOUTH (5A),Red,White,#C8102E,#FFFFFF,TRUE
+9042,4,4,2019,De Queen,De Queen,Leopards,5A,AAA 5A-SOUTH (5A),Gold,Black,#FFD700,#000000,TRUE
+9043,4,4,2019,Hot Springs,Hot Springs,Trojans,5A,AAA 5A-SOUTH (5A),Gold,Black,#FFD700,#000000,TRUE
+9044,4,4,2019,Magnolia,Magnolia,Panthers,5A,AAA 5A-SOUTH (5A),Red,White,#C8102E,#FFFFFF,TRUE
+9045,4,4,2019,Pine Bluff,Pine Bluff,Fighting Zebras,5A,AAA 5A-SOUTH (5A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+9046,4,4,2019,White Hall,White Hall,Bulldogs,5A,AAA 5A-SOUTH (5A),Black,White,#000000,#FFFFFF,TRUE
+9047,4,4,2020,Alma,Alma,Airedales,5A,AAA 5A-WEST (5A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+9048,4,4,2020,Clarksville,Clarksville,Panthers,5A,AAA 5A-WEST (5A),Red,White,#C8102E,#FFFFFF,TRUE
+9049,4,4,2020,Dardanelle,Dardanelle,Sand Lizards,5A,AAA 5A-WEST (5A),Red,White,#C8102E,#FFFFFF,TRUE
+9050,4,4,2020,Farmington,Farmington,Cardinals,5A,AAA 5A-WEST (5A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+9051,4,4,2020,Greenwood,Greenwood,Bulldogs,5A,AAA 5A-WEST (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9052,4,4,2020,Harrison,Harrison,Goblins,5A,AAA 5A-WEST (5A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+9053,4,4,2020,Morrilton,Morrilton,Devil Dogs,5A,AAA 5A-WEST (5A),Maroon,Gray,#800000,#808080,TRUE
+9054,4,4,2020,Pea Ridge,Pea Ridge,Blackhawks,5A,AAA 5A-WEST (5A),Crimson,Black,#9E1B32,#000000,TRUE
+9055,4,5,2021,Catholic,Little Rock,Rockets,6A,AAA 6A West (6A),Purple,Gold,#582C83,#FFD700,TRUE
+9056,4,5,2021,Little Rock Southwest,Little Rock,Gryphons,6A,AAA 6A West (6A),Purple,Kelly Green,#582C83,#00843D,TRUE
+9057,4,5,2021,Southside,Fort Smith,Mavericks,6A,AAA 6A West (6A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+9058,4,5,2022,Benton,Benton,Panthers,6A,AAA 6A-EAST (6A),Maroon,Gray,#800000,#808080,TRUE
+9059,4,5,2022,El Dorado,El Dorado,Wildcats,6A,AAA 6A-EAST (6A),Purple,White,#582C83,#FFFFFF,TRUE
+9060,4,5,2022,Jonesboro,Jonesboro,Hurricane,6A,AAA 6A-EAST (6A),Gold,Black,#FFD700,#000000,TRUE
+9061,4,5,2022,Marion,Marion,Patriots,6A,AAA 6A-EAST (6A),Blue,Red,#003DA5,#C8102E,TRUE
+9062,4,5,2022,Searcy,Searcy,Lions,6A,AAA 6A-EAST (6A),Red,Black,#C8102E,#000000,TRUE
+9063,4,5,2022,Sheridan,Sheridan,Yellowjackets,6A,AAA 6A-EAST (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+9064,4,5,2022,Sylvan Hills,Sherwood,Bears,6A,AAA 6A-EAST (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+9065,4,5,2022,West Memphis,West Memphis,Blue Devils,6A,AAA 6A-EAST (6A),Blue,Red,#003DA5,#C8102E,TRUE
+9066,4,5,2023,Lake Hamilton,Pearcy,Wolves,6A,AAA 6A-WEST (6A),Maroon,Gold,#800000,#FFD700,TRUE
+9067,4,5,2023,Mountain Home,Mountain Home,Bombers,6A,AAA 6A-WEST (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+9068,4,5,2023,Russellville,Russellville,Cyclones,6A,AAA 6A-WEST (6A),Red,Black,#C8102E,#000000,TRUE
+9069,4,5,2023,Siloam Springs,Siloam Springs,Panthers,6A,AAA 6A-WEST (6A),Maroon,Gray,#800000,#808080,TRUE
+9070,4,5,2023,Van Buren,Van Buren,Pointers,6A,AAA 6A-WEST (6A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+9071,4,6,2024,Central,Little Rock,Tigers,7A,AAA 7A Central (7A),Gold,Black,#FFD700,#000000,TRUE
+9072,4,6,2024,Little Rock Christian Academy,Little Rock,Warriors,7A,AAA 7A Central (7A),Navy Blue,Hunter Green,#002D62,#154734,TRUE
+9073,4,6,2024,Northside,Fort Smith,Grizzlies,7A,AAA 7A Central (7A),Red,White,#C8102E,#FFFFFF,TRUE
+9074,4,6,2025,Har-Ber,Springdale,Wildcats,7A,AAA 7A West (7A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+9075,4,6,2026,Bryant,Bryant,Hornets,7A,AAA 7A-CENTRAL (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+9076,4,6,2026,Cabot,Cabot,Panthers,7A,AAA 7A-CENTRAL (7A),Red,White,#C8102E,#FFFFFF,TRUE
+9077,4,6,2026,Conway,Conway,Wampus Cats,7A,AAA 7A-CENTRAL (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+9078,4,6,2026,North Little Rock,North Little Rock,Charging Wildcats,7A,AAA 7A-CENTRAL (7A),Blue,Gold,#003DA5,#FFD700,TRUE
+9079,4,6,2026,Pulaski Academy,Little Rock,Bruins,7A,AAA 7A-CENTRAL (7A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+9080,4,6,2027,Bentonville,Bentonville,Tigers,7A,AAA 7A-WEST (7A),Vegas Gold,Black,#C5B358,#000000,TRUE
+9081,4,6,2027,Bentonville West,Centerton,Wolverines,7A,AAA 7A-WEST (7A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+9082,4,6,2027,Fayetteville,Fayetteville,Purple Bulldogs,7A,AAA 7A-WEST (7A),Purple,White,#582C83,#FFFFFF,TRUE
+9083,4,6,2027,Rogers,Rogers,Mountaineers,7A,AAA 7A-WEST (7A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9084,4,6,2027,Rogers Heritage,Rogers,War Eagles,7A,AAA 7A-WEST (7A),Navy Blue,Orange,#002D62,#F56600,TRUE
+9085,4,6,2027,Shiloh Christian,Springdale,Saints,7A,AAA 7A-WEST (7A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+9086,4,6,2027,Springdale,Springdale,Bulldogs,7A,AAA 7A-WEST (7A),Red,White,#C8102E,#FFFFFF,TRUE
+9087,4,7,2028,West Memphis Christian,West Memphis,Black Knights,3A,MAIS District 1 (3A),Vegas Gold,Black,#C5B358,#000000,TRUE

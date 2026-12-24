@@ -1,0 +1,38 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12343,50,1,2880,Big Horn,Big Horn,Rams,2A,WHSAA East (2A),Maroon,Gold,#800000,#FFD700,TRUE
+12344,50,1,2880,Burns,Burns,Broncs,2A,WHSAA East (2A),Orange,Black,#F56600,#000000,TRUE
+12345,50,1,2880,Glenrock,Glenrock,Herders,2A,WHSAA East (2A),Purple,White,#582C83,#FFFFFF,TRUE
+12346,50,1,2880,Moorcroft,Moorcroft,Wolves,2A,WHSAA East (2A),Green,White,#00843D,#FFFFFF,TRUE
+12347,50,1,2880,Newcastle,Newcastle,Dogies,2A,WHSAA East (2A),Orange,Black,#F56600,#000000,TRUE
+12348,50,1,2880,Tongue River,Dayton,Eagles,2A,WHSAA East (2A),Green,White,#00843D,#FFFFFF,TRUE
+12349,50,1,2880,Torrington,Torrington,Blazers,2A,WHSAA East (2A),Maroon,Silver,#800000,#C0C0C0,TRUE
+12350,50,1,2880,Wheatland,Wheatland,Bulldogs,2A,WHSAA East (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+12351,50,1,2881,Cokeville,Cokeville,Panthers,2A,WHSAA West (2A),Orange,Black,#F56600,#000000,TRUE
+12352,50,1,2881,Hot Springs County,Thermopolis,Bobcats,2A,WHSAA West (2A),Purple,Gold,#582C83,#FFD700,TRUE
+12353,50,1,2881,Kemmerer,Kemmerer,Rangers,2A,WHSAA West (2A),Red,Black,#C8102E,#000000,TRUE
+12354,50,1,2881,Lovell,Lovell,Bulldogs,2A,WHSAA West (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+12355,50,1,2881,Lyman,Lyman,Eagles,2A,WHSAA West (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12356,50,1,2881,Mountain View,Mountain View,Buffaloes,2A,WHSAA West (2A),Purple,White,#582C83,#FFFFFF,TRUE
+12357,50,1,2881,Pinedale,Pinedale,Wranglers,2A,WHSAA West (2A),Green,White,#00843D,#FFFFFF,TRUE
+12358,50,2,2882,Buffalo,Buffalo,Bison,3A,WHSAA East (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+12359,50,2,2882,Douglas,Douglas,Bearcats,3A,WHSAA East (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+12360,50,2,2882,Lander Valley,Lander,Tigers,3A,WHSAA East (3A),Green,White,#00843D,#FFFFFF,TRUE
+12361,50,2,2882,Rawlins,Rawlins,Outlaws,3A,WHSAA East (3A),Red,White,#C8102E,#FFFFFF,TRUE
+12362,50,2,2882,Riverton,Riverton,Wolverines,3A,WHSAA East (3A),Red,White,#C8102E,#FFFFFF,TRUE
+12363,50,2,2882,Worland,Worland,Warriors,3A,WHSAA East (3A),Orange,Black,#F56600,#000000,TRUE
+12364,50,2,2883,Cody,Cody,Broncs,3A,WHSAA West (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+12365,50,2,2883,Evanston,Evanston,Red Devils,3A,WHSAA West (3A),Red,Blue,#C8102E,#003DA5,TRUE
+12366,50,2,2883,Green River,Green River,Wolves,3A,WHSAA West (3A),Green,White,#00843D,#FFFFFF,TRUE
+12367,50,2,2883,Jackson Hole,Jackson,Broncs,3A,WHSAA West (3A),Orange,Black,#F56600,#000000,TRUE
+12368,50,2,2883,Powell,Powell,Panthers,3A,WHSAA West (3A),Orange,Black,#F56600,#000000,TRUE
+12369,50,2,2883,Star Valley,Afton,Braves,3A,WHSAA West (3A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+12370,50,3,2884,Campbell County,Gillette,Camels,4A,WHSAA Statewide (4A),Purple,Gold,#582C83,#FFD700,TRUE
+12371,50,3,2884,Cheyenne Central,Cheyenne,Indians,4A,WHSAA Statewide (4A),Red,Black,#C8102E,#000000,TRUE
+12372,50,3,2884,Cheyenne East,Cheyenne,Thunderbirds,4A,WHSAA Statewide (4A),Light Blue,Black,#ADD8E6,#000000,TRUE
+12373,50,3,2884,Cheyenne South,Cheyenne,Bison,4A,WHSAA Statewide (4A),Old Gold,Black,#CFB53B,#000000,TRUE
+12374,50,3,2884,Kelly Walsh,Casper,Trojans,4A,WHSAA Statewide (4A),Green,White,#00843D,#FFFFFF,TRUE
+12375,50,3,2884,Laramie,Laramie,Plainsmen,4A,WHSAA Statewide (4A),Maroon,Gold,#800000,#FFD700,TRUE
+12376,50,3,2884,Natrona County,Casper,Mustangs,4A,WHSAA Statewide (4A),Orange,Black,#F56600,#000000,TRUE
+12377,50,3,2884,Rock Springs,Rock Springs,TIGERS,4A,WHSAA Statewide (4A),Orange,Black,#F56600,#000000,TRUE
+12378,50,3,2884,Sheridan,Sheridan,Broncs,4A,WHSAA Statewide (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+12379,50,3,2884,Thunder Basin,Gillette,Bolts,4A,WHSAA Statewide (4A),Blue,Silver,#003DA5,#C0C0C0,TRUE

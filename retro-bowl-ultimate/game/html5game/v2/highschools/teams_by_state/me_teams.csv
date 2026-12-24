@@ -1,0 +1,55 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+7378,19,1,1503,Bangor,Bangor,Rams,A,MPA A North (A),Red,White,#C8102E,#FFFFFF,TRUE
+7379,19,1,1503,Deering,Portland,Rams,A,MPA A North (A),Purple,White,#582C83,#FFFFFF,TRUE
+7380,19,1,1503,Edward Little,Auburn,Red Eddies,A,MPA A North (A),Maroon,White,#800000,#FFFFFF,TRUE
+7381,19,1,1503,Lewiston,Lewiston,Blue Devils,A,MPA A North (A),Blue,White,#003DA5,#FFFFFF,TRUE
+7382,19,1,1503,Oxford Hills/Buckfield,South Paris,Vikings,A,MPA A North (A),Green,Gold,#00843D,#FFD700,TRUE
+7383,19,1,1503,Portland,Portland,Bulldogs,A,MPA A North (A),Blue,White,#003DA5,#FFFFFF,TRUE
+7384,19,1,1503,Windham,Windham,Eagles,A,MPA A North (A),Maroon,White,#800000,#FFFFFF,TRUE
+7385,19,1,1504,Bonny Eagle,Standish,Scots,A,MPA A South (A),Green,White,#00843D,#FFFFFF,TRUE
+7386,19,1,1504,Massabesic,Waterboro,Mustangs,A,MPA A South (A),Green,Gold,#00843D,#FFD700,TRUE
+7387,19,1,1504,Noble,North Berwick,Knights,A,MPA A South (A),Maroon,Gray,#800000,#808080,TRUE
+7388,19,1,1504,Sanford,Sanford,Spartans,A,MPA A South (A),Red,White,#C8102E,#FFFFFF,TRUE
+7389,19,1,1504,Scarborough,Scarborough,Red Storm,A,MPA A South (A),Red,White,#C8102E,#FFFFFF,TRUE
+7390,19,1,1504,South Portland,South Portland,Red Riots,A,MPA A South (A),Red,White,#C8102E,#FFFFFF,TRUE
+7391,19,1,1504,Thornton Academy,Saco,Trojans,A,MPA A South (A),Maroon,Gold,#800000,#FFD700,TRUE
+7392,19,2,1505,Brunswick,Brunswick,Dragons,B,MPA B North (B),Orange,Black,#F56600,#000000,TRUE
+7393,19,2,1505,Cony,Augusta,Rams,B,MPA B North (B),Red,White,#C8102E,#FFFFFF,TRUE
+7394,19,2,1505,Fryeburg,Fryeburg,Raiders,B,MPA B North (B),Blue,White,#003DA5,#FFFFFF,TRUE
+7395,19,2,1505,Lawrence,Fairfield,Bulldogs,B,MPA B North (B),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+7396,19,2,1505,Messalonskee,Oakland,Eagles,B,MPA B North (B),Red,Blue,#C8102E,#003DA5,TRUE
+7397,19,2,1505,Mt. Blue,Farmington,Cougars,B,MPA B North (B),Blue,Gold,#003DA5,#FFD700,TRUE
+7398,19,2,1505,Skowhegan,Skowhegan,River Hawks,B,MPA B North (B),Orange,Black,#F56600,#000000,TRUE
+7399,19,2,1506,Biddeford,Biddeford,Tigers,B,MPA B South (B),Orange,Black,#F56600,#000000,TRUE
+7400,19,2,1506,Cheverus,Portland,Stags,B,MPA B South (B),Purple,Gold,#582C83,#FFD700,TRUE
+7401,19,2,1506,Falmouth,Falmouth,Navigators,B,MPA B South (B),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+7402,19,2,1506,Gorham,Gorham,Rams,B,MPA B South (B),Maroon,White,#800000,#FFFFFF,TRUE
+7403,19,2,1506,Kennebunk,Kennebunk,Rams,B,MPA B South (B),Blue,White,#003DA5,#FFFFFF,TRUE
+7404,19,2,1506,Marshwood,South Berwick,Hawks,B,MPA B South (B),Purple,White,#582C83,#FFFFFF,TRUE
+7405,19,2,1506,Westbrook,Westbrook,Blue Blazes,B,MPA B South (B),Blue,White,#003DA5,#FFFFFF,TRUE
+7406,19,3,1507,Brewer,Brewer,Witches,C,MPA C North (C),Orange,Black,#F56600,#000000,TRUE
+7407,19,3,1507,Foxcroft Academy,Dover-Foxcroft,Ponies,C,MPA C North (C),Maroon,White,#800000,#FFFFFF,TRUE
+7408,19,3,1507,Gardiner,Gardiner,Tigers,C,MPA C North (C),Orange,Black,#F56600,#000000,TRUE
+7409,19,3,1507,Greely,Cumberland Center,Rangers,C,MPA C North (C),Maroon,White,#800000,#FFFFFF,TRUE
+7410,19,3,1507,Hampden,Hampden,Broncos,C,MPA C North (C),Purple,White,#582C83,#FFFFFF,TRUE
+7411,19,3,1507,Hermon,Hermon,Hawks,C,MPA C North (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7412,19,3,1507,Leavitt,Turner,Hornets,C,MPA C North (C),Green,White,#00843D,#FFFFFF,TRUE
+7413,19,3,1507,Medomak Valley,Waldoboro,Panthers,C,MPA C North (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7414,19,3,1507,Nokomis,Newport,Warriors,C,MPA C North (C),Maroon,White,#800000,#FFFFFF,TRUE
+7415,19,3,1507,Oceanside,Rockland,Mariners,C,MPA C North (C),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+7416,19,3,1507,York,York,Wildcats,C,MPA C North (C),Blue,White,#003DA5,#FFFFFF,TRUE
+7417,19,3,1508,Wells,Wells,Warriors,C,MPA C South (C),Red,Black,#C8102E,#000000,TRUE
+7418,19,4,1509,Belfast,Belfast,Lions,D,MPA D North (D),Blue,Gold,#003DA5,#FFD700,TRUE
+7419,19,4,1509,John Bapst Memorial,Bangor,Crusaders,D,MPA D North (D),Purple,White,#582C83,#FFFFFF,TRUE
+7420,19,4,1509,Madison,Madison,Bulldogs,D,MPA D North (D),Blue,White,#003DA5,#FFFFFF,TRUE
+7421,19,4,1509,Maine Central Institute,Pittsfield,Huskies,D,MPA D North (D),Maroon,White,#800000,#FFFFFF,TRUE
+7422,19,4,1509,Mattanawcook,Lincoln,Lynx,D,MPA D North (D),Maroon,Gray,#800000,#808080,TRUE
+7423,19,4,1509,Winslow,Winslow,Black Raiders,D,MPA D North (D),Orange,Black,#F56600,#000000,TRUE
+7424,19,4,1510,Dirigo,Dixfield,Cougars,D,MPA D South (D),Blue,Light Blue,#003DA5,#ADD8E6,TRUE
+7425,19,4,1510,Freeport,Freeport,Falcons,D,MPA D South (D),Maroon,White,#800000,#FFFFFF,TRUE
+7426,19,4,1510,Lisbon,Lisbon Falls,Greyhounds,D,MPA D South (D),Scarlet,Black,#CC0022,#000000,TRUE
+7427,19,4,1510,Morse,Bath,Shipbuilders,D,MPA D South (D),Blue,White,#003DA5,#FFFFFF,TRUE
+7428,19,4,1510,Mountain Valley,Rumford,Falcons,D,MPA D South (D),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7429,19,4,1510,Oak Hill,Sabattus,Raiders,D,MPA D South (D),Red,Blue,#C8102E,#003DA5,TRUE
+7430,19,4,1510,Poland,Poland,Knights,D,MPA D South (D),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7431,19,4,1510,Winthrop,Winthrop,Ramblers,D,MPA D South (D),Green,White,#00843D,#FFFFFF,TRUE

@@ -1,0 +1,55 @@
+scheme	type	awd	mid	time	cat	src1	src2	show	notify	reputation	history_rec	victory_show	reward
+min_po	gm		5.01	17	po	tm:pool:24	tm:pool:9	bkt	cv_r		h_round	none	none
+min_po	gm		5.02	17	po	tm:pool:17	tm:pool:16	bkt	cv_r		h_round	none	none
+min_po	gm		5.03	17	po	tm:pool:21	tm:pool:12	bkt	cv_r		h_round	none	none
+min_po	gm		5.04	17	po	tm:pool:20	tm:pool:13	bkt	cv_r		h_round	none	none
+min_po	gm		5.05	17	po	tm:pool:23	tm:pool:10	bkt	cv_r		h_round	none	none
+min_po	gm		5.06	17	po	tm:pool:18	tm:pool:15	bkt	cv_r		h_round	none	none
+min_po	gm		5.07	17	po	tm:pool:22	tm:pool:11	bkt	cv_r		h_round	none	none
+min_po	gm		5.08	17	po	tm:pool:19	tm:pool:14	bkt	cv_r		h_round	none	none
+min_po	gm		4.01	18	po	tm:m_win:5.01	tm:pool:1	bkt	cv_r		h_round	none	none
+min_po	gm		4.02	18	po	tm:m_win:5.02	tm:pool:8	bkt	cv_r		h_round	none	none
+min_po	gm		4.03	18	po	tm:m_win:5.03	tm:pool:4	bkt	cv_r		h_round	none	none
+min_po	gm		4.04	18	po	tm:m_win:5.04	tm:pool:5	bkt	cv_r		h_round	none	none
+min_po	gm		4.05	18	po	tm:m_win:5.05	tm:pool:2	bkt	cv_r		h_round	none	none
+min_po	gm		4.06	18	po	tm:m_win:5.06	tm:pool:7	bkt	cv_r		h_round	none	none
+min_po	gm		4.07	18	po	tm:m_win:5.07	tm:pool:3	bkt	cv_r		h_round	none	none
+min_po	gm		4.08	18	po	tm:m_win:5.08	tm:pool:6	bkt	cv_r		h_round	none	none
+min_po	gm		3.01	19	po	tm:m_win:4.02	tm:m_win:4.01	bkt	cv_r	wl	h_round	none	none
+min_po	gm		3.02	19	po	tm:m_win:4.04	tm:m_win:4.03	bkt	cv_r	wl	h_round	none	none
+min_po	gm		3.03	19	po	tm:m_win:4.06	tm:m_win:4.05	bkt	cv_r	wl	h_round	none	none
+min_po	gm		3.04	19	po	tm:m_win:4.08	tm:m_win:4.07	bkt	cv_r	wl	h_round	none	none
+min_po	gm		2.01	20	po	tm:m_win:3.02	tm:m_win:3.01	bkt	cv_r		h_round	none	none
+min_po	gm		2.02	20	po	tm:m_win:3.04	tm:m_win:3.03	bkt	cv_r		h_round	none	none
+min_po	gm		1.01	21	f	tm:m_win:2.02	tm:m_win:2.01	std	cv_wl		h_champ	v_gold	cc30
+d2_sr1	gm		3.01	17	po	tm:pool:8	tm:pool:1	bkt	cv_r		h_round	none	none
+d2_sr1	gm		3.02	17	po	tm:pool:5	tm:pool:4	bkt	cv_r		h_round	none	none
+d2_sr1	gm		3.03	17	po	tm:pool:7	tm:pool:2	bkt	cv_r		h_round	none	none
+d2_sr1	gm		3.04	17	po	tm:pool:6	tm:pool:3	bkt	cv_r		h_round	none	none
+d2_sr1	gm		2.01	18	po	tm:m_win:3.01	tm:m_win:3.02	bkt	cv_r		h_round	none	none
+d2_sr1	gm		2.02	18	po	tm:m_win:3.03	tm:m_win:3.04	bkt	cv_r		h_round	none	none
+d2_sr1	gm		1.01	19	po	tm:m_win:2.01	tm:m_win:2.02	std	cv_wl		h_round	none	none
+d2_sr2	gm		3.01	17	po	tm:pool:8	tm:pool:1	bkt	cv_r		h_round	none	none
+d2_sr2	gm		3.02	17	po	tm:pool:5	tm:pool:4	bkt	cv_r		h_round	none	none
+d2_sr2	gm		3.03	17	po	tm:pool:7	tm:pool:2	bkt	cv_r		h_round	none	none
+d2_sr2	gm		3.04	17	po	tm:pool:6	tm:pool:3	bkt	cv_r		h_round	none	none
+d2_sr2	gm		2.01	18	po	tm:m_win:3.01	tm:m_win:3.02	bkt	cv_r		h_round	none	none
+d2_sr2	gm		2.02	18	po	tm:m_win:3.03	tm:m_win:3.04	bkt	cv_r		h_round	none	none
+d2_sr2	gm		1.01	19	po	tm:m_win:2.01	tm:m_win:2.02	std	cv_wl		h_round	none	none
+d2_sr3	gm		3.01	17	po	tm:pool:8	tm:pool:1	bkt	cv_r		h_round	none	none
+d2_sr3	gm		3.02	17	po	tm:pool:5	tm:pool:4	bkt	cv_r		h_round	none	none
+d2_sr3	gm		3.03	17	po	tm:pool:7	tm:pool:2	bkt	cv_r		h_round	none	none
+d2_sr3	gm		3.04	17	po	tm:pool:6	tm:pool:3	bkt	cv_r		h_round	none	none
+d2_sr3	gm		2.01	18	po	tm:m_win:3.01	tm:m_win:3.02	bkt	cv_r		h_round	none	none
+d2_sr3	gm		2.02	18	po	tm:m_win:3.03	tm:m_win:3.04	bkt	cv_r		h_round	none	none
+d2_sr3	gm		1.01	19	po	tm:m_win:2.01	tm:m_win:2.02	std	cv_wl		h_round	none	none
+d2_sr4	gm		3.01	17	po	tm:pool:8	tm:pool:1	bkt	cv_r		h_round	none	none
+d2_sr4	gm		3.02	17	po	tm:pool:5	tm:pool:4	bkt	cv_r		h_round	none	none
+d2_sr4	gm		3.03	17	po	tm:pool:7	tm:pool:2	bkt	cv_r		h_round	none	none
+d2_sr4	gm		3.04	17	po	tm:pool:6	tm:pool:3	bkt	cv_r		h_round	none	none
+d2_sr4	gm		2.01	18	po	tm:m_win:3.01	tm:m_win:3.02	bkt	cv_r		h_round	none	none
+d2_sr4	gm		2.02	18	po	tm:m_win:3.03	tm:m_win:3.04	bkt	cv_r		h_round	none	none
+d2_sr4	gm		1.01	19	po	tm:m_win:2.01	tm:m_win:2.02	std	cv_wl		h_round	none	none
+d2_final	gm		2.01	20	po	tm:pool:4	tm:pool:1	bkt	cv_r		h_round	none	none
+d2_final	gm		2.02	20	po	tm:pool:3	tm:pool:2	bkt	cv_r		h_round	none	none
+d2_final	gm		1.01	21	f	tm:m_win:2.01	tm:m_win:2.02	std	cv_wl		h_champ	v_gold	cc30

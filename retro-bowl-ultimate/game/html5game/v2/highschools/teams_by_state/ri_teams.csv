@@ -1,0 +1,45 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+7432,39,1,1511,Portsmouth Abbey,Portsmouth,Ravens,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Red,Black,#C8102E,#000000,TRUE
+7433,39,1,1512,St. George's,Middletown,Dragons,NEPSAC Class C,NEPSAC Independent School ISL-9 (NEPSAC Class C),Red,Black,#C8102E,#000000,TRUE
+7434,39,2,1513,Barrington,Barrington,Eagles,Division I,RIIL Division I (Division I),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7435,39,2,1513,Bishop Hendricken,Warwick,Hawks,Division I,RIIL Division I (Division I),Green,Gold,#00843D,#FFD700,TRUE
+7436,39,2,1513,Central,Providence,Knights,Division I,RIIL Division I (Division I),Gold,Black,#FFD700,#000000,TRUE
+7437,39,2,1513,Cranston West,Cranston,Falcons,Division I,RIIL Division I (Division I),Scarlet,Gray,#CC0022,#808080,TRUE
+7438,39,2,1513,Cumberland,Cumberland,Clippers,Division I,RIIL Division I (Division I),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7439,39,2,1513,La Salle Academy,Providence,Rams,Division I,RIIL Division I (Division I),Maroon,White,#800000,#FFFFFF,TRUE
+7440,39,2,1513,North Kingstown,North Kingstown,Skippers,Division I,RIIL Division I (Division I),Vegas Gold,Black,#C5B358,#000000,TRUE
+7441,39,2,1513,Portsmouth,Portsmouth,Patriots,Division I,RIIL Division I (Division I),Red,Blue,#C8102E,#003DA5,TRUE
+7442,39,2,1513,South Kingstown,Wakefield,Rebels,Division I,RIIL Division I (Division I),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7443,39,2,1513,St. Raphael Academy,Pawtucket,Saints,Division I,RIIL Division I (Division I),Purple,Gold,#582C83,#FFD700,TRUE
+7444,39,3,1514,Burrillville,Harrisville,Broncos,Division II,RIIL Division II (Division II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7445,39,3,1514,Classical,Providence,Lady Purple,Division II,RIIL Division II (Division II),Purple,White,#582C83,#FFFFFF,TRUE
+7446,39,3,1514,Coventry,Coventry,Oakers,Division II,RIIL Division II (Division II),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7447,39,3,1514,East Providence,East Providence,Townies,Division II,RIIL Division II (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+7448,39,3,1514,Johnston,Johnston,The Panthers,Division II,RIIL Division II (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7449,39,3,1514,Ponaganset,North Scituate,Chieftains,Division II,RIIL Division II (Division II),Dark Green,White,#006341,#FFFFFF,TRUE
+7450,39,3,1514,Tolman,Pawtucket,Tigers,Division II,RIIL Division II (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+7451,39,3,1514,West Warwick,West Warwick,Wizards,Division II,RIIL Division II (Division II),Orange,Black,#F56600,#000000,TRUE
+7452,39,3,1514,Westerly,Westerly,Bulldogs,Division II,RIIL Division II (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7453,39,3,1514,Woonsocket,Woonsocket,Villa Novans,Division II,RIIL Division II (Division II),Maroon,White,#800000,#FFFFFF,TRUE
+7454,39,4,1515,Chariho,Wood River Junction,Chargers,Division III,RIIL Division III (Division III),Green,White,#00843D,#FFFFFF,TRUE
+7455,39,4,1515,Cranston East,Cranston,Thunderbolts,Division III,RIIL Division III (Division III),Green,White,#00843D,#FFFFFF,TRUE
+7456,39,4,1515,Davies Career & Tech,Lincoln,Patriots,Division III,RIIL Division III (Division III),Gold,Black,#FFD700,#000000,TRUE
+7457,39,4,1515,East Greenwich,East Greenwich,Avengers,Division III,RIIL Division III (Division III),Maroon,White,#800000,#FFFFFF,TRUE
+7458,39,4,1515,Lincoln,Lincoln,Lions,Division III,RIIL Division III (Division III),Red,Blue,#C8102E,#003DA5,TRUE
+7459,39,4,1515,Middletown,Middletown,Islanders,Division III,RIIL Division III (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+7460,39,4,1515,Moses Brown,Providence,Quakers,Division III,RIIL Division III (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+7461,39,4,1515,Mt. Hope,Bristol,Huskies,Division III,RIIL Division III (Division III),Purple,Silver,#582C83,#C0C0C0,TRUE
+7462,39,4,1515,Mt. Pleasant,Providence,Kilties,Division III,RIIL Division III (Division III),Red,Blue,#C8102E,#003DA5,TRUE
+7463,39,4,1515,North Providence,North Providence,Cougars,Division III,RIIL Division III (Division III),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+7464,39,4,1515,Pilgrim,Warwick,Patriots,Division III,RIIL Division III (Division III),Yellow,Black,#FFCD00,#000000,TRUE
+7465,39,4,1515,Rogers,Newport,Vikings,Division III,RIIL Division III (Division III),Red,Black,#C8102E,#000000,TRUE
+7466,39,5,1516,Central Falls,Central Falls,Warriors,Division IV,RIIL Division IV (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+7467,39,5,1516,Exeter-West Greenwich/Prout,West Greenwich,Scarlet Knights,Division IV,RIIL Division IV (Division IV),Scarlet,Black,#C3011C,#000000,TRUE
+7468,39,5,1516,Hope,Providence,Blue Wave,Division IV,RIIL Division IV (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+7469,39,5,1516,Juanita Sanchez Complex,Providence,Cavaliers,Division IV,RIIL Division IV (Division IV),Red,Black,#C8102E,#000000,TRUE
+7470,39,5,1516,Narragansett,Narragansett,Mariners,Division IV,RIIL Division IV (Division IV),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7471,39,5,1516,North Smithfield,North Smithfield,Northmen,Division IV,RIIL Division IV (Division IV),Green,Gold,#00843D,#FFD700,TRUE
+7472,39,5,1516,Scituate,North Scituate,Spartans,Division IV,RIIL Division IV (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+7473,39,5,1516,Smithfield,Esmond,Sentinels,Division IV,RIIL Division IV (Division IV),Green,Gold,#00843D,#FFD700,TRUE
+7474,39,5,1516,Tiverton,Tiverton,Tigers,Division IV,RIIL Division IV (Division IV),Maroon,White,#800000,#FFFFFF,TRUE
+7475,39,5,1516,Toll Gate,Warwick,Titans,Division IV,RIIL Division IV (Division IV),Red,White,#C8102E,#FFFFFF,TRUE

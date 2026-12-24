@@ -1,0 +1,112 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+10100,48,1,2159,Expression Prep Academy,Huntington,Lions,Independent,Independent Independent (Independent),Gold,Black,#FFD700,#000000,TRUE
+10101,48,1,2159,The Linsly School,Wheeling,Cadets,Independent,Independent Independent (Independent),Orange,Black,#F56600,#000000,TRUE
+10102,48,2,2160,Greenbrier West,Charmco,Cavaliers,A,WVSSAC Coalfield A (A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+10103,48,2,2160,Meadow Bridge,Meadow Bridge,Wildcats,A,WVSSAC Coalfield A (A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+10104,48,2,2160,Montcalm,Montcalm,Generals,A,WVSSAC Coalfield A (A),Blue,White,#003DA5,#FFFFFF,TRUE
+10105,48,2,2160,Mount View,Welch,Golden Knights,A,WVSSAC Coalfield A (A),Brown,Gold,#5C4033,#FFD700,TRUE
+10106,48,2,2160,Pocahontas County,Dunmore,Warriors,A,WVSSAC Coalfield A (A),Maroon,Gold,#800000,#FFD700,TRUE
+10107,48,2,2160,Richwood,Richwood,Lumberjacks,A,WVSSAC Coalfield A (A),Orange,Black,#F56600,#000000,TRUE
+10108,48,2,2160,Sherman,Seth,Tide,A,WVSSAC Coalfield A (A),Maroon,Gold,#800000,#FFD700,TRUE
+10109,48,2,2160,Tolsia,Fort Gay,Rebels,A,WVSSAC Coalfield A (A),Blue,Orange,#003DA5,#F56600,TRUE
+10110,48,2,2160,Tug Valley,Williamson,Panthers,A,WVSSAC Coalfield A (A),Black,Silver,#000000,#C0C0C0,TRUE
+10111,48,2,2160,Van,Van,Bulldogs,A,WVSSAC Coalfield A (A),Gold,Royal Blue,#FFD700,#0020C2,TRUE
+10112,48,2,2161,Man,Man,Hillbillies,A,WVSSAC Coalfield AA (A),Blue,White,#003DA5,#FFFFFF,TRUE
+10113,48,2,2162,Greater Beckley Christian,Prosperity,Crusaders,A,WVSSAC Independent (A),Red,White,#C8102E,#FFFFFF,TRUE
+10114,48,2,2162,Madonna,Weirton,Blue Dons,A,WVSSAC Independent (A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+10115,48,2,2162,Magnolia,New Martinsville,Blue Eagles,A,WVSSAC Independent (A),Blue,Gold,#003DA5,#FFD700,TRUE
+10116,48,2,2162,Wheeling Central Catholic,Wheeling,Maroon Knights,A,WVSSAC Independent (A),Maroon,White,#800000,#FFFFFF,TRUE
+10117,48,2,2163,Calhoun,Mt. Zion,Red Devils,A,WVSSAC Little Kanawha (A),Red,White,#C8102E,#FFFFFF,TRUE
+10118,48,2,2163,Gilmer County,Glenville,Titans,A,WVSSAC Little Kanawha (A),Blue,Red,#003DA5,#C8102E,TRUE
+10119,48,2,2163,Ritchie County,Ellenboro,Rebels,A,WVSSAC Little Kanawha (A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+10120,48,2,2163,St. Marys,St. Marys,Blue Devils,A,WVSSAC Little Kanawha (A),Purple,Gold,#582C83,#FFD700,TRUE
+10121,48,2,2163,Wahama,Mason,Falcons,A,WVSSAC Little Kanawha (A),Red,White,#C8102E,#FFFFFF,TRUE
+10122,48,2,2163,Webster County,Upper Glade,Highlanders,A,WVSSAC Little Kanawha (A),Red,Black,#C8102E,#000000,TRUE
+10123,48,2,2163,Wirt County,Elizabeth,Tigers,A,WVSSAC Little Kanawha (A),Orange,Black,#F56600,#000000,TRUE
+10124,48,2,2164,Cameron,Cameron,Dragons,A,WVSSAC Mason-Dixon (A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+10125,48,2,2164,Clay-Battelle,Blacksville,Cee Bees,A,WVSSAC Mason-Dixon (A),Navy Blue,Gray,#002D62,#808080,TRUE
+10126,48,2,2164,Valley,Pine Grove,Lumberjacks,A,WVSSAC Mason-Dixon (A),Gold,Black,#FFD700,#000000,TRUE
+10127,48,2,2165,East Hardy,Baker,Cougars,A,WVSSAC Potomac Valley II (A),Green,Gold,#00843D,#FFD700,TRUE
+10128,48,2,2165,Pendleton County,Franklin,Wildcat,A,WVSSAC Potomac Valley II (A),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+10129,48,2,2165,Tucker County,Hambleton,Mountain Lions,A,WVSSAC Potomac Valley II (A),Gold,Black,#FFD700,#000000,TRUE
+10130,48,2,2165,Tygarts Valley,Mill Creek,Bulldogs,A,WVSSAC Potomac Valley II (A),Red,White,#C8102E,#FFFFFF,TRUE
+10131,48,3,2166,Lincoln,Shinnston,Cougars,AA,WVSSAC Big Ten (AA),Brown,Gold,#5C4033,#FFD700,TRUE
+10132,48,3,2166,Philip Barbour,Philippi,Colts,AA,WVSSAC Big Ten (AA),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+10133,48,3,2167,Bluefield,Bluefield,Beavers,AA,WVSSAC Coalfield AA (AA),Maroon,White,#800000,#FFFFFF,TRUE
+10134,48,3,2167,Independence,Coal City,Patriots,AA,WVSSAC Coalfield AA (AA),Blue,Red,#003DA5,#C8102E,TRUE
+10135,48,3,2167,James Monroe,Lindside,Mavericks,AA,WVSSAC Coalfield AA (AA),Purple,Black,#582C83,#000000,TRUE
+10136,48,3,2167,Liberty,Glen Daniel,Raiders,AA,WVSSAC Coalfield AA (AA),Red,Black,#C8102E,#000000,TRUE
+10137,48,3,2167,Logan,Logan,Wildcats,AA,WVSSAC Coalfield AA (AA),Gold,Blue,#FFD700,#003DA5,TRUE
+10138,48,3,2167,Midland Trail,Hico,Patriots,AA,WVSSAC Coalfield AA (AA),Blue,Red,#003DA5,#C8102E,TRUE
+10139,48,3,2167,Mingo Central,Matewan,Miners,AA,WVSSAC Coalfield AA (AA),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+10140,48,3,2167,River View,Bradshaw,Raiders,AA,WVSSAC Coalfield AA (AA),Purple,Black,#582C83,#000000,TRUE
+10141,48,3,2167,Summers County,Hinton,Bobcats,AA,WVSSAC Coalfield AA (AA),Orange,Black,#F56600,#000000,TRUE
+10142,48,3,2167,Westside,Clear Fork,Renegades,AA,WVSSAC Coalfield AA (AA),Black,Silver,#000000,#C0C0C0,TRUE
+10143,48,3,2167,Wyoming East,New Richmond,Warriors,AA,WVSSAC Coalfield AA (AA),Forest Green,White,#006341,#FFFFFF,TRUE
+10144,48,3,2168,Sissonville,Charleston,Indians,AA,WVSSAC Freelance (AA),Red,Black,#C8102E,#000000,TRUE
+10145,48,3,2168,Wayne,Wayne,Pioneers,AA,WVSSAC Freelance (AA),Red,Black,#C8102E,#000000,TRUE
+10146,48,3,2169,Oak Glen,New Cumberland,Golden Bears,AA,WVSSAC Independent (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+10147,48,3,2169,Scott,Madison,Skyhawks,AA,WVSSAC Independent (AA),Gold,Black,#FFD700,#000000,TRUE
+10148,48,3,2169,Weir,Weirton,Red Riders,AA,WVSSAC Independent (AA),Red,Black,#C8102E,#000000,TRUE
+10149,48,3,2170,Braxton County,Sutton,Eagles,AA,WVSSAC Little Kanawha (AA),Green,Gold,#00843D,#FFD700,TRUE
+10150,48,3,2170,Buffalo,Buffalo,Bison,AA,WVSSAC Little Kanawha (AA),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+10151,48,3,2170,Clay County,Clay,Panthers,AA,WVSSAC Little Kanawha (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+10152,48,3,2170,Doddridge County,West Union,Bulldogs,AA,WVSSAC Little Kanawha (AA),Green,Gold,#00843D,#FFD700,TRUE
+10153,48,3,2170,Poca,Poca,Dots,AA,WVSSAC Little Kanawha (AA),Red,Gray,#C8102E,#808080,TRUE
+10154,48,3,2170,Ravenswood,Ravenswood,Red Devils,AA,WVSSAC Little Kanawha (AA),Red,Black,#C8102E,#000000,TRUE
+10155,48,3,2170,Roane County,Spencer,Raiders,AA,WVSSAC Little Kanawha (AA),Maroon,Silver,#800000,#C0C0C0,TRUE
+10156,48,3,2170,South Harrison,Lost Creek,Hawks,AA,WVSSAC Little Kanawha (AA),Orange,Black,#F56600,#000000,TRUE
+10157,48,3,2170,Tyler,Sistersville,Knights,AA,WVSSAC Little Kanawha (AA),Black,Silver,#000000,#C0C0C0,TRUE
+10158,48,3,2170,Williamstown,Williamstown,Yellowjackets,AA,WVSSAC Little Kanawha (AA),Maroon,Gold,#800000,#FFD700,TRUE
+10159,48,3,2171,Berkeley Springs,Berkeley Springs,Indians,AA,WVSSAC Potomac Valley I (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+10160,48,3,2171,Frankfort,Ridgeley,Falcons,AA,WVSSAC Potomac Valley I (AA),Columbia Blue,Silver,#9BCBEB,#C0C0C0,TRUE
+10161,48,3,2172,Moorefield,Moorefield,Yellow Jackets,AA,WVSSAC Potomac Valley II (AA),Blue,Old Gold,#003DA5,#CFB53B,TRUE
+10162,48,3,2172,Petersburg,Petersburg,Vikings,AA,WVSSAC Potomac Valley II (AA),Red,Black,#C8102E,#000000,TRUE
+10163,48,4,2173,Bridgeport,Bridgeport,Indians,AAA,WVSSAC Big Ten (AAA),Red,White,#C8102E,#FFFFFF,TRUE
+10164,48,4,2173,East Fairmont,Fairmont,Bees,AAA,WVSSAC Big Ten (AAA),Blue,Gold,#003DA5,#FFD700,TRUE
+10165,48,4,2173,Elkins,Elkins,Tigers,AAA,WVSSAC Big Ten (AAA),Orange,Black,#F56600,#000000,TRUE
+10166,48,4,2173,Fairmont Senior,Fairmont,Polar Bears,AAA,WVSSAC Big Ten (AAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10167,48,4,2173,Grafton,Grafton,Bearcats,AAA,WVSSAC Big Ten (AAA),Blue,Gold,#003DA5,#FFD700,TRUE
+10168,48,4,2173,Lewis County,Weston,Minutemen,AAA,WVSSAC Big Ten (AAA),Blue,Gray,#003DA5,#808080,TRUE
+10169,48,4,2173,North Marion,Farmington,Huskies,AAA,WVSSAC Big Ten (AAA),Black,Silver,#000000,#C0C0C0,TRUE
+10170,48,4,2173,Robert C. Byrd,Clarksburg,Eagles,AAA,WVSSAC Big Ten (AAA),Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+10171,48,4,2174,Herbert Hoover,Elkview,Huskies,AAA,WVSSAC Cardinal (AAA),Blue,Scarlet,#003DA5,#CC0022,TRUE
+10172,48,4,2174,Nitro,Nitro,Wildcats,AAA,WVSSAC Cardinal (AAA),Red,Black,#C8102E,#000000,TRUE
+10173,48,4,2174,Point Pleasant,Point Pleasant,Big Blacks,AAA,WVSSAC Cardinal (AAA),Red,Black,#C8102E,#000000,TRUE
+10174,48,4,2174,Ripley,Ripley,Vikings,AAA,WVSSAC Cardinal (AAA),Blue,White,#003DA5,#FFFFFF,TRUE
+10175,48,4,2174,Winfield,Winfield,Generals,AAA,WVSSAC Cardinal (AAA),Kelly Green,White,#00843D,#FFFFFF,TRUE
+10176,48,4,2175,Princeton,Princeton,Tigers,AAA,WVSSAC Coalfield AA (AAA),Blue,White,#003DA5,#FFFFFF,TRUE
+10177,48,4,2175,Shady Spring,Shady Spring,Tigers,AAA,WVSSAC Coalfield AA (AAA),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+10178,48,4,2176,Lincoln County,Hamlin,Panthers,AAA,WVSSAC Freelance (AAA),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+10179,48,4,2177,Chapmanville Regional,Chapmanville,Tigers,AAA,WVSSAC Independent (AAA),Orange,Black,#F56600,#000000,TRUE
+10180,48,4,2177,Greenbrier East,Lewisburg,Spartans,AAA,WVSSAC Independent (AAA),Green,Gold,#00843D,#FFD700,TRUE
+10181,48,4,2177,Nicholas County,Summersville,Grizzlies,AAA,WVSSAC Independent (AAA),Blue,Gold,#003DA5,#FFD700,TRUE
+10182,48,4,2177,PikeView,Princeton,Panthers,AAA,WVSSAC Independent (AAA),Red,Black,#C8102E,#000000,TRUE
+10183,48,4,2178,Capital,Charleston,Cougars,AAA,WVSSAC Mountain State (AAA),Blue,Silver,#003DA5,#C0C0C0,TRUE
+10184,48,4,2178,South Charleston,South Charleston,Black Eagles,AAA,WVSSAC Mountain State (AAA),Orange,Black,#F56600,#000000,TRUE
+10185,48,4,2178,Spring Valley,Huntington,Timberwolves,AAA,WVSSAC Mountain State (AAA),Silver,Blue,#C0C0C0,#003DA5,TRUE
+10186,48,4,2178,St. Albans,St. Albans,Red Dragons,AAA,WVSSAC Mountain State (AAA),Red,Black,#C8102E,#000000,TRUE
+10187,48,4,2179,Hampshire,Romney,Trojans,AAA,WVSSAC Potomac Valley I (AAA),Green,Black,#00843D,#000000,TRUE
+10188,48,4,2179,Keyser,Keyser,Golden Tornado,AAA,WVSSAC Potomac Valley I (AAA),Gold,Black,#FFD700,#000000,TRUE
+10189,48,4,2180,Brooke,Wellsburg,Bruins,AAA,WVSSAC Two Rivers (AAA),Green,Gold,#00843D,#FFD700,TRUE
+10190,48,4,2180,John Marshall,Glen Dale,Monarchs,AAA,WVSSAC Two Rivers (AAA),Brown,Gold,#5C4033,#FFD700,TRUE
+10191,48,5,2181,Buckhannon-Upshur,Buckhannon,Bucaneers,AAAA,WVSSAC Big Ten (AAAA),Blue,White,#003DA5,#FFFFFF,TRUE
+10192,48,5,2181,Preston,Kingwood,Knights,AAAA,WVSSAC Big Ten (AAAA),Black,Silver,#000000,#C0C0C0,TRUE
+10193,48,5,2182,Oak Hill,Oak Hill,Red Devils,AAAA,WVSSAC Coalfield AA (AAAA),Red,Black,#C8102E,#000000,TRUE
+10194,48,5,2182,Woodrow Wilson,Beckley,Flying Eagles,AAAA,WVSSAC Coalfield AA (AAAA),Maroon,White,#800000,#FFFFFF,TRUE
+10195,48,5,2183,Hedgesville,Hedgesville,Eagles,AAAA,WVSSAC Eastern Panhandle (AAAA),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+10196,48,5,2183,Jefferson,Shenandoah Junction,Cougars,AAAA,WVSSAC Eastern Panhandle (AAAA),Maroon,Gold,#800000,#FFD700,TRUE
+10197,48,5,2183,Martinsburg,Martinsburg,Bulldogs,AAAA,WVSSAC Eastern Panhandle (AAAA),Orange,Black,#F56600,#000000,TRUE
+10198,48,5,2183,Musselman,Inwood,Applemen,AAAA,WVSSAC Eastern Panhandle (AAAA),Green,White,#00843D,#FFFFFF,TRUE
+10199,48,5,2183,Spring Mills,Martinsburg,Cardinals,AAAA,WVSSAC Eastern Panhandle (AAAA),Cardinal,White,#9D2235,#FFFFFF,TRUE
+10200,48,5,2183,Washington,Charles Town,Patriots,AAAA,WVSSAC Eastern Panhandle (AAAA),Red,Blue,#C8102E,#003DA5,TRUE
+10201,48,5,2184,Cabell Midland,Ona,Knights,AAAA,WVSSAC Mountain State (AAAA),Scarlet,Gray,#CC0022,#808080,TRUE
+10202,48,5,2184,George Washington,Charleston,Patriots,AAAA,WVSSAC Mountain State (AAAA),Burgundy,White,#800020,#FFFFFF,TRUE
+10203,48,5,2184,Huntington,Huntington,Highlanders,AAAA,WVSSAC Mountain State (AAAA),Green,Gold,#00843D,#FFD700,TRUE
+10204,48,5,2184,Hurricane,Hurricane,Redskins,AAAA,WVSSAC Mountain State (AAAA),Red,White,#C8102E,#FFFFFF,TRUE
+10205,48,5,2184,Parkersburg,Parkersburg,Big Reds,AAAA,WVSSAC Mountain State (AAAA),Red,White,#C8102E,#FFFFFF,TRUE
+10206,48,5,2184,Riverside,Belle,Warriors,AAAA,WVSSAC Mountain State (AAAA),Purple,Silver,#582C83,#C0C0C0,TRUE
+10207,48,5,2185,Morgantown,Morgantown,Mohigans,AAAA,WVSSAC Two Rivers (AAAA),Blue,Red,#003DA5,#C8102E,TRUE
+10208,48,5,2185,Parkersburg South,Parkersburg,Patriots,AAAA,WVSSAC Two Rivers (AAAA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+10209,48,5,2185,University,Morgantown,Hawks,AAAA,WVSSAC Two Rivers (AAAA),Red,Gold,#C8102E,#FFD700,TRUE
+10210,48,5,2185,Wheeling Park,Wheeling,Patriots,AAAA,WVSSAC Two Rivers (AAAA),Blue,Red,#003DA5,#C8102E,TRUE

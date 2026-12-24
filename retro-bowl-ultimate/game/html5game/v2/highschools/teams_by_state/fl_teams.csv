@@ -1,0 +1,561 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+3048,9,1,483,Atlantic Coast,Jacksonville,Stingrays,6A,FHSAA District 1 (6A),Texas Orange,Black,#BF5700,#000000,TRUE
+3049,9,1,483,Creekside,St. Johns,Knights,6A,FHSAA District 1 (6A),Red,Black,#C8102E,#000000,TRUE
+3050,9,1,483,First Coast,Jacksonville,Buccaneers,6A,FHSAA District 1 (6A),Blue,Black,#003DA5,#000000,TRUE
+3051,9,1,483,Flagler Palm Coast,Palm Coast,Bulldogs,6A,FHSAA District 1 (6A),Green,White,#00843D,#FFFFFF,TRUE
+3052,9,1,483,Sandalwood,Jacksonville,Saints,6A,FHSAA District 1 (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3053,9,1,483,Tocoi Creek,St. Augustine,Toros,6A,FHSAA District 1 (6A),Orange,Gray,#F56600,#808080,TRUE
+3054,9,1,484,DeLand,DeLand,Bulldogs,6A,FHSAA District 2 (6A),Green,Gold,#00843D,#FFD700,TRUE
+3055,9,1,484,Mainland,Daytona Beach,Buccaneers,6A,FHSAA District 2 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+3056,9,1,484,Spruce Creek,Port Orange,Hawks,6A,FHSAA District 2 (6A),Orange,Black,#F56600,#000000,TRUE
+3057,9,1,484,University,Orange City,Titans,6A,FHSAA District 2 (6A),Orange,White,#F56600,#FFFFFF,TRUE
+3058,9,1,485,Apopka,Apopka,Blue Darters,6A,FHSAA District 3 (6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3059,9,1,485,Lake Brantley,Altamonte Springs,Patriots,6A,FHSAA District 3 (6A),Blue,Red,#003DA5,#C8102E,TRUE
+3060,9,1,485,Lake Mary,Lake Mary,Rams,6A,FHSAA District 3 (6A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+3061,9,1,485,Seminole,Sanford,Fighting Seminoles,6A,FHSAA District 3 (6A),Orange,Black,#F56600,#000000,TRUE
+3062,9,1,486,Boone,Orlando,Braves,6A,FHSAA District 4 (6A),Orange,White,#F56600,#FFFFFF,TRUE
+3063,9,1,486,Hagerty,Oviedo,Huskies,6A,FHSAA District 4 (6A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+3064,9,1,486,Timber Creek,Orlando,Wolves,6A,FHSAA District 4 (6A),Purple,Black,#582C83,#000000,TRUE
+3065,9,1,486,Winter Park,Winter Park,Wildcats,6A,FHSAA District 4 (6A),Orange,Black,#F56600,#000000,TRUE
+3066,9,1,487,Gateway,Kissimmee,Panthers,6A,FHSAA District 5 (6A),Black,Silver,#000000,#C0C0C0,TRUE
+3067,9,1,487,Harmony,Harmony,Longhorns,6A,FHSAA District 5 (6A),Blue,Burnt Orange,#003DA5,#BF5700,TRUE
+3068,9,1,487,Lake Nona,Orlando,Lions,6A,FHSAA District 5 (6A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3069,9,1,487,St. Cloud,St. Cloud,Bulldogs,6A,FHSAA District 5 (6A),Maroon,Gold,#800000,#FFD700,TRUE
+3070,9,1,487,Tohopekaliga,Kissimmee,Tigers,6A,FHSAA District 5 (6A),Navy Blue,Orange,#002D62,#F56600,TRUE
+3071,9,1,488,Dr. Phillips,Orlando,Panthers,6A,FHSAA District 6 (6A),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+3072,9,1,488,Edgewater,Orlando,Eagles,6A,FHSAA District 6 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+3073,9,1,488,Olympia,Orlando,Titans,6A,FHSAA District 6 (6A),Black,Silver,#000000,#C0C0C0,TRUE
+3074,9,1,488,West Orange,Winter Garden,Warriors,6A,FHSAA District 6 (6A),Blue,Orange,#003DA5,#F56600,TRUE
+3075,9,1,489,Celebration,Celebration,Storm,6A,FHSAA District 7 (6A),Purple,Silver,#582C83,#C0C0C0,TRUE
+3076,9,1,489,East Ridge,Clermont,Knights,6A,FHSAA District 7 (6A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3077,9,1,489,Horizon,Winter Garden,Hawks,6A,FHSAA District 7 (6A),Purple,Orange,#582C83,#F56600,TRUE
+3078,9,1,489,Ocoee,Ocoee,Knights,6A,FHSAA District 7 (6A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3079,9,1,490,Centennial,Port St. Lucie,Eagles,6A,FHSAA District 8 (6A),Blue,Red,#003DA5,#C8102E,TRUE
+3080,9,1,490,Fort Pierce Central,Fort Pierce,Cobras,6A,FHSAA District 8 (6A),Purple,Gold,#582C83,#FFD700,TRUE
+3081,9,1,490,Treasure Coast,Port St. Lucie,Titans,6A,FHSAA District 8 (6A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3082,9,1,490,Vero Beach,Vero Beach,Indians,6A,FHSAA District 8 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+3083,9,1,491,Davenport,Davenport,Broncos,6A,FHSAA District 9 (6A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3084,9,1,491,George Jenkins,Lakeland,Eagles,6A,FHSAA District 9 (6A),Burgundy,Gold,#800020,#FFD700,TRUE
+3085,9,1,491,Haines City,Haines City,Hornets,6A,FHSAA District 9 (6A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+3086,9,1,491,Poinciana,Kissimmee,Eagles,6A,FHSAA District 9 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+3087,9,1,491,Ridge Community,Haines City,Bolts,6A,FHSAA District 9 (6A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3088,9,1,491,Winter Haven,Winter Haven,Blue Devils,6A,FHSAA District 9 (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3089,9,1,492,Durant,Plant City,Cougars,6A,FHSAA District 10 (6A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3090,9,1,492,Lennard,Ruskin,Longhorns,6A,FHSAA District 10 (6A),Purple,Gold,#582C83,#FFD700,TRUE
+3091,9,1,492,Newsome,Lithia,Wolves,6A,FHSAA District 10 (6A),Royal Blue,Columbia Blue,#0000FF,#66CCFF,TRUE
+3092,9,1,492,Plant City,Plant City,Raiders,6A,FHSAA District 10 (6A),Orange,Teal,#F56600,#008C95,TRUE
+3093,9,1,492,Riverview,Riverview,Sharks,6A,FHSAA District 10 (6A),Royal Blue,Black,#0033A0,#000000,TRUE
+3094,9,1,493,Alonso,Tampa,Ravens,6A,FHSAA District 11 (6A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3095,9,1,493,George Steinbrenner,Lutz,Warriors,6A,FHSAA District 11 (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3096,9,1,493,Palm Harbor University,Palm Harbor,Hurricanes,6A,FHSAA District 11 (6A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+3097,9,1,493,Strawberry Crest,Dover,Chargers,6A,FHSAA District 11 (6A),Red,Black,#C8102E,#000000,TRUE
+3098,9,1,494,Lakewood Ranch,Bradenton,Mustangs,6A,FHSAA District 12 (6A),Forest Green,Black,#006341,#000000,TRUE
+3099,9,1,494,Lehigh,Lehigh Acres,Lightning,6A,FHSAA District 12 (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3100,9,1,494,North Port,North Port,Bobcats,6A,FHSAA District 12 (6A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3101,9,1,494,Riverview,Sarasota,Rams,6A,FHSAA District 12 (6A),Maroon,White,#800000,#FFFFFF,TRUE
+3102,9,1,494,Sarasota,Sarasota,Sailors,6A,FHSAA District 12 (6A),Orange,Black,#F56600,#000000,TRUE
+3103,9,1,494,Venice,Venice,Indians,6A,FHSAA District 12 (6A),Forest Green,White,#006341,#FFFFFF,TRUE
+3104,9,1,495,Dr. Joaquin Garcia,Lake Worth,Bulldogs,6A,FHSAA District 13 (6A),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+3105,9,1,495,Jupiter,Jupiter,Warriors,6A,FHSAA District 13 (6A),Kelly Green,Gold,#00843D,#FFD700,TRUE
+3106,9,1,495,Palm Beach Central,Wellington,Broncos,6A,FHSAA District 13 (6A),Pewter,Black,#8A8D8F,#000000,TRUE
+3107,9,1,495,Palm Beach Lakes,West Palm Beach,Rams,6A,FHSAA District 13 (6A),Maroon,White,#800000,#FFFFFF,TRUE
+3108,9,1,495,Santaluces,Lantana,Chiefs,6A,FHSAA District 13 (6A),Red,Black,#C8102E,#000000,TRUE
+3109,9,1,495,Wellington,Wellington,Wolverines,6A,FHSAA District 13 (6A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3110,9,1,496,Boca Raton,Boca Raton,Bobcats,6A,FHSAA District 14 (6A),Gold,Navy Blue,#FFD700,#002D62,TRUE
+3111,9,1,496,Coral Glades,Coral Springs,Jaguars,6A,FHSAA District 14 (6A),Teal,Black,#008C95,#000000,TRUE
+3112,9,1,496,Nova,Davie,Titans,6A,FHSAA District 14 (6A),Forest Green,Gold,#006341,#FFD700,TRUE
+3113,9,1,496,Park Vista,Lake Worth,Cobras,6A,FHSAA District 14 (6A),Royal Blue,Black,#0033A0,#000000,TRUE
+3114,9,1,496,South Plantation,Plantation,Paladins,6A,FHSAA District 14 (6A),Gold,Purple,#FFD700,#582C83,TRUE
+3115,9,1,496,Spanish River,Boca Raton,Sharks,6A,FHSAA District 14 (6A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3116,9,1,497,Cypress Bay,Weston,Lightning,6A,FHSAA District 15 (6A),Navy Blue,Gold,#02549D,#F6D011,TRUE
+3117,9,1,497,Doral Academy,Doral,Firebirds,6A,FHSAA District 15 (6A),Red,Navy Blue,#C8102E,#002D62,TRUE
+3118,9,1,497,Goleman,Miami,Gators,6A,FHSAA District 15 (6A),Burgundy,Vegas Gold,#800020,#C5B358,TRUE
+3119,9,1,497,Miami,Miami,Stingaree,6A,FHSAA District 15 (6A),Midnight Blue,Old Gold,#191970,#CFB53B,TRUE
+3120,9,1,497,West Broward,Pembroke Pines,Bobcats,6A,FHSAA District 15 (6A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+3121,9,1,497,Western,Davie,Wildcats,6A,FHSAA District 15 (6A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3122,9,1,498,Columbus,Miami,Explorers,6A,FHSAA District 16 (6A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3123,9,1,498,Coral Gables,Coral Gables,Cavaliers,6A,FHSAA District 16 (6A),Crimson,Gray,#9E1B32,#808080,TRUE
+3124,9,1,498,Homestead,Homestead,Broncos,6A,FHSAA District 16 (6A),Blue,Orange,#003DA5,#F56600,TRUE
+3125,9,1,498,Miami Palmetto,Pinecrest,Panthers,6A,FHSAA District 16 (6A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+3126,9,1,498,South Dade,Homestead,Buccaneers,6A,FHSAA District 16 (6A),Royal Blue,Black,#0033A0,#000000,TRUE
+3127,9,1,498,Southwest Miami,Miami,Eagles,6A,FHSAA District 16 (6A),Purple,White,#582C83,#FFFFFF,TRUE
+3128,9,2,499,Crestview,Crestview,Bulldogs,5A,FHSAA District 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+3129,9,2,499,Navarre,Navarre,Raiders,5A,FHSAA District 1 (5A),Maroon,Black,#800000,#000000,TRUE
+3130,9,2,499,Niceville,Niceville,Eagles,5A,FHSAA District 1 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+3131,9,2,499,Pace,Pace,Patriots,5A,FHSAA District 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+3132,9,2,499,Tate,Cantonment,Aggies,5A,FHSAA District 1 (5A),Crimson,Gray,#9E1B32,#808080,TRUE
+3133,9,2,500,Bartram Trail,St. Johns,Bears,5A,FHSAA District 2 (5A),Royal Blue,Black,#0033A0,#000000,TRUE
+3134,9,2,500,Beachside,St. Johns,Barracudas,5A,FHSAA District 2 (5A),Navy Blue,Lime Green,#002D62,#78BE20,TRUE
+3135,9,2,500,Fletcher,Neptune Beach,Senators,5A,FHSAA District 2 (5A),Purple,White,#582C83,#FFFFFF,TRUE
+3136,9,2,500,Mandarin,Jacksonville,Mustangs,5A,FHSAA District 2 (5A),Dark Green,Orange,#006341,#F56600,TRUE
+3137,9,2,500,Nease,Ponte Vedra,Panthers,5A,FHSAA District 2 (5A),Gold,Green,#FFD700,#00843D,TRUE
+3138,9,2,500,Ponte Vedra,Ponte Vedra,Sharks,5A,FHSAA District 2 (5A),Carolina Blue,Silver,#72A7D2,#CCCCCC,TRUE
+3139,9,2,501,Buchholz,Gainesville,Bobcats,5A,FHSAA District 3 (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3140,9,2,501,Forest,Ocala,Wildcats,5A,FHSAA District 3 (5A),Green,Gold,#008000,#FFD700,TRUE
+3141,9,2,501,Matanzas,Palm Coast,Pirates,5A,FHSAA District 3 (5A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3142,9,2,501,Oakleaf,Orange Park,Knights,5A,FHSAA District 3 (5A),Gold,Black,#FFD700,#000000,TRUE
+3143,9,2,501,West Port,Ocala,Wolf Pack,5A,FHSAA District 3 (5A),Teal,Black,#008C95,#000000,TRUE
+3144,9,2,502,Evans,Orlando,Trojans,5A,FHSAA District 4 (5A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+3145,9,2,502,Lake Minneola,Minneola,Hawks,5A,FHSAA District 4 (5A),Hunter Green,Gold,#154734,#FFD700,TRUE
+3146,9,2,502,South Lake,Groveland,Eagles,5A,FHSAA District 4 (5A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3147,9,2,502,Wekiva,Apopka,Mustangs,5A,FHSAA District 4 (5A),Maroon,Gold,#800000,#FFD700,TRUE
+3148,9,2,503,East River,Orlando,Falcons,5A,FHSAA District 5 (5A),Red,Silver,#C8102E,#C0C0C0,TRUE
+3149,9,2,503,Lake Howell,Winter Park,Silverhawks,5A,FHSAA District 5 (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3150,9,2,503,Lyman,Longwood,Greyhounds,5A,FHSAA District 5 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+3151,9,2,503,Melbourne,Melbourne,Bulldogs,5A,FHSAA District 5 (5A),Green,White,#00843D,#FFFFFF,TRUE
+3152,9,2,503,Oviedo,Oviedo,Lions,5A,FHSAA District 5 (5A),Orange,Black,#F56600,#000000,TRUE
+3153,9,2,503,Viera,Viera,Hawks,5A,FHSAA District 5 (5A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+3154,9,2,504,Auburndale,Auburndale,Bloodhounds,5A,FHSAA District 6 (5A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+3155,9,2,504,Bartow,Bartow,Yellow Jackets,5A,FHSAA District 6 (5A),Blue,Orange,#003DA5,#F56600,TRUE
+3156,9,2,504,Lake Gibson,Lakeland,Braves,5A,FHSAA District 6 (5A),Garnet,Gold,#73000A,#FFD700,TRUE
+3157,9,2,504,Lakeland,Lakeland,Dreadnaughts,5A,FHSAA District 6 (5A),Orange,Black,#F56600,#000000,TRUE
+3158,9,2,504,Osceola,Kissimmee,Kowboys,5A,FHSAA District 6 (5A),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+3159,9,2,504,Sebring,Sebring,Blue Streaks,5A,FHSAA District 6 (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3160,9,2,505,Cypress Creek,Wesley Chapel,Coyotes,5A,FHSAA District 7 (5A),Green,Yellow,#00843D,#FFCD00,TRUE
+3161,9,2,505,Land O Lakes,Land O Lakes,Gator,5A,FHSAA District 7 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+3162,9,2,505,Sunlake,Land O Lakes,Seahawks,5A,FHSAA District 7 (5A),Teal,Black,#008C95,#000000,TRUE
+3163,9,2,505,Wesley Chapel,Wesley Chapel,Wildcats,5A,FHSAA District 7 (5A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+3164,9,2,505,Wharton,Tampa,Wildcats,5A,FHSAA District 7 (5A),Navy Blue,Black,#002D62,#000000,TRUE
+3165,9,2,505,Wiregrass Ranch,Wesley Chapel,Bulls,5A,FHSAA District 7 (5A),Maroon,Silver,#800000,#C0C0C0,TRUE
+3166,9,2,506,East Lake,Tarpon Springs,Eagles,5A,FHSAA District 8 (5A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3167,9,2,506,Gaither,Tampa,Cowboys,5A,FHSAA District 8 (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3168,9,2,506,Largo,Largo,Packers,5A,FHSAA District 8 (5A),Yellow Gold,Royal Blue,#FFB81C,#0033A0,TRUE
+3169,9,2,506,Mitchell,New Port Richey,Mustangs,5A,FHSAA District 8 (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3170,9,2,506,Sickles,Tampa,Gryphons,5A,FHSAA District 8 (5A),Forest Green,White,#006341,#FFFFFF,TRUE
+3171,9,2,507,Armwood,Seffner,Hawks,5A,FHSAA District 9 (5A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3172,9,2,507,Bloomingdale,Valrico,Bulls,5A,FHSAA District 9 (5A),Red,Black,#C8102E,#000000,TRUE
+3173,9,2,507,Leto,Tampa,Falcons,5A,FHSAA District 9 (5A),Gold,Red,#FFD700,#C8102E,TRUE
+3174,9,2,507,Plant,Tampa,Panthers,5A,FHSAA District 9 (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3175,9,2,507,Spoto,Riverview,Spartans,5A,FHSAA District 9 (5A),Purple,Silver,#582C83,#C0C0C0,TRUE
+3176,9,2,507,Tampa Bay Tech,Tampa,Titans,5A,FHSAA District 9 (5A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3177,9,2,508,Manatee,Bradenton,Hurricanes,5A,FHSAA District 10 (5A),Red,Blue,#C8102E,#003DA5,TRUE
+3178,9,2,508,Palmetto,Palmetto,Tigers,5A,FHSAA District 10 (5A),Red,Black,#C8102E,#000000,TRUE
+3179,9,2,508,Parrish Community,Parrish,Bulls,5A,FHSAA District 10 (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3180,9,2,508,Sumner,Riverview,Stingrays,5A,FHSAA District 10 (5A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+3181,9,2,509,Cape Coral,Cape Coral,Seahawks,5A,FHSAA District 11 (5A),Orange,Royal Blue,#F56600,#0033A0,TRUE
+3182,9,2,509,Charlotte,Punta Gorda,Tarpons,5A,FHSAA District 11 (5A),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+3183,9,2,509,East Lee County,Lehigh Acres,Jaguars,5A,FHSAA District 11 (5A),Teal,Black,#008C95,#000000,TRUE
+3184,9,2,509,Immokalee,Immokalee,Indians,5A,FHSAA District 11 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+3185,9,2,509,North Fort Myers,North Fort Myers,Red Knights,5A,FHSAA District 11 (5A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+3186,9,2,509,Riverdale,Fort Myers,Raiders,5A,FHSAA District 11 (5A),Garnet,Gold,#73000A,#FFD700,TRUE
+3187,9,2,510,Dwyer,Palm Beach Gardens,Panthers,5A,FHSAA District 12 (5A),Navy Blue,Burgundy,#002D62,#800020,TRUE
+3188,9,2,510,Martin County,Stuart,Tigers,5A,FHSAA District 12 (5A),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+3189,9,2,510,Palm Beach Gardens,Palm Beach Gardens,Gators,5A,FHSAA District 12 (5A),Blue,Orange,#003DA5,#F56600,TRUE
+3190,9,2,510,Royal Palm Beach,Royal Palm Beach,Wildcats,5A,FHSAA District 12 (5A),Teal,Black,#008C95,#000000,TRUE
+3191,9,2,510,Seminole Ridge,Westlake,Hawks,5A,FHSAA District 12 (5A),Red,Silver,#C8102E,#C0C0C0,TRUE
+3192,9,2,510,South Fork,Stuart,Bulldogs,5A,FHSAA District 12 (5A),Red,Black,#C8102E,#000000,TRUE
+3193,9,2,511,Deerfield Beach,Deerfield Beach,Bucks,5A,FHSAA District 13 (5A),Gold,Scarlet,#FFD700,#CC0022,TRUE
+3194,9,2,511,Monarch,Coconut Creek,Knights,5A,FHSAA District 13 (5A),Red,Black,#C8102E,#000000,TRUE
+3195,9,2,511,Olympic Heights,Boca Raton,Lions,5A,FHSAA District 13 (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3196,9,2,511,West Boca Raton,Boca Raton,Bulls,5A,FHSAA District 13 (5A),Navy Blue,Tan,#002D62,#D2B48C,TRUE
+3197,9,2,512,Boyd Anderson,Lauderdale Lakes,Cobras,5A,FHSAA District 14 (5A),Orange,Black,#F56600,#000000,TRUE
+3198,9,2,512,Coconut Creek,Coconut Creek,Cougars,5A,FHSAA District 14 (5A),Garnet,Gold,#73000A,#FFD700,TRUE
+3199,9,2,512,Piper,Sunrise,Bengals,5A,FHSAA District 14 (5A),Orange,Brown,#F56600,#5C4033,TRUE
+3200,9,2,513,Archbishop McCarthy,Southwest Ranches,Mavericks,5A,FHSAA District 15 (5A),Black,Silver,#000000,#C0C0C0,TRUE
+3201,9,2,513,Flanagan,Pembroke Pines,Falcons,5A,FHSAA District 15 (5A),Hunter Green,Black,#154734,#000000,TRUE
+3202,9,2,513,St. Thomas Aquinas,Fort Lauderdale,Raiders,5A,FHSAA District 15 (5A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3203,9,2,514,Everglades,Miramar,Gators,5A,FHSAA District 16 (5A),Black,Silver,#000000,#C0C0C0,TRUE
+3204,9,2,514,Mater Academy,Hialeah Gardens,Lions,5A,FHSAA District 16 (5A),Dark Green,Gold,#006341,#FFD700,TRUE
+3205,9,2,514,Miami Southridge,Miami,Spartans,5A,FHSAA District 16 (5A),Red,Black,#C8102E,#000000,TRUE
+3206,9,3,515,Choctawhatchee,Fort Walton Beach,Big Green Indians,4A,FHSAA District 1 (4A),Green,White,#00843D,#FFFFFF,TRUE
+3207,9,3,515,Escambia,Pensacola,Gators,4A,FHSAA District 1 (4A),Navy Blue,Orange,#002D62,#F56600,TRUE
+3208,9,3,515,Fort Walton Beach,Fort Walton Beach,Vikings,4A,FHSAA District 1 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+3209,9,3,515,Gulf Breeze,Gulf Breeze,Dolphins,4A,FHSAA District 1 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3210,9,3,515,Milton,Milton,Panthers,4A,FHSAA District 1 (4A),Gold,Black,#FFD700,#000000,TRUE
+3211,9,3,515,Washington,Pensacola,Wildcats,4A,FHSAA District 1 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+3212,9,3,516,Arnold,Panama City Beach,Marlins,4A,FHSAA District 2 (4A),Royal Blue,Gray,#0033A0,#808080,TRUE
+3213,9,3,516,Chiles,Tallahassee,Timberwolves,4A,FHSAA District 2 (4A),Maroon,Silver,#800000,#CCCCCC,TRUE
+3214,9,3,516,Leon,Tallahassee,Lions,4A,FHSAA District 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+3215,9,3,516,Lincoln,Tallahassee,Trojans,4A,FHSAA District 2 (4A),Gold,Green,#FFD700,#00843D,TRUE
+3216,9,3,516,Mosley,Lynn Haven,Dolphins,4A,FHSAA District 2 (4A),Green,Orange,#00843D,#F56600,TRUE
+3217,9,3,516,Rickards,Tallahassee,Raiders,4A,FHSAA District 2 (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+3218,9,3,517,Columbia,Lake City,Tigers,4A,FHSAA District 3 (4A),Gold,Purple,#FFD700,#582C83,TRUE
+3219,9,3,517,Ed White,Jacksonville,Commanders,4A,FHSAA District 3 (4A),Green,Gold,#00843D,#FFD700,TRUE
+3220,9,3,517,Ribault,Jacksonville,Trojans,4A,FHSAA District 3 (4A),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+3221,9,3,517,Riverside,Jacksonville,GENERALS,4A,FHSAA District 3 (4A),Lime Green,Royal Blue,#78BE20,#0033A0,TRUE
+3222,9,3,517,Yulee,Yulee,Hornets,4A,FHSAA District 3 (4A),Green,Gold,#00843D,#FFD700,TRUE
+3223,9,3,518,Clay,Green Cove Springs,Blue Devils,4A,FHSAA District 4 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+3224,9,3,518,Fleming Island,Fleming Island,Golden Eagles,4A,FHSAA District 4 (4A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+3225,9,3,518,Middleburg,Middleburg,Broncos,4A,FHSAA District 4 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+3226,9,3,518,Orange Park,Orange Park,Raiders,4A,FHSAA District 4 (4A),Orange,White,#F56600,#FFFFFF,TRUE
+3227,9,3,518,Ridgeview,Orange Park,Panthers,4A,FHSAA District 4 (4A),Royal Blue,Silver,#0020C2,#CCCCCC,TRUE
+3228,9,3,518,St. Augustine,St. Augustine,Yellow Jackets,4A,FHSAA District 4 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+3229,9,3,519,Gainesville,Gainesville,Hurricanes,4A,FHSAA District 5 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+3230,9,3,519,Lake Weir,Ocala,Hurricanes,4A,FHSAA District 5 (4A),Gold,Purple,#FFD700,#582C83,TRUE
+3231,9,3,519,Lecanto,Lecanto,Panthers,4A,FHSAA District 5 (4A),Green,Old Gold,#228B22,#CC9900,TRUE
+3232,9,3,519,Leesburg,Leesburg,Yellow Jackets,4A,FHSAA District 5 (4A),Orange,Black,#F56600,#000000,TRUE
+3233,9,3,519,Mount Dora,Mount Dora,Hurricanes,4A,FHSAA District 5 (4A),Orange,White,#F56600,#FFFFFF,TRUE
+3234,9,3,519,Vanguard,Ocala,Knights,4A,FHSAA District 5 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+3235,9,3,520,Bishop Moore,Orlando,Hornets,4A,FHSAA District 6 (4A),Gold,Black,#FFD700,#000000,TRUE
+3236,9,3,520,Deltona,Deltona,Wolves,4A,FHSAA District 6 (4A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3237,9,3,520,New Smyrna Beach,New Smyrna Beach,Barracudas,4A,FHSAA District 6 (4A),Red,Black,#C8102E,#000000,TRUE
+3238,9,3,520,Seabreeze,Daytona Beach,Sandcrabs,4A,FHSAA District 6 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+3239,9,3,520,Winter Springs,Winter Springs,WINter spRINGS BEARS,4A,FHSAA District 6 (4A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+3240,9,3,521,Brandon,Brandon,Eagles,4A,FHSAA District 7 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+3241,9,3,521,Jones,Orlando,Fightin' Tigers,4A,FHSAA District 7 (4A),Green,Orange,#00843D,#F56600,TRUE
+3242,9,3,521,Kathleen,Lakeland,Red Devils,4A,FHSAA District 7 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+3243,9,3,521,Lake Region,Eagle Lake,Thunder,4A,FHSAA District 7 (4A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+3244,9,3,521,Lake Wales,Lake Wales,Highlanders,4A,FHSAA District 7 (4A),Orange,Black,#F56600,#000000,TRUE
+3245,9,3,522,Fivay,Hudson,Falcons,4A,FHSAA District 8 (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3246,9,3,522,Gulf,New Port Richey,Buccaneers,4A,FHSAA District 8 (4A),Kelly Green,Black,#00843D,#000000,TRUE
+3247,9,3,522,Hudson,Hudson,Cobras,4A,FHSAA District 8 (4A),Gold,Red,#FFD700,#C8102E,TRUE
+3248,9,3,522,Pasco,Dade City,Pirates,4A,FHSAA District 8 (4A),Red,Black,#C8102E,#000000,TRUE
+3249,9,3,522,River Ridge,New Port Richey,Royal Knights,4A,FHSAA District 8 (4A),Purple,Silver,#582C83,#C0C0C0,TRUE
+3250,9,3,522,Springstead,Spring Hill,Eagles,4A,FHSAA District 8 (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3251,9,3,522,Zephyrhills,Zephyrhills,Bulldogs,4A,FHSAA District 8 (4A),Orange,Black,#F56600,#000000,TRUE
+3252,9,3,523,Blake,Tampa,Yellow Jackets,4A,FHSAA District 9 (4A),Yellow,Black,#FFCD00,#000000,TRUE
+3253,9,3,523,East Bay,Gibsonton,Indians,4A,FHSAA District 9 (4A),Gray,Red,#808080,#C8102E,TRUE
+3254,9,3,523,Freedom,Tampa,Patriots,4A,FHSAA District 9 (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3255,9,3,523,Hillsborough,Tampa,Terriers,4A,FHSAA District 9 (4A),Red,Black,#C8102E,#000000,TRUE
+3256,9,3,523,Jesuit,Tampa,Tigers,4A,FHSAA District 9 (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3257,9,3,523,Middleton,Tampa,Tigers,4A,FHSAA District 9 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+3258,9,3,524,Clearwater,Clearwater,Tornadoes,4A,FHSAA District 10 (4A),Red,Gray,#C8102E,#808080,TRUE
+3259,9,3,524,Hollins,St. Petersburg,Royals,4A,FHSAA District 10 (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3260,9,3,524,Northeast,St. Petersburg,Vikings,4A,FHSAA District 10 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+3261,9,3,524,Osceola,Seminole,Warriors,4A,FHSAA District 10 (4A),Blue,Orange,#003DA5,#F56600,TRUE
+3262,9,3,524,Pinellas Park,Largo,Patriots,4A,FHSAA District 10 (4A),Red,Royal Blue,#C8102E,#0033A0,TRUE
+3263,9,3,524,St. Petersburg,St. Petersburg,Green Devils,4A,FHSAA District 10 (4A),Green,White,#00843D,#FFFFFF,TRUE
+3264,9,3,525,Dunbar,Fort Myers,Tigers,4A,FHSAA District 11 (4A),Orange,Green,#F56600,#00843D,TRUE
+3265,9,3,525,Fort Myers,Fort Myers,Green Wave,4A,FHSAA District 11 (4A),Green,White,#00843D,#FFFFFF,TRUE
+3266,9,3,525,Mariner,Cape Coral,Tritons,4A,FHSAA District 11 (4A),Black,Silver,#000000,#C0C0C0,TRUE
+3267,9,3,525,Port Charlotte,Port Charlotte,Pirates,4A,FHSAA District 11 (4A),Red,Black,#C8102E,#000000,TRUE
+3268,9,3,525,South Fort Myers,Fort Myers,Wolfpack,4A,FHSAA District 11 (4A),Red,Black,#C8102E,#000000,TRUE
+3269,9,3,526,Aubrey Rogers,Naples,Patriots,4A,FHSAA District 12 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+3270,9,3,526,Barron Collier,Naples,Cougars,4A,FHSAA District 12 (4A),Royal Blue,Gray,#0033A0,#808080,TRUE
+3271,9,3,526,Estero,Estero,Wildcats,4A,FHSAA District 12 (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3272,9,3,526,Golden Gate,Naples,Titans,4A,FHSAA District 12 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3273,9,3,526,Gulf Coast,Naples,Sharks,4A,FHSAA District 12 (4A),Teal,Black,#008C95,#000000,TRUE
+3274,9,3,526,Naples,Naples,Golden Eagles,4A,FHSAA District 12 (4A),Gold,Navy Blue,#FFD700,#002D62,TRUE
+3275,9,3,527,Fort Pierce Westwood,Fort Pierce,Panthers,4A,FHSAA District 13 (4A),Gray,Maroon,#808080,#800000,TRUE
+3276,9,3,527,Heritage,Palm Bay,Panthers,4A,FHSAA District 13 (4A),Blue,Black,#003DA5,#000000,TRUE
+3277,9,3,527,Jensen Beach,Jensen Beach,Falcons,4A,FHSAA District 13 (4A),Teal,Black,#008C95,#000000,TRUE
+3278,9,3,527,Legacy,Port St. Lucie,Lyons,4A,FHSAA District 13 (4A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+3279,9,3,527,Port St. Lucie,Port St. Lucie,Jaguars,4A,FHSAA District 13 (4A),Red,Black,#C8102E,#000000,TRUE
+3280,9,3,527,Sebastian River,Sebastian,Sharks,4A,FHSAA District 13 (4A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3281,9,3,528,Atlantic,Delray Beach,Eagles,4A,FHSAA District 14 (4A),Green,White,#00843D,#FFFFFF,TRUE
+3282,9,3,528,Blanche Ely,Pompano Beach,Tigers,4A,FHSAA District 14 (4A),Orange,Green,#FF7F00,#00A000,TRUE
+3283,9,3,528,Northeast,Oakland Park,Hurricanes,4A,FHSAA District 14 (4A),Red,Black,#C8102E,#000000,TRUE
+3284,9,3,528,Plantation,Plantation,Colonels,4A,FHSAA District 14 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+3285,9,3,529,American Heritage,Plantation,Patriots,4A,FHSAA District 15 (4A),Gold,Black,#FFD700,#000000,TRUE
+3286,9,3,529,McArthur,Hollywood,Mustangs,4A,FHSAA District 15 (4A),Green,White,#00843D,#FFFFFF,TRUE
+3287,9,3,529,Miami Norland,Miami,Vikings,4A,FHSAA District 15 (4A),Gray,Maroon,#808080,#800000,TRUE
+3288,9,3,529,Miramar,Miramar,Patriots,4A,FHSAA District 15 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+3289,9,3,530,American,Hialeah,Patriots,4A,FHSAA District 16 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+3290,9,3,530,Hialeah,Hialeah,Thoroughbreds,4A,FHSAA District 16 (4A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+3291,9,3,530,Miami Northwestern,Miami,Bulls,4A,FHSAA District 16 (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+3292,9,3,530,North Miami,North Miami,Pioneers,4A,FHSAA District 16 (4A),Gray,Green,#808080,#00843D,TRUE
+3293,9,4,531,Bay,Panama City,Tornadoes,3A,FHSAA District 1 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+3294,9,4,531,Pensacola,Pensacola,Tigers,3A,FHSAA District 1 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+3295,9,4,531,Pine Forest,Pensacola,Eagles,3A,FHSAA District 1 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+3296,9,4,531,South Walton,Santa Rosa Beach,Seahawks,3A,FHSAA District 1 (3A),Forest Green,Black,#006341,#000000,TRUE
+3297,9,4,531,West Florida,Pensacola,Jaguars,3A,FHSAA District 1 (3A),Red,Black,#C8102E,#000000,TRUE
+3298,9,4,532,Baker County,Glen St. Mary,Wildcats,3A,FHSAA District 2 (3A),Red,Gold,#C8102E,#FFD700,TRUE
+3299,9,4,532,Godby,Tallahassee,Cougars,3A,FHSAA District 2 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3300,9,4,532,Suwannee,Live Oak,Bulldogs,3A,FHSAA District 2 (3A),Green,White,#00843D,#FFFFFF,TRUE
+3301,9,4,532,Wakulla,Crawfordville,War Eagles,3A,FHSAA District 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+3302,9,4,533,Bishop Kenny,Jacksonville,Crusaders,3A,FHSAA District 3 (3A),Red,Black,#C8102E,#000000,TRUE
+3303,9,4,533,Raines,Jacksonville,Vikings,3A,FHSAA District 3 (3A),Cardinal,Silver Gray,#9D2235,#A7A9AC,TRUE
+3304,9,4,533,Terry Parker,Jacksonville,Braves,3A,FHSAA District 3 (3A),Red,Black,#C8102E,#000000,TRUE
+3305,9,4,534,Menendez,St. Augustine,Falcons,3A,FHSAA District 4 (3A),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+3306,9,4,534,Palatka,Palatka,Panthers,3A,FHSAA District 4 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+3307,9,4,534,Westside,Jacksonville,Wolverines,3A,FHSAA District 4 (3A),Gray,Red,#808080,#C8102E,TRUE
+3308,9,4,534,Wolfson,Jacksonville,Wolfpack,3A,FHSAA District 4 (3A),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+3309,9,4,535,Belleview,Belleview,Rattlers,3A,FHSAA District 5 (3A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3310,9,4,535,Dunnellon,Dunnellon,Tigers,3A,FHSAA District 5 (3A),Red,Black,#C8102E,#000000,TRUE
+3311,9,4,535,Eastside,Gainesville,Rams,3A,FHSAA District 5 (3A),Green,Orange,#00843D,#F56600,TRUE
+3312,9,4,535,North Marion,Citra,Colts,3A,FHSAA District 5 (3A),Garnet,Gold,#73000A,#FFD700,TRUE
+3313,9,4,535,Santa Fe,Alachua,Raiders,3A,FHSAA District 5 (3A),Gray,Red,#808080,#C8102E,TRUE
+3314,9,4,536,Eustis,Eustis,Panthers,3A,FHSAA District 6 (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3315,9,4,536,South Sumter,Bushnell,Raiders,3A,FHSAA District 6 (3A),Red,Black,#C8102E,#000000,TRUE
+3316,9,4,536,Tavares,Tavares,Bulldogs,3A,FHSAA District 6 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+3317,9,4,536,Villages,Middleton,Buffalo,3A,FHSAA District 6 (3A),Dark Green,Vegas Gold,#006341,#C5B358,TRUE
+3318,9,4,537,Discovery,Lake Alfred,Spartans,3A,FHSAA District 7 (3A),Red,Black,#C8102E,#000000,TRUE
+3319,9,4,537,Liberty,Kissimmee,Chargers,3A,FHSAA District 7 (3A),Forest Green,Gold,#006341,#FFD700,TRUE
+3320,9,4,537,Mulberry,Mulberry,Panthers,3A,FHSAA District 7 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3321,9,4,537,Tenoroc,Lakeland,Titans,3A,FHSAA District 7 (3A),Purple,Gray,#582C83,#808080,TRUE
+3322,9,4,538,Astronaut,Titusville,War Eagles,3A,FHSAA District 8 (3A),Gold,Maroon,#FFD700,#800000,TRUE
+3323,9,4,538,Eau Gallie,Melbourne,Commodores,3A,FHSAA District 8 (3A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+3324,9,4,538,Merritt Island,Merritt Island,Mustangs,3A,FHSAA District 8 (3A),Gold,Black,#FFD700,#000000,TRUE
+3325,9,4,538,Palm Bay,Melbourne,Pirates,3A,FHSAA District 8 (3A),Red,Black,#C8102E,#000000,TRUE
+3326,9,4,538,Rockledge,Rockledge,Raiders,3A,FHSAA District 8 (3A),Columbia Blue,Orange,#9BDDFF,#FF1A00,TRUE
+3327,9,4,538,Titusville,Titusville,Terriers,3A,FHSAA District 8 (3A),Royal Blue,Athletic Gold,#0033A0,#FFB81C,TRUE
+3328,9,4,539,Central,Brooksville,Bears,3A,FHSAA District 9 (3A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3329,9,4,539,Citrus,Inverness,Hurricanes,3A,FHSAA District 9 (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3330,9,4,539,Crystal River,Crystal River,Pirates,3A,FHSAA District 9 (3A),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+3331,9,4,539,Hernando,Brooksville,Leopards,3A,FHSAA District 9 (3A),Gold,Purple,#FFD700,#582C83,TRUE
+3332,9,4,539,Nature Coast,Brooksville,Sharks,3A,FHSAA District 9 (3A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+3333,9,4,539,Weeki Wachee,Weeki Wachee,Hornets,3A,FHSAA District 9 (3A),Green,Black,#00843D,#000000,TRUE
+3334,9,4,540,Chamberlain,Tampa,Storm,3A,FHSAA District 10 (3A),Green,Gold,#00843D,#FFD700,TRUE
+3335,9,4,540,Jefferson,Tampa,Dragons,3A,FHSAA District 10 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+3336,9,4,540,King,Tampa,Lions,3A,FHSAA District 10 (3A),Scarlet,Carolina Blue,#F70022,#6894D1,TRUE
+3337,9,4,540,Morgan,Wimauma,Mustangs,3A,FHSAA District 10 (3A),Navy Blue,Burnt Orange,#002D62,#BF5700,TRUE
+3338,9,4,540,Robinson,Tampa,Knights,3A,FHSAA District 10 (3A),Black,Gray,#000000,#808080,TRUE
+3339,9,4,541,Anclote,Holiday,Sharks,3A,FHSAA District 11 (3A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3340,9,4,541,Countryside,Clearwater,Cougars,3A,FHSAA District 11 (3A),Garnet,Old Gold,#73000A,#CFB53B,TRUE
+3341,9,4,541,Dunedin,Dunedin,Falcons,3A,FHSAA District 11 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+3342,9,4,541,Gibbs,St. Petersburg,Gladiators,3A,FHSAA District 11 (3A),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+3343,9,4,541,Seminole,Seminole,Warhawks,3A,FHSAA District 11 (3A),Dark Green,Orange,#006341,#F56600,TRUE
+3344,9,4,541,Tarpon Springs,Tarpon Springs,Spongers,3A,FHSAA District 11 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+3345,9,4,542,Bayshore,Bradenton,Bruins,3A,FHSAA District 12 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+3346,9,4,542,Braden River,Bradenton,Pirates,3A,FHSAA District 12 (3A),Maroon,Black,#800000,#000000,TRUE
+3347,9,4,542,Cardinal Mooney,Sarasota,Cougars,3A,FHSAA District 12 (3A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+3348,9,4,542,Southeast,Bradenton,Seminoles,3A,FHSAA District 12 (3A),Blue,Gray,#003DA5,#808080,TRUE
+3349,9,4,542,Wellen Park,Venice,Eagles,3A,FHSAA District 12 (3A),Red,Blue,#C8102E,#003DA5,TRUE
+3350,9,4,543,Bishop Verot,Fort Myers,Vikings,3A,FHSAA District 13 (3A),Gold,Black,#FFD700,#000000,TRUE
+3351,9,4,543,Cypress Lake,Fort Myers,Panthers,3A,FHSAA District 13 (3A),Purple,White,#582C83,#FFFFFF,TRUE
+3352,9,4,543,Island Coast,Cape Coral,Gators,3A,FHSAA District 13 (3A),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+3353,9,4,543,Lely,Naples,Trojans,3A,FHSAA District 13 (3A),Orange,Black,#F56600,#000000,TRUE
+3354,9,4,544,Boynton Beach,Boynton Beach,Bengal Tigers,3A,FHSAA District 14 (3A),Gold,Purple,#FFD700,#582C83,TRUE
+3355,9,4,544,Glades Central,Belle Glade,Raiders,3A,FHSAA District 14 (3A),Maroon,Gold,#800000,#FFD700,TRUE
+3356,9,4,545,Cardinal Gibbons,Fort Lauderdale,Chiefs,3A,FHSAA District 15 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+3357,9,4,545,Dillard,Fort Lauderdale,Panthers,3A,FHSAA District 15 (3A),Blue,Gray,#003DA5,#808080,TRUE
+3358,9,4,545,Stranahan,Fort Lauderdale,Dragons,3A,FHSAA District 15 (3A),Navy Blue,Orange,#002D62,#F56600,TRUE
+3359,9,4,546,Key West,Key West,Conchs,3A,FHSAA District 16 (3A),Crimson,Gray,#9E1B32,#808080,TRUE
+3360,9,4,546,Miami Central,Miami,Rockets,3A,FHSAA District 16 (3A),Forest Green,White,#006341,#FFFFFF,TRUE
+3361,9,4,546,Miami Jackson,Miami,Generals,3A,FHSAA District 16 (3A),Green,Gold,#00A000,#FFD700,TRUE
+3362,9,4,546,Miami Springs,Miami Springs,Golden Hawks,3A,FHSAA District 16 (3A),Garnet,Gold,#73000A,#FFD700,TRUE
+3363,9,4,546,North Miami Beach,North Miami Beach,Chargers,3A,FHSAA District 16 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+3364,9,4,546,St. Brendan,Miami,Sabres,3A,FHSAA District 16 (3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+3365,9,5,547,Destin,Destin,Shark,2A,FHSAA District 1 (2A),Royal Blue,Carolina Blue,#0033A0,#7BAFD4,TRUE
+3366,9,5,547,Freeport,Freeport,Bulldog,2A,FHSAA District 1 (2A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+3367,9,5,547,Pensacola Catholic,Pensacola,Crusaders,2A,FHSAA District 1 (2A),Green,Gold,#00843D,#FFD700,TRUE
+3368,9,5,547,Walton,DeFuniak Springs,Braves,2A,FHSAA District 1 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3369,9,5,548,Florida High,Tallahassee,Seminoles,2A,FHSAA District 2 (2A),Garnet,Gold,#73000A,#FFD700,TRUE
+3370,9,5,548,Gadsden County,Havana,Jaguars,2A,FHSAA District 2 (2A),Carolina Blue,Maroon,#7BAFD4,#800000,TRUE
+3371,9,5,548,North Bay Haven,Panama City,Buccaneers,2A,FHSAA District 2 (2A),Blue,Black,#003DA5,#000000,TRUE
+3372,9,5,548,Rutherford,Panama City,Rams,2A,FHSAA District 2 (2A),Gold,Black,#FFD700,#000000,TRUE
+3373,9,5,549,Andrew Jackson,Jacksonville,Tigers,2A,FHSAA District 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+3374,9,5,549,Baldwin,Baldwin,Indians,2A,FHSAA District 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+3375,9,5,549,Bolles,Jacksonville,Bulldogs,2A,FHSAA District 3 (2A),Blue,Orange,#003DA5,#F56600,TRUE
+3376,9,5,549,KIPP Bold City,Jacksonville,Greyhounds,2A,FHSAA District 3 (2A),Teal,Gray,#008C95,#808080,TRUE
+3377,9,5,550,Bradford,Starke,Tornadoes,2A,FHSAA District 4 (2A),Gray,Scarlet,#808080,#CC0022,TRUE
+3378,9,5,550,Newberry,Newberry,Panthers,2A,FHSAA District 4 (2A),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+3379,9,5,550,Trinity Catholic,Ocala,Celtics,2A,FHSAA District 4 (2A),Green,Gold,#00843D,#FFD700,TRUE
+3380,9,5,551,Cocoa,Cocoa,Tigers,2A,FHSAA District 5 (2A),Orange,Black,#F56600,#000000,TRUE
+3381,9,5,551,First Academy,Orlando,Royals,2A,FHSAA District 5 (2A),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+3382,9,5,552,Berkeley Prep,Tampa,Buccaneers,2A,FHSAA District 6 (2A),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+3383,9,5,552,Boca Ciega,Gulfport,Pirates,2A,FHSAA District 6 (2A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3384,9,5,552,Calvary Christian,Clearwater,Warriors,2A,FHSAA District 6 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3385,9,5,552,Clearwater Central Catholic,Clearwater,Marauders,2A,FHSAA District 6 (2A),Gold,Scarlet,#FFD700,#CC0022,TRUE
+3386,9,5,552,Lakewood,St. Petersburg,Spartans,2A,FHSAA District 6 (2A),Gold,Black,#FFD700,#000000,TRUE
+3387,9,5,552,Tampa Catholic,Tampa,Crusaders,2A,FHSAA District 6 (2A),Green,White,#00843D,#FFFFFF,TRUE
+3388,9,5,553,Cardinal Newman,West Palm Beach,Crusaders,2A,FHSAA District 7 (2A),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+3389,9,5,553,Chaminade-Madonna,Hollywood,Lions,2A,FHSAA District 7 (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3390,9,5,553,St. Andrews,Boca Raton,Scots,2A,FHSAA District 7 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+3391,9,5,554,Miami Carol City,MIAMI GARDENS,Chiefs,2A,FHSAA District 8 (2A),Orange,Black,#F56600,#000000,TRUE
+3392,9,5,554,Miami Edison,Miami,Red Raiders,2A,FHSAA District 8 (2A),Red,Black,#C8102E,#000000,TRUE
+3393,9,5,554,Washington,Miami,Tornadoes,2A,FHSAA District 8 (2A),Orange,Black,#F56600,#000000,TRUE
+3394,9,5,555,Gulliver Prep,Miami,Raiders,2A,FHSAA District 9 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3395,9,5,555,Immaculata-La Salle,Miami,Royal Lions,2A,FHSAA District 9 (2A),Gold,Forest Green,#FFD700,#006341,TRUE
+3396,9,5,555,Ransom Everglades,Miami,Raiders,2A,FHSAA District 9 (2A),Dark Green,Carolina Blue,#006341,#7BAFD4,TRUE
+3397,9,5,556,Miami Killian,Miami,Cougars,2A,FHSAA District 10 (2A),Gold,Green,#FFD700,#00843D,TRUE
+3398,9,5,556,Somerset Charter,Homestead,Stallions,2A,FHSAA District 10 (2A),Light Blue,Silver,#ADD8E6,#C0C0C0,TRUE
+3399,9,5,556,Westminster Christian,Palmetto Bay,Warriors,2A,FHSAA District 10 (2A),Green,White,#00843D,#FFFFFF,TRUE
+3400,9,6,557,Baker,Baker,Gators,1A,FHSAA District 1 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+3401,9,6,557,Blountstown,Blountstown,Tigers,1A,FHSAA District 1 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+3402,9,6,557,Holmes County,Bonifay,Blue Devils,1A,FHSAA District 1 (1A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3403,9,6,557,Northview,Bratt,Chiefs,1A,FHSAA District 1 (1A),Garnet,Gold,#73000A,#FFD700,TRUE
+3404,9,6,557,Port St. Joe,Port St. Joe,Sharks,1A,FHSAA District 1 (1A),Gold,Purple,#FFD700,#582C83,TRUE
+3405,9,6,558,Chipley,Chipley,Tigers,1A,FHSAA District 2 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+3406,9,6,558,Famu,Tallahassee,Baby Rattlers,1A,FHSAA District 2 (1A),Green,Orange,#00843D,#F56600,TRUE
+3407,9,6,558,Marianna,Marianna,Bulldogs,1A,FHSAA District 2 (1A),Gold,Purple,#FFD700,#582C83,TRUE
+3408,9,6,558,North Florida Christian,Tallahassee,Eagles,1A,FHSAA District 2 (1A),Red,Black,#C8102E,#000000,TRUE
+3409,9,6,559,Fort White,Fort White,Indians,1A,FHSAA District 3 (1A),Red,Black,#C8102E,#000000,TRUE
+3410,9,6,559,Madison County,Madison,Cowboys,1A,FHSAA District 3 (1A),Maroon,Silver,#800000,#C0C0C0,TRUE
+3411,9,6,559,Taylor County,Perry,Bulldogs,1A,FHSAA District 3 (1A),Blue,Orange,#003DA5,#F56600,TRUE
+3412,9,6,560,Chiefland,Chiefland,Indians,1A,FHSAA District 4 (1A),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+3413,9,6,560,Hawthorne,Hawthorne,Hornets,1A,FHSAA District 4 (1A),Orange,Black,#F56600,#000000,TRUE
+3414,9,6,560,Williston,Williston,Red Devils,1A,FHSAA District 4 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+3415,9,6,561,Impact Christian,Jacksonville,Lions,1A,FHSAA District 5 (1A),Royal Blue,Black,#0D2D9E,#0D1D31,TRUE
+3416,9,6,561,Trinity Christian,Jacksonville,Conquerors,1A,FHSAA District 5 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3417,9,6,561,University Christian,Jacksonville,Fightin' Christians,1A,FHSAA District 5 (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3418,9,6,562,Father Lopez,Daytona Beach,Green Wave,1A,FHSAA District 6 (1A),Green,White,#00843D,#FFFFFF,TRUE
+3419,9,6,562,Melbourne Central Catholic,Melbourne,Hustlers,1A,FHSAA District 6 (1A),Forest Green,Gold,#006341,#FFD700,TRUE
+3420,9,6,562,Wildwood,Wildwood,Wildcats,1A,FHSAA District 6 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3421,9,6,563,Fort Meade,Fort Meade,Miners,1A,FHSAA District 7 (1A),Gold,Black,#FFD700,#000000,TRUE
+3422,9,6,563,Lakeland Christian,Lakeland,Vikings,1A,FHSAA District 7 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3423,9,6,563,McLaughlin,Lake Wales,Phoenix,1A,FHSAA District 7 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+3424,9,6,563,Moore Haven,Moore Haven,Terriers,1A,FHSAA District 7 (1A),Gold,Black,#FFD700,#000000,TRUE
+3425,9,6,563,Victory Christian,Lakeland,Storm,1A,FHSAA District 7 (1A),Red,Black,#C8102E,#000000,TRUE
+3426,9,6,564,Carrollwood,Tampa,Patriots,1A,FHSAA District 8 (1A),Red,Black,#C8102E,#000000,TRUE
+3427,9,6,564,St. Petersburg Catholic,St. Petersburg,Barons,1A,FHSAA District 8 (1A),Gold,Black,#FFD700,#000000,TRUE
+3428,9,6,564,Zephyrhills Christian,Zephyrhills,Warriors,1A,FHSAA District 8 (1A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3429,9,6,565,Community School,Naples,Seahawks,1A,FHSAA District 9 (1A),Royal Blue,Black,#0033A0,#000000,TRUE
+3430,9,6,565,First Baptist,Naples,Lions,1A,FHSAA District 9 (1A),Maroon,Gray,#800000,#808080,TRUE
+3431,9,6,565,St. John Neumann,Naples,Celtics,1A,FHSAA District 9 (1A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+3432,9,6,566,Benjamin,Palm Beach Gardens,Buccaneers,1A,FHSAA District 10 (1A),Navy Blue,Orange,#002D62,#F56600,TRUE
+3433,9,6,566,John Carroll,Fort Pierce,Rams,1A,FHSAA District 10 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+3434,9,6,566,Pahokee,Pahokee,Blue Devils,1A,FHSAA District 10 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3435,9,6,566,Somerset Prep,North Lauderdale,Hurricanes,1A,FHSAA District 10 (1A),Royal Blue,University Gold,#0033A0,#FFB81C,TRUE
+3436,9,6,567,BridgePrep Village Green,Miami,Bull Dog,1A,FHSAA District 11 (1A),Purple,White,#323581,#ECEBF3,TRUE
+3437,9,6,567,True North,Miami,Titans,1A,FHSAA District 11 (1A),Purple,White,#582C83,#FFFFFF,TRUE
+3438,9,6,568,Archbishop Carroll,Miami,Bulldogs,1A,FHSAA District 12 (1A),Royal Blue,Silver,#0020C2,#CCCCCC,TRUE
+3439,9,6,568,Palmer Trinity,Palmetto Bay,Falcons,1A,FHSAA District 12 (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3440,9,7,569,Lake Worth,Lake Worth,Trojans,Independent,FHSAA Independent (Independent),Maroon,Silver,#800000,#C0C0C0,TRUE
+3441,9,7,569,Northside Christian,St. Petersburg,Mustangs,Independent,FHSAA Independent (Independent),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3442,9,8,570,Atlantic,Port Orange,Sharks,Independent-A,FHSAA North (Independent-A),Teal,Black,#008C95,#000000,TRUE
+3443,9,8,570,Colonial,Orlando,Grenadiers,Independent-A,FHSAA North (Independent-A),Red,Black,#C8102E,#000000,TRUE
+3444,9,8,570,Cypress Creek,Orlando,Bears,Independent-A,FHSAA North (Independent-A),Maroon,Black,#800000,#000000,TRUE
+3445,9,8,570,Englewood,Jacksonville,Rams,Independent-A,FHSAA North (Independent-A),Gold,Black,#FFD700,#000000,TRUE
+3446,9,8,570,Freedom,Orlando,Patriots,Independent-A,FHSAA North (Independent-A),Blue,Red,#003DA5,#C8102E,TRUE
+3447,9,8,570,Innovation,Orlando,Bulls,Independent-A,FHSAA North (Independent-A),Crimson,Black,#9E1B32,#000000,TRUE
+3448,9,8,570,Lake Buena Vista,Orlando,Vipers,Independent-A,FHSAA North (Independent-A),Carolina Blue,Scarlet,#7BAFD4,#CC0022,TRUE
+3449,9,8,570,Oak Ridge,Orlando,Pioneers,Independent-A,FHSAA North (Independent-A),Green,Gold,#228B22,#FFD700,TRUE
+3450,9,8,570,Pine Ridge,Deltona,Panthers,Independent-A,FHSAA North (Independent-A),Teal,Black,#008C95,#000000,TRUE
+3451,9,8,570,South Marion,Ocala,Bears,Independent-A,FHSAA North (Independent-A),Navy Blue,Orange,#0C233F,#EF4C23,TRUE
+3452,9,8,570,Umatilla,Umatilla,Bulldogs,Independent-A,FHSAA North (Independent-A),Orange,Black,#F56600,#000000,TRUE
+3453,9,8,570,University,Orlando,Cougars,Independent-A,FHSAA North (Independent-A),Vegas Gold,Navy Blue,#C5B358,#002D62,TRUE
+3454,9,8,570,Windermere,Windermere,Wolverines,Independent-A,FHSAA North (Independent-A),Navy Blue,Poison Green,#002D62,#64FF00,TRUE
+3455,9,8,571,Belen Jesuit,Miami,Wolverines,Independent-A,FHSAA South (Independent-A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3456,9,8,571,Bonita Springs,Bonita Springs,Bull Shark,Independent-A,FHSAA South (Independent-A),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+3457,9,8,571,Cooper City,Cooper City,Cowboys,Independent-A,FHSAA South (Independent-A),Red,Black,#C8102E,#000000,TRUE
+3458,9,8,571,Coral Springs,Coral Springs,Colts,Independent-A,FHSAA South (Independent-A),Green,Blue,#00843D,#003DA5,TRUE
+3459,9,8,571,Forest Hill,West Palm Beach,Falcons,Independent-A,FHSAA South (Independent-A),Red,White,#C8102E,#FFFFFF,TRUE
+3460,9,8,571,Fort Lauderdale,Fort Lauderdale,Flying L's,Independent-A,FHSAA South (Independent-A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3461,9,8,571,Gateway,Fort Myers,Eagles,Independent-A,FHSAA South (Independent-A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3462,9,8,571,Hallandale,Hallandale,Chargers,Independent-A,FHSAA South (Independent-A),Maroon,Gold,#800000,#FFD700,TRUE
+3463,9,8,571,Hollywood Hills,Hollywood,Spartans,Independent-A,FHSAA South (Independent-A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+3464,9,8,571,Ida Baker,Cape Coral,Bulldogs,Independent-A,FHSAA South (Independent-A),Royal Blue,Black,#0033A0,#000000,TRUE
+3465,9,8,571,John I. Leonard,Greenacres,Lancers,Independent-A,FHSAA South (Independent-A),Orange,Black,#F56600,#000000,TRUE
+3466,9,8,571,Oasis,Cape Coral,Sharks,Independent-A,FHSAA South (Independent-A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3467,9,8,571,Palmetto Ridge,Naples,Bears,Independent-A,FHSAA South (Independent-A),Forest Green,Black,#006341,#000000,TRUE
+3468,9,8,571,Pembroke Pines Charter,Pembroke Pines,Jaguars,Independent-A,FHSAA South (Independent-A),Maroon,Black,#800000,#000000,TRUE
+3469,9,8,571,Pompano Beach,Pompano Beach,Golden Tornadoes,Independent-A,FHSAA South (Independent-A),Gold,Navy Blue,#FFD700,#002D62,TRUE
+3470,9,8,571,Somerset Academy,Pembroke Pines,Panthers,Independent-A,FHSAA South (Independent-A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+3471,9,8,571,South Broward,Hollywood,Bulldogs,Independent-A,FHSAA South (Independent-A),Red,Gold,#C8102E,#FFD700,TRUE
+3472,9,8,571,Stoneman Douglas,Parkland,Eagles,Independent-A,FHSAA South (Independent-A),Maroon,Silver,#800000,#C0C0C0,TRUE
+3473,9,8,571,Suncoast,Riviera Beach,Chargers,Independent-A,FHSAA South (Independent-A),Gold,Green,#FFD700,#00843D,TRUE
+3474,9,8,571,Taravella,Coral Springs,Trojans,Independent-A,FHSAA South (Independent-A),Gray,Navy Blue,#808080,#002D62,TRUE
+3475,9,9,572,Bozeman,Panama City,Bucks,Independent-B,FHSAA North (Independent-B),Blue,Red,#003DA5,#C8102E,TRUE
+3476,9,9,572,Central,Milton,Jaguars,Independent-B,FHSAA North (Independent-B),Gray,Navy Blue,#808080,#002D62,TRUE
+3477,9,9,572,Geneva,Casselberry,Knights,Independent-B,FHSAA North (Independent-B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3478,9,9,572,Graceville,Graceville,Tigers,Independent-B,FHSAA North (Independent-B),Orange,Black,#F56600,#000000,TRUE
+3479,9,9,572,Halifax Academy,Daytona Beach,Knights,Independent-B,FHSAA North (Independent-B),Gold,Black,#FFD700,#000000,TRUE
+3480,9,9,572,Hamilton County,Jasper,Trojans,Independent-B,FHSAA North (Independent-B),Red,White,#C8102E,#FFFFFF,TRUE
+3481,9,9,572,Hilliard,Hilliard,Flashes,Independent-B,FHSAA North (Independent-B),Red,White,#C8102E,#FFFFFF,TRUE
+3482,9,9,572,Jay,Jay,Royals,Independent-B,FHSAA North (Independent-B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3483,9,9,572,Master's Academy,Oviedo,Eagles,Independent-B,FHSAA North (Independent-B),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3484,9,9,572,Mount Dora Christian,Mount Dora,Bulldogs,Independent-B,FHSAA North (Independent-B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3485,9,9,572,Oak Hall,Gainesville,Eagles,Independent-B,FHSAA North (Independent-B),Burgundy,Gold,#800020,#FFD700,TRUE
+3486,9,9,572,P. K. Yonge,Gainesville,Blue Wave,Independent-B,FHSAA North (Independent-B),Blue,White,#003DA5,#FFFFFF,TRUE
+3487,9,9,572,Providence,Jacksonville,Stallions,Independent-B,FHSAA North (Independent-B),Gold,Black,#FFD700,#000000,TRUE
+3488,9,9,572,Trinity Preparatory,Winter Park,Saints,Independent-B,FHSAA North (Independent-B),Blue,Gold,#003DA5,#FFD700,TRUE
+3489,9,9,572,Wewahitchka,Wewahitchka,Gators,Independent-B,FHSAA North (Independent-B),Red,White,#C8102E,#FFFFFF,TRUE
+3490,9,9,573,All Saints',Winter Haven,Saints,Independent-B,FHSAA South (Independent-B),Navy Blue,Red,#002D62,#C8102E,TRUE
+3491,9,9,573,Babcock,Babcock Ranch,Trailblazer,Independent-B,FHSAA South (Independent-B),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+3492,9,9,573,Bishop McLaughlin,Spring Hill,Hurricanes,Independent-B,FHSAA South (Independent-B),Blue,Gold,#003DA5,#FFD700,TRUE
+3493,9,9,573,Canterbury,Fort Myers,Cougars,Independent-B,FHSAA South (Independent-B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3494,9,9,573,Central Florida Christian,Orlando,Eagles,Independent-B,FHSAA South (Independent-B),Green,Yellow,#00843D,#FFCD00,TRUE
+3495,9,9,573,Evangelical Christian,Fort Myers,Sentinels,Independent-B,FHSAA South (Independent-B),Red,White,#C8102E,#FFFFFF,TRUE
+3496,9,9,573,Foundation Academy,Winter Garden,Lions,Independent-B,FHSAA South (Independent-B),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3497,9,9,573,Holy Trinity,Melbourne,Tigers,Independent-B,FHSAA South (Independent-B),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3498,9,9,573,Lake Highland Prep,Orlando,Highlanders,Independent-B,FHSAA South (Independent-B),Red,White,#C8102E,#FFFFFF,TRUE
+3499,9,9,573,Marathon,Marathon,Dolphins,Independent-B,FHSAA South (Independent-B),Blue,Gold,#003DA5,#FFD700,TRUE
+3500,9,9,573,Marco Island Academy,Marco Island,Manta Rays,Independent-B,FHSAA South (Independent-B),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+3501,9,9,573,Orangewood Christian,Maitland,Rams,Independent-B,FHSAA South (Independent-B),Red,Gold,#C8102E,#FFD700,TRUE
+3502,9,9,573,Pine Crest,Fort Lauderdale,Panthers,Independent-B,FHSAA South (Independent-B),Forest Green,White,#006341,#FFFFFF,TRUE
+3503,9,9,573,Santa Fe Catholic,Lakeland,Crimson Hawks,Independent-B,FHSAA South (Independent-B),Crimson,Gray,#9E1B32,#808080,TRUE
+3504,9,9,573,Southwest Florida Christian,Fort Myers,King's,Independent-B,FHSAA South (Independent-B),Gold,Navy Blue,#FFD700,#002D62,TRUE
+3505,9,9,573,St. John Paul II,Boca Raton,Eagles,Independent-B,FHSAA South (Independent-B),Blue,Gold,#003DA5,#FFD700,TRUE
+3506,9,9,573,Windermere Prep,Windermere,Lakers,Independent-B,FHSAA South (Independent-B),Navy Blue,Red,#002D62,#C8102E,TRUE
+3507,9,10,574,Aucilla Christian,Monticello,Warriors,SSAA-11-Man,SSAA North (SSAA-11-Man),Blue,Gold,#003DA5,#FFD700,TRUE
+3508,9,10,574,Bishop Snyder,Jacksonville,Cardinals,SSAA-11-Man,SSAA North (SSAA-11-Man),Scarlet,Black,#FF0000,#000000,TRUE
+3509,9,10,574,Christ's Church Academy,Jacksonville,Eagles,SSAA-11-Man,SSAA North (SSAA-11-Man),Maroon,Orange,#800000,#F56600,TRUE
+3510,9,10,574,Cornerstone Classical Academy,Jacksonville,Spartans,SSAA-11-Man,SSAA North (SSAA-11-Man),Blue,Green,#003DA5,#00843D,TRUE
+3511,9,10,574,Duval Charter,Jacksonville,Panthers,SSAA-11-Man,SSAA North (SSAA-11-Man),Black,Silver,#000000,#C0C0C0,TRUE
+3512,9,10,574,Eagle's View,Jacksonville,Warriors,SSAA-11-Man,SSAA North (SSAA-11-Man),Green,Black,#00843D,#000000,TRUE
+3513,9,10,574,Episcopal School of Jacksonville,Jacksonville,Eagles,SSAA-11-Man,SSAA North (SSAA-11-Man),Maroon,Old Gold,#800000,#CFB53B,TRUE
+3514,9,10,574,First Coast Christian,Jacksonville,Knights,SSAA-11-Man,SSAA North (SSAA-11-Man),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3515,9,10,574,Harvest Community,Jacksonville,Warriors,SSAA-11-Man,SSAA North (SSAA-11-Man),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+3516,9,10,574,Keswick Christian,St. Petersburg,Crusaders,SSAA-11-Man,SSAA North (SSAA-11-Man),Forest Green,White,#006341,#FFFFFF,TRUE
+3517,9,10,574,Legacy Charter,Ocoee,Eagles,SSAA-11-Man,SSAA North (SSAA-11-Man),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3518,9,10,574,Maclay,Tallahassee,Marauders,SSAA-11-Man,SSAA North (SSAA-11-Man),Blue,White,#003DA5,#FFFFFF,TRUE
+3519,9,10,574,Old Plank Christian Academy,Jacksonville,Defenders,SSAA-11-Man,SSAA North (SSAA-11-Man),Maroon,Gray,#800000,#808080,TRUE
+3520,9,10,574,Rocky Bayou Christian,Niceville,Knights,SSAA-11-Man,SSAA North (SSAA-11-Man),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3521,9,10,574,Seffner Christian,Seffner,Crusaders,SSAA-11-Man,SSAA North (SSAA-11-Man),Maroon,Gray,#800000,#808080,TRUE
+3522,9,10,574,Seven Rivers Christian,Lecanto,Warriors,SSAA-11-Man,SSAA North (SSAA-11-Man),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+3523,9,10,574,St. Joseph Academy,St. Augustine,Flashes,SSAA-11-Man,SSAA North (SSAA-11-Man),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+3524,9,10,575,Boca Raton Christian,Boca Raton,Blazers,SSAA-11-Man,SSAA South (SSAA-11-Man),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+3525,9,10,575,Cambridge Christian,Tampa,Lancers,SSAA-11-Man,SSAA South (SSAA-11-Man),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3526,9,10,575,Florida Christian,Miami,Patriots,SSAA-11-Man,SSAA South (SSAA-11-Man),Blue,Red,#003DA5,#C8102E,TRUE
+3527,9,10,575,Gateway Charter,Fort Myers,Griffins,SSAA-11-Man,SSAA South (SSAA-11-Man),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3528,9,10,575,Glades Day,Belle Glade,Gators,SSAA-11-Man,SSAA South (SSAA-11-Man),Green,Gold,#00843D,#FFD700,TRUE
+3529,9,10,575,Indian Rocks Christian,Largo,Eagles,SSAA-11-Man,SSAA South (SSAA-11-Man),Blue,Red,#003DA5,#C8102E,TRUE
+3530,9,10,575,Inlet Grove,Riviera Beach,Hurricanes,SSAA-11-Man,SSAA South (SSAA-11-Man),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3531,9,10,575,Jupiter Christian,Jupiter,Eagles,SSAA-11-Man,SSAA South (SSAA-11-Man),Red,Black,#C8102E,#000000,TRUE
+3532,9,10,575,Master's Academy,Vero Beach,Patriots,SSAA-11-Man,SSAA South (SSAA-11-Man),Navy Blue,Burgundy,#002D62,#800020,TRUE
+3533,9,10,575,Monsignor Pace,Miami,Spartans,SSAA-11-Man,SSAA South (SSAA-11-Man),Red,Gold,#C8102E,#FFD700,TRUE
+3534,9,10,575,NSU University,Fort Lauderdale,Sharks,SSAA-11-Man,SSAA South (SSAA-11-Man),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3535,9,10,575,Out-of-Door Academy,Sarasota,Thunder,SSAA-11-Man,SSAA South (SSAA-11-Man),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3536,9,10,575,Oxbridge Academy,West Palm Beach,ThunderWolves,SSAA-11-Man,SSAA South (SSAA-11-Man),Navy Blue,Red,#002D62,#C8102E,TRUE
+3537,9,10,575,Saint Stephen's Episcopal,Bradenton,Falcons,SSAA-11-Man,SSAA South (SSAA-11-Man),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+3538,9,10,575,Sarasota Christian,Sarasota,Blazers,SSAA-11-Man,SSAA South (SSAA-11-Man),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3539,9,10,575,St. Edward's,Vero Beach,Pirates,SSAA-11-Man,SSAA South (SSAA-11-Man),Blue,White,#003DA5,#FFFFFF,TRUE
+3540,9,10,575,Tradition Prep,Port St. Lucie,Pirates,SSAA-11-Man,SSAA South (SSAA-11-Man),Blue,Gold,#003DA5,#FFD700,TRUE
+3541,9,10,575,Westminster Academy,Fort Lauderdale,Lions,SSAA-11-Man,SSAA South (SSAA-11-Man),Navy Blue,Red,#002D62,#C8102E,TRUE
+3542,9,11,576,Bell,Bell,Bulldogs,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Purple,Gold,#582C83,#FFD700,TRUE
+3543,9,11,576,Branford,Branford,Buccaneers,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Orange,Blue,#F56600,#003DA5,TRUE
+3544,9,11,576,Bronson,Bronson,Eagles,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Orange,Blue,#F56600,#003DA5,TRUE
+3545,9,11,576,Cottondale,Cottondale,Hornets,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Orange,Blue,#F56600,#003DA5,TRUE
+3546,9,11,576,Crescent City,Crescent City,Raiders,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Maroon,Maize,#800000,#FFCB05,TRUE
+3547,9,11,576,Dixie County,Cross City,Bears,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Red,White,#C8102E,#FFFFFF,TRUE
+3548,9,11,576,Fernandina Beach,Fernandina Beach,Fighting Pirates,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Blue,Gold,#003DA5,#FFD700,TRUE
+3549,9,11,576,Franklin County,Eastpoint,Seahawks,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Crimson,Black,#9E1B32,#000000,TRUE
+3550,9,11,576,Interlachen,Interlachen,Rams,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3551,9,11,576,Keystone Heights,Keystone Heights,Indians,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3552,9,11,576,Lafayette,Mayo,Hornets,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Red,White,#C8102E,#FFFFFF,TRUE
+3553,9,11,576,Liberty County,Bristol,Bulldogs,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Garnet,Gold,#73000A,#FFD700,TRUE
+3554,9,11,576,Paxon,Jacksonville,Golden Eagles,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3555,9,11,576,Sneads,Sneads,Pirates,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3556,9,11,576,Stanton,Jacksonville,Blue Devils,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3557,9,11,576,Trenton,Trenton,Tigers,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Orange,Black,#F56600,#000000,TRUE
+3558,9,11,576,Union County,Lake Butler,Fighting Tigers,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Purple,Gold,#582C83,#FFD700,TRUE
+3559,9,11,576,Vernon,Vernon,Jackets,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Orange,Blue,#F56600,#003DA5,TRUE
+3560,9,11,576,West Nassau,Callahan,Warriors,SSAA-Atlantic,SSAA North (SSAA-Atlantic),Cardinal,Gold,#9D2235,#FFD700,TRUE
+3561,9,11,577,American Heritage,Delray Beach,Stallions,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3562,9,11,577,Avon Park,Avon Park,Red Devils,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Red,White,#C8102E,#FFFFFF,TRUE
+3563,9,11,577,Bayside,Palm Bay,Bears,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Teal,Black,#008C95,#000000,TRUE
+3564,9,11,577,Calvary Christian,Fort Lauderdale,Eagles,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3565,9,11,577,Clewiston,Clewiston,Tigers,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Blue,Gold,#003DA5,#FFD700,TRUE
+3566,9,11,577,Cocoa Beach,Cocoa Beach,Minutemen,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Red,Blue,#C8102E,#003DA5,TRUE
+3567,9,11,577,Coral Shores,Tavernier,Hurricanes,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Green,Gold,#00843D,#FFD700,TRUE
+3568,9,11,577,Coral Springs Charter,Coral Springs,Panthers,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+3569,9,11,577,DeSoto County,Arcadia,Bulldogs,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Blue,White,#003DA5,#FFFFFF,TRUE
+3570,9,11,577,Frostproof,Frostproof,Bulldogs,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Red,White,#C8102E,#FFFFFF,TRUE
+3571,9,11,577,Hardee,Wauchula,Wildcats,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Orange,Royal Blue,#FF7F00,#0020C2,TRUE
+3572,9,11,577,King's Academy,West Palm Beach,Lions,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Red,Blue,#C8102E,#003DA5,TRUE
+3573,9,11,577,LaBelle,LaBelle,Cowboys,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Red,White,#C8102E,#FFFFFF,TRUE
+3574,9,11,577,Lake Placid,Lake Placid,Dragons,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Kelly Green,White,#00843D,#FFFFFF,TRUE
+3575,9,11,577,Lemon Bay,Englewood,Manta Rays,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Navy Blue,Orange,#002D62,#F56600,TRUE
+3576,9,11,577,North Broward Prep,Coconut Creek,Eagles,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Navy Blue,Tan,#052953,#A8986D,TRUE
+3577,9,11,577,Okeechobee,Okeechobee,Brahmans,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Purple,Old Gold,#582C83,#CFB53B,TRUE
+3578,9,11,577,Satellite,Satellite Beach,Scorpions,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+3579,9,11,577,Somerset Canyons,Boynton Beach,Cougars,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Blue,White,#003DA5,#FFFFFF,TRUE
+3580,9,11,577,Space Coast,Cocoa,Vipers,SSAA-Atlantic,SSAA South (SSAA-Atlantic),Purple,Black,#582C83,#000000,TRUE
+3581,9,12,578,Joshua Christian,Jacksonville,Eagles,SSIA-11-Man,SSIA SSIA (SSIA-11-Man),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3582,9,12,578,NextGen Prep,Pompano Beach,Lions,SSIA-11-Man,SSIA SSIA (SSIA-11-Man),Gold,Black,#FFD700,#000000,TRUE
+3583,9,12,578,North Florida Educational,Jacksonville,Eagles,SSIA-11-Man,SSIA SSIA (SSIA-11-Man),Red,White,#C8102E,#FFFFFF,TRUE
+3584,9,12,578,SFA Academy,Dover,Rams,SSIA-11-Man,SSIA SSIA (SSIA-11-Man),Blue,Gold,#003DA5,#FFD700,TRUE
+3585,9,13,579,Braddock,Miami,Bulldogs,Independent-11-Man,Independent Independent (Independent-11-Man),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3586,9,13,579,Coral Reef,Miami,Barracudas,Independent-11-Man,Independent Independent (Independent-11-Man),Teal,Black,#008C95,#000000,TRUE
+3587,9,13,579,Cornerstone Charter,Belle Isle,Ducks,Independent-11-Man,Independent Independent (Independent-11-Man),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+3588,9,13,579,Dr. Krop,Miami,Lightning,Independent-11-Man,Independent Independent (Independent-11-Man),Purple,Black,#582C83,#000000,TRUE
+3589,9,13,579,Faith Christian,Orlando,Lions,Independent-11-Man,Independent Independent (Independent-11-Man),Maroon,Black,#800000,#000000,TRUE
+3590,9,13,579,Ferguson,Miami,Falcons,Independent-11-Man,Independent Independent (Independent-11-Man),Black,Silver,#000000,#C0C0C0,TRUE
+3591,9,13,579,Hialeah Gardens,Hialeah Gardens,Gladiators,Independent-11-Man,Independent Independent (Independent-11-Man),Forest Green,Black,#355E3B,#000000,TRUE
+3592,9,13,579,Hialeah-Miami Lakes,Hialeah,Trojans,Independent-11-Man,Independent Independent (Independent-11-Man),Royal Blue,Orange,#0033A0,#F56600,TRUE
+3593,9,13,579,IMG Academy,Bradenton,Ascenders,Independent-11-Man,Independent Independent (Independent-11-Man),Blue,White,#003DA5,#FFFFFF,TRUE
+3594,9,13,579,Miami Beach,Miami Beach,Hi-Tides,Independent-11-Man,Independent Independent (Independent-11-Man),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+3595,9,13,579,Miami Coral Park,Miami,Rams,Independent-11-Man,Independent Independent (Independent-11-Man),Gold,Navy Blue,#FFD700,#002D62,TRUE
+3596,9,13,579,Miami Sunset,Miami,Knights,Independent-11-Man,Independent Independent (Independent-11-Man),Gold,Black,#FFD700,#000000,TRUE
+3597,9,13,579,Nova Lakes,St Cloud,Rattlers,Independent-11-Man,Independent Independent (Independent-11-Man),Black,Gray,#000000,#808080,TRUE
+3598,9,13,579,Palm Beach Christian Prep,Greenacres,Saints,Independent-11-Man,Independent Independent (Independent-11-Man),Red,White,#C8102E,#FFFFFF,TRUE
+3599,9,13,579,Parkridge Christian,Coral Springs,Panthers,Independent-11-Man,Independent Independent (Independent-11-Man),Orange,Royal Blue,#F56600,#0033A0,TRUE
+3600,9,13,579,Reagan,Doral,Bison,Independent-11-Man,Independent Independent (Independent-11-Man),Orange,Gold,#FF1A00,#FFD700,TRUE
+3601,9,13,579,SmartEn Sports Academy,Miami,Goats,Independent-11-Man,Independent Independent (Independent-11-Man),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3602,9,13,579,South Miami,Miami,Cobras,Independent-11-Man,Independent Independent (Independent-11-Man),Brown,Orange,#5C4033,#F56600,TRUE
+3603,9,13,579,Taylor,Pierson,Wildcats,Independent-11-Man,Independent Independent (Independent-11-Man),Blue,Red,#003DA5,#C8102E,TRUE
+3604,9,13,579,Varela,Miami,Vipers,Independent-11-Man,Independent Independent (Independent-11-Man),Forest Green,Black,#006341,#000000,TRUE
+3605,9,13,579,West Oaks Academy,Orlando,Flame,Independent-11-Man,Independent Independent (Independent-11-Man),Maroon,White,#800000,#FFFFFF,TRUE
+3606,9,13,579,Young Kids In Motion,Jacksonville,Ravens,Independent-11-Man,Independent Independent (Independent-11-Man),Royal Blue,Black,#0033A0,#000000,TRUE
+3607,9,13,579,Zarephath Academy,Jacksonville,Eagles,Independent-11-Man,Independent Independent (Independent-11-Man),Blue,Black,#003DA5,#000000,TRUE

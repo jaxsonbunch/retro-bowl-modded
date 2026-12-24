@@ -1,0 +1,123 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12489,27,1,2902,Bellevue East,Bellevue,Chieftains,A,NSAA Statewide (A),Purple,White,#582C83,#FFFFFF,TRUE
+12490,27,1,2902,Bellevue West,Bellevue,Thunderbirds,A,NSAA Statewide (A),Purple,Gold,#582C83,#FFD700,TRUE
+12491,27,1,2902,Bennington,Bennington,Badgers,A,NSAA Statewide (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12492,27,1,2902,Benson,Omaha,Mighty Bunnies,A,NSAA Statewide (A),Green,White,#00843D,#FFFFFF,TRUE
+12493,27,1,2902,Bryan,Omaha,Bears,A,NSAA Statewide (A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+12494,27,1,2902,Buena Vista,Omaha,Bison,A,NSAA Statewide (A),Scarlet,White,#E62117,#FFFFFF,TRUE
+12495,27,1,2902,Burke,Omaha,Bulldogs,A,NSAA Statewide (A),Old Gold,Black,#CFB53B,#000000,TRUE
+12496,27,1,2902,Columbus,Columbus,Discoverers,A,NSAA Statewide (A),Maroon,White,#800000,#FFFFFF,TRUE
+12497,27,1,2902,Creighton Prep,Omaha,Bluejay,A,NSAA Statewide (A),Blue,White,#003DA5,#FFFFFF,TRUE
+12498,27,1,2902,Elkhorn North,Elkhorn,Wolves,A,NSAA Statewide (A),Scarlet,White,#E62117,#FFFFFF,TRUE
+12499,27,1,2902,Elkhorn South,Omaha,Storm,A,NSAA Statewide (A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12500,27,1,2902,Fremont,Fremont,Tigers,A,NSAA Statewide (A),Gold,Black,#FFD700,#000000,TRUE
+12501,27,1,2902,Grand Island,Grand Island,Islanders,A,NSAA Statewide (A),Purple,Gold,#582C83,#FFD700,TRUE
+12502,27,1,2902,Kearney,Kearney,Bearcats,A,NSAA Statewide (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12503,27,1,2902,Lincoln East,Lincoln,Spartans,A,NSAA Statewide (A),Blue,White,#003DA5,#FFFFFF,TRUE
+12504,27,1,2902,Lincoln High,Lincoln,Links,A,NSAA Statewide (A),Red,Black,#C8102E,#000000,TRUE
+12505,27,1,2902,Lincoln North Star,Lincoln,Navigators,A,NSAA Statewide (A),Navy Blue,Maroon,#002D62,#800000,TRUE
+12506,27,1,2902,Lincoln Northeast,Lincoln,Rockets,A,NSAA Statewide (A),Black,White,#000000,#FFFFFF,TRUE
+12507,27,1,2902,Lincoln Northwest,Lincoln,Falcons,A,NSAA Statewide (A),Purple,Silver,#582C83,#C0C0C0,TRUE
+12508,27,1,2902,Lincoln Southeast,Lincoln,Knights,A,NSAA Statewide (A),Vegas Gold,Black,#C5B358,#000000,TRUE
+12509,27,1,2902,Lincoln Southwest,Lincoln,Silver Hawks,A,NSAA Statewide (A),Forest Green,Silver,#006341,#C0C0C0,TRUE
+12510,27,1,2902,Millard North,Omaha,Mustangs,A,NSAA Statewide (A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+12511,27,1,2902,Millard South,Omaha,Patriots,A,NSAA Statewide (A),Red,White,#C8102E,#FFFFFF,TRUE
+12512,27,1,2902,Millard West,Omaha,Wildcats,A,NSAA Statewide (A),Forest Green,Black,#006341,#000000,TRUE
+12513,27,1,2902,Norfolk,Norfolk,Panthers,A,NSAA Statewide (A),Maroon,White,#800000,#FFFFFF,TRUE
+12514,27,1,2902,North Platte,North Platte,Bulldogs,A,NSAA Statewide (A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12515,27,1,2902,Omaha Central,Omaha,Eagles,A,NSAA Statewide (A),Purple,White,#582C83,#FFFFFF,TRUE
+12516,27,1,2902,Omaha North,Omaha,Vikings,A,NSAA Statewide (A),Blue,Gold,#003DA5,#FFD700,TRUE
+12517,27,1,2902,Omaha Northwest,Omaha,Huskies,A,NSAA Statewide (A),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+12518,27,1,2902,Omaha South,Omaha,Packers,A,NSAA Statewide (A),Red,White,#C8102E,#FFFFFF,TRUE
+12519,27,1,2902,Omaha Westside,Omaha,Warriors,A,NSAA Statewide (A),Red,Black,#C8102E,#000000,TRUE
+12520,27,1,2902,Papillion-LaVista,Papillion,Monarchs,A,NSAA Statewide (A),Maroon,White,#800000,#FFFFFF,TRUE
+12521,27,1,2902,Papillion-LaVista South,Papillion,Titans,A,NSAA Statewide (A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+12522,27,1,2902,South Sioux City,South Sioux City,Cardinals,A,NSAA Statewide (A),Red,White,#C8102E,#FFFFFF,TRUE
+12523,27,1,2902,Standing Bear,Lincoln,Grizzlies,A,NSAA Statewide (A),Gray,Columbia Blue,#808080,#9BCBEB,TRUE
+12524,27,1,2902,Westview,Omaha,Wolverines,A,NSAA Statewide (A),Orange,Royal Blue,#F56600,#0033A0,TRUE
+12525,27,2,2903,Elkhorn,Elkhorn,Antlers,B,NSAA District 1 (B),Red,White,#C8102E,#FFFFFF,TRUE
+12526,27,2,2903,Gretna East,Gretna,Griffins,B,NSAA District 1 (B),Gold,Black,#FFD700,#000000,TRUE
+12527,27,2,2903,Gross Catholic,Omaha,Cougars,B,NSAA District 1 (B),Burnt Orange,Royal Blue,#BF5700,#0033A0,TRUE
+12528,27,2,2903,Plattsmouth,Plattsmouth,Blue Devils,B,NSAA District 1 (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12529,27,2,2903,Ralston,Ralston,Rams,B,NSAA District 1 (B),Red,Columbia Blue,#C8102E,#9BCBEB,TRUE
+12530,27,2,2903,Skutt Catholic,Omaha,SkyHawks,B,NSAA District 1 (B),Kelly Green,Black,#00843D,#000000,TRUE
+12531,27,2,2904,Gretna,Gretna,Dragons,B,NSAA District 2 (B),Green,White,#00843D,#FFFFFF,TRUE
+12532,27,2,2904,Norris,Firth,Titans,B,NSAA District 2 (B),Red,White,#C8102E,#FFFFFF,TRUE
+12533,27,2,2904,Pius X,Lincoln,Thunderbolts,B,NSAA District 2 (B),Green,Gold,#00843D,#FFD700,TRUE
+12534,27,2,2904,Seward,Seward,Bluejays,B,NSAA District 2 (B),Blue,Gold,#003DA5,#FFD700,TRUE
+12535,27,2,2904,Waverly,Waverly,Vikings,B,NSAA District 2 (B),Burgundy,White,#800020,#FFFFFF,TRUE
+12536,27,2,2904,York,York,Dukes,B,NSAA District 2 (B),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+12537,27,2,2905,Aurora,Aurora,Huskies,B,NSAA District 3 (B),Red,White,#C8102E,#FFFFFF,TRUE
+12538,27,2,2905,Gering,Gering,Bulldogs,B,NSAA District 3 (B),Blue,Gold,#003DA5,#FFD700,TRUE
+12539,27,2,2905,Hastings,Hastings,Tigers,B,NSAA District 3 (B),Orange,Black,#F56600,#000000,TRUE
+12540,27,2,2905,McCook,McCook,Bison,B,NSAA District 3 (B),Red,White,#C8102E,#FFFFFF,TRUE
+12541,27,2,2905,Northwest,Grand Island,Vikings,B,NSAA District 3 (B),Gold,Black,#FFD700,#000000,TRUE
+12542,27,2,2905,Scottsbluff,Scottsbluff,Bearcats,B,NSAA District 3 (B),Red,White,#C8102E,#FFFFFF,TRUE
+12543,27,2,2906,Beatrice,Beatrice,Orangemen,B,NSAA District 4 (B),Orange,Black,#F56600,#000000,TRUE
+12544,27,2,2906,Blair,Blair,Bears,B,NSAA District 4 (B),Purple,White,#582C83,#FFFFFF,TRUE
+12545,27,2,2906,Crete,Crete,Cardinals,B,NSAA District 4 (B),Red,Blue,#C8102E,#003DA5,TRUE
+12546,27,2,2906,Lexington,Lexington,Minutemen,B,NSAA District 4 (B),Orange,Black,#F56600,#000000,TRUE
+12547,27,2,2906,Platteview,Springfield,Trojans,B,NSAA District 4 (B),Red,White,#C8102E,#FFFFFF,TRUE
+12548,27,3,2907,Boys Town,Boys Town,Cowboys,C1,NSAA District 1 (C1),Blue,White,#003DA5,#FFFFFF,TRUE
+12549,27,3,2907,Concordia,Omaha,Mustangs,C1,NSAA District 1 (C1),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12550,27,3,2907,Fort Calhoun,Fort Calhoun,Pioneers,C1,NSAA District 1 (C1),Orange,Black,#F56600,#000000,TRUE
+12551,27,3,2907,Mount Michael Benedictine,Elkhorn,Knights,C1,NSAA District 1 (C1),Red,Black,#C8102E,#000000,TRUE
+12552,27,3,2907,Roncalli Catholic,Omaha,Crimson Pride,C1,NSAA District 1 (C1),Crimson,Gold,#9E1B32,#FFD700,TRUE
+12553,27,3,2908,Arlington,Arlington,Eagles,C1,NSAA District 2 (C1),Maroon,Gold,#800000,#FFD700,TRUE
+12554,27,3,2908,Ashland-Greenwood,Ashland,Bluejays,C1,NSAA District 2 (C1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12555,27,3,2908,Douglas County West,Valley,Falcons,C1,NSAA District 2 (C1),Red,Black,#C8102E,#000000,TRUE
+12556,27,3,2908,Raymond Central,Raymond,Mustangs,C1,NSAA District 2 (C1),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12557,27,3,2908,Wahoo,Wahoo,Warriors,C1,NSAA District 2 (C1),Blue,Gold,#003DA5,#FFD700,TRUE
+12558,27,3,2909,Auburn,Auburn,Bulldogs,C1,NSAA District 3 (C1),Red,White,#C8102E,#FFFFFF,TRUE
+12559,27,3,2909,Lincoln Christian,Lincoln,Crusaders,C1,NSAA District 3 (C1),Red,Blue,#C8102E,#003DA5,TRUE
+12560,27,3,2909,Milford,Milford,Eagles,C1,NSAA District 3 (C1),Purple,White,#582C83,#FFFFFF,TRUE
+12561,27,3,2909,Nebraska City,Nebraska City,Pioneers,C1,NSAA District 3 (C1),Purple,Gold,#582C83,#FFD700,TRUE
+12562,27,3,2909,Syracuse,Syracuse,Rockets,C1,NSAA District 3 (C1),Green,White,#00843D,#FFFFFF,TRUE
+12563,27,3,2910,Central City,Central City,Bison,C1,NSAA District 4 (C1),Green,White,#00843D,#FFFFFF,TRUE
+12564,27,3,2910,Lakeview,Columbus,Vikings,C1,NSAA District 4 (C1),Blue,White,#003DA5,#FFFFFF,TRUE
+12565,27,3,2910,O'Neill,O'Neill,Eagles,C1,NSAA District 4 (C1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12566,27,3,2910,Pierce,Pierce,Bluejays,C1,NSAA District 4 (C1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12567,27,3,2910,Wayne,Wayne,Blue Devils,C1,NSAA District 4 (C1),Blue,White,#003DA5,#FFFFFF,TRUE
+12568,27,3,2911,Adams Central,Hastings,Patriots,C1,NSAA District 5 (C1),Red,White,#C8102E,#FFFFFF,TRUE
+12569,27,3,2911,Broken Bow,Broken Bow,Indians,C1,NSAA District 5 (C1),Red,White,#C8102E,#FFFFFF,TRUE
+12570,27,3,2911,Holdrege,Holdrege,Dusters,C1,NSAA District 5 (C1),Purple,Gold,#582C83,#FFD700,TRUE
+12571,27,3,2911,Kearney Catholic,Kearney,Stars,C1,NSAA District 5 (C1),Green,Gold,#00843D,#FFD700,TRUE
+12572,27,3,2911,Minden,Minden,Whippets,C1,NSAA District 5 (C1),Purple,White,#582C83,#FFFFFF,TRUE
+12573,27,3,2912,Alliance,Alliance,Bulldogs,C1,NSAA District 6 (C1),Blue,White,#003DA5,#FFFFFF,TRUE
+12574,27,3,2912,Chadron,Chadron,Cardinals,C1,NSAA District 6 (C1),Scarlet,Black,#CC0022,#000000,TRUE
+12575,27,3,2912,Cozad,Cozad,Haymakers,C1,NSAA District 6 (C1),Red,Black,#C8102E,#000000,TRUE
+12576,27,3,2912,Ogallala,Ogallala,Indians,C1,NSAA District 6 (C1),Orange,Black,#F56600,#000000,TRUE
+12577,27,3,2912,Sidney,Sidney,Red Raiders,C1,NSAA District 6 (C1),Red,White,#C8102E,#FFFFFF,TRUE
+12578,27,4,2913,Bergan Catholic,Fremont,Knights,C2,NSAA District 1 (C2),Green,Black,#00843D,#000000,TRUE
+12579,27,4,2913,Bishop Neumann,Wahoo,Cavaliers,C2,NSAA District 1 (C2),Scarlet,Gold,#CC0022,#FFD700,TRUE
+12580,27,4,2913,Brownell Talbot,Omaha,Raiders,C2,NSAA District 1 (C2),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+12581,27,4,2913,Louisville,Louisville,Lions,C2,NSAA District 1 (C2),Purple,Gold,#582C83,#FFD700,TRUE
+12582,27,4,2913,Palmyra,Palmyra,Panthers,C2,NSAA District 1 (C2),Red,White,#C8102E,#FFFFFF,TRUE
+12583,27,4,2913,Yutan,Yutan,Chieftains,C2,NSAA District 1 (C2),Red,White,#C8102E,#FFFFFF,TRUE
+12584,27,4,2914,Doniphan-Trumbull,Doniphan,Cardinals,C2,NSAA District 2 (C2),Red,Black,#C8102E,#000000,TRUE
+12585,27,4,2914,Fillmore Central,Geneva,Panthers,C2,NSAA District 2 (C2),Purple,Black,#582C83,#000000,TRUE
+12586,27,4,2914,H&H,Henderson,Bearcats,C2,NSAA District 2 (C2),Black,Silver,#000000,#C0C0C0,TRUE
+12587,27,4,2914,Lincoln Lutheran,Lincoln,Warriors,C2,NSAA District 2 (C2),Blue,Gold,#003DA5,#FFD700,TRUE
+12588,27,4,2914,Malcolm,Malcolm,Clippers,C2,NSAA District 2 (C2),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12589,27,4,2914,Wilber-Clatonia,Wilber,Wolverines,C2,NSAA District 2 (C2),Kelly Green,White,#00843D,#FFFFFF,TRUE
+12590,27,4,2915,Boone Central,Albion,Cardinals,C2,NSAA District 3 (C2),Red,White,#C8102E,#FFFFFF,TRUE
+12591,27,4,2915,Logan View,Hooper,Raiders,C2,NSAA District 3 (C2),Blue,Gold,#003DA5,#FFD700,TRUE
+12592,27,4,2915,North Bend Central,North Bend,Tigers,C2,NSAA District 3 (C2),Orange,Black,#F56600,#000000,TRUE
+12593,27,4,2915,Schuyler,Schuyler,Warriors,C2,NSAA District 3 (C2),Green,White,#00843D,#FFFFFF,TRUE
+12594,27,4,2915,Scotus,Columbus,Shamrocks,C2,NSAA District 3 (C2),Green,White,#00843D,#FFFFFF,TRUE
+12595,27,4,2915,West Point-Beemer,West Point,Cadets,C2,NSAA District 3 (C2),Red,White,#C8102E,#FFFFFF,TRUE
+12596,27,4,2916,Battle Creek,Battle Creek,Braves,C2,NSAA District 4 (C2),Purple,Gold,#582C83,#FFD700,TRUE
+12597,27,4,2916,Cedar Catholic,Hartington,Trojans,C2,NSAA District 4 (C2),Red,White,#C8102E,#FFFFFF,TRUE
+12598,27,4,2916,Norfolk Catholic,Norfolk,Knights,C2,NSAA District 4 (C2),Red,White,#C8102E,#FFFFFF,TRUE
+12599,27,4,2916,Plainview/Osmond,Plainview,Pirates,C2,NSAA District 4 (C2),Red,White,#C8102E,#FFFFFF,TRUE
+12600,27,4,2916,Summerland [Clearwater/Ewing/Orchard],Clearwater,Bobcats,C2,NSAA District 4 (C2),Light Blue,White,#ADD8E6,#FFFFFF,TRUE
+12601,27,4,2917,Gothenburg,Gothenburg,Swedes,C2,NSAA District 5 (C2),Cardinal,White,#9D2235,#FFFFFF,TRUE
+12602,27,4,2917,Grand Island Central Catholic,Grand Island,Crusaders,C2,NSAA District 5 (C2),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+12603,27,4,2917,Ord,Ord,Chanticleers,C2,NSAA District 5 (C2),Red,White,#C8102E,#FFFFFF,TRUE
+12604,27,4,2917,St. Paul,St. Paul,Wildcats,C2,NSAA District 5 (C2),Blue,Gold,#003DA5,#FFD700,TRUE
+12605,27,4,2917,Wood River,Wood River,Eagles,C2,NSAA District 5 (C2),Purple,White,#582C83,#FFFFFF,TRUE
+12606,27,4,2918,Bridgeport,Bridgeport,Bulldogs,C2,NSAA District 6 (C2),Purple,Gold,#582C83,#FFD700,TRUE
+12607,27,4,2918,Chase County,Imperial,Longhorns,C2,NSAA District 6 (C2),Orange,Black,#F56600,#000000,TRUE
+12608,27,4,2918,Hershey,Hershey,Panthers,C2,NSAA District 6 (C2),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12609,27,4,2918,Mitchell,Mitchell,Tigers,C2,NSAA District 6 (C2),Orange,Black,#F56600,#000000,TRUE
+12610,27,4,2918,Valentine,Valentine,Badgers,C2,NSAA District 6 (C2),Red,White,#C8102E,#FFFFFF,TRUE

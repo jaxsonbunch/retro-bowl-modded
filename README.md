@@ -39,6 +39,12 @@ Join the Discord: https://discord.gg/yh7SQ77Snf
 > remain with their respective owners.
 > please dont sue me
 
+## Retro Bowl Ultimate
+
+NFL, college, and high school football all in one mod. Play with your favorite teams and experience football at every level.
+
+Play it at [rbmod.tech/retro-bowl-ultimate](https://rbmod.tech/retro-bowl-ultimate/). It's a fork of the original Retro Bowl Ultimate by TFM, continued by Jaxson Bunch. Base game by New Star Games.
+
 ## Contributing
 
 Contributions are welcome. Before submitting changes, please read the project's [Contributing Guidelines](CONTRIBUTING.md).

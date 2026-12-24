@@ -5,8 +5,6 @@ export const APP = Object.freeze({
   repositoryUrl: "https://github.com/jaxsonbunch/retro-bowl-modded",
   officialUrl: "https://rbmod.tech/",
   officialHosts: ["rbmod.tech", "localhost", "127.0.0.1"],
-  popunderUrl: "https://abscloud.org/1/3278c3ab0a4dd3894fce8e8bd166faf2",
-  sponsoredUrl: "https://araplhn.org/4/f0c050137e50e5b44c037b0a166b5637",
   versionUrl: "https://rbmod.tech/game/version.json",
   starterSavePath: "saves/starter.json",
   tickerMessage: "Mod made by Jaxson Bunch and available on GitHub :)",

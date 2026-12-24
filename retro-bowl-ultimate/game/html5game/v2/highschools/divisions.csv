@@ -1,0 +1,3140 @@
+division_name,state_id,league_id,conf_id
+SC 5A Region 1,40,1,1
+SC 5A Region 2,40,1,2
+SC 5A Region 3,40,1,3
+SC 5A Region 4,40,1,4
+SC 5A Region 5,40,1,5
+SC 5A Region 6,40,1,6
+SC 4A Region 1,40,2,7
+SC 4A Region 2,40,2,8
+SC 4A Region 3,40,2,9
+SC 4A Region 4,40,2,10
+SC 4A Region 5,40,2,11
+SC 4A Region 6,40,2,12
+SC 4A Region 7,40,2,13
+SC 3A Region 1,40,3,14
+SC 3A Region 2,40,3,15
+SC 3A Region 3,40,3,16
+SC 3A Region 4,40,3,17
+SC 3A Region 5,40,3,18
+SC 3A Region 6,40,3,19
+TX 6A District 1,43,1,20
+TX 6A District 2,43,1,21
+TX 6A District 3,43,1,22
+TX 6A District 4,43,1,23
+TX 6A District 5,43,1,24
+TX 6A District 6,43,1,25
+TX 6A District 7,43,1,26
+TX 6A District 8,43,1,27
+TX 6A District 9,43,1,28
+TX 6A District 10,43,1,29
+TX 6A District 11,43,1,30
+TX 6A District 12,43,1,31
+TX 6A District 13,43,1,32
+TX 6A District 14,43,1,33
+TX 6A District 15,43,1,34
+TX 6A District 16,43,1,35
+TX 6A District 17,43,1,36
+TX 6A District 18,43,1,37
+TX 6A District 19,43,1,38
+TX 6A District 20,43,1,39
+TX 6A District 21,43,1,40
+TX 6A District 22,43,1,41
+TX 6A District 23,43,1,42
+TX 6A District 24,43,1,43
+TX 6A District 25,43,1,44
+TX 6A District 26,43,1,45
+TX 6A District 27,43,1,46
+TX 6A District 28,43,1,47
+TX 6A District 29,43,1,48
+TX 6A District 30,43,1,49
+TX 6A District 31,43,1,50
+TX 6A District 32,43,1,51
+TX 5A-D1 District 1,43,2,52
+TX 5A-D1 District 2,43,2,53
+TX 5A-D1 District 3,43,2,54
+TX 5A-D1 District 4,43,2,55
+TX 5A-D1 District 5,43,2,56
+TX 5A-D1 District 6,43,2,57
+TX 5A-D1 District 7,43,2,58
+TX 5A-D1 District 8,43,2,59
+TX 5A-D1 District 9,43,2,60
+TX 5A-D1 District 10,43,2,61
+TX 5A-D1 District 11,43,2,62
+TX 5A-D1 District 12,43,2,63
+TX 5A-D1 District 13,43,2,64
+TX 5A-D1 District 14,43,2,65
+TX 5A-D1 District 15,43,2,66
+TX 5A-D1 District 16,43,2,67
+TX 5A-D2 District 1,43,3,68
+TX 5A-D2 District 2,43,3,69
+TX 5A-D2 District 3,43,3,70
+TX 5A-D2 District 4,43,3,71
+TX 5A-D2 District 5,43,3,72
+TX 5A-D2 District 6,43,3,73
+TX 5A-D2 District 7,43,3,74
+TX 5A-D2 District 8,43,3,75
+TX 5A-D2 District 9,43,3,76
+TX 5A-D2 District 10,43,3,77
+TX 5A-D2 District 11,43,3,78
+TX 5A-D2 District 12,43,3,79
+TX 5A-D2 District 13,43,3,80
+TX 5A-D2 District 14,43,3,81
+TX 5A-D2 District 15,43,3,82
+TX 5A-D2 District 16,43,3,83
+SC 2A Region 1,40,4,84
+SC 2A Region 2,40,4,85
+SC 2A Region 3,40,4,86
+SC 2A Region 4,40,4,87
+SC 2A Region 5,40,4,88
+SC 2A Region 6,40,4,89
+SC 1A Region 1,40,5,90
+SC 1A Region 2,40,5,91
+SC 1A Region 3,40,5,92
+SC 1A Region 4,40,5,93
+SC 1A Region 5,40,5,94
+SC 1A Region 6,40,5,95
+SC 1A Region 7,40,5,96
+SC 1A Region 8,40,5,97
+SC 1A Region 9,40,5,98
+SC 1A Region 10,40,5,99
+TX 4A-D1 District 1,43,4,100
+TX 4A-D1 District 2,43,4,101
+TX 4A-D1 District 3,43,4,102
+TX 4A-D1 District 4,43,4,103
+TX 4A-D1 District 5,43,4,104
+TX 4A-D1 District 6,43,4,105
+TX 4A-D1 District 7,43,4,106
+TX 4A-D1 District 8,43,4,107
+TX 4A-D1 District 9,43,4,108
+TX 4A-D1 District 10,43,4,109
+TX 4A-D1 District 11,43,4,110
+TX 4A-D1 District 12,43,4,111
+TX 4A-D1 District 13,43,4,112
+TX 4A-D1 District 14,43,4,113
+TX 4A-D1 District 15,43,4,114
+TX 4A-D1 District 16,43,4,115
+TX 4A-D2 District 1,43,5,116
+TX 4A-D2 District 2,43,5,117
+TX 4A-D2 District 3,43,5,118
+TX 4A-D2 District 4,43,5,119
+TX 4A-D2 District 5,43,5,120
+TX 4A-D2 District 6,43,5,121
+TX 4A-D2 District 7,43,5,122
+TX 4A-D2 District 8,43,5,123
+TX 4A-D2 District 9,43,5,124
+TX 4A-D2 District 10,43,5,125
+TX 4A-D2 District 11,43,5,126
+TX 4A-D2 District 12,43,5,127
+TX 4A-D2 District 13,43,5,128
+TX 4A-D2 District 14,43,5,129
+TX 4A-D2 District 15,43,5,130
+TX 4A-D2 District 16,43,5,131
+TX 3A-D1 District 1,43,6,132
+TX 3A-D1 District 2,43,6,133
+TX 3A-D1 District 3,43,6,134
+TX 3A-D1 District 4,43,6,135
+TX 3A-D1 District 5,43,6,136
+TX 3A-D1 District 6,43,6,137
+TX 3A-D1 District 7,43,6,138
+TX 3A-D1 District 8,43,6,139
+TX 3A-D1 District 9,43,6,140
+TX 3A-D1 District 10,43,6,141
+TX 3A-D1 District 11,43,6,142
+TX 3A-D1 District 12,43,6,143
+TX 3A-D1 District 13,43,6,144
+TX 3A-D1 District 14,43,6,145
+TX 3A-D1 District 15,43,6,146
+TX 3A-D1 District 16,43,6,147
+TX 3A-D2 District 1,43,7,148
+TX 3A-D2 District 2,43,7,149
+TX 3A-D2 District 3,43,7,150
+TX 3A-D2 District 4,43,7,151
+TX 3A-D2 District 5,43,7,152
+TX 3A-D2 District 6,43,7,153
+TX 3A-D2 District 7,43,7,154
+TX 3A-D2 District 8,43,7,155
+TX 3A-D2 District 9,43,7,156
+TX 3A-D2 District 10,43,7,157
+TX 3A-D2 District 11,43,7,158
+TX 3A-D2 District 12,43,7,159
+TX 3A-D2 District 13,43,7,160
+TX 3A-D2 District 14,43,7,161
+TX 3A-D2 District 15,43,7,162
+TX 3A-D2 District 16,43,7,163
+TX 2A-D1 District 1,43,8,164
+TX 2A-D1 District 2,43,8,165
+TX 2A-D1 District 3,43,8,166
+TX 2A-D1 District 4,43,8,167
+TX 2A-D1 District 5,43,8,168
+TX 2A-D1 District 6,43,8,169
+TX 2A-D1 District 7,43,8,170
+TX 2A-D1 District 8,43,8,171
+TX 2A-D1 District 9,43,8,172
+TX 2A-D1 District 10,43,8,173
+TX 2A-D1 District 11,43,8,174
+TX 2A-D1 District 12,43,8,175
+TX 2A-D1 District 13,43,8,176
+TX 2A-D1 District 14,43,8,177
+TX 2A-D1 District 15,43,8,178
+TX 2A-D1 District 16,43,8,179
+TX 2A-D2 District 1,43,9,180
+TX 2A-D2 District 2,43,9,181
+TX 2A-D2 District 3,43,9,182
+TX 2A-D2 District 4,43,9,183
+TX 2A-D2 District 5,43,9,184
+TX 2A-D2 District 6,43,9,185
+TX 2A-D2 District 7,43,9,186
+TX 2A-D2 District 8,43,9,187
+TX 2A-D2 District 9,43,9,188
+TX 2A-D2 District 10,43,9,189
+TX 2A-D2 District 11,43,9,190
+TX 2A-D2 District 12,43,9,191
+TX 2A-D2 District 13,43,9,192
+TX 2A-D2 District 14,43,9,193
+TX 2A-D2 District 15,43,9,194
+TX 2A-D2 District 16,43,9,195
+AL 6A Region 1,1,1,196
+AL 6A Region 2,1,1,197
+AL 6A Region 3,1,1,198
+AL 6A Region 4,1,1,199
+AL 5A Region 1,1,2,200
+AL 5A Region 2,1,2,201
+AL 5A Region 3,1,2,202
+AL 5A Region 4,1,2,203
+AL 5A Region 5,1,2,204
+AL 5A Region 6,1,2,205
+AL 5A Region 7,1,2,206
+AL 5A Region 8,1,2,207
+AL 4A Region 1,1,3,208
+AL 4A Region 2,1,3,209
+AL 4A Region 3,1,3,210
+AL 4A Region 4,1,3,211
+AL 4A Region 5,1,3,212
+AL 4A Region 6,1,3,213
+AL 4A Region 7,1,3,214
+AL 4A Region 8,1,3,215
+AL 3A Region 1,1,4,216
+AL 3A Region 2,1,4,217
+AL 3A Region 3,1,4,218
+AL 3A Region 4,1,4,219
+AL 3A Region 5,1,4,220
+AL 3A Region 6,1,4,221
+AL 3A Region 7,1,4,222
+AL 3A Region 8,1,4,223
+AL 2A Region 1,1,5,224
+AL 2A Region 2,1,5,225
+AL 2A Region 3,1,5,226
+AL 2A Region 4,1,5,227
+AL 2A Region 5,1,5,228
+AL 2A Region 6,1,5,229
+AL 2A Region 7,1,5,230
+AL 2A Region 8,1,5,231
+AL 1A Region 1,1,6,232
+AL 1A Region 2,1,6,233
+AL 1A Region 3,1,6,234
+AL 1A Region 4,1,6,235
+AL 1A Region 5,1,6,236
+AL 1A Region 6,1,6,237
+AL 1A Region 7,1,6,238
+AL 1A Region 8,1,6,239
+TN TSSAA DI-6A Region 1,42,1,240
+TN TSSAA DI-6A Region 2,42,1,241
+TN TSSAA DI-6A Region 3,42,1,242
+TN TSSAA DI-6A Region 4,42,1,243
+TN TSSAA DI-6A Region 5,42,1,244
+TN TSSAA DI-6A Region 6,42,1,245
+TN TSSAA DI-6A Region 7,42,1,246
+TN TSSAA DI-6A Region 8,42,1,247
+TN TSSAA DI-5A Region 1,42,2,248
+TN TSSAA DI-5A Region 2,42,2,249
+TN TSSAA DI-5A Region 3,42,2,250
+TN TSSAA DI-5A Region 4,42,2,251
+TN TSSAA DI-5A Region 5,42,2,252
+TN TSSAA DI-5A Region 6,42,2,253
+TN TSSAA DI-5A Region 7,42,2,254
+TN TSSAA DI-5A Region 8,42,2,255
+TN TSSAA DI-4A Region 1,42,3,256
+TN TSSAA DI-4A Region 2,42,3,257
+TN TSSAA DI-4A Region 3,42,3,258
+TN TSSAA DI-4A Region 4,42,3,259
+TN TSSAA DI-4A Region 5,42,3,260
+TN TSSAA DI-4A Region 6,42,3,261
+TN TSSAA DI-4A Region 7,42,3,262
+TN TSSAA DI-4A Region 8,42,3,263
+TN TSSAA DI-3A Region 1,42,4,264
+TN TSSAA DI-3A Region 2,42,4,265
+TN TSSAA DI-3A Region 3,42,4,266
+TN TSSAA DI-3A Region 4,42,4,267
+TN TSSAA DI-3A Region 5,42,4,268
+TN TSSAA DI-3A Region 6,42,4,269
+TN TSSAA DI-3A Region 7,42,4,270
+TN TSSAA DI-3A Region 8,42,4,271
+TN TSSAA DI-2A Region 1,42,5,272
+TN TSSAA DI-2A Region 2,42,5,273
+TN TSSAA DI-2A Region 3,42,5,274
+TN TSSAA DI-2A Region 4,42,5,275
+TN TSSAA DI-2A Region 5,42,5,276
+TN TSSAA DI-2A Region 6,42,5,277
+TN TSSAA DI-2A Region 7,42,5,278
+TN TSSAA DI-2A Region 8,42,5,279
+TN TSSAA DI-1A Region 1,42,6,280
+TN TSSAA DI-1A Region 2,42,6,281
+TN TSSAA DI-1A Region 3,42,6,282
+TN TSSAA DI-1A Region 4,42,6,283
+TN TSSAA DI-1A Region 5,42,6,284
+TN TSSAA DI-1A Region 6,42,6,285
+TN TSSAA DI-1A Region 7,42,6,286
+TN TSSAA DI-1A Region 8,42,6,287
+TN TSSAA DII-AAA East Region,42,7,288
+TN TSSAA DII-AAA West Region,42,7,289
+TN TSSAA DII-AA East Region,42,8,290
+TN TSSAA DII-AA Middle Region,42,8,291
+TN TSSAA DII-AA West Region,42,8,292
+TN TSSAA DII-A East Region,42,9,293
+TN TSSAA DII-A Middle Region,42,9,294
+TN TSSAA DII-A West Region,42,9,295
+TN MAIS 3A District 1,42,10,296
+GA GHSA 7A Region 1,10,1,297
+GA GHSA 7A Region 2,10,1,298
+GA GHSA 7A Region 3,10,1,299
+GA GHSA 7A Region 4,10,1,300
+GA GHSA 7A Region 5,10,1,301
+GA GHSA 7A Region 6,10,1,302
+GA GHSA 7A Region 7,10,1,303
+GA GHSA 7A Region 8,10,1,304
+GA GHSA 6A Region 1,10,2,305
+GA GHSA 6A Region 2,10,2,306
+GA GHSA 6A Region 3,10,2,307
+GA GHSA 6A Region 4,10,2,308
+GA GHSA 6A Region 5,10,2,309
+GA GHSA 6A Region 6,10,2,310
+GA GHSA 6A Region 7,10,2,311
+GA GHSA 6A Region 8,10,2,312
+GA GHSA 5A Region 1,10,3,313
+GA GHSA 5A Region 2,10,3,314
+GA GHSA 5A Region 3,10,3,315
+GA GHSA 5A Region 4,10,3,316
+GA GHSA 5A Region 5,10,3,317
+GA GHSA 5A Region 6,10,3,318
+GA GHSA 5A Region 7,10,3,319
+GA GHSA 5A Region 8,10,3,320
+GA GHSA 4A Region 1,10,4,321
+GA GHSA 4A Region 2,10,4,322
+GA GHSA 4A Region 3,10,4,323
+GA GHSA 4A Region 4,10,4,324
+GA GHSA 4A Region 5,10,4,325
+GA GHSA 4A Region 6,10,4,326
+GA GHSA 4A Region 7,10,4,327
+GA GHSA 4A Region 8,10,4,328
+GA GHSA 3A Region 1,10,5,329
+GA GHSA 3A Region 2,10,5,330
+GA GHSA 3A Region 3,10,5,331
+GA GHSA 3A Region 4,10,5,332
+GA GHSA 3A Region 5,10,5,333
+GA GHSA 3A Region 6,10,5,334
+GA GHSA 3A Region 7,10,5,335
+GA GHSA 3A Region 8,10,5,336
+GA GHSA 3A Non-Region,10,5,337
+GA GHSA 2A Region 1,10,6,338
+GA GHSA 2A Region 2,10,6,339
+GA GHSA 2A Region 3,10,6,340
+GA GHSA 2A Region 4,10,6,341
+GA GHSA 2A Region 5,10,6,342
+GA GHSA 2A Region 6,10,6,343
+GA GHSA 2A Region 7,10,6,344
+GA GHSA 2A Region 8,10,6,345
+GA GHSA 2A Region 9,10,6,346
+GA GHSA 1A Region 1,10,7,347
+GA GHSA 1A Region 2,10,7,348
+GA GHSA 1A Region 3,10,7,349
+GA GHSA 1A Region 4,10,7,350
+GA GHSA 1A Region 5,10,7,351
+GA GHSA 1A Region 6,10,7,352
+GA GHSA 1A Region 7,10,7,353
+GA GHSA 1A Region 8,10,7,354
+GA GHSA 1A Non-Region,10,7,355
+GA GIAA 1A District 2,10,8,356
+GA GIAA 1A District 4,10,8,357
+GA GIAA 2A District 2,10,9,358
+GA GIAA 2A District 3,10,9,359
+GA GIAA 2A District 4,10,9,360
+GA GIAA 3A District 1,10,10,361
+GA GIAA 3A District 2,10,10,362
+GA GIAA 3A District 3,10,10,363
+GA GIAA 3A District 4,10,10,364
+GA GIAA 3A District 6,10,10,365
+GA GIAA 4A District 2,10,11,366
+GA GIAA 4A District 4,10,11,367
+GA GIAA 4A District 5,10,11,368
+GA GIAA 4A District 6,10,11,369
+GA GAPPS DI Division I,10,12,370
+GA NCISAA I Western,10,13,371
+MS MHSAA 7A Region 1,24,1,372
+MS MHSAA 7A Region 2,24,1,373
+MS MHSAA 7A Region 3,24,1,374
+MS MHSAA 7A Region 4,24,1,375
+MS MHSAA 6A Region 1,24,2,376
+MS MHSAA 6A Region 2,24,2,377
+MS MHSAA 6A Region 3,24,2,378
+MS MHSAA 6A Region 4,24,2,379
+MS MHSAA 5A Region 1,24,3,380
+MS MHSAA 5A Region 2,24,3,381
+MS MHSAA 5A Region 3,24,3,382
+MS MHSAA 5A Region 4,24,3,383
+MS MHSAA 4A Region 1,24,4,384
+MS MHSAA 4A Region 2,24,4,385
+MS MHSAA 4A Region 3,24,4,386
+MS MHSAA 4A Region 4,24,4,387
+MS MHSAA 4A Region 5,24,4,388
+MS MHSAA 4A Region 6,24,4,389
+MS MHSAA 4A Region 7,24,4,390
+MS MHSAA 4A Region 8,24,4,391
+MS MHSAA 3A Region 1,24,5,392
+MS MHSAA 3A Region 2,24,5,393
+MS MHSAA 3A Region 3,24,5,394
+MS MHSAA 3A Region 4,24,5,395
+MS MHSAA 3A Region 5,24,5,396
+MS MHSAA 3A Region 6,24,5,397
+MS MHSAA 3A Region 7,24,5,398
+MS MHSAA 3A Region 8,24,5,399
+MS MHSAA 2A Region 1,24,6,400
+MS MHSAA 2A Region 2,24,6,401
+MS MHSAA 2A Region 3,24,6,402
+MS MHSAA 2A Region 4,24,6,403
+MS MHSAA 2A Region 5,24,6,404
+MS MHSAA 2A Region 6,24,6,405
+MS MHSAA 2A Region 7,24,6,406
+MS MHSAA 2A Region 8,24,6,407
+MS MHSAA 1A Region 1,24,7,408
+MS MHSAA 1A Region 2,24,7,409
+MS MHSAA 1A Region 3,24,7,410
+MS MHSAA 1A Region 4,24,7,411
+MS MHSAA 1A Region 5,24,7,412
+MS MHSAA 1A Region 6,24,7,413
+MS MHSAA 1A Region 7,24,7,414
+MS MHSAA 1A Region 8,24,7,415
+MS TSSAA DII-AA West Region,24,8,416
+MS MAIS 2A District 1,24,9,417
+MS MAIS 2A District 2,24,9,418
+MS MAIS 2A District 3,24,9,419
+MS MAIS 2A District 4,24,9,420
+MS MAIS 3A District 1,24,10,421
+MS MAIS 3A District 2,24,10,422
+MS MAIS 3A District 3,24,10,423
+MS MAIS 3A District 4,24,10,424
+MS MAIS 3A District 5,24,10,425
+MS MAIS 4A District 1,24,11,426
+MS MAIS 4A District 2,24,11,427
+MS MAIS 4A District 3,24,11,428
+LA LHSAA 5A District 1,18,1,429
+LA LHSAA 5A District 2,18,1,430
+LA LHSAA 5A District 3,18,1,431
+LA LHSAA 5A District 4,18,1,432
+LA LHSAA 5A District 5,18,1,433
+LA LHSAA 5A District 6,18,1,434
+LA LHSAA 5A District 7,18,1,435
+LA LHSAA 5A District 8,18,1,436
+LA LHSAA 5A District 9,18,1,437
+LA LHSAA 4A District 1,18,2,438
+LA LHSAA 4A District 2,18,2,439
+LA LHSAA 4A District 3,18,2,440
+LA LHSAA 4A District 4,18,2,441
+LA LHSAA 4A District 5,18,2,442
+LA LHSAA 4A District 6,18,2,443
+LA LHSAA 4A District 7,18,2,444
+LA LHSAA 4A District 8,18,2,445
+LA LHSAA 4A District 9,18,2,446
+LA LHSAA 4A District 10,18,2,447
+LA LHSAA 3A District 1,18,3,448
+LA LHSAA 3A District 2,18,3,449
+LA LHSAA 3A District 3,18,3,450
+LA LHSAA 3A District 4,18,3,451
+LA LHSAA 3A District 5,18,3,452
+LA LHSAA 3A District 6,18,3,453
+LA LHSAA 3A District 7,18,3,454
+LA LHSAA 3A District 8,18,3,455
+LA LHSAA 3A District 9,18,3,456
+LA LHSAA 3A District 10,18,3,457
+LA LHSAA 3A District 11,18,3,458
+LA LHSAA 2A District 1,18,4,459
+LA LHSAA 2A District 2,18,4,460
+LA LHSAA 2A District 3,18,4,461
+LA LHSAA 2A District 4,18,4,462
+LA LHSAA 2A District 5,18,4,463
+LA LHSAA 2A District 6,18,4,464
+LA LHSAA 2A District 7,18,4,465
+LA LHSAA 2A District 8,18,4,466
+LA LHSAA 2A District 9,18,4,467
+LA LHSAA 2A District 10,18,4,468
+LA LHSAA 2A District 11,18,4,469
+LA LHSAA 1A District 1,18,5,470
+LA LHSAA 1A District 2,18,5,471
+LA LHSAA 1A District 3,18,5,472
+LA LHSAA 1A District 4,18,5,473
+LA LHSAA 1A District 5,18,5,474
+LA LHSAA 1A District 6,18,5,475
+LA LHSAA 1A District 7,18,5,476
+LA LHSAA 1A District 8,18,5,477
+LA LHSAA 1A District 9,18,5,478
+LA LHSAA 1A District 10,18,5,479
+LA MAIS 3A District 3,18,6,480
+LA MAIS 3A District 5,18,6,481
+LA MAIS 4A District 3,18,7,482
+FL FHSAA 6A District 1,9,1,483
+FL FHSAA 6A District 2,9,1,484
+FL FHSAA 6A District 3,9,1,485
+FL FHSAA 6A District 4,9,1,486
+FL FHSAA 6A District 5,9,1,487
+FL FHSAA 6A District 6,9,1,488
+FL FHSAA 6A District 7,9,1,489
+FL FHSAA 6A District 8,9,1,490
+FL FHSAA 6A District 9,9,1,491
+FL FHSAA 6A District 10,9,1,492
+FL FHSAA 6A District 11,9,1,493
+FL FHSAA 6A District 12,9,1,494
+FL FHSAA 6A District 13,9,1,495
+FL FHSAA 6A District 14,9,1,496
+FL FHSAA 6A District 15,9,1,497
+FL FHSAA 6A District 16,9,1,498
+FL FHSAA 5A District 1,9,2,499
+FL FHSAA 5A District 2,9,2,500
+FL FHSAA 5A District 3,9,2,501
+FL FHSAA 5A District 4,9,2,502
+FL FHSAA 5A District 5,9,2,503
+FL FHSAA 5A District 6,9,2,504
+FL FHSAA 5A District 7,9,2,505
+FL FHSAA 5A District 8,9,2,506
+FL FHSAA 5A District 9,9,2,507
+FL FHSAA 5A District 10,9,2,508
+FL FHSAA 5A District 11,9,2,509
+FL FHSAA 5A District 12,9,2,510
+FL FHSAA 5A District 13,9,2,511
+FL FHSAA 5A District 14,9,2,512
+FL FHSAA 5A District 15,9,2,513
+FL FHSAA 5A District 16,9,2,514
+FL FHSAA 4A District 1,9,3,515
+FL FHSAA 4A District 2,9,3,516
+FL FHSAA 4A District 3,9,3,517
+FL FHSAA 4A District 4,9,3,518
+FL FHSAA 4A District 5,9,3,519
+FL FHSAA 4A District 6,9,3,520
+FL FHSAA 4A District 7,9,3,521
+FL FHSAA 4A District 8,9,3,522
+FL FHSAA 4A District 9,9,3,523
+FL FHSAA 4A District 10,9,3,524
+FL FHSAA 4A District 11,9,3,525
+FL FHSAA 4A District 12,9,3,526
+FL FHSAA 4A District 13,9,3,527
+FL FHSAA 4A District 14,9,3,528
+FL FHSAA 4A District 15,9,3,529
+FL FHSAA 4A District 16,9,3,530
+FL FHSAA 3A District 1,9,4,531
+FL FHSAA 3A District 2,9,4,532
+FL FHSAA 3A District 3,9,4,533
+FL FHSAA 3A District 4,9,4,534
+FL FHSAA 3A District 5,9,4,535
+FL FHSAA 3A District 6,9,4,536
+FL FHSAA 3A District 7,9,4,537
+FL FHSAA 3A District 8,9,4,538
+FL FHSAA 3A District 9,9,4,539
+FL FHSAA 3A District 10,9,4,540
+FL FHSAA 3A District 11,9,4,541
+FL FHSAA 3A District 12,9,4,542
+FL FHSAA 3A District 13,9,4,543
+FL FHSAA 3A District 14,9,4,544
+FL FHSAA 3A District 15,9,4,545
+FL FHSAA 3A District 16,9,4,546
+FL FHSAA 2A District 1,9,5,547
+FL FHSAA 2A District 2,9,5,548
+FL FHSAA 2A District 3,9,5,549
+FL FHSAA 2A District 4,9,5,550
+FL FHSAA 2A District 5,9,5,551
+FL FHSAA 2A District 6,9,5,552
+FL FHSAA 2A District 7,9,5,553
+FL FHSAA 2A District 8,9,5,554
+FL FHSAA 2A District 9,9,5,555
+FL FHSAA 2A District 10,9,5,556
+FL FHSAA 1A District 1,9,6,557
+FL FHSAA 1A District 2,9,6,558
+FL FHSAA 1A District 3,9,6,559
+FL FHSAA 1A District 4,9,6,560
+FL FHSAA 1A District 5,9,6,561
+FL FHSAA 1A District 6,9,6,562
+FL FHSAA 1A District 7,9,6,563
+FL FHSAA 1A District 8,9,6,564
+FL FHSAA 1A District 9,9,6,565
+FL FHSAA 1A District 10,9,6,566
+FL FHSAA 1A District 11,9,6,567
+FL FHSAA 1A District 12,9,6,568
+FL FHSAA Independent Independent,9,7,569
+FL FHSAA Independent-A North,9,8,570
+FL FHSAA Independent-A South,9,8,571
+FL FHSAA Independent-B North,9,9,572
+FL FHSAA Independent-B South,9,9,573
+FL SSAA 11-Man North,9,10,574
+FL SSAA 11-Man South,9,10,575
+FL SSAA Atlantic North,9,11,576
+FL SSAA Atlantic South,9,11,577
+FL SSIA 11-Man SSIA,9,12,578
+FL Independent 11-Man Independent,9,13,579
+NC NCHSAA 8A Carolina Coast 6A/7A/8A,33,1,580
+NC NCHSAA 8A Central Piedmont 7A/8A,33,1,581
+NC NCHSAA 8A Greater Charlotte 7A/8A,33,1,582
+NC NCHSAA 8A Meck Power Six 7A/8A,33,1,583
+NC NCHSAA 8A Mid-South 7A/8A,33,1,584
+NC NCHSAA 8A Southwestern 7A/8A,33,1,585
+NC NCHSAA 8A CAP 8A,33,1,586
+NC NCHSAA 8A Quad City Seven 8A,33,1,587
+NC NCHSAA 7A Big Carolina 6A/7A,33,2,588
+NC NCHSAA 7A Carolina Coast 6A/7A/8A,33,2,589
+NC NCHSAA 7A Greater Metro (GMAC) 6A/7A,33,2,590
+NC NCHSAA 7A Metro 6A/7A,33,2,591
+NC NCHSAA 7A North Piedmont 6A/7A,33,2,592
+NC NCHSAA 7A Northern Six 6A/7A,33,2,593
+NC NCHSAA 7A Northwestern 6A/7A,33,2,594
+NC NCHSAA 7A Southern Carolina 6A/7A,33,2,595
+NC NCHSAA 7A Tobacco Road 6A/7A,33,2,596
+NC NCHSAA 7A Tri-County 6A/7A,33,2,597
+NC NCHSAA 7A Triangle Six 6A/7A,33,2,598
+NC NCHSAA 7A Central Piedmont 7A/8A,33,2,599
+NC NCHSAA 7A Greater Charlotte 7A/8A,33,2,600
+NC NCHSAA 7A Greater Neuse River 7A,33,2,601
+NC NCHSAA 7A Meck Power Six 7A/8A,33,2,602
+NC NCHSAA 7A Mid-South 7A/8A,33,2,603
+NC NCHSAA 7A Southwestern 7A/8A,33,2,604
+NC NCHSAA 6A Mid-Carolina 4A/5A/6A,33,3,605
+NC NCHSAA 6A Big East 5A/6A,33,3,606
+NC NCHSAA 6A Big South 5A/6A,33,3,607
+NC NCHSAA 6A Coastal 5A/6A,33,3,608
+NC NCHSAA 6A Eastern Sandhills 5A/6A,33,3,609
+NC NCHSAA 6A Mountain 5A/6A,33,3,610
+NC NCHSAA 6A Piedmont Triad 5A/6A,33,3,611
+NC NCHSAA 6A TAAC Six 5A/6A,33,3,612
+NC NCHSAA 6A Big Carolina 6A/7A,33,3,613
+NC NCHSAA 6A Carolina Coast 6A/7A/8A,33,3,614
+NC NCHSAA 6A Carolina Pines 6A,33,3,615
+NC NCHSAA 6A Greater Metro (GMAC) 6A/7A,33,3,616
+NC NCHSAA 6A Metro 6A/7A,33,3,617
+NC NCHSAA 6A North Piedmont 6A/7A,33,3,618
+NC NCHSAA 6A Northern Six 6A/7A,33,3,619
+NC NCHSAA 6A Northwestern 6A/7A,33,3,620
+NC NCHSAA 6A Southern Carolina 6A/7A,33,3,621
+NC NCHSAA 6A Tobacco Road 6A/7A,33,3,622
+NC NCHSAA 6A Tri-County 6A/7A,33,3,623
+NC NCHSAA 6A Triangle Six 6A/7A,33,3,624
+NC NCHSAA 5A Mid-State 3A/4A/5A,33,4,625
+NC NCHSAA 5A Northeastern Coastal 3A/4A/5A,33,4,626
+NC NCHSAA 5A Southeastern 3A/4A/5A,33,4,627
+NC NCHSAA 5A Big Seven 4A/5A,33,4,628
+NC NCHSAA 5A Mid-Carolina 4A/5A/6A,33,4,629
+NC NCHSAA 5A Mountain Eight 4A/5A,33,4,630
+NC NCHSAA 5A PAC Seven 4A/5A,33,4,631
+NC NCHSAA 5A Rocky River 4A/5A,33,4,632
+NC NCHSAA 5A South Piedmont 4A/5A,33,4,633
+NC NCHSAA 5A Western Foothills 4A/5A,33,4,634
+NC NCHSAA 5A Big East 5A/6A,33,4,635
+NC NCHSAA 5A Big South 5A/6A,33,4,636
+NC NCHSAA 5A Coastal 5A/6A,33,4,637
+NC NCHSAA 5A Eastern Sandhills 5A/6A,33,4,638
+NC NCHSAA 5A Mountain 5A/6A,33,4,639
+NC NCHSAA 5A Piedmont Triad 5A/6A,33,4,640
+NC NCHSAA 5A TAAC Six 5A/6A,33,4,641
+NC NCHSAA 4A Catawba Shores 2A/3A/4A,33,5,642
+NC NCHSAA 4A Mountain Valley 2A/3A/4A,33,5,643
+NC NCHSAA 4A Quad County 2A/3A/4A,33,5,644
+NC NCHSAA 4A Southern Piedmont 2A/3A/4A,33,5,645
+NC NCHSAA 4A East Central 3A/4A,33,5,646
+NC NCHSAA 4A Four Rivers 3A/4A,33,5,647
+NC NCHSAA 4A Mid-State 3A/4A/5A,33,5,648
+NC NCHSAA 4A Northeastern Coastal 3A/4A/5A,33,5,649
+NC NCHSAA 4A Northwest 3A/4A,33,5,650
+NC NCHSAA 4A Southeastern 3A/4A/5A,33,5,651
+NC NCHSAA 4A Western Piedmont 3A/4A,33,5,652
+NC NCHSAA 4A Big Seven 4A/5A,33,5,653
+NC NCHSAA 4A Mid-Carolina 4A/5A/6A,33,5,654
+NC NCHSAA 4A Mountain Eight 4A/5A,33,5,655
+NC NCHSAA 4A PAC Seven 4A/5A,33,5,656
+NC NCHSAA 4A Rocky River 4A/5A,33,5,657
+NC NCHSAA 4A South Piedmont 4A/5A,33,5,658
+NC NCHSAA 4A Three Rivers 4A,33,5,659
+NC NCHSAA 4A Western Foothills 4A/5A,33,5,660
+NC NCHSAA 3A Catawba Shores 2A/3A/4A,33,6,661
+NC NCHSAA 3A Eastern Plains 2A/3A,33,6,662
+NC NCHSAA 3A Mountain Valley 2A/3A/4A,33,6,663
+NC NCHSAA 3A Quad County 2A/3A/4A,33,6,664
+NC NCHSAA 3A Southern Piedmont 2A/3A/4A,33,6,665
+NC NCHSAA 3A Swine Valley 2A/3A,33,6,666
+NC NCHSAA 3A Western Highlands 2A/3A,33,6,667
+NC NCHSAA 3A Yadkin Valley 2A/3A,33,6,668
+NC NCHSAA 3A Central Carolina 3A,33,6,669
+NC NCHSAA 3A East Central 3A/4A,33,6,670
+NC NCHSAA 3A Four Rivers 3A/4A,33,6,671
+NC NCHSAA 3A Mid-State 3A/4A/5A,33,6,672
+NC NCHSAA 3A Northeastern Coastal 3A/4A/5A,33,6,673
+NC NCHSAA 3A Northwest 3A/4A,33,6,674
+NC NCHSAA 3A Southeastern 3A/4A/5A,33,6,675
+NC NCHSAA 3A Western Piedmont 3A/4A,33,6,676
+NC NCHSAA 2A Carolina 1A/2A,33,7,677
+NC NCHSAA 2A Catawba River 1A/2A/3A,33,7,678
+NC NCHSAA 2A Coastal Plains 1A/2A,33,7,679
+NC NCHSAA 2A Diamond Nine 1A/2A/3A,33,7,680
+NC NCHSAA 2A Greater Triad 1A/2A,33,7,681
+NC NCHSAA 2A Roanoke River 1A/2A,33,7,682
+NC NCHSAA 2A Smoky Mountain 1A/2A,33,7,683
+NC NCHSAA 2A Albemarle (AAC) 2A,33,7,684
+NC NCHSAA 2A Catawba Shores 2A/3A/4A,33,7,685
+NC NCHSAA 2A Eastern Plains 2A/3A,33,7,686
+NC NCHSAA 2A Mountain Valley 2A/3A/4A,33,7,687
+NC NCHSAA 2A Quad County 2A/3A/4A,33,7,688
+NC NCHSAA 2A Southern Piedmont 2A/3A/4A,33,7,689
+NC NCHSAA 2A Swine Valley 2A/3A,33,7,690
+NC NCHSAA 2A Western Highlands 2A/3A,33,7,691
+NC NCHSAA 2A Yadkin Valley 2A/3A,33,7,692
+NC NCHSAA 1A Atlantic 1A,33,8,693
+NC NCHSAA 1A Carolina 1A/2A,33,8,694
+NC NCHSAA 1A Catawba River 1A/2A/3A,33,8,695
+NC NCHSAA 1A Coastal Plains 1A/2A,33,8,696
+NC NCHSAA 1A Eastern Carolina 1A,33,8,697
+NC NCHSAA 1A Greater Triad 1A/2A,33,8,698
+NC NCHSAA 1A Roanoke River 1A/2A,33,8,699
+NC NCHSAA 1A Smoky Mountain 1A/2A,33,8,700
+NC NCISAA I Big East,33,9,701
+NC NCISAA I Big South,33,9,702
+NC NCISAA I Western,33,9,703
+NC NCISAA II Big 6,33,10,704
+NC NCISAA II Big East,33,10,705
+NC NCISAA II Freelance,33,10,706
+NC NCISAA II North Carolina Independent,33,10,707
+NC Independent 11-Man Independent,33,11,708
+NC Independent 11-Man North Carolina Independent,33,11,709
+CA CIF Central Coast Section | Blossom Valley - Mount Hamilton - North,5,1,710
+CA CIF Central Coast Section | Blossom Valley - Mount Hamilton - South,5,1,711
+CA CIF Central Coast Section | Blossom Valley - Santa Teresa,5,1,712
+CA CIF Central Coast Section | Blossom Valley - West Valley,5,1,713
+CA CIF Central Coast Section | Freelance,5,1,714
+CA CIF Central Coast Section | Pacific Coast - Gabilan,5,1,715
+CA CIF Central Coast Section | Pacific Coast - Mission North,5,1,716
+CA CIF Central Coast Section | Pacific Coast - Mission South,5,1,717
+CA CIF Central Coast Section | Pacific Coast - Santa Lucia,5,1,718
+CA CIF Central Coast Section | Peninsula - Bay,5,1,719
+CA CIF Central Coast Section | Peninsula - De Anza,5,1,720
+CA CIF Central Coast Section | Peninsula - El Camino,5,1,721
+CA CIF Central Coast Section | Peninsula - Lake,5,1,722
+CA CIF Central Coast Section | Peninsula - Ocean,5,1,723
+CA CIF Central Coast Section | West Catholic,5,1,724
+CA CIF Central Section | County/Metro,5,2,725
+CA CIF Central Section | East Sequoia - Redwood,5,2,726
+CA CIF Central Section | East Sequoia - Sequoia,5,2,727
+CA CIF Central Section | East Yosemite,5,2,728
+CA CIF Central Section | High Desert,5,2,729
+CA CIF Central Section | Mountain,5,2,730
+CA CIF Central Section | North Yosemite,5,2,731
+CA CIF Central Section | Northwest Sequoia,5,2,732
+CA CIF Central Section | Ocean,5,2,733
+CA CIF Central Section | South Sequoia,5,2,734
+CA CIF Central Section | South Yosemite - Horizon,5,2,735
+CA CIF Central Section | South Yosemite - Mountain,5,2,736
+CA CIF Central Section | Southwest Yosemite - River,5,2,737
+CA CIF Central Section | Southwest Yosemite - Valley,5,2,738
+CA CIF Central Section | Sunset,5,2,739
+CA CIF Central Section | Tri-County - Kings Canyon,5,2,740
+CA CIF Central Section | Tri-County - Sequoia,5,2,741
+CA CIF Central Section | Tri-River,5,2,742
+CA CIF Central Section | Valley Athletic,5,2,743
+CA CIF Central Section | West Sierra,5,2,744
+CA CIF Central Section | West Yosemite,5,2,745
+CA CIF Los Angeles City Section | Central,5,3,746
+CA CIF Los Angeles City Section | Coliseum,5,3,747
+CA CIF Los Angeles City Section | East Valley,5,3,748
+CA CIF Los Angeles City Section | Eastern,5,3,749
+CA CIF Los Angeles City Section | Exposition,5,3,750
+CA CIF Los Angeles City Section | Marine,5,3,751
+CA CIF Los Angeles City Section | Metro,5,3,752
+CA CIF Los Angeles City Section | Northern,5,3,753
+CA CIF Los Angeles City Section | Southern,5,3,754
+CA CIF Los Angeles City Section | Valley Mission,5,3,755
+CA CIF Los Angeles City Section | West Valley,5,3,756
+CA CIF Los Angeles City Section | Western,5,3,757
+CA CIF North Coast Section | Bay Valley,5,4,758
+CA CIF North Coast Section | Diablo - Foothill,5,4,759
+CA CIF North Coast Section | Diablo - Mountain,5,4,760
+CA CIF North Coast Section | Diablo - Valley,5,4,761
+CA CIF North Coast Section | East Bay - Mountain,5,4,762
+CA CIF North Coast Section | East Bay - Valley,5,4,763
+CA CIF North Coast Section | Humboldt-Del Norte - Pacific,5,4,764
+CA CIF North Coast Section | Humboldt-Del Norte - Redwood,5,4,765
+CA CIF North Coast Section | North Central I - North,5,4,766
+CA CIF North Coast Section | North Central I - South,5,4,767
+CA CIF North Coast Section | Redwood Empire - Adobe,5,4,768
+CA CIF North Coast Section | Redwood Empire - Bay,5,4,769
+CA CIF North Coast Section | Redwood Empire - Mountain,5,4,770
+CA CIF North Coast Section | Redwood Empire - Valley,5,4,771
+CA CIF North Coast Section | Tri-County - Rock,5,4,772
+CA CIF North Coast Section | Tri-County - Stone,5,4,773
+CA CIF North Coast Section | West Alameda County - Foothill,5,4,774
+CA CIF North Coast Section | West Alameda County - Mission,5,4,775
+CA CIF North Coast Section | West Alameda County - Shoreline,5,4,776
+CA CIF Northern Section | Eastern,5,5,777
+CA CIF Northern Section | Mid-Valley,5,5,778
+CA CIF Northern Section | Northern,5,5,779
+CA CIF Northern Section | Sacramento Valley,5,5,780
+CA CIF Northern Section | Shasta Cascade,5,5,781
+CA CIF Northern Section | Westside League,5,5,782
+CA CIF Oakland Section | Oakland,5,6,783
+CA CIF Sac-Joaquin Section | Capital Valley Conference,5,7,784
+CA CIF Sac-Joaquin Section | Central California - CCAL,5,7,785
+CA CIF Sac-Joaquin Section | Central California - CCC,5,7,786
+CA CIF Sac-Joaquin Section | Delta League,5,7,787
+CA CIF Sac-Joaquin Section | Foothill Valley,5,7,788
+CA CIF Sac-Joaquin Section | Golden Empire League,5,7,789
+CA CIF Sac-Joaquin Section | Greater Sacramento,5,7,790
+CA CIF Sac-Joaquin Section | Metropolitan,5,7,791
+CA CIF Sac-Joaquin Section | Monticello Empire League,5,7,792
+CA CIF Sac-Joaquin Section | Mother Lode League,5,7,793
+CA CIF Sac-Joaquin Section | Pioneer Valley League,5,7,794
+CA CIF Sac-Joaquin Section | San Joaquin Athletic Association,5,7,795
+CA CIF Sac-Joaquin Section | Sierra Delta League,5,7,796
+CA CIF Sac-Joaquin Section | Sierra Foothill League,5,7,797
+CA CIF Sac-Joaquin Section | Sierra Valley Conference,5,7,798
+CA CIF Sac-Joaquin Section | Southern League,5,7,799
+CA CIF Sac-Joaquin Section | Trans Valley League,5,7,800
+CA CIF Sac-Joaquin Section | Tri-City Athletic League,5,7,801
+CA CIF Sac-Joaquin Section | Valley Oak League,5,7,802
+CA CIF Sac-Joaquin Section | Western,5,7,803
+CA CIF San Diego Section | Avocado - East,5,8,804
+CA CIF San Diego Section | Avocado - West,5,8,805
+CA CIF San Diego Section | Central,5,8,806
+CA CIF San Diego Section | City,5,8,807
+CA CIF San Diego Section | Coastal,5,8,808
+CA CIF San Diego Section | Desert,5,8,809
+CA CIF San Diego Section | Eastern,5,8,810
+CA CIF San Diego Section | Grossmont - Hills,5,8,811
+CA CIF San Diego Section | Grossmont - Valley,5,8,812
+CA CIF San Diego Section | Imperial Valley,5,8,813
+CA CIF San Diego Section | Metro - Mesa,5,8,814
+CA CIF San Diego Section | Metro - Pacific,5,8,815
+CA CIF San Diego Section | Metro - South Bay,5,8,816
+CA CIF San Diego Section | Pacific,5,8,817
+CA CIF San Diego Section | Palomar,5,8,818
+CA CIF San Diego Section | Sunset,5,8,819
+CA CIF San Diego Section | Valley,5,8,820
+CA CIF San Diego Section | Western,5,8,821
+CA CIF San Francisco Section | Academic,5,9,822
+CA CIF Southern Section | Conference 12,5,10,823
+CA CIF Southern Section | Coastal 101,5,10,824
+CA CIF Southern Section | Alliance,5,10,825
+CA CIF Southern Section | Alpha,5,10,826
+CA CIF Southern Section | Angelus,5,10,827
+CA CIF Southern Section | Arroyo,5,10,828
+CA CIF Southern Section | Baseline,5,10,829
+CA CIF Southern Section | Bay,5,10,830
+CA CIF Southern Section | Big West North,5,10,831
+CA CIF Southern Section | Big West South,5,10,832
+CA CIF Southern Section | Boulder,5,10,833
+CA CIF Southern Section | Bravo,5,10,834
+CA CIF Southern Section | Camino Real,5,10,835
+CA CIF Southern Section | Channel,5,10,836
+CA CIF Southern Section | Citrus Belt,5,10,837
+CA CIF Southern Section | Citrus Coast,5,10,838
+CA CIF Southern Section | Cottonwood,5,10,839
+CA CIF Southern Section | Crest,5,10,840
+CA CIF Southern Section | Del Rey,5,10,841
+CA CIF Southern Section | Delta,5,10,842
+CA CIF Southern Section | Desert Empire,5,10,843
+CA CIF Southern Section | Desert Sky,5,10,844
+CA CIF Southern Section | Desert Valley,5,10,845
+CA CIF Southern Section | Epsilon,5,10,846
+CA CIF Southern Section | Foothill,5,10,847
+CA CIF Southern Section | Foxtrot,5,10,848
+CA CIF Southern Section | Gano,5,10,849
+CA CIF Southern Section | Gateway,5,10,850
+CA CIF Southern Section | Gold Coast,5,10,851
+CA CIF Southern Section | Golden Desert,5,10,852
+CA CIF Southern Section | Golden Mountain,5,10,853
+CA CIF Southern Section | HUB City,5,10,854
+CA CIF Southern Section | Hacienda,5,10,855
+CA CIF Southern Section | Inland Valley,5,10,856
+CA CIF Southern Section | Iota,5,10,857
+CA CIF Southern Section | Ironwood,5,10,858
+CA CIF Southern Section | Ivy,5,10,859
+CA CIF Southern Section | Kappa,5,10,860
+CA CIF Southern Section | Lambda,5,10,861
+CA CIF Southern Section | Manzanita,5,10,862
+CA CIF Southern Section | Marmonte,5,10,863
+CA CIF Southern Section | Mesquite,5,10,864
+CA CIF Southern Section | Metro,5,10,865
+CA CIF Southern Section | Mid-Cities,5,10,866
+CA CIF Southern Section | Miramonte,5,10,867
+CA CIF Southern Section | Mission,5,10,868
+CA CIF Southern Section | Mojave River,5,10,869
+CA CIF Southern Section | Montview,5,10,870
+CA CIF Southern Section | Moore,5,10,871
+CA CIF Southern Section | Mountain Pass,5,10,872
+CA CIF Southern Section | Mountain Valley,5,10,873
+CA CIF Southern Section | Ocean,5,10,874
+CA CIF Southern Section | Omicron,5,10,875
+CA CIF Southern Section | Pioneer,5,10,876
+CA CIF Southern Section | Rio Vista,5,10,877
+CA CIF Southern Section | River Valley,5,10,878
+CA CIF Southern Section | San Andreas,5,10,879
+CA CIF Southern Section | Sierra,5,10,880
+CA CIF Southern Section | Sigma,5,10,881
+CA CIF Southern Section | Skyline,5,10,882
+CA CIF Southern Section | Sun Valley,5,10,883
+CA CIF Southern Section | Sunbelt,5,10,884
+CA CIF Southern Section | Sunkist,5,10,885
+CA CIF Southern Section | Tango,5,10,886
+CA CIF Southern Section | Tri-County,5,10,887
+CA CIF Southern Section | Trinity,5,10,888
+CA CIF Southern Section | Valle Vista,5,10,889
+CA NIAA 3A | Northern,5,11,890
+CA AIA 2A | Metro 5,5,12,891
+CA NIAA 2A | Northern,5,13,892
+CA NIAA 2A | Southern,5,13,893
+NV NIAA 5A | Independent,28,1,894
+NV NIAA 5A | Northern,28,1,895
+NV NIAA 5A | Southern,28,1,896
+NV NIAA 4A | Independent,28,2,897
+NV NIAA 4A | Northern,28,2,898
+NV NIAA 4A | Southern,28,2,899
+NV NIAA 3A | Independent,28,3,900
+NV NIAA 3A | Northern,28,3,901
+NV NIAA 3A | Southern,28,3,902
+NV NIAA 2A | Independent,28,4,903
+NV NIAA 2A | Northern,28,4,904
+NV NIAA 2A | Southern,28,4,905
+UT UHSAA 6A | Region 1,44,1,906
+UT UHSAA 6A | Region 2,44,1,907
+UT UHSAA 6A | Region 3,44,1,908
+UT UHSAA 5A | Region 4,44,2,909
+UT UHSAA 5A | Region 5,44,2,910
+UT UHSAA 5A | Region 6,44,2,911
+UT UHSAA 5A | Region 7,44,2,912
+UT UHSAA 4A | Region 7,44,3,913
+UT UHSAA 4A | Region 8,44,3,914
+UT UHSAA 4A | Region 9,44,3,915
+UT UHSAA 4A | Region 10,44,3,916
+UT UHSAA 4A | Region 11,44,3,917
+UT UHSAA 3A | Region North,44,4,918
+UT UHSAA 3A | Region South,44,4,919
+UT UHSAA 2A | Independent,44,5,920
+UT UHSAA 2A | Region North,44,5,921
+UT UHSAA 2A | Region South,44,5,922
+UT UHSAA 1A | Region North,44,6,923
+UT UHSAA 1A | Region South,44,6,924
+CO CHSAA 5A | 4A Big 8,6,1,925
+CO CHSAA 5A | 4A Front Range,6,1,926
+CO CHSAA 5A | 4A Metro 7,6,1,927
+CO CHSAA 5A | 4A Northern,6,1,928
+CO CHSAA 5A | 4A South Metro,6,1,929
+CO CHSAA 5A | 5A Centennial,6,1,930
+CO CHSAA 5A | 5A Front Range,6,1,931
+CO CHSAA 5A | 5A Southern,6,1,932
+CO CHSAA 5A | 5A Southwest Metro,6,1,933
+CO CHSAA 4A | 3A Western Slope,6,2,934
+CO CHSAA 4A | 4A Big 8,6,2,935
+CO CHSAA 4A | 4A Front Range,6,2,936
+CO CHSAA 4A | 4A Metro 7,6,2,937
+CO CHSAA 4A | 4A Mountain Plains,6,2,938
+CO CHSAA 4A | 4A Northern,6,2,939
+CO CHSAA 4A | 4A PPWC,6,2,940
+CO CHSAA 4A | 4A South Metro,6,2,941
+CO CHSAA 4A | 5A Southwest Metro,6,2,942
+CO CHSAA 3A | 3A Cache la Poudre,6,3,943
+CO CHSAA 3A | 3A Foothills,6,3,944
+CO CHSAA 3A | 3A Front Range,6,3,945
+CO CHSAA 3A | 3A Granite Peaks,6,3,946
+CO CHSAA 3A | 3A South Central,6,3,947
+CO CHSAA 3A | 3A Western Slope,6,3,948
+CO CHSAA 3A | 4A PPWC,6,3,949
+CO CHSAA 3A | Independent,6,3,950
+CO CHSAA 2A | 1A Front Range,6,4,951
+CO CHSAA 2A | 1A South Central,6,4,952
+CO CHSAA 2A | 1A Southern,6,4,953
+CO CHSAA 2A | 2A Crossroads,6,4,954
+CO CHSAA 2A | 2A Metro,6,4,955
+CO CHSAA 2A | 2A Patriot,6,4,956
+CO CHSAA 2A | 2A Tri-Peaks,6,4,957
+CO CHSAA 2A | 2A Western Slope,6,4,958
+CO CHSAA 2A | Independents,6,4,959
+CO CHSAA 1A | 1A Big Northern,6,5,960
+CO CHSAA 1A | 1A Front Range,6,5,961
+CO CHSAA 1A | 1A South Central,6,5,962
+CO CHSAA 1A | 1A Southern,6,5,963
+CO CHSAA 1A | 1A Western Slope,6,5,964
+CO CHSAA 1A | Independent,6,5,965
+AZ AIA 6A | Central,3,1,966
+AZ AIA 6A | Desert Valley,3,1,967
+AZ AIA 6A | East Valley,3,1,968
+AZ AIA 6A | Fiesta,3,1,969
+AZ AIA 6A | Southeast,3,1,970
+AZ AIA 6A | Southern,3,1,971
+AZ AIA 5A | Central Valley,3,2,972
+AZ AIA 5A | Desert West,3,2,973
+AZ AIA 5A | Metro,3,2,974
+AZ AIA 5A | Northeast Valley,3,2,975
+AZ AIA 5A | Northwest,3,2,976
+AZ AIA 5A | San Tan,3,2,977
+AZ AIA 5A | Sonoran,3,2,978
+AZ AIA 5A | Southern,3,2,979
+AZ AIA 4A | Black Canyon,3,3,980
+AZ AIA 4A | Copper Sky,3,3,981
+AZ AIA 4A | Desert Sky,3,3,982
+AZ AIA 4A | Desert Southwest,3,3,983
+AZ AIA 4A | Gila,3,3,984
+AZ AIA 4A | Grand Canyon,3,3,985
+AZ AIA 4A | Kino,3,3,986
+AZ AIA 4A | Skyline,3,3,987
+AZ AIA 4A | Southwest,3,3,988
+AZ AIA 4A | West Valley,3,3,989
+AZ AIA 3A | East,3,4,990
+AZ AIA 3A | Independent,3,4,991
+AZ AIA 3A | Metro,3,4,992
+AZ AIA 3A | Mountain,3,4,993
+AZ AIA 3A | North,3,4,994
+AZ AIA 3A | West,3,4,995
+AZ AIA 2A | Metro 1,3,5,996
+AZ AIA 2A | North 1,3,5,997
+AZ AIA 2A | South 1,3,5,998
+AZ AIA 2A | Metro 2,3,5,999
+AZ AIA 2A | North 2,3,5,1000
+AZ AIA 2A | South 2,3,5,1001
+AZ AIA 2A | Metro 3,3,5,1002
+AZ AIA 2A | Metro 4,3,5,1003
+AZ AIA 2A | Metro 5,3,5,1004
+AZ AIA 2A | East,3,5,1005
+AZ AIA 2A | Independent,3,5,1006
+AZ Independent Independent | National Independent,3,6,1007
+NM NMAA 6A | District 1,31,1,1008
+NM NMAA 6A | District 2,31,1,1009
+NM NMAA 5A | District 1,31,2,1010
+NM NMAA 5A | District 2,31,2,1011
+NM NMAA 4A | District 1,31,3,1012
+NM NMAA 4A | District 2,31,3,1013
+NM NMAA 3A | District 1,31,4,1014
+NM NMAA 3A | District 2,31,4,1015
+NM NMAA 2A | District 1,31,5,1016
+NM NMAA 2A | District 2,31,5,1017
+NM NMAA 2A | District 3,31,5,1018
+NM NMAA 2A | District 4,31,5,1019
+NM NMAA 2A | District 5,31,5,1020
+CA CIF Southern Section | Independent,5,10,1021
+VA Independent Independent | Eastern Christian,46,1,1022
+VA Independent Independent | Freelance,46,1,1023
+VA Independent Independent | Independent,46,1,1024
+VA Independent Independent | VISAA Freelance,46,1,1025
+VA VHSL Class 1 | Bull Run,46,2,1026
+VA VHSL Class 1 | Cumberland,46,2,1027
+VA VHSL Class 1 | Dogwood,46,2,1028
+VA VHSL Class 1 | Eastern Shore,46,2,1029
+VA VHSL Class 1 | Hogoheegee,46,2,1030
+VA VHSL Class 1 | Independent,46,2,1031
+VA VHSL Class 1 | James River,46,2,1032
+VA VHSL Class 1 | Mountain Empire,46,2,1033
+VA VHSL Class 1 | Northern Neck,46,2,1034
+VA VHSL Class 1 | Pioneer,46,2,1035
+VA VHSL Class 1 | Shenandoah,46,2,1036
+VA VHSL Class 1 | Tri-Rivers,46,2,1037
+VA VHSL Class 2 | Bay Rivers,46,3,1038
+VA VHSL Class 2 | Bull Run,46,3,1039
+VA VHSL Class 2 | Capital,46,3,1040
+VA VHSL Class 2 | Colonial,46,3,1041
+VA VHSL Class 2 | Dogwood,46,3,1042
+VA VHSL Class 2 | Eastern Shore,46,3,1043
+VA VHSL Class 2 | Independent,46,3,1044
+VA VHSL Class 2 | James River,46,3,1045
+VA VHSL Class 2 | Mountain,46,3,1046
+VA VHSL Class 2 | Northern Neck,46,3,1047
+VA VHSL Class 2 | Seminole,46,3,1048
+VA VHSL Class 2 | Shenandoah,46,3,1049
+VA VHSL Class 2 | Southwest,46,3,1050
+VA VHSL Class 2 | Three Rivers,46,3,1051
+VA VHSL Class 2 | Tri-Rivers,46,3,1052
+VA VHSL Class 3 | Battlefield,46,4,1053
+VA VHSL Class 3 | Bay Rivers,46,4,1054
+VA VHSL Class 3 | Blue Ridge,46,4,1055
+VA VHSL Class 3 | Central,46,4,1056
+VA VHSL Class 3 | Eastern,46,4,1057
+VA VHSL Class 3 | Jefferson,46,4,1058
+VA VHSL Class 3 | Mountain,46,4,1059
+VA VHSL Class 3 | Northwestern,46,4,1060
+VA VHSL Class 3 | Peninsula,46,4,1061
+VA VHSL Class 3 | Piedmont,46,4,1062
+VA VHSL Class 3 | River Ridge,46,4,1063
+VA VHSL Class 3 | Seminole,46,4,1064
+VA VHSL Class 3 | Shenandoah,46,4,1065
+VA VHSL Class 3 | Southeastern,46,4,1066
+VA VHSL Class 3 | Three Rivers,46,4,1067
+VA VHSL Class 3 | Valley,46,4,1068
+VA VHSL Class 4 | Battlefield,46,5,1069
+VA VHSL Class 4 | Bay Rivers,46,5,1070
+VA VHSL Class 4 | Capital,46,5,1071
+VA VHSL Class 4 | Catoctin,46,5,1072
+VA VHSL Class 4 | Central,46,5,1073
+VA VHSL Class 4 | Dominion,46,5,1074
+VA VHSL Class 4 | Dulles,46,5,1075
+VA VHSL Class 4 | Eastern,46,5,1076
+VA VHSL Class 4 | Jefferson,46,5,1077
+VA VHSL Class 4 | Northwestern,46,5,1078
+VA VHSL Class 4 | Peninsula,46,5,1079
+VA VHSL Class 4 | Piedmont,46,5,1080
+VA VHSL Class 4 | River Ridge,46,5,1081
+VA VHSL Class 4 | Seminole,46,5,1082
+VA VHSL Class 5 | Beach,46,6,1083
+VA VHSL Class 5 | Blue Ridge,46,6,1084
+VA VHSL Class 5 | Capital,46,6,1085
+VA VHSL Class 5 | Central,46,6,1086
+VA VHSL Class 5 | Colonial,46,6,1087
+VA VHSL Class 5 | Commonwealth,46,6,1088
+VA VHSL Class 5 | Dominion,46,6,1089
+VA VHSL Class 5 | Eastern,46,6,1090
+VA VHSL Class 5 | Jefferson,46,6,1091
+VA VHSL Class 5 | Peninsula,46,6,1092
+VA VHSL Class 5 | Potomac,46,6,1093
+VA VHSL Class 5 | River Ridge,46,6,1094
+VA VHSL Class 5 | Southeastern,46,6,1095
+VA VHSL Class 6 | Beach,46,7,1096
+VA VHSL Class 6 | Cardinal,46,7,1097
+VA VHSL Class 6 | Cedar Run,46,7,1098
+VA VHSL Class 6 | Central,46,7,1099
+VA VHSL Class 6 | Colonial,46,7,1100
+VA VHSL Class 6 | Commonwealth,46,7,1101
+VA VHSL Class 6 | Concorde,46,7,1102
+VA VHSL Class 6 | Dominion,46,7,1103
+VA VHSL Class 6 | Liberty,46,7,1104
+VA VHSL Class 6 | National,46,7,1105
+VA VHSL Class 6 | Patriot,46,7,1106
+VA VHSL Class 6 | Southeastern,46,7,1107
+VA VHSL Class 6 | Western,46,7,1108
+VA VISAA VISAA I | Multistate Interstate Athletic (IAC),46,8,1109
+VA VISAA VISAA I | Multistate Mid-Atlantic Athletic (MAC),46,8,1110
+VA VISAA VISAA I | Multistate Washington Catholic (WCAC Metro),46,8,1111
+VA VISAA VISAA I | VISAA Freelance,46,8,1112
+VA VISAA VISAA I | VISAA TCIS,46,8,1113
+VA VISAA VISAA I | VISAA VPL,46,8,1114
+VA VISAA VISAA II-A | VISAA BRAC,46,9,1115
+VA VISAA VISAA II-A | VISAA Freelance,46,9,1116
+VA VISAA VISAA II-A | VISAA TCIS,46,9,1117
+VA VISAA VISAA II-AA | VISAA BRAC,46,10,1118
+VA VISAA VISAA II-AA | VISAA Freelance,46,10,1119
+VA VISAA VISAA II-AA | VISAA TCIS,46,10,1120
+MD IAC IAC | Interstate Athletic,20,1,1121
+MD Independent Independent | Eastern Christian,20,2,1122
+MD Independent Independent | Freelance,20,2,1123
+MD Independent Independent | Independent,20,2,1124
+MD MAC MAC | Mid-Atlantic Athletic,20,3,1125
+MD MIAA Independent | Independent,20,4,1126
+MD MIAA MIAA A | MIAA A,20,5,1127
+MD MIAA MIAA B | MIAA B,20,6,1128
+MD MIAA MIAA B | MIAA Independent,20,6,1129
+MD MPSSAA 1A | Class 1A East,20,7,1130
+MD MPSSAA 1A | Class 1A North,20,7,1131
+MD MPSSAA 1A | Class 1A South,20,7,1132
+MD MPSSAA 1A | Class 1A West,20,7,1133
+MD MPSSAA 2A | Class 2A East,20,8,1134
+MD MPSSAA 2A | Class 2A North,20,8,1135
+MD MPSSAA 2A | Class 2A South,20,8,1136
+MD MPSSAA 2A | Class 2A West,20,8,1137
+MD MPSSAA 2A/1A | Class 2A1A East,20,9,1138
+MD MPSSAA 2A/1A | Class 2A1A North,20,9,1139
+MD MPSSAA 2A/1A | Class 2A1A South,20,9,1140
+MD MPSSAA 2A/1A | Class 2A1A West,20,9,1141
+MD MPSSAA 3A | Class 3A East,20,10,1142
+MD MPSSAA 3A | Class 3A North,20,10,1143
+MD MPSSAA 3A | Class 3A South,20,10,1144
+MD MPSSAA 3A | Class 3A West,20,10,1145
+MD MPSSAA 4A | Class 4A East,20,11,1146
+MD MPSSAA 4A | Class 4A North,20,11,1147
+MD MPSSAA 4A | Class 4A South,20,11,1148
+MD MPSSAA 4A | Class 4A West,20,11,1149
+MD MPSSAA 4A/3A | Class 4A3A East,20,12,1150
+MD MPSSAA 4A/3A | Class 4A3A North,20,12,1151
+MD MPSSAA 4A/3A | Class 4A3A South,20,12,1152
+MD MPSSAA 4A/3A | Class 4A3A West,20,12,1153
+MD WCAC Capital | Capital,20,13,1154
+MD WCAC Metro | Metro,20,14,1155
+CT CIAC L | Central Connecticut - Tier 1,7,1,1156
+CT CIAC L | Central Connecticut - Tier 2,7,1,1157
+CT CIAC L | Central Connecticut - Tier 3,7,1,1158
+CT CIAC L | Central Connecticut - Tier 4,7,1,1159
+CT CIAC L | Connecticut Tech,7,1,1160
+CT CIAC L | Fairfield County - East,7,1,1161
+CT CIAC L | Fairfield County - West,7,1,1162
+CT CIAC L | Naugatuck Valley - Tier 1,7,1,1163
+CT CIAC L | Naugatuck Valley - Tier 2,7,1,1164
+CT CIAC L | Southern Connecticut,7,1,1165
+CT CIAC LL | Central Connecticut - Tier 1,7,2,1166
+CT CIAC LL | Central Connecticut - Tier 2,7,2,1167
+CT CIAC LL | Eastern Connecticut I,7,2,1168
+CT CIAC LL | Fairfield County - East,7,2,1169
+CT CIAC LL | Fairfield County - West,7,2,1170
+CT CIAC LL | Naugatuck Valley - Tier 2,7,2,1171
+CT CIAC LL | South-West,7,2,1172
+CT CIAC LL | Southern Connecticut,7,2,1173
+CT CIAC M | Central Connecticut - Tier 3,7,3,1174
+CT CIAC M | Central Connecticut - Tier 4,7,3,1175
+CT CIAC M | Connecticut Tech,7,3,1176
+CT CIAC M | Eastern Connecticut I,7,3,1177
+CT CIAC M | Eastern Connecticut II,7,3,1178
+CT CIAC M | Pequot - Sassacus,7,3,1179
+CT CIAC M | Pequot - Uncas,7,3,1180
+CT CIAC M | South-West,7,3,1181
+CT CIAC M | Southern Connecticut,7,3,1182
+CT CIAC MM | Central Connecticut - Tier 2,7,4,1183
+CT CIAC MM | Central Connecticut - Tier 3,7,4,1184
+CT CIAC MM | Connecticut Tech,7,4,1185
+CT CIAC MM | Eastern Connecticut III,7,4,1186
+CT CIAC MM | Fairfield County - East,7,4,1187
+CT CIAC MM | Fairfield County - West,7,4,1188
+CT CIAC MM | Naugatuck Valley - Tier 1,7,4,1189
+CT CIAC MM | Naugatuck Valley - Tier 2,7,4,1190
+CT CIAC MM | Pequot - Uncas,7,4,1191
+CT CIAC MM | South-West,7,4,1192
+CT CIAC MM | Southern Connecticut,7,4,1193
+CT CIAC S | Central Connecticut - Tier 3,7,5,1194
+CT CIAC S | Central Connecticut - Tier 4,7,5,1195
+CT CIAC S | Eastern Connecticut III,7,5,1196
+CT CIAC S | Naugatuck Valley - Tier 1,7,5,1197
+CT CIAC S | Naugatuck Valley - Tier 2,7,5,1198
+CT CIAC S | Pequot - Sassacus,7,5,1199
+CT CIAC S | Pequot - Uncas,7,5,1200
+CT CIAC S | South-West,7,5,1201
+CT CIAC S | Southern Connecticut,7,5,1202
+CT CIAC SS | Central Connecticut - Tier 2,7,6,1203
+CT CIAC SS | Central Connecticut - Tier 4,7,6,1204
+CT CIAC SS | Connecticut Tech,7,6,1205
+CT CIAC SS | Eastern Connecticut I,7,6,1206
+CT CIAC SS | Eastern Connecticut II,7,6,1207
+CT CIAC SS | Eastern Connecticut III,7,6,1208
+CT CIAC SS | Independent,7,6,1209
+CT CIAC SS | Naugatuck Valley - Tier 1,7,6,1210
+CT CIAC SS | Naugatuck Valley - Tier 2,7,6,1211
+CT CIAC SS | Pequot - Uncas,7,6,1212
+CT CIAC SS | South-West,7,6,1213
+CT CIAC SS | Southern Connecticut,7,6,1214
+CT Independent Prep Independent Prep | Freelance,7,7,1215
+CT Independent Prep Independent Prep | Metropolitan Independent,7,7,1216
+CT NEPSAC Independent Prep | Evergreen,7,8,1217
+CT NEPSAC NEPSAC Class A | Founders,7,9,1218
+CT NEPSAC NEPSAC Class A | Northeast Prep,7,9,1219
+CT NEPSAC NEPSAC Class C | Evergreen,7,10,1220
+MA MIAA Division 1 | AA,21,1,1221
+MA MIAA Division 1 | Bay State - Carey,21,1,1222
+MA MIAA Division 1 | Bay State - Herget,21,1,1223
+MA MIAA Division 1 | Big Three,21,1,1224
+MA MIAA Division 1 | Catholic,21,1,1225
+MA MIAA Division 1 | Dual County - Thorpe,21,1,1226
+MA MIAA Division 1 | Greater Boston,21,1,1227
+MA MIAA Division 1 | Hockomock - Kelley/Rex,21,1,1228
+MA MIAA Division 1 | Merrimack Valley - Large,21,1,1229
+MA MIAA Division 1 | Merrimack Valley - Small,21,1,1230
+MA MIAA Division 1 | Middlesex - Liberty,21,1,1231
+MA MIAA Division 1 | Midland Wachusett - A,21,1,1232
+MA MIAA Division 2 | Bay State - Carey,21,2,1233
+MA MIAA Division 2 | Catholic,21,2,1234
+MA MIAA Division 2 | Dual County - Foley,21,2,1235
+MA MIAA Division 2 | Dual County - Thorpe,21,2,1236
+MA MIAA Division 2 | Freelance,21,2,1237
+MA MIAA Division 2 | Merrimack Valley - Small,21,2,1238
+MA MIAA Division 2 | Middlesex - Liberty,21,2,1239
+MA MIAA Division 2 | Midland Wachusett - A,21,2,1240
+MA MIAA Division 2 | Northeastern - North,21,2,1241
+MA MIAA Division 2 | Patriot - Fisher,21,2,1242
+MA MIAA Division 2 | Patriot - Keenan,21,2,1243
+MA MIAA Division 2 | Southeast,21,2,1244
+MA MIAA Division 2 | Tri-Valley - Large,21,2,1245
+MA MIAA Division 3 | AA,21,3,1246
+MA MIAA Division 3 | Bay State - Herget,21,3,1247
+MA MIAA Division 3 | Cape & Islands - Atlantic,21,3,1248
+MA MIAA Division 3 | Catholic,21,3,1249
+MA MIAA Division 3 | Central Mass - A,21,3,1250
+MA MIAA Division 3 | Dual County - Foley,21,3,1251
+MA MIAA Division 3 | Greater Boston,21,3,1252
+MA MIAA Division 3 | Hockomock - Davenport,21,3,1253
+MA MIAA Division 3 | Hockomock - Kelley/Rex,21,3,1254
+MA MIAA Division 3 | Independent,21,3,1255
+MA MIAA Division 3 | Middlesex - Freedom,21,3,1256
+MA MIAA Division 3 | Middlesex - Liberty,21,3,1257
+MA MIAA Division 3 | Northeastern - North,21,3,1258
+MA MIAA Division 3 | Patriot - Fisher,21,3,1259
+MA MIAA Division 3 | Patriot - Keenan,21,3,1260
+MA MIAA Division 3 | Suburban - South,21,3,1261
+MA MIAA Division 4 | AA,21,4,1262
+MA MIAA Division 4 | Bay State - Herget,21,4,1263
+MA MIAA Division 4 | Cape Ann,21,4,1264
+MA MIAA Division 4 | Central Mass - A,21,4,1265
+MA MIAA Division 4 | Commonwealth - Small,21,4,1266
+MA MIAA Division 4 | Dual County - Foley,21,4,1267
+MA MIAA Division 4 | Greater Boston,21,4,1268
+MA MIAA Division 4 | Hockomock - Davenport,21,4,1269
+MA MIAA Division 4 | Independent,21,4,1270
+MA MIAA Division 4 | Intercounty - South,21,4,1271
+MA MIAA Division 4 | Mayflower - Vocational Large,21,4,1272
+MA MIAA Division 4 | Merrimack Valley - Small,21,4,1273
+MA MIAA Division 4 | Middlesex - Freedom,21,4,1274
+MA MIAA Division 4 | Midland Wachusett - A,21,4,1275
+MA MIAA Division 4 | Midland Wachusett - B,21,4,1276
+MA MIAA Division 4 | Northeastern - North,21,4,1277
+MA MIAA Division 4 | Patriot - Fisher,21,4,1278
+MA MIAA Division 4 | Patriot - Keenan,21,4,1279
+MA MIAA Division 4 | South Coast - Blue,21,4,1280
+MA MIAA Division 4 | South Shore - Sullivan,21,4,1281
+MA MIAA Division 4 | Southeast,21,4,1282
+MA MIAA Division 4 | Suburban - South,21,4,1283
+MA MIAA Division 4 | Tri-Valley - Large,21,4,1284
+MA MIAA Division 5 | Cape & Islands - Atlantic,21,5,1285
+MA MIAA Division 5 | Cape & Islands - Lighthouse,21,5,1286
+MA MIAA Division 5 | Cape Ann,21,5,1287
+MA MIAA Division 5 | Catholic Central,21,5,1288
+MA MIAA Division 5 | Central Mass - A,21,5,1289
+MA MIAA Division 5 | Central Mass - B,21,5,1290
+MA MIAA Division 5 | Central Mass - C,21,5,1291
+MA MIAA Division 5 | Central Mass - E,21,5,1292
+MA MIAA Division 5 | Commonwealth - Large,21,5,1293
+MA MIAA Division 5 | Freelance,21,5,1294
+MA MIAA Division 5 | Hockomock - Davenport,21,5,1295
+MA MIAA Division 5 | Intercounty - South,21,5,1296
+MA MIAA Division 5 | Merrimack Valley - Small,21,5,1297
+MA MIAA Division 5 | Middlesex - Freedom,21,5,1298
+MA MIAA Division 5 | Midland Wachusett - B,21,5,1299
+MA MIAA Division 5 | Midland Wachusett - C,21,5,1300
+MA MIAA Division 5 | Midland Wachusett - D,21,5,1301
+MA MIAA Division 5 | Northeastern - South,21,5,1302
+MA MIAA Division 5 | Patriot - Fisher,21,5,1303
+MA MIAA Division 5 | South Coast - Blue,21,5,1304
+MA MIAA Division 5 | Suburban - North,21,5,1305
+MA MIAA Division 5 | Tri-Valley - Large,21,5,1306
+MA MIAA Division 5 | Tri-Valley - Small,21,5,1307
+MA MIAA Division 6 | Cape & Islands - Atlantic,21,6,1308
+MA MIAA Division 6 | Cape & Islands - Lighthouse,21,6,1309
+MA MIAA Division 6 | Cape Ann,21,6,1310
+MA MIAA Division 6 | Catholic Central,21,6,1311
+MA MIAA Division 6 | Central Mass - B,21,6,1312
+MA MIAA Division 6 | Central Mass - C,21,6,1313
+MA MIAA Division 6 | Independent,21,6,1314
+MA MIAA Division 6 | Intercounty - South,21,6,1315
+MA MIAA Division 6 | Mayflower - Vocational Large,21,6,1316
+MA MIAA Division 6 | Middlesex - Freedom,21,6,1317
+MA MIAA Division 6 | Midland Wachusett - C,21,6,1318
+MA MIAA Division 6 | Midland Wachusett - D,21,6,1319
+MA MIAA Division 6 | Northeastern - South,21,6,1320
+MA MIAA Division 6 | South Coast - Blue,21,6,1321
+MA MIAA Division 6 | South Coast - Gold,21,6,1322
+MA MIAA Division 6 | South Shore - Sullivan,21,6,1323
+MA MIAA Division 6 | Tri-County,21,6,1324
+MA MIAA Division 6 | Tri-Valley - Small,21,6,1325
+MA MIAA Division 7 | Boston City,21,7,1326
+MA MIAA Division 7 | Cape Ann,21,7,1327
+MA MIAA Division 7 | Central Mass - B,21,7,1328
+MA MIAA Division 7 | Central Mass - C,21,7,1329
+MA MIAA Division 7 | Central Mass - D,21,7,1330
+MA MIAA Division 7 | Commonwealth - Small,21,7,1331
+MA MIAA Division 7 | Greater Boston,21,7,1332
+MA MIAA Division 7 | Mayflower - Vocational Large,21,7,1333
+MA MIAA Division 7 | Mayflower - Vocational Small,21,7,1334
+MA MIAA Division 7 | Midland Wachusett - C,21,7,1335
+MA MIAA Division 7 | Midland Wachusett - D,21,7,1336
+MA MIAA Division 7 | Midland Wachusett - E,21,7,1337
+MA MIAA Division 7 | South Coast - Gold,21,7,1338
+MA MIAA Division 7 | South Shore - Sullivan,21,7,1339
+MA MIAA Division 7 | South Shore - Tobin,21,7,1340
+MA MIAA Division 7 | Suburban - North,21,7,1341
+MA MIAA Division 7 | Suburban - South,21,7,1342
+MA MIAA Division 7 | Tri-County,21,7,1343
+MA MIAA Division 8 | Boston City,21,8,1344
+MA MIAA Division 8 | Central Mass - D,21,8,1345
+MA MIAA Division 8 | Central Mass - E,21,8,1346
+MA MIAA Division 8 | Central Mass - F,21,8,1347
+MA MIAA Division 8 | Commonwealth - Small,21,8,1348
+MA MIAA Division 8 | Independent,21,8,1349
+MA MIAA Division 8 | Intercounty - North,21,8,1350
+MA MIAA Division 8 | Intercounty - South,21,8,1351
+MA MIAA Division 8 | Mayflower - Vocational Large,21,8,1352
+MA MIAA Division 8 | Mayflower - Vocational Small,21,8,1353
+MA MIAA Division 8 | Midland Wachusett - C,21,8,1354
+MA MIAA Division 8 | Midland Wachusett - D,21,8,1355
+MA MIAA Division 8 | Midland Wachusett - E,21,8,1356
+MA MIAA Division 8 | South Coast - Gold,21,8,1357
+MA MIAA Division 8 | South Shore - Tobin,21,8,1358
+MA MIAA Division 8 | Suburban - North,21,8,1359
+MA MIAA Division 8 | Tri-County,21,8,1360
+MA MIAA Division 8 | Tri-Valley - Small,21,8,1361
+MA NEPSAC NEPSAC Class A | Northeast Prep,21,9,1362
+MA NEPSAC NEPSAC Class B | NEPSAC - Group B,21,10,1363
+MA NEPSAC NEPSAC Class C | Evergreen,21,11,1364
+MA NEPSAC NEPSAC Class C | Independent School ISL-7,21,11,1365
+MA NEPSAC NEPSAC Class C | Independent School ISL-9,21,11,1366
+NY CHSFL CHSFL AA | Catholic AA I,32,1,1367
+NY CHSFL CHSFL AA | Catholic AA II,32,1,1368
+NY CHSFL CHSFL AAA | Catholic AAA,32,2,1369
+NY Independent Prep Independent Prep | Freelance,32,3,1370
+NY Independent Prep Independent Prep | Metropolitan Independent,32,3,1371
+NY Monsignor Martin Monsignor Martin | Monsignor Martin A,32,4,1372
+NY Monsignor Martin Monsignor Martin | Monsignor Martin B,32,4,1373
+NY NEPSAC NEPSAC Class B | NEPSAC - Group B,32,5,1374
+NY NYSPHSAA A | Independent,32,6,1375
+NY NYSPHSAA A | Section 1 A - League A,32,6,1376
+NY NYSPHSAA A | Section 1 A - League B,32,6,1377
+NY NYSPHSAA A | Section 2 A - Capital,32,6,1378
+NY NYSPHSAA A | Section 2 A - Grasso,32,6,1379
+NY NYSPHSAA A | Section 2 B,32,6,1380
+NY NYSPHSAA A | Section 3 A - American,32,6,1381
+NY NYSPHSAA A | Section 3 A - National,32,6,1382
+NY NYSPHSAA A | Section 4 A,32,6,1383
+NY NYSPHSAA A | Section 5 A,32,6,1384
+NY NYSPHSAA A | Section 5 B,32,6,1385
+NY NYSPHSAA A | Section 6 A - 1,32,6,1386
+NY NYSPHSAA A | Section 6 A - 2,32,6,1387
+NY NYSPHSAA A | Section 6 B - 1,32,6,1388
+NY NYSPHSAA A | Section 9 A-1,32,6,1389
+NY NYSPHSAA A | Section 9 A-2,32,6,1390
+NY NYSPHSAA A | Section 9 B-1,32,6,1391
+NY NYSPHSAA A | Section 9 Freelance,32,6,1392
+NY NYSPHSAA AA | Section 1 A - League B,32,7,1393
+NY NYSPHSAA AA | Section 1 AA - League A,32,7,1394
+NY NYSPHSAA AA | Section 1 AA - League B,32,7,1395
+NY NYSPHSAA AA | Section 2 AA,32,7,1396
+NY NYSPHSAA AA | Section 3 A - American,32,7,1397
+NY NYSPHSAA AA | Section 3 AA 1,32,7,1398
+NY NYSPHSAA AA | Section 3 AA 2,32,7,1399
+NY NYSPHSAA AA | Section 4 AA,32,7,1400
+NY NYSPHSAA AA | Section 5 A,32,7,1401
+NY NYSPHSAA AA | Section 5 AA,32,7,1402
+NY NYSPHSAA AA | Section 6 AA,32,7,1403
+NY NYSPHSAA AA | Section 9 AA,32,7,1404
+NY NYSPHSAA B | Independent,32,8,1405
+NY NYSPHSAA B | Section 1 B - League A,32,8,1406
+NY NYSPHSAA B | Section 1 B - League B,32,8,1407
+NY NYSPHSAA B | Section 1 B/C/D,32,8,1408
+NY NYSPHSAA B | Section 10,32,8,1409
+NY NYSPHSAA B | Section 2 B,32,8,1410
+NY NYSPHSAA B | Section 3 A - American,32,8,1411
+NY NYSPHSAA B | Section 3 A - National,32,8,1412
+NY NYSPHSAA B | Section 3 B - 1,32,8,1413
+NY NYSPHSAA B | Section 3 B - 2,32,8,1414
+NY NYSPHSAA B | Section 3 B - 3,32,8,1415
+NY NYSPHSAA B | Section 3 C - 3,32,8,1416
+NY NYSPHSAA B | Section 4 B,32,8,1417
+NY NYSPHSAA B | Section 4 C-1,32,8,1418
+NY NYSPHSAA B | Section 5 A,32,8,1419
+NY NYSPHSAA B | Section 5 B,32,8,1420
+NY NYSPHSAA B | Section 5 Wayne-Finger Lakes - East,32,8,1421
+NY NYSPHSAA B | Section 6 A - 2,32,8,1422
+NY NYSPHSAA B | Section 6 B - 1,32,8,1423
+NY NYSPHSAA B | Section 6 B - 2,32,8,1424
+NY NYSPHSAA B | Section 6 C - North,32,8,1425
+NY NYSPHSAA B | Section 7,32,8,1426
+NY NYSPHSAA B | Section 9 B-1,32,8,1427
+NY NYSPHSAA B | Section 9 C,32,8,1428
+NY NYSPHSAA C | Independent,32,9,1429
+NY NYSPHSAA C | Section 1 B/C/D,32,9,1430
+NY NYSPHSAA C | Section 10,32,9,1431
+NY NYSPHSAA C | Section 2 C - East,32,9,1432
+NY NYSPHSAA C | Section 2 C - West,32,9,1433
+NY NYSPHSAA C | Section 2 D,32,9,1434
+NY NYSPHSAA C | Section 3 C - 1,32,9,1435
+NY NYSPHSAA C | Section 3 C - 2,32,9,1436
+NY NYSPHSAA C | Section 3 C - 3,32,9,1437
+NY NYSPHSAA C | Section 3 D - East,32,9,1438
+NY NYSPHSAA C | Section 3 D - North-West,32,9,1439
+NY NYSPHSAA C | Section 4 C-2,32,9,1440
+NY NYSPHSAA C | Section 4 D-2,32,9,1441
+NY NYSPHSAA C | Section 5 C,32,9,1442
+NY NYSPHSAA C | Section 5 Wayne-Finger Lakes - East,32,9,1443
+NY NYSPHSAA C | Section 6 C - North,32,9,1444
+NY NYSPHSAA C | Section 6 C - South,32,9,1445
+NY NYSPHSAA C | Section 7,32,9,1446
+NY NYSPHSAA C | Section 9 C,32,9,1447
+NY NYSPHSAA C | Section 9 D,32,9,1448
+NY NYSPHSAA D | Section 1 B/C/D,32,10,1449
+NY NYSPHSAA D | Section 2 D,32,10,1450
+NY NYSPHSAA D | Section 3 D - East,32,10,1451
+NY NYSPHSAA D | Section 3 D - North-West,32,10,1452
+NY NYSPHSAA D | Section 4 D-1,32,10,1453
+NY NYSPHSAA D | Section 4 D-2,32,10,1454
+NY NYSPHSAA D | Section 5 D,32,10,1455
+NY NYSPHSAA D | Section 5 Wayne-Finger Lakes - West,32,10,1456
+NY NYSPHSAA D | Section 6 C - South,32,10,1457
+NY NYSPHSAA D | Section 6 D,32,10,1458
+NY NYSPHSAA D | Section 7,32,10,1459
+NY NYSPHSAA D | Section 9 D,32,10,1460
+NY NYSPHSAA I | Independent,32,11,1461
+NY NYSPHSAA I | Section 11 Division I,32,11,1462
+NY NYSPHSAA I | Section 11 Division II,32,11,1463
+NY NYSPHSAA I | Section 8 Conference I,32,11,1464
+NY NYSPHSAA II | Section 11 Division I,32,12,1465
+NY NYSPHSAA II | Section 11 Division II,32,12,1466
+NY NYSPHSAA II | Section 8 Conference II,32,12,1467
+NY NYSPHSAA III | Section 11 Division II,32,13,1468
+NY NYSPHSAA III | Section 11 Division III,32,13,1469
+NY NYSPHSAA III | Section 8 Conference III,32,13,1470
+NY NYSPHSAA IV | Independent,32,14,1471
+NY NYSPHSAA IV | Section 11 Division III,32,14,1472
+NY NYSPHSAA IV | Section 11 Division IV,32,14,1473
+NY NYSPHSAA IV | Section 8 Conference IV,32,14,1474
+NY NYSPHSAA Independent | Independent,32,15,1475
+NY NYSPHSAA Independent | Section 1 Hudson Valley,32,15,1476
+NY NYSPHSAA Independent | Section 5 Wayne-Finger Lakes - East,32,15,1477
+NY NYSPHSAA Independent | Section 5 Wayne-Finger Lakes - West,32,15,1478
+NY NYSPHSAA Independent | Section 9 Freelance,32,15,1479
+NY PSAL PSAL 1A | PSAL 1A,32,16,1480
+NY PSAL PSAL 1A | PSAL 2A,32,16,1481
+NY PSAL PSAL 2A | PSAL 2A,32,17,1482
+NY PSAL PSAL 2A | PSAL 3A,32,17,1483
+NY PSAL PSAL 3A | PSAL 3A,32,18,1484
+NY PSAL PSAL 4A | PSAL 4A,32,19,1485
+NH NEPSAC NEPSAC Class A | Northeast Prep,29,1,1486
+NH NEPSAC NEPSAC Class B | NEPSAC - Group B,29,2,1487
+NH NEPSAC NEPSAC Class C | Evergreen,29,3,1488
+NH NHIAA Division I | Division I - Central,29,4,1489
+NH NHIAA Division I | Division I - East,29,4,1490
+NH NHIAA Division I | Division I - West,29,4,1491
+NH NHIAA Division I | Independent,29,4,1492
+NH NHIAA Division II | Division II - East,29,5,1493
+NH NHIAA Division II | Division II - West,29,5,1494
+NH NHIAA Division III | Division III - East,29,6,1495
+NH NHIAA Division III | Division III - West,29,6,1496
+NH NHIAA Division III | Division IV,29,6,1497
+NH NHIAA Division IV | Division IV,29,7,1498
+NH NHIAA Division IV | Independent,29,7,1499
+VT VPA Division I | VIFL,45,1,1500
+VT VPA Division II | VIFL,45,2,1501
+VT VPA Division III | VIFL,45,3,1502
+ME MPA A | A North,19,1,1503
+ME MPA A | A South,19,1,1504
+ME MPA B | B North,19,2,1505
+ME MPA B | B South,19,2,1506
+ME MPA C | C North,19,3,1507
+ME MPA C | C South,19,3,1508
+ME MPA D | D North,19,4,1509
+ME MPA D | D South,19,4,1510
+RI NEPSAC NEPSAC Class C | Evergreen,39,1,1511
+RI NEPSAC NEPSAC Class C | Independent School ISL-9,39,1,1512
+RI RIIL Division I | Division I,39,2,1513
+RI RIIL Division II | Division II,39,3,1514
+RI RIIL Division III | Division III,39,4,1515
+RI RIIL Division IV | Division IV,39,5,1516
+NJ Independent Prep Independent Prep | Freelance,30,1,1517
+NJ Independent Prep Independent Prep | Independent,30,1,1518
+NJ Independent Prep Independent Prep | Mid-Atlantic Prep,30,1,1519
+NJ Independent Prep Independent Prep | NEPSAC Freelance,30,1,1520
+NJ NJSIAA Non-Public Group A | Big Central - American Gold,30,2,1521
+NJ NJSIAA Non-Public Group A | Super - United Red,30,2,1522
+NJ NJSIAA Non-Public Group A | Super - United White,30,2,1523
+NJ NJSIAA Non-Public Group A | West Jersey - American,30,2,1524
+NJ NJSIAA Non-Public Group B | Big Central - National Silver,30,3,1525
+NJ NJSIAA Non-Public Group B | Independent,30,3,1526
+NJ NJSIAA Non-Public Group B | Metropolitan Independent,30,3,1527
+NJ NJSIAA Non-Public Group B | North Jersey - Patriot,30,3,1528
+NJ NJSIAA Non-Public Group B | Shore - A North,30,3,1529
+NJ NJSIAA Non-Public Group B | Shore - A South,30,3,1530
+NJ NJSIAA Non-Public Group B | Super - American Blue,30,3,1531
+NJ NJSIAA Non-Public Group B | Super - Independent,30,3,1532
+NJ NJSIAA Non-Public Group B | Super - Patriot White,30,3,1533
+NJ NJSIAA Non-Public Group B | Super - United Red,30,3,1534
+NJ NJSIAA Non-Public Group B | Super - United White,30,3,1535
+NJ NJSIAA Non-Public Group B | West Jersey - Classic,30,3,1536
+NJ NJSIAA Non-Public Group B | West Jersey - Constitution,30,3,1537
+NJ NJSIAA Non-Public Group B | West Jersey - Liberty,30,3,1538
+NJ NJSIAA Non-Public Group B | West Jersey - National,30,3,1539
+NJ NJSIAA Non-Public Group B | West Jersey - Patriot,30,3,1540
+NJ NJSIAA Non-Public Group B | West Jersey - Royal,30,3,1541
+NJ NJSIAA Non-Public Group B | West Jersey - United,30,3,1542
+NJ NJSIAA North Group 1 | Big Central - Freedom Gold,30,4,1543
+NJ NJSIAA North Group 1 | Big Central - Freedom Silver,30,4,1544
+NJ NJSIAA North Group 1 | North Jersey - Liberty,30,4,1545
+NJ NJSIAA North Group 1 | North Jersey - Meadowlands,30,4,1546
+NJ NJSIAA North Group 1 | North Jersey - Patriot,30,4,1547
+NJ NJSIAA North Group 1 | Super - American Blue,30,4,1548
+NJ NJSIAA North Group 1 | Super - American White,30,4,1549
+NJ NJSIAA North Group 1 | Super - National Blue,30,4,1550
+NJ NJSIAA North Group 1 | Super - National Red,30,4,1551
+NJ NJSIAA North Group 1 | Super - National White,30,4,1552
+NJ NJSIAA North Group 2 | Big Central - Patriot Gold,30,5,1553
+NJ NJSIAA North Group 2 | Big Central - Patriot Silver,30,5,1554
+NJ NJSIAA North Group 2 | Big Central - United Silver,30,5,1555
+NJ NJSIAA North Group 2 | North Jersey - Colonial,30,5,1556
+NJ NJSIAA North Group 2 | North Jersey - Liberty,30,5,1557
+NJ NJSIAA North Group 2 | Super - American Blue,30,5,1558
+NJ NJSIAA North Group 2 | Super - American Red,30,5,1559
+NJ NJSIAA North Group 2 | Super - American White,30,5,1560
+NJ NJSIAA North Group 2 | Super - Ivy White,30,5,1561
+NJ NJSIAA North Group 2 | Super - National Blue,30,5,1562
+NJ NJSIAA North Group 2 | Super - National Red,30,5,1563
+NJ NJSIAA North Group 2 | Super - National White,30,5,1564
+NJ NJSIAA North Group 3 | Big Central - Liberty Silver,30,6,1565
+NJ NJSIAA North Group 3 | Big Central - Patriot Gold,30,6,1566
+NJ NJSIAA North Group 3 | Big Central - United Gold,30,6,1567
+NJ NJSIAA North Group 3 | Big Central - United Silver,30,6,1568
+NJ NJSIAA North Group 3 | Shore - A North,30,6,1569
+NJ NJSIAA North Group 3 | Shore - B North,30,6,1570
+NJ NJSIAA North Group 3 | Super - Ivy Gold,30,6,1571
+NJ NJSIAA North Group 3 | Super - Ivy White,30,6,1572
+NJ NJSIAA North Group 3 | Super - Liberty Blue,30,6,1573
+NJ NJSIAA North Group 3 | Super - Liberty Gold,30,6,1574
+NJ NJSIAA North Group 3 | Super - Liberty Red,30,6,1575
+NJ NJSIAA North Group 3 | Super - Liberty White,30,6,1576
+NJ NJSIAA North Group 3 | Super - Patriot Blue,30,6,1577
+NJ NJSIAA North Group 3 | Super - Patriot Red,30,6,1578
+NJ NJSIAA North Group 3 | Super - Patriot White,30,6,1579
+NJ NJSIAA North Group 4 | Big Central - American Silver,30,7,1580
+NJ NJSIAA North Group 4 | Big Central - Liberty Gold,30,7,1581
+NJ NJSIAA North Group 4 | Big Central - Liberty Silver,30,7,1582
+NJ NJSIAA North Group 4 | Big Central - National Silver,30,7,1583
+NJ NJSIAA North Group 4 | Big Central - United Gold,30,7,1584
+NJ NJSIAA North Group 4 | Big Central - United Silver,30,7,1585
+NJ NJSIAA North Group 4 | North Jersey - Colonial,30,7,1586
+NJ NJSIAA North Group 4 | Shore - B North,30,7,1587
+NJ NJSIAA North Group 4 | Super - Freedom Blue,30,7,1588
+NJ NJSIAA North Group 4 | Super - Ivy Gold,30,7,1589
+NJ NJSIAA North Group 4 | Super - Ivy Red,30,7,1590
+NJ NJSIAA North Group 4 | Super - Ivy White,30,7,1591
+NJ NJSIAA North Group 4 | Super - Liberty Blue,30,7,1592
+NJ NJSIAA North Group 4 | Super - Liberty Red,30,7,1593
+NJ NJSIAA North Group 4 | Super - Liberty White,30,7,1594
+NJ NJSIAA North Group 4 | Super - Patriot Blue,30,7,1595
+NJ NJSIAA North Group 4 | Super - Patriot Red,30,7,1596
+NJ NJSIAA North Group 5 | Big Central - American Gold,30,8,1597
+NJ NJSIAA North Group 5 | Big Central - American Silver,30,8,1598
+NJ NJSIAA North Group 5 | Big Central - Freedom Gold,30,8,1599
+NJ NJSIAA North Group 5 | Big Central - Liberty Gold,30,8,1600
+NJ NJSIAA North Group 5 | Big Central - National Gold,30,8,1601
+NJ NJSIAA North Group 5 | Big Central - National Silver,30,8,1602
+NJ NJSIAA North Group 5 | Big Central - Patriot Silver,30,8,1603
+NJ NJSIAA North Group 5 | Super - Freedom Blue,30,8,1604
+NJ NJSIAA North Group 5 | Super - Freedom Red,30,8,1605
+NJ NJSIAA North Group 5 | Super - Freedom White,30,8,1606
+NJ NJSIAA North Group 5 | Super - Ivy Gold,30,8,1607
+NJ NJSIAA North Group 5 | Super - Ivy Red,30,8,1608
+NJ NJSIAA North Group 5 | Super - Liberty Red,30,8,1609
+NJ NJSIAA North Group 5 | Super - Liberty White,30,8,1610
+NJ NJSIAA North Group 5 | West Jersey - Freedom,30,8,1611
+NJ NJSIAA South Group 1 | Big Central - Freedom Gold,30,9,1612
+NJ NJSIAA South Group 1 | Big Central - Freedom Silver,30,9,1613
+NJ NJSIAA South Group 1 | Big Central - Patriot Gold,30,9,1614
+NJ NJSIAA South Group 1 | Shore - B North,30,9,1615
+NJ NJSIAA South Group 1 | Shore - C South,30,9,1616
+NJ NJSIAA South Group 1 | Shore - D North,30,9,1617
+NJ NJSIAA South Group 1 | West Jersey - Diamond,30,9,1618
+NJ NJSIAA South Group 1 | West Jersey - Independence,30,9,1619
+NJ NJSIAA South Group 1 | West Jersey - National,30,9,1620
+NJ NJSIAA South Group 1 | West Jersey - Patriot,30,9,1621
+NJ NJSIAA South Group 1 | West Jersey - United,30,9,1622
+NJ NJSIAA South Group 2 | Big Central - Freedom Gold,30,10,1623
+NJ NJSIAA South Group 2 | Big Central - Patriot Silver,30,10,1624
+NJ NJSIAA South Group 2 | Big Central - United Silver,30,10,1625
+NJ NJSIAA South Group 2 | Shore - A North,30,10,1626
+NJ NJSIAA South Group 2 | Shore - A South,30,10,1627
+NJ NJSIAA South Group 2 | Shore - B North,30,10,1628
+NJ NJSIAA South Group 2 | Shore - C North,30,10,1629
+NJ NJSIAA South Group 2 | Shore - D North,30,10,1630
+NJ NJSIAA South Group 2 | West Jersey - Classic,30,10,1631
+NJ NJSIAA South Group 2 | West Jersey - Colonial,30,10,1632
+NJ NJSIAA South Group 2 | West Jersey - Constitution,30,10,1633
+NJ NJSIAA South Group 2 | West Jersey - Diamond,30,10,1634
+NJ NJSIAA South Group 2 | West Jersey - Freedom,30,10,1635
+NJ NJSIAA South Group 2 | West Jersey - Memorial,30,10,1636
+NJ NJSIAA South Group 2 | West Jersey - National,30,10,1637
+NJ NJSIAA South Group 2 | West Jersey - Patriot,30,10,1638
+NJ NJSIAA South Group 2 | West Jersey - Royal,30,10,1639
+NJ NJSIAA South Group 2 | West Jersey - United,30,10,1640
+NJ NJSIAA South Group 3 | Independent,30,11,1641
+NJ NJSIAA South Group 3 | Shore - B South,30,11,1642
+NJ NJSIAA South Group 3 | Shore - C North,30,11,1643
+NJ NJSIAA South Group 3 | Shore - C South,30,11,1644
+NJ NJSIAA South Group 3 | Shore - D North,30,11,1645
+NJ NJSIAA South Group 3 | West Jersey - Classic,30,11,1646
+NJ NJSIAA South Group 3 | West Jersey - Colonial,30,11,1647
+NJ NJSIAA South Group 3 | West Jersey - Constitution,30,11,1648
+NJ NJSIAA South Group 3 | West Jersey - Freedom,30,11,1649
+NJ NJSIAA South Group 3 | West Jersey - Liberty,30,11,1650
+NJ NJSIAA South Group 3 | West Jersey - Memorial,30,11,1651
+NJ NJSIAA South Group 3 | West Jersey - Royal,30,11,1652
+NJ NJSIAA South Group 4 | Independent,30,12,1653
+NJ NJSIAA South Group 4 | Shore - A South,30,12,1654
+NJ NJSIAA South Group 4 | Shore - B South,30,12,1655
+NJ NJSIAA South Group 4 | Shore - C North,30,12,1656
+NJ NJSIAA South Group 4 | Shore - C South,30,12,1657
+NJ NJSIAA South Group 4 | Shore - D North,30,12,1658
+NJ NJSIAA South Group 4 | West Jersey - American,30,12,1659
+NJ NJSIAA South Group 4 | West Jersey - Classic,30,12,1660
+NJ NJSIAA South Group 4 | West Jersey - Colonial,30,12,1661
+NJ NJSIAA South Group 4 | West Jersey - Continental,30,12,1662
+NJ NJSIAA South Group 4 | West Jersey - Freedom,30,12,1663
+NJ NJSIAA South Group 4 | West Jersey - Liberty,30,12,1664
+NJ NJSIAA South Group 4 | West Jersey - Memorial,30,12,1665
+NJ NJSIAA South Group 4 | West Jersey - Royal,30,12,1666
+NJ NJSIAA South Group 5 | Big Central - American Silver,30,13,1667
+NJ NJSIAA South Group 5 | Big Central - Liberty Silver,30,13,1668
+NJ NJSIAA South Group 5 | Big Central - National Gold,30,13,1669
+NJ NJSIAA South Group 5 | Big Central - National Silver,30,13,1670
+NJ NJSIAA South Group 5 | Big Central - Patriot Gold,30,13,1671
+NJ NJSIAA South Group 5 | Independent,30,13,1672
+NJ NJSIAA South Group 5 | Shore - A North,30,13,1673
+NJ NJSIAA South Group 5 | Shore - A South,30,13,1674
+NJ NJSIAA South Group 5 | Shore - B North,30,13,1675
+NJ NJSIAA South Group 5 | West Jersey - American,30,13,1676
+NJ NJSIAA South Group 5 | West Jersey - Colonial,30,13,1677
+NJ NJSIAA South Group 5 | West Jersey - Continental,30,13,1678
+NJ NJSIAA South Group 5 | West Jersey - Liberty,30,13,1679
+NJ NJSIAA South Group 5 | West Jersey - Memorial,30,13,1680
+NJ NJSIAA South Group 5 | West Jersey - Royal,30,13,1681
+DE DIAA 1A | 1A District 1,8,1,1682
+DE DIAA 1A | 1A District 2,8,1,1683
+DE DIAA 1A | 1A District 3,8,1,1684
+DE DIAA 2A | 2A District 1,8,2,1685
+DE DIAA 2A | 2A District 2,8,2,1686
+DE DIAA 2A | 2A District 3,8,2,1687
+DE DIAA 3A | 3A District 1,8,3,1688
+DE DIAA 3A | 3A District 2,8,3,1689
+DE Independent Independent | Eastern Christian,8,4,1690
+PA Independent Prep Independent | Freelance,38,1,1691
+PA Independent Prep Independent | Inter-Academic,38,1,1692
+PA Independent Prep Independent Prep | Mid-Atlantic Prep,38,2,1693
+PA Independent Prep Independent Prep | NEPSAC Freelance,38,2,1694
+PA PIAA 1A | Bicentennial,38,3,1695
+PA PIAA 1A | District 10 Region 1,38,3,1696
+PA PIAA 1A | District 10 Region 2,38,3,1697
+PA PIAA 1A | District 9 Region 2,38,3,1698
+PA PIAA 1A | District 9 Region 3,38,3,1699
+PA PIAA 1A | District 9 Region 4,38,3,1700
+PA PIAA 1A | Heritage,38,3,1701
+PA PIAA 1A | Independent,38,3,1702
+PA PIAA 1A | Inter-County - North,38,3,1703
+PA PIAA 1A | Inter-County - South,38,3,1704
+PA PIAA 1A | Lackawanna 3,38,3,1705
+PA PIAA 1A | Laurel Highlands - East 1,38,3,1706
+PA PIAA 1A | Laurel Highlands - West 1,38,3,1707
+PA PIAA 1A | Mid-Penn - Capital,38,3,1708
+PA PIAA 1A | Northern Tier - Small,38,3,1709
+PA PIAA 1A | Philadelphia Public - Independence,38,3,1710
+PA PIAA 1A | Schuylkill - Division 2,38,3,1711
+PA PIAA 1A | WPIAL 1A Section 1,38,3,1712
+PA PIAA 1A | WPIAL 1A Section 2,38,3,1713
+PA PIAA 1A | WPIAL 1A Section 3,38,3,1714
+PA PIAA 1A | WPIAL 1A Section 4,38,3,1715
+PA PIAA 1A | York-Adams 3,38,3,1716
+PA PIAA 2A | Bicentennial,38,4,1717
+PA PIAA 2A | District 10 Region 1,38,4,1718
+PA PIAA 2A | District 10 Region 2,38,4,1719
+PA PIAA 2A | District 10 Region 3,38,4,1720
+PA PIAA 2A | District 9 Region 1,38,4,1721
+PA PIAA 2A | District 9 Region 3,38,4,1722
+PA PIAA 2A | District 9 Region 4,38,4,1723
+PA PIAA 2A | Freelance,38,4,1724
+PA PIAA 2A | Heartland II,38,4,1725
+PA PIAA 2A | Heartland III,38,4,1726
+PA PIAA 2A | Heritage,38,4,1727
+PA PIAA 2A | Independent,38,4,1728
+PA PIAA 2A | Inter-County - North,38,4,1729
+PA PIAA 2A | Inter-County - South,38,4,1730
+PA PIAA 2A | Lackawanna 2,38,4,1731
+PA PIAA 2A | Lackawanna 3,38,4,1732
+PA PIAA 2A | Lancaster-Lebanon 5,38,4,1733
+PA PIAA 2A | Laurel Highlands - East 1,38,4,1734
+PA PIAA 2A | Laurel Highlands - East 2,38,4,1735
+PA PIAA 2A | Laurel Highlands - West 1,38,4,1736
+PA PIAA 2A | Laurel Highlands - West 2,38,4,1737
+PA PIAA 2A | Mid-Penn - Capital,38,4,1738
+PA PIAA 2A | Northern Tier - Large,38,4,1739
+PA PIAA 2A | Northern Tier - Small,38,4,1740
+PA PIAA 2A | Philadelphia Catholic - Blue,38,4,1741
+PA PIAA 2A | Philadelphia Public - American,38,4,1742
+PA PIAA 2A | Pittsburgh City,38,4,1743
+PA PIAA 2A | Schuylkill - Division 2,38,4,1744
+PA PIAA 2A | WPIAL 2A Section 1,38,4,1745
+PA PIAA 2A | WPIAL 2A Section 2,38,4,1746
+PA PIAA 2A | WPIAL 2A Section 3,38,4,1747
+PA PIAA 2A | York-Adams 3,38,4,1748
+PA PIAA 3A | District 10 Region 3,38,5,1749
+PA PIAA 3A | District 10 Region 4,38,5,1750
+PA PIAA 3A | District 9 Region 1,38,5,1751
+PA PIAA 3A | District 9 Region 2,38,5,1752
+PA PIAA 3A | Freelance,38,5,1753
+PA PIAA 3A | Heartland II,38,5,1754
+PA PIAA 3A | Heartland III,38,5,1755
+PA PIAA 3A | Heritage,38,5,1756
+PA PIAA 3A | Independent,38,5,1757
+PA PIAA 3A | Lackawanna 1,38,5,1758
+PA PIAA 3A | Lackawanna 2,38,5,1759
+PA PIAA 3A | Lackawanna 3,38,5,1760
+PA PIAA 3A | Lancaster-Lebanon 4,38,5,1761
+PA PIAA 3A | Lancaster-Lebanon 5,38,5,1762
+PA PIAA 3A | Laurel Highlands - East 1,38,5,1763
+PA PIAA 3A | Laurel Highlands - East 2,38,5,1764
+PA PIAA 3A | Laurel Highlands - West 1,38,5,1765
+PA PIAA 3A | Laurel Highlands - West 2,38,5,1766
+PA PIAA 3A | Mid-Penn - Capital,38,5,1767
+PA PIAA 3A | Mid-Penn - Colonial,38,5,1768
+PA PIAA 3A | Northern Tier - Large,38,5,1769
+PA PIAA 3A | Philadelphia Catholic - Blue,38,5,1770
+PA PIAA 3A | Philadelphia Public - American,38,5,1771
+PA PIAA 3A | Philadelphia Public - Liberty,38,5,1772
+PA PIAA 3A | Philadelphia Public - National,38,5,1773
+PA PIAA 3A | Pittsburgh City,38,5,1774
+PA PIAA 3A | Schuylkill - Division 1,38,5,1775
+PA PIAA 3A | WPIAL 3A Section 1,38,5,1776
+PA PIAA 3A | WPIAL 3A Section 2,38,5,1777
+PA PIAA 3A | WPIAL 3A Section 3,38,5,1778
+PA PIAA 3A | WPIAL 3A Section 4,38,5,1779
+PA PIAA 3A | Wyoming Valley 3,38,5,1780
+PA PIAA 3A | York-Adams 2,38,5,1781
+PA PIAA 3A | York-Adams 3,38,5,1782
+PA PIAA 4A | Ches-Mont - North,38,6,1783
+PA PIAA 4A | Ches-Mont - South,38,6,1784
+PA PIAA 4A | Delaware Valley,38,6,1785
+PA PIAA 4A | District 10 Region 5,38,6,1786
+PA PIAA 4A | District 9 Region 2,38,6,1787
+PA PIAA 4A | Eastern Pennsylvania - Lehigh,38,6,1788
+PA PIAA 4A | Eastern Pennsylvania - Monroe,38,6,1789
+PA PIAA 4A | Eastern Pennsylvania - Northampton,38,6,1790
+PA PIAA 4A | Heartland I,38,6,1791
+PA PIAA 4A | Heartland II,38,6,1792
+PA PIAA 4A | Heartland III,38,6,1793
+PA PIAA 4A | Independent,38,6,1794
+PA PIAA 4A | Inter-County - North,38,6,1795
+PA PIAA 4A | Lackawanna 1,38,6,1796
+PA PIAA 4A | Lackawanna 2,38,6,1797
+PA PIAA 4A | Lackawanna 3,38,6,1798
+PA PIAA 4A | Lancaster-Lebanon 3,38,6,1799
+PA PIAA 4A | Lancaster-Lebanon 4,38,6,1800
+PA PIAA 4A | Lancaster-Lebanon 5,38,6,1801
+PA PIAA 4A | Laurel Highlands - East 2,38,6,1802
+PA PIAA 4A | Laurel Highlands - West 1,38,6,1803
+PA PIAA 4A | Laurel Highlands - West 2,38,6,1804
+PA PIAA 4A | Mid-Penn - Colonial,38,6,1805
+PA PIAA 4A | PIAA District IV,38,6,1806
+PA PIAA 4A | Philadelphia Catholic - Blue,38,6,1807
+PA PIAA 4A | Philadelphia Catholic - Red,38,6,1808
+PA PIAA 4A | Philadelphia Public - Liberty,38,6,1809
+PA PIAA 4A | Philadelphia Public - National,38,6,1810
+PA PIAA 4A | Pioneer - Frontier,38,6,1811
+PA PIAA 4A | Pioneer - Liberty,38,6,1812
+PA PIAA 4A | Pittsburgh City,38,6,1813
+PA PIAA 4A | Schuylkill - Division 1,38,6,1814
+PA PIAA 4A | Suburban One - American,38,6,1815
+PA PIAA 4A | WPIAL 4A Section 1,38,6,1816
+PA PIAA 4A | WPIAL 4A Section 2,38,6,1817
+PA PIAA 4A | WPIAL 4A Section 3,38,6,1818
+PA PIAA 4A | Wyoming Valley 2,38,6,1819
+PA PIAA 4A | Wyoming Valley 3,38,6,1820
+PA PIAA 4A | York-Adams 2,38,6,1821
+PA PIAA 4A | York-Adams 3,38,6,1822
+PA PIAA 5A | Central,38,7,1823
+PA PIAA 5A | Ches-Mont - Central,38,7,1824
+PA PIAA 5A | Ches-Mont - South,38,7,1825
+PA PIAA 5A | Delaware Valley,38,7,1826
+PA PIAA 5A | District 9 Region 1,38,7,1827
+PA PIAA 5A | Eastern Pennsylvania - Monroe,38,7,1828
+PA PIAA 5A | Freelance,38,7,1829
+PA PIAA 5A | Independent,38,7,1830
+PA PIAA 5A | Lackawanna 1,38,7,1831
+PA PIAA 5A | Lancaster-Lebanon 2,38,7,1832
+PA PIAA 5A | Lancaster-Lebanon 3,38,7,1833
+PA PIAA 5A | Mid-Penn - Colonial,38,7,1834
+PA PIAA 5A | Mid-Penn - Keystone,38,7,1835
+PA PIAA 5A | Philadelphia Public - American,38,7,1836
+PA PIAA 5A | Philadelphia Public - Independence,38,7,1837
+PA PIAA 5A | Philadelphia Public - Liberty,38,7,1838
+PA PIAA 5A | Philadelphia Public - National,38,7,1839
+PA PIAA 5A | Pioneer - Frontier,38,7,1840
+PA PIAA 5A | Pioneer - Liberty,38,7,1841
+PA PIAA 5A | Suburban One - American,38,7,1842
+PA PIAA 5A | Suburban One - Continental,38,7,1843
+PA PIAA 5A | WPIAL 5A Section 1,38,7,1844
+PA PIAA 5A | WPIAL 5A Section 2,38,7,1845
+PA PIAA 5A | WPIAL 5A Section 3,38,7,1846
+PA PIAA 5A | Wyoming Valley 1,38,7,1847
+PA PIAA 5A | York-Adams 1,38,7,1848
+PA PIAA 5A | York-Adams 2,38,7,1849
+PA PIAA 6A | Central,38,8,1850
+PA PIAA 6A | Ches-Mont - North,38,8,1851
+PA PIAA 6A | Delaware Valley,38,8,1852
+PA PIAA 6A | District 10 Region 6,38,8,1853
+PA PIAA 6A | Eastern Pennsylvania - Lehigh,38,8,1854
+PA PIAA 6A | Eastern Pennsylvania - Monroe,38,8,1855
+PA PIAA 6A | Eastern Pennsylvania - Northampton,38,8,1856
+PA PIAA 6A | Freelance,38,8,1857
+PA PIAA 6A | Heartland I,38,8,1858
+PA PIAA 6A | Inter-Academic,38,8,1859
+PA PIAA 6A | Lackawanna 1,38,8,1860
+PA PIAA 6A | Lancaster-Lebanon 1,38,8,1861
+PA PIAA 6A | Lancaster-Lebanon 2,38,8,1862
+PA PIAA 6A | Mid-Penn - Commonwealth,38,8,1863
+PA PIAA 6A | Mid-Penn - Keystone,38,8,1864
+PA PIAA 6A | Philadelphia Catholic - Red,38,8,1865
+PA PIAA 6A | Philadelphia Public - American,38,8,1866
+PA PIAA 6A | Philadelphia Public - Independence,38,8,1867
+PA PIAA 6A | Philadelphia Public - Liberty,38,8,1868
+PA PIAA 6A | Pioneer - Frontier,38,8,1869
+PA PIAA 6A | Pioneer - Liberty,38,8,1870
+PA PIAA 6A | Pittsburgh City,38,8,1871
+PA PIAA 6A | Suburban One - American,38,8,1872
+PA PIAA 6A | Suburban One - Continental,38,8,1873
+PA PIAA 6A | Suburban One - National,38,8,1874
+PA PIAA 6A | WPIAL 6A Section 1,38,8,1875
+PA PIAA 6A | Wyoming Valley 1,38,8,1876
+PA PIAA 6A | York-Adams 1,38,8,1877
+PA PIAA 6A | York-Adams 3,38,8,1878
+OK GPCAC 11-man | Great Plains Christian,36,1,1879
+OK Independent Independent | Independent,36,2,1880
+OK OSSAA 2A-I | 2A-I District 3,36,3,1881
+OK OSSAA 2A-I | 2A-I District 4,36,3,1882
+OK OSSAA 2A-I | District 1,36,3,1883
+OK OSSAA 2A-I | District 2,36,3,1884
+OK OSSAA 2A-I | District 3,36,3,1885
+OK OSSAA 2A-I | District 4,36,3,1886
+OK OSSAA 2A-II | 2A-II District 3,36,4,1887
+OK OSSAA 2A-II | District 1,36,4,1888
+OK OSSAA 2A-II | District 2,36,4,1889
+OK OSSAA 2A-II | District 3,36,4,1890
+OK OSSAA 2A-II | District 4,36,4,1891
+OK OSSAA 3A | 3A District 1,36,5,1892
+OK OSSAA 3A | 3A District 4,36,5,1893
+OK OSSAA 3A | District 1,36,5,1894
+OK OSSAA 3A | District 2,36,5,1895
+OK OSSAA 3A | District 3,36,5,1896
+OK OSSAA 3A | District 4,36,5,1897
+OK OSSAA 4A | 4A District 3,36,6,1898
+OK OSSAA 4A | 4A District 4,36,6,1899
+OK OSSAA 4A | District 1,36,6,1900
+OK OSSAA 4A | District 2,36,6,1901
+OK OSSAA 4A | District 3,36,6,1902
+OK OSSAA 4A | District 4,36,6,1903
+OK OSSAA 5A | 5A District 3,36,7,1904
+OK OSSAA 5A | 5A District 4,36,7,1905
+OK OSSAA 5A | District 1,36,7,1906
+OK OSSAA 5A | District 2,36,7,1907
+OK OSSAA 5A | District 3,36,7,1908
+OK OSSAA 5A | District 4,36,7,1909
+OK OSSAA 6A-I | District 1,36,8,1910
+OK OSSAA 6A-I | District 2,36,8,1911
+OK OSSAA 6A-I | Freelance,36,8,1912
+OK OSSAA 6A-II | 6A-II District 2,36,9,1913
+OK OSSAA 6A-II | District 1,36,9,1914
+OK OSSAA 6A-II | District 2,36,9,1915
+OK OSSAA 6A-II | Freelance,36,9,1916
+OK OSSAA A-I | A-I District 3,36,10,1917
+OK OSSAA A-I | District 1,36,10,1918
+OK OSSAA A-I | District 2,36,10,1919
+OK OSSAA A-I | District 3,36,10,1920
+OK OSSAA A-I | District 4,36,10,1921
+OK OSSAA A-I | Freelance,36,10,1922
+OK OSSAA A-II | A-II District 1,36,11,1923
+OK OSSAA A-II | A-II District 3,36,11,1924
+OK OSSAA A-II | A-II District 4,36,11,1925
+OK OSSAA A-II | District 1,36,11,1926
+OK OSSAA A-II | District 2,36,11,1927
+OK OSSAA A-II | District 3,36,11,1928
+OK OSSAA A-II | District 4,36,11,1929
+OK OSSAA A-II | Freelance,36,11,1930
+KS GPCAC 11-man | Great Plains Christian,16,1,1931
+KS Independent Independent | Independent,16,2,1932
+KS KSHSAA 1A | District 1,16,3,1933
+KS KSHSAA 1A | District 2,16,3,1934
+KS KSHSAA 1A | District 3,16,3,1935
+KS KSHSAA 1A | District 4,16,3,1936
+KS KSHSAA 1A | District 5,16,3,1937
+KS KSHSAA 1A | District 6,16,3,1938
+KS KSHSAA 1A | District 7,16,3,1939
+KS KSHSAA 1A | District 8,16,3,1940
+KS KSHSAA 1A | Heart of America,16,3,1941
+KS KSHSAA 1A | Mid-Continent,16,3,1942
+KS KSHSAA 1A | Northeast Kansas,16,3,1943
+KS KSHSAA 2A | District 1,16,4,1944
+KS KSHSAA 2A | District 2,16,4,1945
+KS KSHSAA 2A | District 3,16,4,1946
+KS KSHSAA 2A | District 4,16,4,1947
+KS KSHSAA 2A | District 5,16,4,1948
+KS KSHSAA 2A | District 6,16,4,1949
+KS KSHSAA 2A | District 7,16,4,1950
+KS KSHSAA 2A | District 8,16,4,1951
+KS KSHSAA 2A | Flint Hills,16,4,1952
+KS KSHSAA 2A | Mid-Continent,16,4,1953
+KS KSHSAA 2A | North Central AA,16,4,1954
+KS KSHSAA 2A | Northeast Kansas,16,4,1955
+KS KSHSAA 3A | District 1,16,5,1956
+KS KSHSAA 3A | District 2,16,5,1957
+KS KSHSAA 3A | District 3,16,5,1958
+KS KSHSAA 3A | District 4,16,5,1959
+KS KSHSAA 3A | District 5,16,5,1960
+KS KSHSAA 3A | District 6,16,5,1961
+KS KSHSAA 3A | District 7,16,5,1962
+KS KSHSAA 3A | District 8,16,5,1963
+KS KSHSAA 3A | Great West,16,5,1964
+KS KSHSAA 3A | North Central Kansas,16,5,1965
+KS KSHSAA 4A | Ark Valley-Chisholm Trail Division II,16,6,1966
+KS KSHSAA 4A | Ark Valley-Chisholm Trail Division III,16,6,1967
+KS KSHSAA 4A | Ark Valley-Chisholm Trail Division IV,16,6,1968
+KS KSHSAA 4A | Eastern Kansas,16,6,1969
+KS KSHSAA 4A | Frontier,16,6,1970
+KS KSHSAA 4A | Great West,16,6,1971
+KS KSHSAA 4A | Meadowlark,16,6,1972
+KS KSHSAA 4A | North Central Kansas,16,6,1973
+KS KSHSAA 4A | Southeast Kansas,16,6,1974
+KS KSHSAA 4A | United Kansas,16,6,1975
+KS KSHSAA 4A | Western,16,6,1976
+KS KSHSAA 5A | Ark Valley-Chisholm Trail Division I,16,7,1977
+KS KSHSAA 5A | Ark Valley-Chisholm Trail Division II,16,7,1978
+KS KSHSAA 5A | Centennial,16,7,1979
+KS KSHSAA 5A | Eastern Kansas,16,7,1980
+KS KSHSAA 5A | Greater Wichita City,16,7,1981
+KS KSHSAA 5A | Meadowlark,16,7,1982
+KS KSHSAA 5A | Southeast Kansas,16,7,1983
+KS KSHSAA 5A | United Kansas,16,7,1984
+KS KSHSAA 5A | Western,16,7,1985
+KS KSHSAA 6A | Ark Valley-Chisholm Trail Division I,16,8,1986
+KS KSHSAA 6A | Centennial,16,8,1987
+KS KSHSAA 6A | Eastern Kansas,16,8,1988
+KS KSHSAA 6A | Greater Wichita City,16,8,1989
+KS KSHSAA 6A | Meadowlark,16,8,1990
+KS KSHSAA 6A | Sunflower,16,8,1991
+KS KSHSAA 6A | Western,16,8,1992
+AR AAA 2A | 2A Region 2,4,1,1993
+AR AAA 2A | 2A-1,4,1,1994
+AR AAA 2A | 2A-2,4,1,1995
+AR AAA 2A | 2A-3,4,1,1996
+AR AAA 2A | 2A-4,4,1,1997
+AR AAA 3A | 3A Region 7,4,2,1998
+AR AAA 3A | 3A Region 8,4,2,1999
+AR AAA 3A | 3A-1,4,2,2000
+AR AAA 3A | 3A-2,4,2,2001
+AR AAA 3A | 3A-3,4,2,2002
+AR AAA 3A | 3A-4,4,2,2003
+AR AAA 3A | 3A-7,4,2,2004
+AR AAA 3A | 3A-8,4,2,2005
+AR AAA 4A | 4A Region 2,4,3,2006
+AR AAA 4A | 4A Region 3,4,3,2007
+AR AAA 4A | 4A-1,4,3,2008
+AR AAA 4A | 4A-2,4,3,2009
+AR AAA 4A | 4A-3,4,3,2010
+AR AAA 4A | 4A-4,4,3,2011
+AR AAA 4A | 4A-7,4,3,2012
+AR AAA 4A | 4A-8,4,3,2013
+AR AAA 5A | 5A Central,4,4,2014
+AR AAA 5A | 5A East,4,4,2015
+AR AAA 5A | 5A South,4,4,2016
+AR AAA 5A | 5A-CENTRAL,4,4,2017
+AR AAA 5A | 5A-EAST,4,4,2018
+AR AAA 5A | 5A-SOUTH,4,4,2019
+AR AAA 5A | 5A-WEST,4,4,2020
+AR AAA 6A | 6A West,4,5,2021
+AR AAA 6A | 6A-EAST,4,5,2022
+AR AAA 6A | 6A-WEST,4,5,2023
+AR AAA 7A | 7A Central,4,6,2024
+AR AAA 7A | 7A West,4,6,2025
+AR AAA 7A | 7A-CENTRAL,4,6,2026
+AR AAA 7A | 7A-WEST,4,6,2027
+AR MAIS 3A | District 1,4,7,2028
+MO GPCAC 11-man | Great Plains Christian,25,1,2029
+MO Independent Independent | Freelance,25,2,2030
+MO MSHSAA Class 1 | District 1,25,3,2031
+MO MSHSAA Class 1 | District 2,25,3,2032
+MO MSHSAA Class 1 | District 3,25,3,2033
+MO MSHSAA Class 1 | District 4,25,3,2034
+MO MSHSAA Class 1 | District 5,25,3,2035
+MO MSHSAA Class 1 | District 6,25,3,2036
+MO MSHSAA Class 1 | District 7,25,3,2037
+MO MSHSAA Class 1 | District 8,25,3,2038
+MO MSHSAA Class 2 | District 1,25,4,2041
+MO MSHSAA Class 2 | District 2,25,4,2042
+MO MSHSAA Class 2 | District 3,25,4,2043
+MO MSHSAA Class 2 | District 4,25,4,2044
+MO MSHSAA Class 2 | District 5,25,4,2045
+MO MSHSAA Class 2 | District 6,25,4,2046
+MO MSHSAA Class 2 | District 7,25,4,2047
+MO MSHSAA Class 2 | District 8,25,4,2048
+MO MSHSAA Class 2 | Public High,25,4,2052
+MO MSHSAA Class 3 | District 1,25,5,2056
+MO MSHSAA Class 3 | District 2,25,5,2057
+MO MSHSAA Class 3 | District 3,25,5,2058
+MO MSHSAA Class 3 | District 4,25,5,2059
+MO MSHSAA Class 3 | District 5,25,5,2060
+MO MSHSAA Class 3 | District 6,25,5,2061
+MO MSHSAA Class 3 | District 7,25,5,2062
+MO MSHSAA Class 3 | District 8,25,5,2063
+MO MSHSAA Class 4 | District 1,25,6,2067
+MO MSHSAA Class 4 | District 2,25,6,2068
+MO MSHSAA Class 4 | District 3,25,6,2069
+MO MSHSAA Class 4 | District 4,25,6,2070
+MO MSHSAA Class 4 | District 5,25,6,2071
+MO MSHSAA Class 4 | District 6,25,6,2072
+MO MSHSAA Class 4 | District 7,25,6,2073
+MO MSHSAA Class 4 | District 8,25,6,2074
+MO MSHSAA Class 4 | Independent,25,6,2076
+MO MSHSAA Class 5 | District 1,25,7,2084
+MO MSHSAA Class 5 | District 2,25,7,2085
+MO MSHSAA Class 5 | District 3,25,7,2086
+MO MSHSAA Class 5 | District 4,25,7,2087
+MO MSHSAA Class 5 | District 5,25,7,2088
+MO MSHSAA Class 5 | District 6,25,7,2089
+MO MSHSAA Class 5 | District 7,25,7,2090
+MO MSHSAA Class 5 | District 8,25,7,2091
+MO MSHSAA Class 6 | District 1,25,8,2093
+MO MSHSAA Class 6 | District 2,25,8,2094
+MO MSHSAA Class 6 | District 3,25,8,2095
+MO MSHSAA Class 6 | District 4,25,8,2096
+MO MSHSAA Class 6 | District 5,25,8,2097
+MO MSHSAA Class 6 | District 6,25,8,2098
+MO MSHSAA Class 6 | District 7,25,8,2099
+MO MSHSAA Class 6 | District 8,25,8,2100
+OH Independent Independent | Freelance,35,1,2103
+OH Independent Independent | Independent,35,1,2104
+OH OHSAA Division I | Region 1,35,2,2109
+OH OHSAA Division I | Region 2,35,2,2110
+OH OHSAA Division I | Region 3,35,2,2111
+OH OHSAA Division I | Region 4,35,2,2112
+OH OHSAA Division II | Region 5,35,3,2115
+OH OHSAA Division II | Region 6,35,3,2116
+OH OHSAA Division II | Region 7,35,3,2117
+OH OHSAA Division II | Region 8,35,3,2118
+OH OHSAA Division III | Region 10,35,4,2124
+OH OHSAA Division III | Region 11,35,4,2125
+OH OHSAA Division III | Region 12,35,4,2126
+OH OHSAA Division III | Region 9,35,4,2127
+OH OHSAA Division IV | Region 13,35,5,2133
+OH OHSAA Division IV | Region 14,35,5,2134
+OH OHSAA Division IV | Region 15,35,5,2135
+OH OHSAA Division IV | Region 16,35,5,2136
+OH OHSAA Division V | Region 17,35,6,2138
+OH OHSAA Division V | Region 18,35,6,2139
+OH OHSAA Division V | Region 19,35,6,2140
+OH OHSAA Division V | Region 20,35,6,2141
+OH OHSAA Division VI | Region 21,35,7,2145
+OH OHSAA Division VI | Region 22,35,7,2146
+OH OHSAA Division VI | Region 23,35,7,2147
+OH OHSAA Division VI | Region 24,35,7,2148
+OH OHSAA Division VII | Region 25,35,8,2153
+OH OHSAA Division VII | Region 26,35,8,2154
+OH OHSAA Division VII | Region 27,35,8,2155
+OH OHSAA Division VII | Region 28,35,8,2156
+OH SOIL Club 11-man | Southern Ohio Independent,35,9,2158
+WV Independent Independent | Independent,48,1,2159
+WV WVSSAC A | Coalfield A,48,2,2160
+WV WVSSAC A | Coalfield AA,48,2,2161
+WV WVSSAC A | Independent,48,2,2162
+WV WVSSAC A | Little Kanawha,48,2,2163
+WV WVSSAC A | Mason-Dixon,48,2,2164
+WV WVSSAC A | Potomac Valley II,48,2,2165
+WV WVSSAC AA | Big Ten,48,3,2166
+WV WVSSAC AA | Coalfield AA,48,3,2167
+WV WVSSAC AA | Freelance,48,3,2168
+WV WVSSAC AA | Independent,48,3,2169
+WV WVSSAC AA | Little Kanawha,48,3,2170
+WV WVSSAC AA | Potomac Valley I,48,3,2171
+WV WVSSAC AA | Potomac Valley II,48,3,2172
+WV WVSSAC AAA | Big Ten,48,4,2173
+WV WVSSAC AAA | Cardinal,48,4,2174
+WV WVSSAC AAA | Coalfield AA,48,4,2175
+WV WVSSAC AAA | Freelance,48,4,2176
+WV WVSSAC AAA | Independent,48,4,2177
+WV WVSSAC AAA | Mountain State,48,4,2178
+WV WVSSAC AAA | Potomac Valley I,48,4,2179
+WV WVSSAC AAA | Two Rivers,48,4,2180
+WV WVSSAC AAAA | Big Ten,48,5,2181
+WV WVSSAC AAAA | Coalfield AA,48,5,2182
+WV WVSSAC AAAA | Eastern Panhandle,48,5,2183
+WV WVSSAC AAAA | Mountain State,48,5,2184
+WV WVSSAC AAAA | Two Rivers,48,5,2185
+MI Independent Independent | Freelance,22,1,2186
+MI Independent Independent | Independent,22,1,2187
+MI Independent Independent | Michigan Independent,22,1,2188
+MI MHSAA Division 1 | Capital Area - Blue,22,2,2189
+MI MHSAA Division 1 | Catholic - Central,22,2,2190
+MI MHSAA Division 1 | Detroit Public - Blue,22,2,2191
+MI MHSAA Division 1 | Downriver,22,2,2192
+MI MHSAA Division 1 | Freelance,22,2,2193
+MI MHSAA Division 1 | Kensington Lakes - East,22,2,2194
+MI MHSAA Division 1 | Kensington Lakes - West,22,2,2195
+MI MHSAA Division 1 | Lakes Valley,22,2,2196
+MI MHSAA Division 1 | Macomb Area - Blue,22,2,2197
+MI MHSAA Division 1 | Macomb Area - Red,22,2,2198
+MI MHSAA Division 1 | Macomb Area - White,22,2,2199
+MI MHSAA Division 1 | Oakland - Red,22,2,2200
+MI MHSAA Division 1 | Oakland - White,22,2,2201
+MI MHSAA Division 1 | Ottawa-Kent - Green,22,2,2202
+MI MHSAA Division 1 | Ottawa-Kent - Red,22,2,2203
+MI MHSAA Division 1 | Saginaw Valley - South,22,2,2204
+MI MHSAA Division 1 | Southeastern - Red,22,2,2205
+MI MHSAA Division 1 | Southwestern Michigan - East,22,2,2206
+MI MHSAA Division 2 | Big North,22,3,2207
+MI MHSAA Division 2 | Capital Area - Blue,22,3,2208
+MI MHSAA Division 2 | Capital Area - Red,22,3,2209
+MI MHSAA Division 2 | Catholic - Central,22,3,2210
+MI MHSAA Division 2 | Charter - Silver,22,3,2211
+MI MHSAA Division 2 | Detroit Public - Blue,22,3,2212
+MI MHSAA Division 2 | Downriver,22,3,2213
+MI MHSAA Division 2 | Flint Metro - Stripes,22,3,2214
+MI MHSAA Division 2 | Freelance,22,3,2215
+MI MHSAA Division 2 | Kensington Lakes - East,22,3,2216
+MI MHSAA Division 2 | Lakes Valley,22,3,2217
+MI MHSAA Division 2 | Macomb Area - Blue,22,3,2218
+MI MHSAA Division 2 | Macomb Area - Gold,22,3,2219
+MI MHSAA Division 2 | Macomb Area - Red,22,3,2220
+MI MHSAA Division 2 | Macomb Area - White,22,3,2221
+MI MHSAA Division 2 | Oakland - Blue,22,3,2222
+MI MHSAA Division 2 | Oakland - Gold,22,3,2223
+MI MHSAA Division 2 | Ottawa-Kent - Black,22,3,2224
+MI MHSAA Division 2 | Ottawa-Kent - Gold,22,3,2225
+MI MHSAA Division 2 | Ottawa-Kent - Green,22,3,2226
+MI MHSAA Division 2 | Ottawa-Kent - Red,22,3,2227
+MI MHSAA Division 2 | River Cities Alliance,22,3,2228
+MI MHSAA Division 2 | Saginaw Valley - North,22,3,2229
+MI MHSAA Division 2 | Saginaw Valley - South,22,3,2230
+MI MHSAA Division 2 | Southeastern - Red,22,3,2231
+MI MHSAA Division 2 | Southwestern Michigan - East,22,3,2232
+MI MHSAA Division 2 | Western Wayne,22,3,2233
+MI MHSAA Division 3 | Big North,22,4,2234
+MI MHSAA Division 3 | Capital Area - Blue,22,4,2235
+MI MHSAA Division 3 | Capital Area - Red,22,4,2236
+MI MHSAA Division 3 | Catholic - AA,22,4,2237
+MI MHSAA Division 3 | Catholic - Central,22,4,2238
+MI MHSAA Division 3 | Catholic - Intersectional 1,22,4,2239
+MI MHSAA Division 3 | Detroit Public - Blue,22,4,2240
+MI MHSAA Division 3 | Downriver,22,4,2241
+MI MHSAA Division 3 | Flint Metro - Stripes,22,4,2242
+MI MHSAA Division 3 | Freelance,22,4,2243
+MI MHSAA Division 3 | Huron,22,4,2244
+MI MHSAA Division 3 | Independent,22,4,2245
+MI MHSAA Division 3 | Interstate 8,22,4,2246
+MI MHSAA Division 3 | Macomb Area - Blue,22,4,2247
+MI MHSAA Division 3 | Macomb Area - Gold,22,4,2248
+MI MHSAA Division 3 | Macomb Area - Silver,22,4,2249
+MI MHSAA Division 3 | Oakland - Blue,22,4,2250
+MI MHSAA Division 3 | Oakland - Gold,22,4,2251
+MI MHSAA Division 3 | Ottawa-Kent - Black,22,4,2252
+MI MHSAA Division 3 | Ottawa-Kent - Gold,22,4,2253
+MI MHSAA Division 3 | Ottawa-Kent - Green,22,4,2254
+MI MHSAA Division 3 | Ottawa-Kent - Silver,22,4,2255
+MI MHSAA Division 3 | Ottawa-Kent - White,22,4,2256
+MI MHSAA Division 3 | River Cities Alliance,22,4,2257
+MI MHSAA Division 3 | Saginaw Valley - North,22,4,2258
+MI MHSAA Division 3 | Saginaw Valley - South,22,4,2259
+MI MHSAA Division 3 | Southeastern - Red,22,4,2260
+MI MHSAA Division 3 | Southeastern - White,22,4,2261
+MI MHSAA Division 3 | Southwestern Michigan - East,22,4,2262
+MI MHSAA Division 3 | Western Wayne,22,4,2263
+MI MHSAA Division 3 | Wolverine,22,4,2264
+MI MHSAA Division 4 | Big North,22,5,2265
+MI MHSAA Division 4 | Blue Water Area,22,5,2266
+MI MHSAA Division 4 | Capital Area - Red,22,5,2267
+MI MHSAA Division 4 | Capital Area - White,22,5,2268
+MI MHSAA Division 4 | Catholic - AA,22,5,2269
+MI MHSAA Division 4 | Central State - Red,22,5,2270
+MI MHSAA Division 4 | Charter - Gold,22,5,2271
+MI MHSAA Division 4 | Detroit Public - Blue,22,5,2272
+MI MHSAA Division 4 | Detroit Public - Gold,22,5,2273
+MI MHSAA Division 4 | Flint Metro - Stars,22,5,2274
+MI MHSAA Division 4 | Freelance,22,5,2275
+MI MHSAA Division 4 | Genesee Area,22,5,2276
+MI MHSAA Division 4 | Huron,22,5,2277
+MI MHSAA Division 4 | Interstate 8,22,5,2278
+MI MHSAA Division 4 | Macomb Area - Gold,22,5,2279
+MI MHSAA Division 4 | Macomb Area - Silver,22,5,2280
+MI MHSAA Division 4 | Oakland - Gold,22,5,2281
+MI MHSAA Division 4 | Ottawa-Kent - Black,22,5,2282
+MI MHSAA Division 4 | Ottawa-Kent - Gold,22,5,2283
+MI MHSAA Division 4 | Ottawa-Kent - Silver,22,5,2284
+MI MHSAA Division 4 | Ottawa-Kent - White,22,5,2285
+MI MHSAA Division 4 | River Cities Alliance,22,5,2286
+MI MHSAA Division 4 | Southeastern - White,22,5,2287
+MI MHSAA Division 4 | Tri-Valley - Red,22,5,2288
+MI MHSAA Division 4 | West Michigan - Lakes,22,5,2289
+MI MHSAA Division 4 | Western Wayne,22,5,2290
+MI MHSAA Division 4 | Wolverine,22,5,2291
+MI MHSAA Division 5 | Blue Water Area,22,6,2292
+MI MHSAA Division 5 | Capital Area - White,22,6,2293
+MI MHSAA Division 5 | Cascades - North,22,6,2294
+MI MHSAA Division 5 | Catholic - AA,22,6,2295
+MI MHSAA Division 5 | Central State - Red,22,6,2296
+MI MHSAA Division 5 | Charter - Gold,22,6,2297
+MI MHSAA Division 5 | Charter - Silver,22,6,2298
+MI MHSAA Division 5 | Detroit Public - Blue,22,6,2299
+MI MHSAA Division 5 | Detroit Public - Gold,22,6,2300
+MI MHSAA Division 5 | Flint Metro - Stars,22,6,2301
+MI MHSAA Division 5 | Freelance,22,6,2302
+MI MHSAA Division 5 | Huron,22,6,2303
+MI MHSAA Division 5 | Jack Pine - Division 1,22,6,2304
+MI MHSAA Division 5 | Lakeland,22,6,2305
+MI MHSAA Division 5 | Lenawee County,22,6,2306
+MI MHSAA Division 5 | Macomb Area - Bronze,22,6,2307
+MI MHSAA Division 5 | Macomb Area - Silver,22,6,2308
+MI MHSAA Division 5 | Michigan Independent,22,6,2309
+MI MHSAA Division 5 | Michigan Metro,22,6,2310
+MI MHSAA Division 5 | Mid-Michigan,22,6,2311
+MI MHSAA Division 5 | Ottawa-Kent - Black,22,6,2312
+MI MHSAA Division 5 | Ottawa-Kent - Silver,22,6,2313
+MI MHSAA Division 5 | Ottawa-Kent - White,22,6,2314
+MI MHSAA Division 5 | Southwestern - Lakeshore,22,6,2315
+MI MHSAA Division 5 | Tri-Valley - Red,22,6,2316
+MI MHSAA Division 5 | West Michigan - Lakes,22,6,2317
+MI MHSAA Division 5 | West-PAC,22,6,2318
+MI MHSAA Division 5 | West-PAC Copper,22,6,2319
+MI MHSAA Division 5 | Western Wayne,22,6,2320
+MI MHSAA Division 6 | Big Thumb - White,22,7,2321
+MI MHSAA Division 6 | Blue Water Area,22,7,2322
+MI MHSAA Division 6 | Capital Area - White,22,7,2323
+MI MHSAA Division 6 | Cascades - North,22,7,2324
+MI MHSAA Division 6 | Cascades - South,22,7,2325
+MI MHSAA Division 6 | Catholic - AA,22,7,2326
+MI MHSAA Division 6 | Central State - Red,22,7,2327
+MI MHSAA Division 6 | Central State - White,22,7,2328
+MI MHSAA Division 6 | Charter - Gold,22,7,2329
+MI MHSAA Division 6 | Detroit Public - Gold,22,7,2330
+MI MHSAA Division 6 | Freelance,22,7,2331
+MI MHSAA Division 6 | Genesee Area,22,7,2332
+MI MHSAA Division 6 | Highland,22,7,2333
+MI MHSAA Division 6 | Independent,22,7,2334
+MI MHSAA Division 6 | Jack Pine - Division 1,22,7,2335
+MI MHSAA Division 6 | Jack Pine - Division 2,22,7,2336
+MI MHSAA Division 6 | Lakeland,22,7,2337
+MI MHSAA Division 6 | Lenawee County,22,7,2338
+MI MHSAA Division 6 | Macomb Area - Bronze,22,7,2339
+MI MHSAA Division 6 | Macomb Area - Silver,22,7,2340
+MI MHSAA Division 6 | Michigan Independent,22,7,2341
+MI MHSAA Division 6 | Michigan Metro,22,7,2342
+MI MHSAA Division 6 | Mid-Michigan,22,7,2343
+MI MHSAA Division 6 | Northern Michigan - Leaders,22,7,2344
+MI MHSAA Division 6 | Northern Michigan - Legacy,22,7,2345
+MI MHSAA Division 6 | Northern Michigan - Legends,22,7,2346
+MI MHSAA Division 6 | Ottawa-Kent - Silver,22,7,2347
+MI MHSAA Division 6 | Southwest 10,22,7,2348
+MI MHSAA Division 6 | Southwestern - Lakeshore,22,7,2349
+MI MHSAA Division 6 | Tri-Valley - Blue,22,7,2350
+MI MHSAA Division 6 | West Michigan - Lakes,22,7,2351
+MI MHSAA Division 6 | West Michigan - Rivers,22,7,2352
+MI MHSAA Division 6 | West-PAC Copper,22,7,2353
+MI MHSAA Division 6 | Western Wayne,22,7,2354
+MI MHSAA Division 7 | Big 8,22,8,2355
+MI MHSAA Division 7 | Big Thumb - White,22,8,2356
+MI MHSAA Division 7 | Cascades - North,22,8,2357
+MI MHSAA Division 7 | Cascades - South,22,8,2358
+MI MHSAA Division 7 | Catholic - Intersectional 1,22,8,2359
+MI MHSAA Division 7 | Catholic - Intersectional 2,22,8,2360
+MI MHSAA Division 7 | Central Michigan,22,8,2361
+MI MHSAA Division 7 | Central State - White,22,8,2362
+MI MHSAA Division 7 | Charter - Silver,22,8,2363
+MI MHSAA Division 7 | Detroit Public - Gold,22,8,2364
+MI MHSAA Division 7 | Genesee Area,22,8,2365
+MI MHSAA Division 7 | Highland,22,8,2366
+MI MHSAA Division 7 | Huron,22,8,2367
+MI MHSAA Division 7 | Independent,22,8,2368
+MI MHSAA Division 7 | Jack Pine - Division 2,22,8,2369
+MI MHSAA Division 7 | Lakeland,22,8,2370
+MI MHSAA Division 7 | Lenawee County,22,8,2371
+MI MHSAA Division 7 | Macomb Area - Bronze,22,8,2372
+MI MHSAA Division 7 | Macomb Area - Silver,22,8,2373
+MI MHSAA Division 7 | Michigan Independent,22,8,2374
+MI MHSAA Division 7 | Mid-Michigan,22,8,2375
+MI MHSAA Division 7 | Northern Michigan - Leaders,22,8,2376
+MI MHSAA Division 7 | Southwest 10,22,8,2377
+MI MHSAA Division 7 | Southwestern - Lakeshore,22,8,2378
+MI MHSAA Division 7 | Southwestern - Valley,22,8,2379
+MI MHSAA Division 7 | Tri-Valley - Blue,22,8,2380
+MI MHSAA Division 7 | West Michigan - Rivers,22,8,2381
+MI MHSAA Division 7 | West-PAC Copper,22,8,2382
+MI MHSAA Division 8 | Big 8,22,9,2383
+MI MHSAA Division 8 | Big Thumb - Black,22,9,2384
+MI MHSAA Division 8 | Cascades - North,22,9,2385
+MI MHSAA Division 8 | Cascades - South,22,9,2386
+MI MHSAA Division 8 | Catholic - Intersectional 1,22,9,2387
+MI MHSAA Division 8 | Catholic - Intersectional 2,22,9,2388
+MI MHSAA Division 8 | Central Michigan,22,9,2389
+MI MHSAA Division 8 | Central State - White,22,9,2390
+MI MHSAA Division 8 | Charter - Silver,22,9,2391
+MI MHSAA Division 8 | Detroit Public - Gold,22,9,2392
+MI MHSAA Division 8 | Freelance,22,9,2393
+MI MHSAA Division 8 | Genesee Area,22,9,2394
+MI MHSAA Division 8 | Highland,22,9,2395
+MI MHSAA Division 8 | Independent,22,9,2396
+MI MHSAA Division 8 | Jack Pine - Division 2,22,9,2397
+MI MHSAA Division 8 | Lenawee County,22,9,2398
+MI MHSAA Division 8 | Macomb Area - Bronze,22,9,2399
+MI MHSAA Division 8 | Macomb Area - Red,22,9,2400
+MI MHSAA Division 8 | Michigan Independent,22,9,2401
+MI MHSAA Division 8 | Mid-Michigan,22,9,2402
+MI MHSAA Division 8 | Northern Michigan - Legacy,22,9,2403
+MI MHSAA Division 8 | Saginaw Valley - South,22,9,2404
+MI MHSAA Division 8 | Southwest 10,22,9,2405
+MI MHSAA Division 8 | Southwestern - Valley,22,9,2406
+MI MHSAA Division 8 | Tri-Valley - Blue,22,9,2407
+MI MHSAA Division 8 | West-PAC,22,9,2408
+MI MHSAA Division 8 | West-PAC Iron,22,9,2409
+KY Independent Independent | Freelance,17,1,2410
+KY Independent Independent | Independent,17,1,2411
+KY KHSAA 1A | 1A District 2,17,2,2412
+KY KHSAA 1A | 1A District 4,17,2,2413
+KY KHSAA 1A | 1A District 5,17,2,2414
+KY KHSAA 1A | District 1,17,2,2415
+KY KHSAA 1A | District 2,17,2,2416
+KY KHSAA 1A | District 3,17,2,2417
+KY KHSAA 1A | District 4,17,2,2418
+KY KHSAA 1A | District 5,17,2,2419
+KY KHSAA 1A | District 6,17,2,2420
+KY KHSAA 1A | District 7,17,2,2421
+KY KHSAA 1A | District 8,17,2,2422
+KY KHSAA 2A | 2A District 4,17,3,2423
+KY KHSAA 2A | 2A District 5,17,3,2424
+KY KHSAA 2A | District 1,17,3,2425
+KY KHSAA 2A | District 2,17,3,2426
+KY KHSAA 2A | District 3,17,3,2427
+KY KHSAA 2A | District 4,17,3,2428
+KY KHSAA 2A | District 5,17,3,2429
+KY KHSAA 2A | District 6,17,3,2430
+KY KHSAA 2A | District 7,17,3,2431
+KY KHSAA 2A | District 8,17,3,2432
+KY KHSAA 3A | District 1,17,4,2433
+KY KHSAA 3A | District 2,17,4,2434
+KY KHSAA 3A | District 3,17,4,2435
+KY KHSAA 3A | District 4,17,4,2436
+KY KHSAA 3A | District 5,17,4,2437
+KY KHSAA 3A | District 6,17,4,2438
+KY KHSAA 3A | District 7,17,4,2439
+KY KHSAA 3A | District 8,17,4,2440
+KY KHSAA 4A | 4A District 6,17,5,2441
+KY KHSAA 4A | District 1,17,5,2442
+KY KHSAA 4A | District 2,17,5,2443
+KY KHSAA 4A | District 3,17,5,2444
+KY KHSAA 4A | District 4,17,5,2445
+KY KHSAA 4A | District 5,17,5,2446
+KY KHSAA 4A | District 6,17,5,2447
+KY KHSAA 4A | District 7,17,5,2448
+KY KHSAA 4A | District 8,17,5,2449
+KY KHSAA 5A | District 1,17,6,2450
+KY KHSAA 5A | District 2,17,6,2451
+KY KHSAA 5A | District 3,17,6,2452
+KY KHSAA 5A | District 4,17,6,2453
+KY KHSAA 5A | District 5,17,6,2454
+KY KHSAA 5A | District 6,17,6,2455
+KY KHSAA 5A | District 7,17,6,2456
+KY KHSAA 5A | District 8,17,6,2457
+KY KHSAA 6A | 6A District 6,17,7,2458
+KY KHSAA 6A | District 1,17,7,2459
+KY KHSAA 6A | District 2,17,7,2460
+KY KHSAA 6A | District 3,17,7,2461
+KY KHSAA 6A | District 4,17,7,2462
+KY KHSAA 6A | District 5,17,7,2463
+KY KHSAA 6A | District 6,17,7,2464
+KY KHSAA 6A | District 7,17,7,2465
+KY KHSAA 6A | District 8,17,7,2466
+IN IHSAA 1A | Sectional 41,14,1,2468
+IN IHSAA 1A | Sectional 42,14,1,2469
+IN IHSAA 1A | Sectional 43,14,1,2470
+IN IHSAA 1A | Sectional 44,14,1,2471
+IN IHSAA 1A | Sectional 45,14,1,2472
+IN IHSAA 1A | Sectional 46,14,1,2473
+IN IHSAA 1A | Sectional 47,14,1,2474
+IN IHSAA 1A | Sectional 48,14,1,2475
+IN IHSAA 2A | Sectional 33,14,2,2478
+IN IHSAA 2A | Sectional 34,14,2,2479
+IN IHSAA 2A | Sectional 35,14,2,2480
+IN IHSAA 2A | Sectional 36,14,2,2481
+IN IHSAA 2A | Sectional 37,14,2,2482
+IN IHSAA 2A | Sectional 38,14,2,2483
+IN IHSAA 2A | Sectional 39,14,2,2484
+IN IHSAA 2A | Sectional 40,14,2,2485
+IN IHSAA 3A | Sectional 25,14,3,2489
+IN IHSAA 3A | Sectional 26,14,3,2490
+IN IHSAA 3A | Sectional 27,14,3,2491
+IN IHSAA 3A | Sectional 28,14,3,2492
+IN IHSAA 3A | Sectional 29,14,3,2493
+IN IHSAA 3A | Sectional 30,14,3,2494
+IN IHSAA 3A | Sectional 31,14,3,2495
+IN IHSAA 3A | Sectional 32,14,3,2496
+IN IHSAA 4A | Sectional 17,14,4,2499
+IN IHSAA 4A | Sectional 18,14,4,2500
+IN IHSAA 4A | Sectional 19,14,4,2501
+IN IHSAA 4A | Sectional 20,14,4,2502
+IN IHSAA 4A | Sectional 21,14,4,2503
+IN IHSAA 4A | Sectional 22,14,4,2504
+IN IHSAA 4A | Sectional 23,14,4,2505
+IN IHSAA 4A | Sectional 24,14,4,2506
+IN IHSAA 5A | Sectional 10,14,5,2508
+IN IHSAA 5A | Sectional 11,14,5,2509
+IN IHSAA 5A | Sectional 12,14,5,2510
+IN IHSAA 5A | Sectional 13,14,5,2511
+IN IHSAA 5A | Sectional 14,14,5,2512
+IN IHSAA 5A | Sectional 15,14,5,2513
+IN IHSAA 5A | Sectional 16,14,5,2514
+IN IHSAA 5A | Sectional 9,14,5,2515
+IN IHSAA 6A | Sectional 1,14,6,2516
+IN IHSAA 6A | Sectional 2,14,6,2517
+IN IHSAA 6A | Sectional 3,14,6,2518
+IN IHSAA 6A | Sectional 4,14,6,2519
+IN IHSAA 6A | Sectional 5,14,6,2520
+IN IHSAA 6A | Sectional 6,14,6,2521
+IN IHSAA 6A | Sectional 7,14,6,2522
+IN IHSAA 6A | Sectional 8,14,6,2523
+IN Independent Independent | Freelance,14,7,2524
+IN Independent Independent | Independent,14,7,2525
+IL IHSA 1A | Black Diamond,13,1,2526
+IL IHSA 1A | Cahokia - Illinois,13,1,2527
+IL IHSA 1A | Chicago Public - White Central,13,1,2528
+IL IHSA 1A | Chicagoland Prairie,13,1,2529
+IL IHSA 1A | Heart of Central Illinois - Small,13,1,2530
+IL IHSA 1A | Independent,13,1,2531
+IL IHSA 1A | Lincoln Prairie,13,1,2532
+IL IHSA 1A | Lincoln Trail-Prairieland - Large,13,1,2533
+IL IHSA 1A | Lincoln Trail-Prairieland - Small,13,1,2534
+IL IHSA 1A | Little Illini,13,1,2535
+IL IHSA 1A | Northwest Upstate Illini,13,1,2536
+IL IHSA 1A | Sangamo,13,1,2537
+IL IHSA 1A | Three Rivers - Rock,13,1,2538
+IL IHSA 1A | Vermilion Valley,13,1,2539
+IL IHSA 1A | Western Illinois Valley - North,13,1,2540
+IL IHSA 1A | Western Illinois Valley - South,13,1,2541
+IL IHSA 2A | Big Northern,13,2,2542
+IL IHSA 2A | Black Diamond,13,2,2543
+IL IHSA 2A | Cahokia - Illinois,13,2,2544
+IL IHSA 2A | Chicago Public - Red West,13,2,2545
+IL IHSA 2A | Chicagoland Christian,13,2,2546
+IL IHSA 2A | Freelance,13,2,2547
+IL IHSA 2A | Heart of Central Illinois - Large,13,2,2548
+IL IHSA 2A | Illinois Central Eight,13,2,2549
+IL IHSA 2A | Lincoln Prairie,13,2,2550
+IL IHSA 2A | Lincoln Trail-Prairieland - Large,13,2,2551
+IL IHSA 2A | Little Illini,13,2,2552
+IL IHSA 2A | Northwest Upstate Illini,13,2,2553
+IL IHSA 2A | Sangamo,13,2,2554
+IL IHSA 2A | South Central,13,2,2555
+IL IHSA 2A | Southern Illinois River-to-River - Mississippi,13,2,2556
+IL IHSA 2A | Three Rivers - Rock,13,2,2557
+IL IHSA 2A | Vermilion Valley,13,2,2558
+IL IHSA 2A | Western Illinois Valley - North,13,2,2559
+IL IHSA 3A | Big Northern,13,3,2560
+IL IHSA 3A | Black Diamond,13,3,2561
+IL IHSA 3A | CCL - White,13,3,2562
+IL IHSA 3A | Cahokia - Illinois,13,3,2563
+IL IHSA 3A | Cahokia - Mississippi,13,3,2564
+IL IHSA 3A | Chicago Public - Red South,13,3,2565
+IL IHSA 3A | Chicago Public - White South,13,3,2566
+IL IHSA 3A | Chicagoland Christian,13,3,2567
+IL IHSA 3A | Chicagoland Prairie,13,3,2568
+IL IHSA 3A | Freelance,13,3,2569
+IL IHSA 3A | Heart of Central Illinois - Large,13,3,2570
+IL IHSA 3A | Illini Prairie,13,3,2571
+IL IHSA 3A | Illinois Central Eight,13,3,2572
+IL IHSA 3A | Kishwaukee River,13,3,2573
+IL IHSA 3A | Lincoln Trail-Prairieland - Large,13,3,2574
+IL IHSA 3A | Little Illini,13,3,2575
+IL IHSA 3A | Sangamo,13,3,2576
+IL IHSA 3A | South Central,13,3,2577
+IL IHSA 3A | Southern Illinois River-to-River - Mississippi,13,3,2578
+IL IHSA 3A | Southern Illinois River-to-River - Ohio,13,3,2579
+IL IHSA 3A | Three Rivers - Mississippi,13,3,2580
+IL IHSA 4A | Apollo,13,4,2581
+IL IHSA 4A | Big Northern,13,4,2582
+IL IHSA 4A | Big Twelve,13,4,2583
+IL IHSA 4A | CCL - Green,13,4,2584
+IL IHSA 4A | CCL - Purple,13,4,2585
+IL IHSA 4A | CCL - Red,13,4,2586
+IL IHSA 4A | Cahokia - Mississippi,13,4,2587
+IL IHSA 4A | Central State Eight - East,13,4,2588
+IL IHSA 4A | Central State Eight - West,13,4,2589
+IL IHSA 4A | Chicago Public - Red South,13,4,2590
+IL IHSA 4A | Chicago Public - Red West,13,4,2591
+IL IHSA 4A | Chicago Public - White South,13,4,2592
+IL IHSA 4A | Chicago Public - White West,13,4,2593
+IL IHSA 4A | Freelance,13,4,2594
+IL IHSA 4A | Illini Prairie,13,4,2595
+IL IHSA 4A | Illinois Central Eight,13,4,2596
+IL IHSA 4A | Interstate 8,13,4,2597
+IL IHSA 4A | Kishwaukee River,13,4,2598
+IL IHSA 4A | Little Illini,13,4,2599
+IL IHSA 4A | Mid-Illini,13,4,2600
+IL IHSA 4A | Northern Lake County,13,4,2601
+IL IHSA 4A | South Seven,13,4,2602
+IL IHSA 4A | South Suburban - Blue,13,4,2603
+IL IHSA 4A | South Suburban - Red,13,4,2604
+IL IHSA 4A | Southern Illinois River-to-River - Ohio,13,4,2605
+IL IHSA 4A | Western Big 6,13,4,2606
+IL IHSA 5A | Apollo,13,5,2607
+IL IHSA 5A | Big Twelve,13,5,2608
+IL IHSA 5A | CCL - Green,13,5,2609
+IL IHSA 5A | CCL - Orange,13,5,2610
+IL IHSA 5A | Central State Eight - West,13,5,2611
+IL IHSA 5A | Central Suburban - Central,13,5,2612
+IL IHSA 5A | Chicago Public - Red South,13,5,2613
+IL IHSA 5A | Chicago Public - Red Southwest,13,5,2614
+IL IHSA 5A | Chicago Public - Red Star,13,5,2615
+IL IHSA 5A | Chicago Public - White Central,13,5,2616
+IL IHSA 5A | Chicagoland Christian,13,5,2617
+IL IHSA 5A | Fox Valley,13,5,2618
+IL IHSA 5A | Interstate 8,13,5,2619
+IL IHSA 5A | Kishwaukee River,13,5,2620
+IL IHSA 5A | Mid-Illini,13,5,2621
+IL IHSA 5A | Northern Illinois,13,5,2622
+IL IHSA 5A | Northern Lake County,13,5,2623
+IL IHSA 5A | South Seven,13,5,2624
+IL IHSA 5A | South Suburban - Blue,13,5,2625
+IL IHSA 5A | Southland,13,5,2626
+IL IHSA 5A | Southwestern,13,5,2627
+IL IHSA 5A | UpState 8 - East,13,5,2628
+IL IHSA 5A | West Suburban - Gold,13,5,2629
+IL IHSA 5A | Western Big 6,13,5,2630
+IL IHSA 6A | Big Twelve,13,6,2631
+IL IHSA 6A | CCL - Green,13,6,2632
+IL IHSA 6A | CCL - Orange,13,6,2633
+IL IHSA 6A | CCL - Purple,13,6,2634
+IL IHSA 6A | CCL - White,13,6,2635
+IL IHSA 6A | Central State Eight - East,13,6,2636
+IL IHSA 6A | Central Suburban - Central,13,6,2637
+IL IHSA 6A | Central Suburban - North,13,6,2638
+IL IHSA 6A | Chicago Public - Red North,13,6,2639
+IL IHSA 6A | Chicago Public - Red Shield,13,6,2640
+IL IHSA 6A | Chicago Public - Red Southwest,13,6,2641
+IL IHSA 6A | Chicago Public - Red Star,13,6,2642
+IL IHSA 6A | Chicago Public - Red West,13,6,2643
+IL IHSA 6A | Chicago Public - White West,13,6,2644
+IL IHSA 6A | DuKane,13,6,2645
+IL IHSA 6A | Fox Valley,13,6,2646
+IL IHSA 6A | Mid-Illini,13,6,2647
+IL IHSA 6A | Mid-Suburban - East,13,6,2648
+IL IHSA 6A | North Suburban,13,6,2649
+IL IHSA 6A | Northern Illinois,13,6,2650
+IL IHSA 6A | Northern Lake County,13,6,2651
+IL IHSA 6A | South Suburban - Blue,13,6,2652
+IL IHSA 6A | South Suburban - Red,13,6,2653
+IL IHSA 6A | South West Suburban,13,6,2654
+IL IHSA 6A | Southland,13,6,2655
+IL IHSA 6A | Southwest Prairie - East,13,6,2656
+IL IHSA 6A | UpState 8 - East,13,6,2657
+IL IHSA 6A | UpState 8 - West,13,6,2658
+IL IHSA 6A | West Suburban - Gold,13,6,2659
+IL IHSA 6A | Western Big 6,13,6,2660
+IL IHSA 7A | Big Twelve,13,7,2661
+IL IHSA 7A | CCL - Blue,13,7,2662
+IL IHSA 7A | CCL - Green,13,7,2663
+IL IHSA 7A | CCL - Purple,13,7,2664
+IL IHSA 7A | CCL - White,13,7,2665
+IL IHSA 7A | Central Suburban - Central,13,7,2666
+IL IHSA 7A | Central Suburban - North,13,7,2667
+IL IHSA 7A | Chicago Public - Red North,13,7,2668
+IL IHSA 7A | Chicago Public - Red Shield,13,7,2669
+IL IHSA 7A | DuKane,13,7,2670
+IL IHSA 7A | Fox Valley,13,7,2671
+IL IHSA 7A | Independent,13,7,2672
+IL IHSA 7A | Mid-Suburban - East,13,7,2673
+IL IHSA 7A | Mid-Suburban - West,13,7,2674
+IL IHSA 7A | North Suburban,13,7,2675
+IL IHSA 7A | Northern Illinois,13,7,2676
+IL IHSA 7A | South Suburban - Red,13,7,2677
+IL IHSA 7A | South West Suburban,13,7,2678
+IL IHSA 7A | Southland,13,7,2679
+IL IHSA 7A | Southwest Prairie - East,13,7,2680
+IL IHSA 7A | Southwest Prairie - West,13,7,2681
+IL IHSA 7A | Southwestern,13,7,2682
+IL IHSA 7A | UpState 8 - East,13,7,2683
+IL IHSA 7A | UpState 8 - West,13,7,2684
+IL IHSA 7A | West Suburban - Silver,13,7,2685
+IL IHSA 7A | Western Big 6,13,7,2686
+IL IHSA 8A | CCL - Blue,13,8,2687
+IL IHSA 8A | CCL - Orange,13,8,2688
+IL IHSA 8A | Central Suburban - South,13,8,2689
+IL IHSA 8A | Chicago Public - Red North,13,8,2690
+IL IHSA 8A | Chicago Public - Red Shield,13,8,2691
+IL IHSA 8A | Chicago Public - Red Southwest,13,8,2692
+IL IHSA 8A | Chicago Public - Red Star,13,8,2693
+IL IHSA 8A | Chicago Public - White North,13,8,2694
+IL IHSA 8A | DuKane,13,8,2695
+IL IHSA 8A | DuPage Valley,13,8,2696
+IL IHSA 8A | Fox Valley,13,8,2697
+IL IHSA 8A | Mid-Suburban - West,13,8,2698
+IL IHSA 8A | North Suburban,13,8,2699
+IL IHSA 8A | South West Suburban,13,8,2700
+IL IHSA 8A | Southland,13,8,2701
+IL IHSA 8A | Southwest Prairie - East,13,8,2702
+IL IHSA 8A | Southwest Prairie - West,13,8,2703
+IL IHSA 8A | Southwestern,13,8,2704
+IL IHSA 8A | UpState 8 - West,13,8,2705
+IL IHSA 8A | West Suburban - Gold,13,8,2706
+IL IHSA 8A | West Suburban - Silver,13,8,2707
+IL IHSA Playoff class unassigned | Apollo,13,9,2708
+IL IHSA Playoff class unassigned | Big Northern,13,9,2709
+IL IHSA Playoff class unassigned | Big Twelve,13,9,2710
+IL IHSA Playoff class unassigned | Black Diamond,13,9,2711
+IL IHSA Playoff class unassigned | CCL - Red,13,9,2712
+IL IHSA Playoff class unassigned | Cahokia - Mississippi,13,9,2713
+IL IHSA Playoff class unassigned | Central State Eight - East,13,9,2714
+IL IHSA Playoff class unassigned | Central State Eight - West,13,9,2715
+IL IHSA Playoff class unassigned | Central Suburban - Central,13,9,2716
+IL IHSA Playoff class unassigned | Central Suburban - North,13,9,2717
+IL IHSA Playoff class unassigned | Chicago Public - Blue North,13,9,2718
+IL IHSA Playoff class unassigned | Chicago Public - Blue South,13,9,2719
+IL IHSA Playoff class unassigned | Chicago Public - Blue West,13,9,2720
+IL IHSA Playoff class unassigned | Chicago Public - Red North,13,9,2721
+IL IHSA Playoff class unassigned | Chicago Public - Red South,13,9,2722
+IL IHSA Playoff class unassigned | Chicago Public - Red Southwest,13,9,2723
+IL IHSA Playoff class unassigned | Chicago Public - Red Star,13,9,2724
+IL IHSA Playoff class unassigned | Chicago Public - Red West,13,9,2725
+IL IHSA Playoff class unassigned | Chicago Public - White Central,13,9,2726
+IL IHSA Playoff class unassigned | Chicago Public - White North,13,9,2727
+IL IHSA Playoff class unassigned | Chicago Public - White South,13,9,2728
+IL IHSA Playoff class unassigned | Chicago Public - White West,13,9,2729
+IL IHSA Playoff class unassigned | Chicagoland Christian,13,9,2730
+IL IHSA Playoff class unassigned | Chicagoland Prairie,13,9,2731
+IL IHSA Playoff class unassigned | DuPage Valley,13,9,2732
+IL IHSA Playoff class unassigned | Fox Valley,13,9,2733
+IL IHSA Playoff class unassigned | Freelance,13,9,2734
+IL IHSA Playoff class unassigned | Heart of Central Illinois - Large,13,9,2735
+IL IHSA Playoff class unassigned | Heart of Central Illinois - Small,13,9,2736
+IL IHSA Playoff class unassigned | Illini Prairie,13,9,2737
+IL IHSA Playoff class unassigned | Illinois Central Eight,13,9,2738
+IL IHSA Playoff class unassigned | Independent,13,9,2739
+IL IHSA Playoff class unassigned | Interstate 8,13,9,2740
+IL IHSA Playoff class unassigned | Kishwaukee River,13,9,2741
+IL IHSA Playoff class unassigned | Lincoln Prairie,13,9,2742
+IL IHSA Playoff class unassigned | Lincoln Trail-Prairieland - Large,13,9,2743
+IL IHSA Playoff class unassigned | Lincoln Trail-Prairieland - Small,13,9,2744
+IL IHSA Playoff class unassigned | Little Illini,13,9,2745
+IL IHSA Playoff class unassigned | Mid-Illini,13,9,2746
+IL IHSA Playoff class unassigned | Mid-Suburban - East,13,9,2747
+IL IHSA Playoff class unassigned | Mid-Suburban - West,13,9,2748
+IL IHSA Playoff class unassigned | North Suburban,13,9,2749
+IL IHSA Playoff class unassigned | Northern Illinois,13,9,2750
+IL IHSA Playoff class unassigned | Northern Lake County,13,9,2751
+IL IHSA Playoff class unassigned | Northwest Upstate Illini,13,9,2752
+IL IHSA Playoff class unassigned | Sangamo,13,9,2753
+IL IHSA Playoff class unassigned | South Central,13,9,2754
+IL IHSA Playoff class unassigned | South Suburban - Blue,13,9,2755
+IL IHSA Playoff class unassigned | South Suburban - Red,13,9,2756
+IL IHSA Playoff class unassigned | South West Suburban,13,9,2757
+IL IHSA Playoff class unassigned | Southern Illinois River-to-River - Mississippi,13,9,2758
+IL IHSA Playoff class unassigned | Southern Illinois River-to-River - Ohio,13,9,2759
+IL IHSA Playoff class unassigned | Southland,13,9,2760
+IL IHSA Playoff class unassigned | Southwest Prairie - East,13,9,2761
+IL IHSA Playoff class unassigned | Southwestern,13,9,2762
+IL IHSA Playoff class unassigned | Three Rivers - Mississippi,13,9,2763
+IL IHSA Playoff class unassigned | Three Rivers - Rock,13,9,2764
+IL IHSA Playoff class unassigned | UpState 8 - East,13,9,2765
+IL IHSA Playoff class unassigned | UpState 8 - West,13,9,2766
+IL IHSA Playoff class unassigned | Vermilion Valley,13,9,2767
+IL IHSA Playoff class unassigned | West Suburban - Gold,13,9,2768
+IL IHSA Playoff class unassigned | West Suburban - Silver,13,9,2769
+IL IHSA Playoff class unassigned | Western Big 6,13,9,2770
+IL IHSA Playoff class unassigned | Western Illinois Valley - North,13,9,2771
+IL IHSA Playoff class unassigned | Western Illinois Valley - South,13,9,2772
+WA WIAA 1A | 1A Caribou Trail,47,1,2773
+WA WIAA 1A | 1A Emerald Sound,47,1,2774
+WA WIAA 1A | 1A Evergreen,47,1,2775
+WA WIAA 1A | 1A Northeast,47,1,2776
+WA WIAA 1A | 1A Northwest,47,1,2777
+WA WIAA 1A | 1A South Central,47,1,2778
+WA WIAA 1A | 1A Trico,47,1,2779
+WA WIAA 1A | 1A/2A Nisqually,47,1,2780
+WA WIAA 2A | 2A Central Washington,47,2,2781
+WA WIAA 2A | 2A Evergreen,47,2,2782
+WA WIAA 2A | 2A Greater Spokane,47,2,2783
+WA WIAA 2A | 2A Greater St. Helens,47,2,2784
+WA WIAA 2A | 2A Northwest,47,2,2785
+WA WIAA 2A | 2A Olympic,47,2,2786
+WA WIAA 2A | 2A South Puget Sound,47,2,2787
+WA WIAA 2A | 2A/3A Kingco - Summit,47,2,2788
+WA WIAA 2A | 3A Metro - Mountain,47,2,2789
+WA WIAA 2A | 3A/4A Metro - Valley,47,2,2790
+WA WIAA 2B | 2B Bi-County,47,3,2791
+WA WIAA 2B | 2B Central - North,47,3,2792
+WA WIAA 2B | 2B Central - South,47,3,2793
+WA WIAA 2B | 2B Central Washington,47,3,2794
+WA WIAA 2B | 2B Eastern Washington - East,47,3,2795
+WA WIAA 2B | 2B Eastern Washington - West,47,3,2796
+WA WIAA 2B | 2B Northwest,47,3,2797
+WA WIAA 3A | 2A/3A Kingco - Summit,47,4,2798
+WA WIAA 3A | 3A Greater St. Helens,47,4,2799
+WA WIAA 3A | 3A Metro - Mountain,47,4,2800
+WA WIAA 3A | 3A North Puget Sound,47,4,2801
+WA WIAA 3A | 3A Puget Sound - Narrows,47,4,2802
+WA WIAA 3A | 3A Puget Sound - Nisqually,47,4,2803
+WA WIAA 3A | 3A Wesco - Central,47,4,2804
+WA WIAA 3A | 3A Wesco - North,47,4,2805
+WA WIAA 3A | 3A Wesco - South,47,4,2806
+WA WIAA 3A | 3A/4A Kingco - Crest,47,4,2807
+WA WIAA 3A | 3A/4A Kingco - Crown South,47,4,2808
+WA WIAA 3A | 3A/4A Metro - Sound,47,4,2809
+WA WIAA 3A | 3A/4A Metro - Valley,47,4,2810
+WA WIAA 3A | 3A/4A Mid-Columbia,47,4,2811
+WA WIAA 3A | 4A/3A Greater Spokane,47,4,2812
+WA WIAA 3A | Metro League,47,4,2813
+WA WIAA 4A | 3A Wesco - Central,47,5,2814
+WA WIAA 4A | 3A/4A Kingco - Crest,47,5,2815
+WA WIAA 4A | 3A/4A Kingco - Crown North,47,5,2816
+WA WIAA 4A | 3A/4A Kingco - Crown South,47,5,2817
+WA WIAA 4A | 3A/4A Metro - Sound,47,5,2818
+WA WIAA 4A | 3A/4A Mid-Columbia,47,5,2819
+WA WIAA 4A | 4A Columbia Basin Big-9,47,5,2820
+WA WIAA 4A | 4A Greater St. Helens,47,5,2821
+WA WIAA 4A | 4A North Puget Sound,47,5,2822
+WA WIAA 4A | 4A South Puget Sound - North,47,5,2823
+WA WIAA 4A | 4A South Puget Sound - South,47,5,2824
+WA WIAA 4A | 4A Wesco,47,5,2825
+WA WIAA 4A | 4A/3A Greater Spokane,47,5,2826
+OR OSAA 3A | 3A Special District 1,37,1,2827
+OR OSAA 3A | 3A Special District 2,37,1,2828
+OR OSAA 3A | 3A Special District 3,37,1,2829
+OR OSAA 3A | 3A Special District 4,37,1,2830
+OR OSAA 3A | 3A Special District 5,37,1,2831
+OR OSAA 4A | 4A Special District 1,37,2,2832
+OR OSAA 4A | 4A Special District 2,37,2,2833
+OR OSAA 4A | 4A Special District 3,37,2,2834
+OR OSAA 4A | 4A Special District 4,37,2,2835
+OR OSAA 4A | 4A Special District 5,37,2,2836
+OR OSAA 5A | 5A Intermountain,37,3,2837
+OR OSAA 5A | 5A Special District 1,37,3,2838
+OR OSAA 5A | 5A Special District 2,37,3,2839
+OR OSAA 5A | 5A Special District 3,37,3,2840
+OR OSAA 5A | 5A Special District 4,37,3,2841
+OR OSAA 5A | 5A Special District 5,37,3,2842
+OR OSAA 5A | Independent,37,3,2843
+OR OSAA 6A | 6A Metro,37,4,2844
+OR OSAA 6A | 6A Mt. Hood,37,4,2845
+OR OSAA 6A | 6A Pacific,37,4,2846
+OR OSAA 6A | 6A Portland,37,4,2847
+OR OSAA 6A | 6A Special District 1,37,4,2848
+OR OSAA 6A | 6A Special District 2,37,4,2849
+OR OSAA 6A | 6A Three Rivers,37,4,2850
+ID IHSAA 3A | 3A Canyon,12,1,2851
+ID IHSAA 3A | 3A Central Idaho,12,1,2852
+ID IHSAA 3A | 3A Nuclear,12,1,2853
+ID IHSAA 3A | 3A South East Idaho,12,1,2854
+ID IHSAA 3A | 3A Western Idaho,12,1,2855
+ID IHSAA 4A | 4A Intermountain,12,2,2856
+ID IHSAA 4A | 4A Mountain Rivers,12,2,2857
+ID IHSAA 4A | 4A Sawtooth Central Idaho,12,2,2858
+ID IHSAA 4A | 4A Snake River Valley,12,2,2859
+ID IHSAA 4A | 4A South East Idaho,12,2,2860
+ID IHSAA 5A | 5A Great Basin,12,3,2861
+ID IHSAA 5A | 5A High Country,12,3,2862
+ID IHSAA 5A | 5A Inland Empire,12,3,2863
+ID IHSAA 5A | 5A Southern Idaho,12,3,2864
+ID IHSAA 5A | Independent,12,3,2865
+ID IHSAA 6A | 6A High Country,12,4,2866
+ID IHSAA 6A | 6A Inland Empire,12,4,2867
+ID IHSAA 6A | 6A Southern Idaho - Foothills,12,4,2868
+ID IHSAA 6A | 6A Southern Idaho - River,12,4,2869
+MT MHSA A | A - Central,26,1,2870
+MT MHSA A | A - East,26,1,2871
+MT MHSA A | A - Northwest,26,1,2872
+MT MHSA A | A - Southwest,26,1,2873
+MT MHSA AA | AA - Eastern,26,2,2874
+MT MHSA AA | AA - Western,26,2,2875
+MT MHSA B | B - East,26,3,2876
+MT MHSA B | B - North,26,3,2877
+MT MHSA B | B - South,26,3,2878
+MT MHSA B | B - West,26,3,2879
+WY WHSAA 2A | East,50,1,2880
+WY WHSAA 2A | West,50,1,2881
+WY WHSAA 3A | East,50,2,2882
+WY WHSAA 3A | West,50,2,2883
+WY WHSAA 4A | Statewide,50,3,2884
+ND NDHSAA A | Region 1,34,1,2885
+ND NDHSAA A | Region 2,34,1,2886
+ND NDHSAA A | Region 3,34,1,2887
+ND NDHSAA A | Region 4,34,1,2888
+ND NDHSAA AA | East,34,2,2889
+ND NDHSAA AA | West,34,2,2890
+ND NDHSAA AAA | East,34,3,2891
+ND NDHSAA AAA | West,34,3,2892
+SD SDHSAA 11A | Black Hills,41,1,2893
+SD SDHSAA 11A | Dakota 12,41,1,2894
+SD SDHSAA 11A | Eastern South Dakota,41,1,2895
+SD SDHSAA 11AA | Eastern South Dakota,41,2,2896
+SD SDHSAA 11AAA | Metro,41,3,2897
+SD SDHSAA 11B | Big East,41,4,2898
+SD SDHSAA 11B | Black Hills,41,4,2899
+SD SDHSAA 11B | Northeast,41,4,2900
+SD SDHSAA 11B | Southeastern South Dakota,41,4,2901
+NE NSAA A | Statewide,27,1,2902
+NE NSAA B | District 1,27,2,2903
+NE NSAA B | District 2,27,2,2904
+NE NSAA B | District 3,27,2,2905
+NE NSAA B | District 4,27,2,2906
+NE NSAA C1 | District 1,27,3,2907
+NE NSAA C1 | District 2,27,3,2908
+NE NSAA C1 | District 3,27,3,2909
+NE NSAA C1 | District 4,27,3,2910
+NE NSAA C1 | District 5,27,3,2911
+NE NSAA C1 | District 6,27,3,2912
+NE NSAA C2 | District 1,27,4,2913
+NE NSAA C2 | District 2,27,4,2914
+NE NSAA C2 | District 3,27,4,2915
+NE NSAA C2 | District 4,27,4,2916
+NE NSAA C2 | District 5,27,4,2917
+NE NSAA C2 | District 6,27,4,2918
+MN MSHSL A | Mid Northwest - Central,23,1,2919
+MN MSHSL A | Mid Northwest - North Central,23,1,2920
+MN MSHSL A | Mid Northwest - Valley Plains West,23,1,2921
+MN MSHSL A | Mid South - Gold,23,1,2922
+MN MSHSL A | Mid South - Green,23,1,2923
+MN MSHSL A | Mid South - Purple,23,1,2924
+MN MSHSL A | Northeast - Silver,23,1,2925
+MN MSHSL A | Section 1,23,1,2926
+MN MSHSL A | Section 2,23,1,2927
+MN MSHSL A | Section 3,23,1,2928
+MN MSHSL A | Section 4,23,1,2929
+MN MSHSL A | Section 5,23,1,2930
+MN MSHSL A | Section 6,23,1,2931
+MN MSHSL A | Section 7,23,1,2932
+MN MSHSL A | Section 8,23,1,2933
+MN MSHSL AA | Mid Northwest - Gold,23,2,2934
+MN MSHSL AA | Mid South - Brown,23,2,2935
+MN MSHSL AA | Mid South - Silver,23,2,2936
+MN MSHSL AA | Mid South - Teal,23,2,2937
+MN MSHSL AA | Northeast - Silver,23,2,2938
+MN MSHSL AA | Section 1,23,2,2939
+MN MSHSL AA | Section 2,23,2,2940
+MN MSHSL AA | Section 3,23,2,2941
+MN MSHSL AA | Section 4,23,2,2942
+MN MSHSL AA | Section 5,23,2,2943
+MN MSHSL AA | Section 6,23,2,2944
+MN MSHSL AA | Section 7,23,2,2945
+MN MSHSL AA | Section 8,23,2,2946
+MN MSHSL AA | Southeast Central - Black,23,2,2947
+MN MSHSL AA | Southeast Central - Yellow,23,2,2948
+MN MSHSL AAA | Mid Northwest - North,23,3,2949
+MN MSHSL AAA | Mid Northwest - Red,23,3,2950
+MN MSHSL AAA | Mid West Central - Blue,23,3,2951
+MN MSHSL AAA | Mid West Central - Copper,23,3,2952
+MN MSHSL AAA | Mid West Central - White,23,3,2953
+MN MSHSL AAA | Northeast - White,23,3,2954
+MN MSHSL AAA | Section 1,23,3,2955
+MN MSHSL AAA | Section 2,23,3,2956
+MN MSHSL AAA | Section 3,23,3,2957
+MN MSHSL AAA | Section 4,23,3,2958
+MN MSHSL AAA | Section 5,23,3,2959
+MN MSHSL AAA | Section 6,23,3,2960
+MN MSHSL AAA | Section 7,23,3,2961
+MN MSHSL AAA | Section 8,23,3,2962
+MN MSHSL AAA | Skyway - Blue,23,3,2963
+MN MSHSL AAA | Skyway - Orange,23,3,2964
+MN MSHSL AAA | Skyway - Silver,23,3,2965
+MN MSHSL AAA | Southeast Central,23,3,2966
+MN MSHSL AAA | Southeast Central - Blue,23,3,2967
+MN MSHSL AAA | Southeast Central - Red,23,3,2968
+MN MSHSL AAAA | Northeast - Red,23,4,2969
+MN MSHSL AAAA | Section 1,23,4,2970
+MN MSHSL AAAA | Section 2,23,4,2971
+MN MSHSL AAAA | Section 3,23,4,2972
+MN MSHSL AAAA | Section 4,23,4,2973
+MN MSHSL AAAA | Section 5,23,4,2974
+MN MSHSL AAAA | Section 6,23,4,2975
+MN MSHSL AAAA | Section 7,23,4,2976
+MN MSHSL AAAA | Section 8,23,4,2977
+MN MSHSL AAAA | Skyway - Blue,23,4,2978
+MN MSHSL AAAA | Skyway - Gold,23,4,2979
+MN MSHSL AAAA | Skyway - Green,23,4,2980
+MN MSHSL AAAA | Skyway - Maroon,23,4,2981
+MN MSHSL AAAA | Skyway - Platinum,23,4,2982
+MN MSHSL AAAA | Skyway - Red,23,4,2983
+MN MSHSL AAAA | Skyway - Silver,23,4,2984
+MN MSHSL AAAA | Skyway - Yellow,23,4,2985
+MN MSHSL AAAAA | Northstar - East Gold,23,5,2986
+MN MSHSL AAAAA | Northstar - South Maroon,23,5,2987
+MN MSHSL AAAAA | Section 1,23,5,2988
+MN MSHSL AAAAA | Section 2,23,5,2989
+MN MSHSL AAAAA | Section 3,23,5,2990
+MN MSHSL AAAAA | Section 4,23,5,2991
+MN MSHSL AAAAA | Section 5,23,5,2992
+MN MSHSL AAAAA | Section 6,23,5,2993
+MN MSHSL AAAAA | Section 7,23,5,2994
+MN MSHSL AAAAA | Section 8,23,5,2995
+MN MSHSL AAAAA | Skyway - Blue,23,5,2996
+MN MSHSL AAAAA | Skyway - Red,23,5,2997
+MN MSHSL AAAAAA | Metro - East,23,6,2998
+MN MSHSL AAAAAA | Metro - Maroon,23,6,2999
+MN MSHSL AAAAAA | Metro - North,23,6,3000
+MN MSHSL AAAAAA | Metro - South,23,6,3001
+MN MSHSL AAAAAA | Metro - West,23,6,3002
+IA IHSAA 1A | District 1,15,1,3003
+IA IHSAA 1A | District 2,15,1,3004
+IA IHSAA 1A | District 3,15,1,3005
+IA IHSAA 1A | District 4,15,1,3006
+IA IHSAA 1A | District 5,15,1,3007
+IA IHSAA 1A | District 6,15,1,3008
+IA IHSAA 1A | District 7,15,1,3009
+IA IHSAA 1A | District 8,15,1,3010
+IA IHSAA 2A | District 1,15,2,3011
+IA IHSAA 2A | District 2,15,2,3012
+IA IHSAA 2A | District 3,15,2,3013
+IA IHSAA 2A | District 4,15,2,3014
+IA IHSAA 2A | District 5,15,2,3015
+IA IHSAA 2A | District 6,15,2,3016
+IA IHSAA 2A | District 7,15,2,3017
+IA IHSAA 2A | District 8,15,2,3018
+IA IHSAA 3A | District 1,15,3,3019
+IA IHSAA 3A | District 2,15,3,3020
+IA IHSAA 3A | District 3,15,3,3021
+IA IHSAA 3A | District 4,15,3,3022
+IA IHSAA 3A | District 5,15,3,3023
+IA IHSAA 3A | District 6,15,3,3024
+IA IHSAA 4A | District 1,15,4,3025
+IA IHSAA 4A | District 2,15,4,3026
+IA IHSAA 4A | District 3,15,4,3027
+IA IHSAA 4A | District 4,15,4,3028
+IA IHSAA 4A | District 5,15,4,3029
+IA IHSAA 4A | District 6,15,4,3030
+IA IHSAA 5A | Group 1,15,5,3031
+IA IHSAA 5A | Group 2,15,5,3032
+IA IHSAA 5A | Group 3,15,5,3033
+IA IHSAA 5A | Group 4,15,5,3034
+IA IHSAA 5A | Group 5,15,5,3035
+IA IHSAA 5A | Group 6,15,5,3036
+IA IHSAA A | District 1,15,6,3037
+IA IHSAA A | District 2,15,6,3038
+IA IHSAA A | District 3,15,6,3039
+IA IHSAA A | District 4,15,6,3040
+IA IHSAA A | District 5,15,6,3041
+IA IHSAA A | District 6,15,6,3042
+IA IHSAA A | District 7,15,6,3043
+IA IHSAA A | District 8,15,6,3044
+WI WIAA Division 1 | Badger - Large,49,1,3045
+WI WIAA Division 1 | Big Eight,49,1,3046
+WI WIAA Division 1 | Big Rivers,49,1,3047
+WI WIAA Division 1 | Classic Eight,49,1,3048
+WI WIAA Division 1 | Fox River Classic - North,49,1,3049
+WI WIAA Division 1 | Fox River Classic - South,49,1,3050
+WI WIAA Division 1 | Fox Valley,49,1,3051
+WI WIAA Division 1 | Greater Metro,49,1,3052
+WI WIAA Division 1 | Milwaukee City - Blackbourn,49,1,3053
+WI WIAA Division 1 | Milwaukee City - Richardson,49,1,3054
+WI WIAA Division 1 | Southeast,49,1,3055
+WI WIAA Division 1 | Southern Lakes,49,1,3056
+WI WIAA Division 1 | Wisconsin Valley,49,1,3057
+WI WIAA Division 2 | Badger - Large,49,2,3058
+WI WIAA Division 2 | Badger - Small,49,2,3059
+WI WIAA Division 2 | Big Rivers,49,2,3060
+WI WIAA Division 2 | Classic Eight,49,2,3061
+WI WIAA Division 2 | Fox River Classic - North,49,2,3062
+WI WIAA Division 2 | Fox River Classic - South,49,2,3063
+WI WIAA Division 2 | Fox Valley,49,2,3064
+WI WIAA Division 2 | Glacier Trails,49,2,3065
+WI WIAA Division 2 | Great Northern,49,2,3066
+WI WIAA Division 2 | Greater Metro,49,2,3067
+WI WIAA Division 2 | Mississippi Valley,49,2,3068
+WI WIAA Division 2 | North Shore,49,2,3069
+WI WIAA Division 2 | Parkland,49,2,3070
+WI WIAA Division 2 | Southeast,49,2,3071
+WI WIAA Division 2 | Southern Lakes,49,2,3072
+WI WIAA Division 2 | Wisconsin Valley,49,2,3073
+WI WIAA Division 2 | Woodland,49,2,3074
+WI WIAA Division 3 | Badger - Small,49,3,3075
+WI WIAA Division 3 | Bay,49,3,3076
+WI WIAA Division 3 | Capitol,49,3,3077
+WI WIAA Division 3 | Fox River Classic - South,49,3,3078
+WI WIAA Division 3 | Glacier Trails,49,3,3079
+WI WIAA Division 3 | Great Northern,49,3,3080
+WI WIAA Division 3 | Greater Metro,49,3,3081
+WI WIAA Division 3 | Heart O'North,49,3,3082
+WI WIAA Division 3 | Metro Classic,49,3,3083
+WI WIAA Division 3 | Middle Border,49,3,3084
+WI WIAA Division 3 | Midwest Classic - Large,49,3,3085
+WI WIAA Division 3 | Milwaukee City - Blackbourn,49,3,3086
+WI WIAA Division 3 | Milwaukee City - Richardson,49,3,3087
+WI WIAA Division 3 | Mississippi Valley,49,3,3088
+WI WIAA Division 3 | North Shore,49,3,3089
+WI WIAA Division 3 | Northeastern,49,3,3090
+WI WIAA Division 3 | Parkland,49,3,3091
+WI WIAA Division 3 | Southern Lakes,49,3,3092
+WI WIAA Division 3 | Woodland,49,3,3093
+WI WIAA Division 4 | Badger - Small,49,4,3094
+WI WIAA Division 4 | Bay,49,4,3095
+WI WIAA Division 4 | Capitol,49,4,3096
+WI WIAA Division 4 | Central Wisconsin,49,4,3097
+WI WIAA Division 4 | Coulee,49,4,3098
+WI WIAA Division 4 | Eastern Wisconsin,49,4,3099
+WI WIAA Division 4 | Glacier Trails,49,4,3100
+WI WIAA Division 4 | Great Northern,49,4,3101
+WI WIAA Division 4 | Heart O'North,49,4,3102
+WI WIAA Division 4 | Metro Classic,49,4,3103
+WI WIAA Division 4 | Middle Border,49,4,3104
+WI WIAA Division 4 | Midwest Classic - Large,49,4,3105
+WI WIAA Division 4 | Milwaukee City - Blackbourn,49,4,3106
+WI WIAA Division 4 | Milwaukee City - Richardson,49,4,3107
+WI WIAA Division 4 | Northeastern,49,4,3108
+WI WIAA Division 4 | Packerland,49,4,3109
+WI WIAA Division 4 | Rock Valley,49,4,3110
+WI WIAA Division 4 | South Central,49,4,3111
+WI WIAA Division 4 | Southwest Wisconsin,49,4,3112
+WI WIAA Division 4 | Wisconsin Flyway,49,4,3113
+WI WIAA Division 5 | Big East,49,5,3114
+WI WIAA Division 5 | Capitol,49,5,3115
+WI WIAA Division 5 | Central Wisconsin,49,5,3116
+WI WIAA Division 5 | Cloverbelt,49,5,3117
+WI WIAA Division 5 | Coulee,49,5,3118
+WI WIAA Division 5 | Eastern Wisconsin,49,5,3119
+WI WIAA Division 5 | Great Northern,49,5,3120
+WI WIAA Division 5 | Heart O'North,49,5,3121
+WI WIAA Division 5 | Lakeland,49,5,3122
+WI WIAA Division 5 | Metro Classic,49,5,3123
+WI WIAA Division 5 | Middle Border,49,5,3124
+WI WIAA Division 5 | Midwest Classic - Large,49,5,3125
+WI WIAA Division 5 | Midwest Classic - Small,49,5,3126
+WI WIAA Division 5 | Milwaukee City - Blackbourn,49,5,3127
+WI WIAA Division 5 | Northwoods,49,5,3128
+WI WIAA Division 5 | Packerland,49,5,3129
+WI WIAA Division 5 | Rock Valley,49,5,3130
+WI WIAA Division 5 | South Central,49,5,3131
+WI WIAA Division 5 | Southwest Wisconsin,49,5,3132
+WI WIAA Division 5 | Southwest Wisconsin Activities,49,5,3133
+WI WIAA Division 5 | Trailways,49,5,3134
+WI WIAA Division 5 | Wisconsin Flyway,49,5,3135
+WI WIAA Division 6 | Big East,49,6,3136
+WI WIAA Division 6 | Central Wisconsin,49,6,3137
+WI WIAA Division 6 | Cloverbelt,49,6,3138
+WI WIAA Division 6 | Coulee,49,6,3139
+WI WIAA Division 6 | Eastern Suburban,49,6,3140
+WI WIAA Division 6 | Eastern Wisconsin,49,6,3141
+WI WIAA Division 6 | Heart O'North,49,6,3142
+WI WIAA Division 6 | Lakeland,49,6,3143
+WI WIAA Division 6 | Marawood,49,6,3144
+WI WIAA Division 6 | Midwest Classic - Small,49,6,3145
+WI WIAA Division 6 | Packerland,49,6,3146
+WI WIAA Division 6 | Rock Valley,49,6,3147
+WI WIAA Division 6 | Six Rivers,49,6,3148
+WI WIAA Division 6 | South Central,49,6,3149
+WI WIAA Division 6 | Southwest Wisconsin,49,6,3150
+WI WIAA Division 6 | Southwest Wisconsin Activities,49,6,3151
+WI WIAA Division 6 | Trailways,49,6,3152
+WI WIAA Division 6 | Wisconsin Flyway,49,6,3153
+WI WIAA Division 7 | Big East,49,7,3154
+WI WIAA Division 7 | Dairyland,49,7,3155
+WI WIAA Division 7 | Dunn-St. Croix,49,7,3156
+WI WIAA Division 7 | Eastern Suburban,49,7,3157
+WI WIAA Division 7 | Eastern Wisconsin,49,7,3158
+WI WIAA Division 7 | Lakeland,49,7,3159
+WI WIAA Division 7 | Marawood,49,7,3160
+WI WIAA Division 7 | Northwoods,49,7,3161
+WI WIAA Division 7 | Scenic Bluffs,49,7,3162
+WI WIAA Division 7 | Six Rivers,49,7,3163
+WI WIAA Division 7 | Trailways,49,7,3164
+AK ASAA Division I | Cook Inlet,2,1,3165
+AK ASAA Division II | Railbelt (DII),2,2,3166
+AK ASAA Division III | Mid Alaska (DIII),2,3,3167
+HI HHSAA Division I | BIIF I,11,1,3168
+HI HHSAA Division I | ILH I,11,1,3169
+HI HHSAA Division I | KIF,11,1,3170
+HI HHSAA Division I | MIL I,11,1,3171
+HI HHSAA Division I | OIA I,11,1,3172
+HI HHSAA Division II | BIIF II,11,2,3173
+HI HHSAA Division II | ILH II,11,2,3174
+HI HHSAA Division II | KIF,11,2,3175
+HI HHSAA Division II | MIL II,11,2,3176
+HI HHSAA Division II | OIA II,11,2,3177
+HI HHSAA Division Open | ILH Open,11,3,3178
+HI HHSAA Division Open | OIA Open,11,3,3179
+AL AHSAA AA Region 1,1,7,3180
+AL AHSAA AA Region 2,1,7,3181
+AL AHSAA A Region 1,1,8,3182
+AL AHSAA A Region 2,1,8,3183
+AL AHSAA A Region 3,1,8,3184
+AL AHSAA A Region 4,1,8,3185
+AL AHSAA 1A Non-Region,1,6,3186
+AL AHSAA 2A Non-Region,1,5,3187
+SC SCISA 4A Region 1,40,6,3188
+SC SCISA 4A Region 2,40,6,3189
+SC SCISA 3A Region 1,40,7,3190
+SC SCISA 3A Region 2,40,7,3191
+SC SCISA 2A Region 1,40,8,3192
+SC SCISA 2A Region 2,40,8,3193
+SC SCISA 1A Region 1,40,9,3194
+SC SCISA 1A Region 2,40,9,3195

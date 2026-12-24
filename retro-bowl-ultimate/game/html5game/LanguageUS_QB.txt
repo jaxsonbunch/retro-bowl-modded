@@ -1,0 +1,31 @@
+// Career mode: college text for the pro QB mode. Loaded after LanguageUS_CO.txt in a career save only (html5game/mod/career/career-text.js).
+msg_Welcome_CO	Welcome to Retro Bowl College!##You are about to start your college career as a true freshman quarterback.##Earn the trust of your coach, your teammates and the fans. Play well and the starting job is yours. Play badly and you'll be watching from the sideline.
+ui_Salary	NIL
+news_NewCareerQB	$teamname have signed quarterback $playername.##Head coach $coachname has said he expects $lname to start as a true freshman and has very high hopes for the player.
+msg_RetroBowlMVPWinner	$playername was named the national player of the year!
+ui_TouchdownBonus	TD Bonus
+ui_Score	Score
+choice_FocusNRG	Rest
+msg_QB_aging	Your body isn't what it used to be.
+msg_TrainingEnergyConfirm	Training will use some of your condition. Do you want to train?
+msg_TrainingEnergyTooLow	You are too tired to train. Get some rest first.
+msg_TrainingResult	You scored $num in practice and earned $xp XP.
+msg_TrainingResultBest	New personal best! You scored $num in practice and earned $xp XP.
+news_QB_contract_expired	Your college eligibility has run out.
+news_QB_contract_playerleaves1	$position $playername has entered the transfer portal.
+news_QB_contract_playerleaves2	$position $playername has left the program.
+news_QB_contract_playersigns	$position $playername has committed to $myteam.
+news_QB_draft_playerjoins	$myteam have signed $position $playername.
+news_QB_draft_playerleaves	$position $playername has left $myteam.
+news_qb_pregame1	True freshman $myname gets the start for $myteamname today.##The coaching staff say they have been impressed in practice and want to see what $mylastname can do under the lights.
+news_qb_postgame1_win	What a debut! $myname led $myteamname to a win in his first college start.
+news_qb_postgame1_loss	A tough first start for $myname as $myteamname came up short. The coaches say there is plenty to build on.
+news_qb_postgame1_tie	$myname's first college start ended all square.
+news_starman_vet1	$myname was the star of the show as $myteamname picked up the win.
+news_starman_vet2	Quarterback $myname was on fire today, leading $myteamname to victory.
+news_starman_vet3	$mylastname did it again! Another big performance from the $myteamname quarterback.
+dilemma_ByeWeek_QB1	It's a bye week. Do you want to rest up or put in extra work with the team?-choice_FocusNRG-choice_FocusTeam
+dilemma_ByeWeek_QB2	It's a bye week. Do you want to do some interviews with the media or rest up?-choice_FocusMedia-choice_FocusNRG
+dilemma_ByeWeek_QB3	It's a bye week. Do you want to spend it with the team or with the media?-choice_FocusTeam-choice_FocusMedia
+ui_JobOffers	Scholarship Offers
+msg_ChooseNewTeam	Commit to $teamname?

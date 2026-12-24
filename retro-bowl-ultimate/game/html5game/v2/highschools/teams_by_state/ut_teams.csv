@@ -1,0 +1,107 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+5131,44,1,906,Davis,Kaysville,Darts,6A,UHSAA Region 1 (6A),Brown,Gold,#5C4033,#FFD700,TRUE
+5132,44,1,906,Farmington,Farmington,Phoenix,6A,UHSAA Region 1 (6A),Teal,Silver,#008C95,#C0C0C0,TRUE
+5133,44,1,906,Layton,Layton,Lancers,6A,UHSAA Region 1 (6A),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+5134,44,1,906,Syracuse,Syracuse,Titans,6A,UHSAA Region 1 (6A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+5135,44,1,906,Weber,Pleasant View,Warriors,6A,UHSAA Region 1 (6A),Red,Black,#C8102E,#000000,TRUE
+5136,44,1,907,Bingham,South Jordan,Miners,6A,UHSAA Region 2 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+5137,44,1,907,Cedar Valley,Eagle Mountain,Aviators,6A,UHSAA Region 2 (6A),Crimson,Gray,#9E1B32,#808080,TRUE
+5138,44,1,907,Copper Hills,West Jordan,Grizzlies,6A,UHSAA Region 2 (6A),Navy Blue,Forest Green,#002D62,#006341,TRUE
+5139,44,1,907,Herriman,West Herriman,Mustangs,6A,UHSAA Region 2 (6A),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+5140,44,1,907,Mountain Ridge,Herriman,Sentinels,6A,UHSAA Region 2 (6A),Scarlet,Gray,#CC0022,#808080,TRUE
+5141,44,1,907,Riverton,Riverton,Silverwolves,6A,UHSAA Region 2 (6A),Purple,Black,#582C83,#000000,TRUE
+5142,44,1,907,Westlake,Saratoga Springs,Thunder,6A,UHSAA Region 2 (6A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+5143,44,1,908,American Fork,American Fork,Cavemen,6A,UHSAA Region 3 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+5144,44,1,908,Corner Canyon,Draper,Chargers,6A,UHSAA Region 3 (6A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5145,44,1,908,Lehi,Lehi,Pioneers,6A,UHSAA Region 3 (6A),Purple,White,#582C83,#FFFFFF,TRUE
+5146,44,1,908,Lone Peak,Highland,Knights,6A,UHSAA Region 3 (6A),Maroon,Black,#800000,#000000,TRUE
+5147,44,1,908,Skyridge,Lehi,Falcons,6A,UHSAA Region 3 (6A),Orange,Gray,#F56600,#808080,TRUE
+5148,44,2,909,Cyprus,Magna,Pirates,5A,UHSAA Region 4 (5A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5149,44,2,909,Granger,West Valley City,Lancers,5A,UHSAA Region 4 (5A),Red,Blue,#C8102E,#003DA5,TRUE
+5150,44,2,909,Hillcrest,Midvale,Huskies,5A,UHSAA Region 4 (5A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5151,44,2,909,Hunter,West Valley City,Wolverines,5A,UHSAA Region 4 (5A),Navy Blue,Gray,#002D62,#808080,TRUE
+5152,44,2,909,Kearns,Kearns,Cougars,5A,UHSAA Region 4 (5A),Gold,Green,#FFD700,#00843D,TRUE
+5153,44,2,909,Taylorsville,Taylorsville,Warriors,5A,UHSAA Region 4 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+5154,44,2,909,West,Salt Lake City,Panthers,5A,UHSAA Region 4 (5A),Red,Black,#C8102E,#000000,TRUE
+5155,44,2,909,West Jordan,West Jordan,Jaguars,5A,UHSAA Region 4 (5A),Light Blue,Black,#ADD8E6,#000000,TRUE
+5156,44,2,910,Bonneville,Washington Terrace,Lakers,5A,UHSAA Region 5 (5A),Midnight Blue,Gold,#191970,#FFD700,TRUE
+5157,44,2,910,Box Elder,Brigham City,Bees,5A,UHSAA Region 5 (5A),Purple,White,#582C83,#FFFFFF,TRUE
+5158,44,2,910,Clearfield,Clearfield,Falcons,5A,UHSAA Region 5 (5A),Green,White,#00843D,#FFFFFF,TRUE
+5159,44,2,910,Fremont,Plain City,Wolves,5A,UHSAA Region 5 (5A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+5160,44,2,910,Northridge,Layton,Knights,5A,UHSAA Region 5 (5A),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+5161,44,2,910,Roy,Roy,Royals,5A,UHSAA Region 5 (5A),Gold,Black,#FFD700,#000000,TRUE
+5162,44,2,910,West Field,Taylor,Longhorns,5A,UHSAA Region 5 (5A),Burnt Orange,White,#BF5700,#FFFFFF,TRUE
+5163,44,2,911,Alta,Sandy,Hawks,5A,UHSAA Region 6 (5A),Red,Black,#C8102E,#000000,TRUE
+5164,44,2,911,Bountiful,Bountiful,Redhawks,5A,UHSAA Region 6 (5A),Red,Gray,#C8102E,#808080,TRUE
+5165,44,2,911,Brighton,Salt Lake City,Bengals,5A,UHSAA Region 6 (5A),Dark Blue,Orange,#002D62,#F56600,TRUE
+5166,44,2,911,Olympus,Salt Lake City,Titans,5A,UHSAA Region 6 (5A),Green,Gray,#00843D,#808080,TRUE
+5167,44,2,911,Viewmont,Bountiful,Vikings,5A,UHSAA Region 6 (5A),Red,Gold,#C8102E,#FFD700,TRUE
+5168,44,2,911,Woods Cross,Woods Cross,Wildcats,5A,UHSAA Region 6 (5A),Blue,Red,#003DA5,#C8102E,TRUE
+5169,44,2,912,Maple Mountain,Spanish Fork,Eagles,5A,UHSAA Region 7 (5A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+5170,44,2,912,Orem,Orem,Tigers,5A,UHSAA Region 7 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+5171,44,2,912,Payson,Payson,Lions,5A,UHSAA Region 7 (5A),Silver,Green,#C0C0C0,#00843D,TRUE
+5172,44,2,912,Pleasant Grove,Pleasant Grove,Vikings,5A,UHSAA Region 7 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+5173,44,2,912,Spanish Fork,Spanish Fork,Dons,5A,UHSAA Region 7 (5A),Red,Gray,#C8102E,#808080,TRUE
+5174,44,2,912,Springville,Springville,Red Devils,5A,UHSAA Region 7 (5A),Dark Blue,Red,#002D62,#C8102E,TRUE
+5175,44,2,912,Timpview,Provo,Thunderbirds,5A,UHSAA Region 7 (5A),Orange,Royal Blue,#F56600,#0033A0,TRUE
+5176,44,3,913,Wasatch,Heber City,Wasps,4A,UHSAA Region 7 (4A),Gold,Black,#FFD700,#000000,TRUE
+5177,44,3,914,Deer Creek,Heber City,Riverhawks,4A,UHSAA Region 8 (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5178,44,3,914,Mountain View,Orem,Bruins,4A,UHSAA Region 8 (4A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+5179,44,3,914,Park City,Park City,Miners,4A,UHSAA Region 8 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5180,44,3,914,Provo,Provo,Bulldogs,4A,UHSAA Region 8 (4A),Green,White,#00843D,#FFFFFF,TRUE
+5181,44,3,914,Salem Hills,Salem,Skyhawks,4A,UHSAA Region 8 (4A),Navy Blue,Sky Blue,#002D62,#87CEEB,TRUE
+5182,44,3,914,Timpanogos,Orem,Timberwolves,4A,UHSAA Region 8 (4A),Navy Blue,Hunter Green,#002D62,#154734,TRUE
+5183,44,3,914,Uintah,Vernal,Utes,4A,UHSAA Region 8 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5184,44,3,915,Crimson Cliffs,Washington,Mustangs,4A,UHSAA Region 9 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+5185,44,3,915,Desert Hills,St. George,Thunder,4A,UHSAA Region 9 (4A),Gold,Black,#FFD700,#000000,TRUE
+5186,44,3,915,Dixie,St. George,Flyers,4A,UHSAA Region 9 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+5187,44,3,915,Hurricane,Hurricane,Tigers,4A,UHSAA Region 9 (4A),Red,Black,#C8102E,#000000,TRUE
+5188,44,3,915,Pine View,St. George,Panthers,4A,UHSAA Region 9 (4A),Maroon,Black,#800000,#000000,TRUE
+5189,44,3,915,Snow Canyon,St. George,Warriors,4A,UHSAA Region 9 (4A),Navy Blue,Green,#002D62,#00843D,TRUE
+5190,44,3,916,Cottonwood,Salt Lake City,Colts,4A,UHSAA Region 10 (4A),Gold,Black,#FFD700,#000000,TRUE
+5191,44,3,916,East,Salt Lake City,Leopards,4A,UHSAA Region 10 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5192,44,3,916,Highland,Salt Lake City,Rams,4A,UHSAA Region 10 (4A),Gold,Black,#FFD700,#000000,TRUE
+5193,44,3,916,Jordan,Sandy,Beetdiggers,4A,UHSAA Region 10 (4A),Maroon,Gray,#800000,#808080,TRUE
+5194,44,3,916,Juan Diego Catholic,Draper,Soaring Eagle,4A,UHSAA Region 10 (4A),Navy Blue,Aqua,#002D62,#00B2A9,TRUE
+5195,44,3,916,Murray,Murray,Spartans,4A,UHSAA Region 10 (4A),Orange,Black,#F56600,#000000,TRUE
+5196,44,3,916,Skyline,Salt Lake City,Eagles,4A,UHSAA Region 10 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5197,44,3,917,Bear River,Garland,Bears,4A,UHSAA Region 11 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5198,44,3,917,Deseret Peak,Tooele,Golden Eagles,4A,UHSAA Region 11 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5199,44,3,917,Green Canyon,North Logan,Wolves,4A,UHSAA Region 11 (4A),Forest Green,Silver,#006341,#C0C0C0,TRUE
+5200,44,3,917,Mountain Crest,Hyrum,Mustangs,4A,UHSAA Region 11 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+5201,44,3,917,Ridgeline,Millville,Riverhawks,4A,UHSAA Region 11 (4A),Navy Blue,Green,#002D62,#00843D,TRUE
+5202,44,3,917,Sky View,Smithfield,Bobcats,4A,UHSAA Region 11 (4A),Sky Blue,White,#87CEEB,#FFFFFF,TRUE
+5203,44,3,917,Stansbury,Stansbury Park,Stallions,4A,UHSAA Region 11 (4A),Royal Blue,Black,#0033A0,#000000,TRUE
+5204,44,3,917,Tooele,Tooele,Buffaloes,4A,UHSAA Region 11 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+5205,44,4,918,Ben Lomond,Ogden,Scots,3A,UHSAA Region North (3A),Red,Royal Blue,#C8102E,#0033A0,TRUE
+5206,44,4,918,Grantsville,Grantsville,Cowboys,3A,UHSAA Region North (3A),Red,Black,#C8102E,#000000,TRUE
+5207,44,4,918,Logan,Logan,Grizzlies,3A,UHSAA Region North (3A),Maroon,Gold,#800000,#FFD700,TRUE
+5208,44,4,918,Morgan,Morgan,Trojans,3A,UHSAA Region North (3A),Maroon,White,#800000,#FFFFFF,TRUE
+5209,44,4,918,Ogden,Ogden,Tigers,3A,UHSAA Region North (3A),Orange,Black,#F56600,#000000,TRUE
+5210,44,4,918,Union,Roosevelt,Cougars,3A,UHSAA Region North (3A),Gold,Black,#FFD700,#000000,TRUE
+5211,44,4,919,Canyon View,Cedar City,Falcons,3A,UHSAA Region South (3A),Teal,Black,#008C95,#000000,TRUE
+5212,44,4,919,Carbon,Price,Dinos,3A,UHSAA Region South (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+5213,44,4,919,Cedar,Cedar City,Reds,3A,UHSAA Region South (3A),Red,Gold,#C8102E,#FFD700,TRUE
+5214,44,4,919,Juab,Nephi,Wasps,3A,UHSAA Region South (3A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+5215,44,4,919,Manti,Manti,Templars,3A,UHSAA Region South (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5216,44,4,919,North Sanpete,Mt. Pleasant,Hawks,3A,UHSAA Region South (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5217,44,4,919,Richfield,Richfield,Wildcats,3A,UHSAA Region South (3A),Blue,Red,#003DA5,#C8102E,TRUE
+5218,44,5,920,Layton Christian Academy,Layton,Eagles,2A,UHSAA Independent (2A),Crimson,Gray,#9E1B32,#808080,TRUE
+5219,44,5,921,American Leadership Academy,Spanish Fork,Eagles,2A,UHSAA Region North (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+5220,44,5,921,Judge Memorial Catholic,Salt Lake City,Bulldogs,2A,UHSAA Region North (2A),Red,Gold,#C8102E,#FFD700,TRUE
+5221,44,5,921,Providence Hall,Herriman,Patriots,2A,UHSAA Region North (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+5222,44,5,921,South Summit,Kamas,Wildcats,2A,UHSAA Region North (2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5223,44,5,921,Summit Academy,Bluffdale,Bears,2A,UHSAA Region North (2A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+5224,44,5,922,Delta,Delta,Rabbits,2A,UHSAA Region South (2A),Red,Silver,#C8102E,#C0C0C0,TRUE
+5225,44,5,922,Emery,Castle Dale,Spartans,2A,UHSAA Region South (2A),Gold,Black,#FFD700,#000000,TRUE
+5226,44,5,922,San Juan,Blanding,Broncos,2A,UHSAA Region South (2A),Gold,Blue,#FFD700,#003DA5,TRUE
+5227,44,5,922,South Sevier,Monroe,Rams,2A,UHSAA Region South (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5228,44,6,923,Duchesne,Duchesne,Eagles,1A,UHSAA Region North (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5229,44,6,923,Gunnison Valley,Gunnison,Bulldogs,1A,UHSAA Region North (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+5230,44,6,923,Millard,Fillmore,Eagles,1A,UHSAA Region North (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+5231,44,6,923,North Sevier,Salina,Wolves,1A,UHSAA Region North (1A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+5232,44,6,923,North Summit,Coalville,Braves,1A,UHSAA Region North (1A),Purple,Gold,#582C83,#FFD700,TRUE
+5233,44,6,924,Beaver,Beaver,Beavers,1A,UHSAA Region South (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+5234,44,6,924,Enterprise,Enterprise,Wolves,1A,UHSAA Region South (1A),Gold,Blue,#FFD700,#003DA5,TRUE
+5235,44,6,924,Kanab,Kanab,Cowboys,1A,UHSAA Region South (1A),Red,White,#C8102E,#FFFFFF,TRUE
+5236,44,6,924,Parowan,Parowan,Rams,1A,UHSAA Region South (1A),Blue,Gold,#003DA5,#FFD700,TRUE

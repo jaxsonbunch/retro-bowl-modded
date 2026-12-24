@@ -1,0 +1,211 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+6099,20,1,1121,Bullis,Potomac,Bulldogs,IAC,IAC Interstate Athletic (IAC),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6100,20,1,1121,Georgetown Prep,North Bethesda,Little Hoyas,IAC,IAC Interstate Athletic (IAC),Blue,Gray,#003DA5,#808080,TRUE
+6101,20,1,1121,Landon,Bethesda,Bears,IAC,IAC Interstate Athletic (IAC),Brown,White,#5C4033,#FFFFFF,TRUE
+6102,20,2,1122,Central Maryland Christian Crusaders,Sykesville,Crusaders,Independent,Independent Eastern Christian (Independent),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6103,20,2,1123,Hewlett Sports Academy,Waldorf,Eagles,Independent,Independent Freelance (Independent),Vegas Gold,White,#C5B358,#FFFFFF,TRUE
+6104,20,2,1124,Mt. Zion Prep Academy,Lanham,Warriors,Independent,Independent Independent (Independent),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+6105,20,2,1124,Riverdale Baptist,Upper Marlboro,Crusaders,Independent,Independent Independent (Independent),Blue,Gold,#003DA5,#FFD700,TRUE
+6106,20,3,1125,Saint James,Hagerstown,Saints,MAC,MAC Mid-Atlantic Athletic (MAC),Maroon,White,#800000,#FFFFFF,TRUE
+6107,20,4,1126,St. Frances Academy,Baltimore,Panthers,Independent,MIAA Independent (Independent),Gold,Black,#FFD700,#000000,TRUE
+6108,20,5,1127,Archbishop Spalding,Severn,Cavaliers,MIAA A,MIAA MIAA A (MIAA A),Red,White,#C8102E,#FFFFFF,TRUE
+6109,20,5,1127,Calvert Hall,Baltimore,Cardinals,MIAA A,MIAA MIAA A (MIAA A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+6110,20,5,1127,Concordia Prep,Towson,Saints,MIAA A,MIAA MIAA A (MIAA A),Red,White,#C8102E,#FFFFFF,TRUE
+6111,20,5,1127,Gilman,Baltimore,Greyhounds,MIAA A,MIAA MIAA A (MIAA A),Blue,Gray,#003DA5,#808080,TRUE
+6112,20,5,1127,Loyola Blakefield,Towson,Dons,MIAA A,MIAA MIAA A (MIAA A),Blue,Gold,#003DA5,#FFD700,TRUE
+6113,20,5,1127,McDonogh,Owings Mills,Eagles,MIAA A,MIAA MIAA A (MIAA A),Orange,Black,#F56600,#000000,TRUE
+6114,20,5,1127,Mount St. Joseph,Baltimore,Gaels,MIAA A,MIAA MIAA A (MIAA A),Purple,White,#582C83,#FFFFFF,TRUE
+6115,20,5,1127,St. Mary's,Annapolis,Saints,MIAA A,MIAA MIAA A (MIAA A),Blue,White,#003DA5,#FFFFFF,TRUE
+6116,20,6,1128,Annapolis Area Christian,Severn,Eagles,MIAA B,MIAA MIAA B (MIAA B),Blue,Gold,#003DA5,#FFD700,TRUE
+6117,20,6,1128,Archbishop Curley,Baltimore,Friars,MIAA B,MIAA MIAA B (MIAA B),Black,White,#000000,#FFFFFF,TRUE
+6118,20,6,1128,Boys Latin,Baltimore,Lakers,MIAA B,MIAA MIAA B (MIAA B),Maroon,White,#800000,#FFFFFF,TRUE
+6119,20,6,1128,John Carroll,Bel Air,Patriots,MIAA B,MIAA MIAA B (MIAA B),Gold,Black,#FFD700,#000000,TRUE
+6120,20,6,1128,Our Lady of Mount Carmel,Baltimore,Cougars,MIAA B,MIAA MIAA B (MIAA B),Blue,White,#003DA5,#FFFFFF,TRUE
+6121,20,6,1128,Pallotti,Laurel,Panthers,MIAA B,MIAA MIAA B (MIAA B),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+6122,20,6,1128,Severn School,Severna Park,Admirals,MIAA B,MIAA MIAA B (MIAA B),Maroon,White,#800000,#FFFFFF,TRUE
+6123,20,6,1128,St. Paul's,Brooklandville,Crusaders,MIAA B,MIAA MIAA B (MIAA B),Blue,Gold,#003DA5,#FFD700,TRUE
+6124,20,6,1129,St. John's Catholic Prep,Buckeystown,Vikings,MIAA B,MIAA MIAA Independent (MIAA B),Green,Gold,#00843D,#FFD700,TRUE
+6125,20,7,1130,Bohemia Manor,Chesapeake City,Eagles,1A,MPSSAA Class 1A East (1A),Red,Black,#C8102E,#000000,TRUE
+6126,20,7,1130,Cambridge-South Dorchester,Cambridge,Vikings,1A,MPSSAA Class 1A East (1A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+6127,20,7,1130,Colonel Richardson,Federalsburg,Colonels,1A,MPSSAA Class 1A East (1A),Red,Black,#C8102E,#000000,TRUE
+6128,20,7,1130,Kent County,Worton,Trojans,1A,MPSSAA Class 1A East (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+6129,20,7,1130,Patuxent,Lusby,Panthers,1A,MPSSAA Class 1A East (1A),Green,Black,#00843D,#000000,TRUE
+6130,20,7,1130,Perryville,Perryville,Panthers,1A,MPSSAA Class 1A East (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+6131,20,7,1130,Snow Hill,Snow Hill,Eagles,1A,MPSSAA Class 1A East (1A),Maroon,Gray,#800000,#808080,TRUE
+6132,20,7,1130,Washington,Princess Anne,Jaguars,1A,MPSSAA Class 1A East (1A),Maroon,Gold,#800000,#FFD700,TRUE
+6133,20,7,1131,Boonsboro,Boonsboro,Warriors,1A,MPSSAA Class 1A North (1A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+6134,20,7,1131,Brunswick,Brunswick,Railroaders,1A,MPSSAA Class 1A North (1A),Garnet,Gold,#73000A,#FFD700,TRUE
+6135,20,7,1131,Catoctin,Thurmont,Cougars,1A,MPSSAA Class 1A North (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+6136,20,7,1131,Francis Scott Key,Union Bridge,Eagles,1A,MPSSAA Class 1A North (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+6137,20,7,1131,Loch Raven,Towson,Raiders,1A,MPSSAA Class 1A North (1A),Purple,Gold,#582C83,#FFD700,TRUE
+6138,20,7,1131,Pikesville,Baltimore,Panthers,1A,MPSSAA Class 1A North (1A),Purple,White,#582C83,#FFFFFF,TRUE
+6139,20,7,1131,SEED,Baltimore,Sabers,1A,MPSSAA Class 1A North (1A),Burgundy,Gold,#800020,#FFD700,TRUE
+6140,20,7,1131,Western Tech & Environmental Science,Baltimore,Wolverines,1A,MPSSAA Class 1A North (1A),Sky Blue,Black,#87CEEB,#000000,TRUE
+6141,20,7,1132,Benjamin Franklin,Baltimore,Bayhawks,1A,MPSSAA Class 1A South (1A),Green,Yellow,#00843D,#FFCD00,TRUE
+6142,20,7,1132,Douglass,Baltimore,Ducks,1A,MPSSAA Class 1A South (1A),Blue,Orange,#003DA5,#F56600,TRUE
+6143,20,7,1132,Green Street Academy,Baltimore,Chargers,1A,MPSSAA Class 1A South (1A),Green,Black,#00843D,#000000,TRUE
+6144,20,7,1132,Havre de Grace,Havre de Grace,Warriors,1A,MPSSAA Class 1A South (1A),Maroon,White,#800000,#FFFFFF,TRUE
+6145,20,7,1132,Lake Clifton,Baltimore,Dolphins,1A,MPSSAA Class 1A South (1A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+6146,20,7,1132,Lewis,Baltimore,Falcons,1A,MPSSAA Class 1A South (1A),Gold,Black,#FFD700,#000000,TRUE
+6147,20,7,1132,Patterson Mill,Bel Air,Huskies,1A,MPSSAA Class 1A South (1A),Teal,Black,#008C95,#000000,TRUE
+6148,20,7,1133,Allegany,Cumberland,Campers,1A,MPSSAA Class 1A West (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6149,20,7,1133,Clear Spring,Clear Spring,Blazers,1A,MPSSAA Class 1A West (1A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+6150,20,7,1133,Fort Hill,Cumberland,Sentinels,1A,MPSSAA Class 1A West (1A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6151,20,7,1133,Mountain Ridge,Frostburg,Miners,1A,MPSSAA Class 1A West (1A),Red,Yellow,#C8102E,#FFCD00,TRUE
+6152,20,7,1133,Northern Garrett,Accident,Huskies,1A,MPSSAA Class 1A West (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+6153,20,7,1133,Smithsburg,Smithsburg,Leopards,1A,MPSSAA Class 1A West (1A),Purple,Gold,#582C83,#FFD700,TRUE
+6154,20,7,1133,Southern,Oakland,Rams,1A,MPSSAA Class 1A West (1A),Red,White,#C8102E,#FFFFFF,TRUE
+6155,20,8,1134,Crossland,Temple Hills,Cavaliers,2A,MPSSAA Class 2A East (2A),Gold,Red,#FFD700,#C8102E,TRUE
+6156,20,8,1134,Fairmont Heights,Capitol Heights,Hornets,2A,MPSSAA Class 2A East (2A),Maroon,Gray,#800000,#808080,TRUE
+6157,20,8,1134,Frederick Douglass,Upper Marlboro,Eagles,2A,MPSSAA Class 2A East (2A),Maroon,Gold,#800000,#FFD700,TRUE
+6158,20,8,1134,Gwynn Park,Brandywine,Yellowjackets,2A,MPSSAA Class 2A East (2A),Gold,Black,#FFD700,#000000,TRUE
+6159,20,8,1134,Largo,Upper Marlboro,Lions,2A,MPSSAA Class 2A East (2A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+6160,20,8,1134,North Caroline,Ridgely,Bulldogs,2A,MPSSAA Class 2A East (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+6161,20,8,1134,Parkside,Salisbury,Rams,2A,MPSSAA Class 2A East (2A),Green,White,#00843D,#FFFFFF,TRUE
+6162,20,8,1134,Wicomico,Salisbury,Tribe-Wi-Hi,2A,MPSSAA Class 2A East (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+6163,20,8,1135,Bel Air,Bel Air,Bobcats,2A,MPSSAA Class 2A North (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+6164,20,8,1135,C. Milton Wright,Bel Air,Mustangs,2A,MPSSAA Class 2A North (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+6165,20,8,1135,Carver Vo-Tech,Baltimore,Bears,2A,MPSSAA Class 2A North (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+6166,20,8,1135,Eastern Tech,Baltimore,Mavericks,2A,MPSSAA Class 2A North (2A),Orange,Black,#F56600,#000000,TRUE
+6167,20,8,1135,Lansdowne,Baltimore,Vikings,2A,MPSSAA Class 2A North (2A),Blue,Scarlet,#003DA5,#CC0022,TRUE
+6168,20,8,1135,Manchester Valley,Manchester,Mavericks,2A,MPSSAA Class 2A North (2A),Silver,Blue,#C0C0C0,#003DA5,TRUE
+6169,20,8,1135,North Harford,Pylesville,Hawks,2A,MPSSAA Class 2A North (2A),Green,Gold,#00843D,#FFD700,TRUE
+6170,20,8,1135,Winters Mill,Westminster,The Falcons,2A,MPSSAA Class 2A North (2A),Maroon,Silver,#800000,#C0C0C0,TRUE
+6171,20,8,1136,Huntingtown,Huntingtown,Hurricanes,2A,MPSSAA Class 2A South (2A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+6172,20,8,1136,La Plata,La Plata,Warriors,2A,MPSSAA Class 2A South (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+6173,20,8,1136,McDonough,Pomfret,Rams,2A,MPSSAA Class 2A South (2A),Purple,Orange,#582C83,#F56600,TRUE
+6174,20,8,1136,Northeast,Pasadena,Eagles,2A,MPSSAA Class 2A South (2A),Gold,Black,#FFD700,#000000,TRUE
+6175,20,8,1136,Northern,Owings,Patriots,2A,MPSSAA Class 2A South (2A),Blue,Red,#003DA5,#C8102E,TRUE
+6176,20,8,1136,Thomas Stone,Waldorf,Cougars,2A,MPSSAA Class 2A South (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+6177,20,8,1136,Westlake,Waldorf,Wolverines,2A,MPSSAA Class 2A South (2A),Orange,White,#F56600,#FFFFFF,TRUE
+6178,20,8,1137,Glenelg,Glenelg,Gladiators,2A,MPSSAA Class 2A West (2A),Red,Gray,#C8102E,#808080,TRUE
+6179,20,8,1137,Howard,Ellicott City,Lions,2A,MPSSAA Class 2A West (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+6180,20,8,1137,Long Reach,Columbia,Lightning,2A,MPSSAA Class 2A West (2A),Purple,Black,#582C83,#000000,TRUE
+6181,20,8,1137,Mt. Hebron,Ellicott City,Vikings,2A,MPSSAA Class 2A West (2A),Gold,Black,#FFD700,#000000,TRUE
+6182,20,8,1137,Oakland Mills,Columbia,Scorpions,2A,MPSSAA Class 2A West (2A),Orange,Black,#F56600,#000000,TRUE
+6183,20,8,1137,Poolesville,Poolesville,Falcons,2A,MPSSAA Class 2A West (2A),Gold,Black,#FFD700,#000000,TRUE
+6184,20,8,1137,River Hill,Clarksville,Hawks,2A,MPSSAA Class 2A West (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+6185,20,8,1137,Wilde Lake,Columbia,Wildecats,2A,MPSSAA Class 2A West (2A),Green,Gold,#00843D,#FFD700,TRUE
+6186,20,9,1138,Calvert,Prince Frederick,Cavaliers,2A/1A,MPSSAA Class 2A1A East (2A/1A),Blue,Gold,#003DA5,#FFD700,TRUE
+6187,20,9,1138,Easton,Easton,Warriors,2A/1A,MPSSAA Class 2A1A East (2A/1A),Orange,Black,#F56600,#000000,TRUE
+6188,20,9,1138,Hammond,Columbia,Bears,2A/1A,MPSSAA Class 2A1A East (2A/1A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+6189,20,9,1138,Kent Island,Stevensville,Buccaneers,2A/1A,MPSSAA Class 2A1A East (2A/1A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+6190,20,9,1138,Lackey,Indian Head,Chargers,2A/1A,MPSSAA Class 2A1A East (2A/1A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+6191,20,9,1138,Queen Anne's County,Centreville,Lions,2A/1A,MPSSAA Class 2A1A East (2A/1A),Green,Gold,#00843D,#FFD700,TRUE
+6192,20,9,1138,Southern,Harwood,Bulldogs,2A/1A,MPSSAA Class 2A1A East (2A/1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+6193,20,9,1139,Elkton,Elkton,Golden Elks,2A/1A,MPSSAA Class 2A1A North (2A/1A),Purple,Gold,#582C83,#FFD700,TRUE
+6194,20,9,1139,Fallston,Fallston,Cougars,2A/1A,MPSSAA Class 2A1A North (2A/1A),Burnt Orange,Brown,#BF5700,#5C4033,TRUE
+6195,20,9,1139,Harford Tech,Bel Air,Cobras,2A/1A,MPSSAA Class 2A1A North (2A/1A),Gold,Black,#FFD700,#000000,TRUE
+6196,20,9,1139,Hereford,Parkton,Bulls,2A/1A,MPSSAA Class 2A1A North (2A/1A),Maroon,White,#800000,#FFFFFF,TRUE
+6197,20,9,1139,Joppatowne,Joppa,Mariners,2A/1A,MPSSAA Class 2A1A North (2A/1A),Purple,White,#582C83,#FFFFFF,TRUE
+6198,20,9,1139,North East,North East,Indians,2A/1A,MPSSAA Class 2A1A North (2A/1A),Blue,White,#003DA5,#FFFFFF,TRUE
+6199,20,9,1139,Rising Sun,North East,Tigers,2A/1A,MPSSAA Class 2A1A North (2A/1A),Orange,Black,#F56600,#000000,TRUE
+6200,20,9,1140,Central,Capitol Heights,Falcons,2A/1A,MPSSAA Class 2A1A South (2A/1A),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+6201,20,9,1140,Chesapeake,Baltimore,Bay Hawks,2A/1A,MPSSAA Class 2A1A South (2A/1A),Dark Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+6202,20,9,1140,Dunbar,Baltimore,Poets,2A/1A,MPSSAA Class 2A1A South (2A/1A),Maroon,Gold,#800000,#FFD700,TRUE
+6203,20,9,1140,Edmondson-Westside,Baltimore,Red Storm,2A/1A,MPSSAA Class 2A1A South (2A/1A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6204,20,9,1140,Forest Park,Baltimore,Foresters,2A/1A,MPSSAA Class 2A1A South (2A/1A),Green,Gray,#00843D,#808080,TRUE
+6205,20,9,1140,Friendly,Fort Washington,Patriots,2A/1A,MPSSAA Class 2A1A South (2A/1A),Blue,Red,#003DA5,#C8102E,TRUE
+6206,20,9,1140,Sparrows Point,Baltimore,Pointers,2A/1A,MPSSAA Class 2A1A South (2A/1A),Blue,Gray,#003DA5,#808080,TRUE
+6207,20,9,1140,Surrattsville,Clinton,Hornets,2A/1A,MPSSAA Class 2A1A South (2A/1A),Green,White,#00843D,#FFFFFF,TRUE
+6208,20,9,1141,Century,Sykesville,Knights,2A/1A,MPSSAA Class 2A1A West (2A/1A),Green,Black,#00843D,#000000,TRUE
+6209,20,9,1141,Liberty,Sykesville,Lions,2A/1A,MPSSAA Class 2A1A West (2A/1A),Blue,Gold,#003DA5,#FFD700,TRUE
+6210,20,9,1141,Middletown,Middletown,Knights,2A/1A,MPSSAA Class 2A1A West (2A/1A),Orange,Black,#F56600,#000000,TRUE
+6211,20,9,1141,Owings Mills,Owings Mills,Golden Eagles,2A/1A,MPSSAA Class 2A1A West (2A/1A),Yellow,Brown,#FFCC00,#4D3300,TRUE
+6212,20,9,1141,Randallstown,Randallstown,Rams,2A/1A,MPSSAA Class 2A1A West (2A/1A),Gold,Black,#FFD700,#000000,TRUE
+6213,20,9,1141,South Carroll,Sykesville,Cavaliers,2A/1A,MPSSAA Class 2A1A West (2A/1A),Gold,Black,#FFD700,#000000,TRUE
+6214,20,9,1141,Walkersville,Walkersville,Lions,2A/1A,MPSSAA Class 2A1A West (2A/1A),Blue,Gold,#003DA5,#FFD700,TRUE
+6215,20,9,1141,Williamsport,Williamsport,Wildcats,2A/1A,MPSSAA Class 2A1A West (2A/1A),Blue,White,#003DA5,#FFFFFF,TRUE
+6216,20,10,1142,Aberdeen,Aberdeen,Eagles,3A,MPSSAA Class 3A East (3A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+6217,20,10,1142,City College,Baltimore,Knights,3A,MPSSAA Class 3A East (3A),Orange,Black,#F56600,#000000,TRUE
+6218,20,10,1142,Edgewood,Edgewood,Rams,3A,MPSSAA Class 3A East (3A),Red,White,#C8102E,#FFFFFF,TRUE
+6219,20,10,1142,Overlea,Baltimore,Falcons,3A,MPSSAA Class 3A East (3A),Blue,Orange,#003DA5,#F56600,TRUE
+6220,20,10,1142,Patapsco,Baltimore,Patriots,3A,MPSSAA Class 3A East (3A),Blue,Red,#003DA5,#C8102E,TRUE
+6221,20,10,1142,Patterson,Baltimore,Clippers,3A,MPSSAA Class 3A East (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+6222,20,10,1142,Poly,Baltimore,Engineers,3A,MPSSAA Class 3A East (3A),Blue,Orange,#003DA5,#F56600,TRUE
+6223,20,10,1142,Towson,Towson,Generals,3A,MPSSAA Class 3A East (3A),Maroon,White,#800000,#FFFFFF,TRUE
+6224,20,10,1143,Atholton,Columbia,Raiders,3A,MPSSAA Class 3A North (3A),Green,White,#00843D,#FFFFFF,TRUE
+6225,20,10,1143,Catonsville,Baltimore,Comets,3A,MPSSAA Class 3A North (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+6226,20,10,1143,Centennial,Ellicott City,Eagles,3A,MPSSAA Class 3A North (3A),Blue,Red,#003DA5,#C8102E,TRUE
+6227,20,10,1143,Franklin,Reisterstown,Indians,3A,MPSSAA Class 3A North (3A),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+6228,20,10,1143,Milford Mill Academy,Baltimore,Milford Mill Millers,3A,MPSSAA Class 3A North (3A),Green,White,#00843D,#FFFFFF,TRUE
+6229,20,10,1143,New Town,Owings Mills,Titans,3A,MPSSAA Class 3A North (3A),Burgundy,Gold,#800020,#FFD700,TRUE
+6230,20,10,1143,Westminster,Westminster,Owls,3A,MPSSAA Class 3A North (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+6231,20,10,1144,Bennett,Salisbury,Clippers,3A,MPSSAA Class 3A South (3A),Red,White,#C8102E,#FFFFFF,TRUE
+6232,20,10,1144,Chesapeake,Pasadena,Cougars,3A,MPSSAA Class 3A South (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+6233,20,10,1144,Chopticon,Morganza,Braves,3A,MPSSAA Class 3A South (3A),Scarlet,Black,#CC0022,#000000,TRUE
+6234,20,10,1144,Decatur,Berlin,Seahawks,3A,MPSSAA Class 3A South (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+6235,20,10,1144,Guilford Park,Jessup,Panther,3A,MPSSAA Class 3A South (3A),Green,Blue,#00843D,#003DA5,TRUE
+6236,20,10,1144,Reservoir,Fulton,Gators,3A,MPSSAA Class 3A South (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+6237,20,10,1144,South River,Edgewater,Seahawks,3A,MPSSAA Class 3A South (3A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+6238,20,10,1144,St. Charles,Waldorf,Spartans,3A,MPSSAA Class 3A South (3A),Dark Green,Dark Blue,#006341,#002D62,TRUE
+6239,20,10,1145,Damascus,Damascus,Swarmin' Hornets,3A,MPSSAA Class 3A West (3A),Green,Gold,#00843D,#FFD700,TRUE
+6240,20,10,1145,Linganore,Frederick,Lancers,3A,MPSSAA Class 3A West (3A),Red,White,#C8102E,#FFFFFF,TRUE
+6241,20,10,1145,North Hagerstown,Hagerstown,Hubs,3A,MPSSAA Class 3A West (3A),Red,White,#C8102E,#FFFFFF,TRUE
+6242,20,10,1145,Northwood,Silver Spring,Gladiators,3A,MPSSAA Class 3A West (3A),Red,Black,#C8102E,#000000,TRUE
+6243,20,10,1145,Oakdale,Ijamsville,Bears,3A,MPSSAA Class 3A West (3A),Black,White,#000000,#FFFFFF,TRUE
+6244,20,10,1145,Rockville,Rockville,Rams,3A,MPSSAA Class 3A West (3A),Orange,Black,#F56600,#000000,TRUE
+6245,20,10,1145,Watkins Mill,Gaithersburg,Wolverines,3A,MPSSAA Class 3A West (3A),Blue,Orange,#003DA5,#F56600,TRUE
+6246,20,11,1146,Annapolis,Annapolis,Panthers,4A,MPSSAA Class 4A East (4A),Maroon,Blue,#800000,#003DA5,TRUE
+6247,20,11,1146,Bowie,Bowie,Bulldogs,4A,MPSSAA Class 4A East (4A),Navy Blue,Maroon,#002D62,#800000,TRUE
+6248,20,11,1146,Broadneck,Annapolis,Bruins,4A,MPSSAA Class 4A East (4A),Maroon,Gray,#800000,#808080,TRUE
+6249,20,11,1146,Dundalk,Baltimore,Owls,4A,MPSSAA Class 4A East (4A),Hunter Green,Gold,#154734,#FFD700,TRUE
+6250,20,11,1146,Glen Burnie,Glen Burnie,Gophers,4A,MPSSAA Class 4A East (4A),Red,White,#C8102E,#FFFFFF,TRUE
+6251,20,11,1146,Meade,Fort Meade,Mustangs,4A,MPSSAA Class 4A East (4A),Black,Gray,#000000,#808080,TRUE
+6252,20,11,1146,North County,Glen Burnie,Knights,4A,MPSSAA Class 4A East (4A),Red,Silver,#C8102E,#C0C0C0,TRUE
+6253,20,11,1147,Bethesda-Chevy Chase,Bethesda,Barons,4A,MPSSAA Class 4A North (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+6254,20,11,1147,Blair,Silver Spring,Blazers,4A,MPSSAA Class 4A North (4A),Red,White,#C8102E,#FFFFFF,TRUE
+6255,20,11,1147,Blake,Silver Spring,Bengals,4A,MPSSAA Class 4A North (4A),Blue,Black,#003DA5,#000000,TRUE
+6256,20,11,1147,Laurel,Laurel,Spartans,4A,MPSSAA Class 4A North (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+6257,20,11,1147,Northwestern,Hyattsville,Wildcats,4A,MPSSAA Class 4A North (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6258,20,11,1147,Paint Branch,Burtonsville,Panthers,4A,MPSSAA Class 4A North (4A),Maroon,Gold,#800000,#FFD700,TRUE
+6259,20,11,1147,Wheaton,Silver Spring,Knights,4A,MPSSAA Class 4A North (4A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+6260,20,11,1148,Bladensburg,Bladensburg,Mustangs,4A,MPSSAA Class 4A South (4A),Maroon,Yellow,#800000,#FFCD00,TRUE
+6261,20,11,1148,DuVal,Lanham,Tigers,4A,MPSSAA Class 4A South (4A),Orange,Black,#F56600,#000000,TRUE
+6262,20,11,1148,Eleanor Roosevelt,Greenbelt,Raiders,4A,MPSSAA Class 4A South (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+6263,20,11,1148,Flowers,Springdale,Jaguars,4A,MPSSAA Class 4A South (4A),Dark Green,Silver,#006341,#C0C0C0,TRUE
+6264,20,11,1148,Parkdale,Riverdale,Panthers,4A,MPSSAA Class 4A South (4A),Green,Gold,#00843D,#FFD700,TRUE
+6265,20,11,1148,Suitland,Forestville,Rams,4A,MPSSAA Class 4A South (4A),Red,White,#C8102E,#FFFFFF,TRUE
+6266,20,11,1148,Wise,Upper Marlboro,Pumas,4A,MPSSAA Class 4A South (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+6267,20,11,1149,Churchill,Potomac,Bulldogs,4A,MPSSAA Class 4A West (4A),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+6268,20,11,1149,Clarksburg,Clarksburg,Coyotes,4A,MPSSAA Class 4A West (4A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+6269,20,11,1149,Gaithersburg,Gaithersburg,Trojans,4A,MPSSAA Class 4A West (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+6270,20,11,1149,Northwest,Germantown,Jaguars,4A,MPSSAA Class 4A West (4A),Black,White,#000000,#FFFFFF,TRUE
+6271,20,11,1149,Quince Orchard,Gaithersburg,Cougars,4A,MPSSAA Class 4A West (4A),Red,Black,#C8102E,#000000,TRUE
+6272,20,11,1149,Richard Montgomery,Rockville,Rockets,4A,MPSSAA Class 4A West (4A),Gold,Black,#FFD700,#000000,TRUE
+6273,20,11,1149,Seneca Valley,Germantown,Screaming Eagles,4A,MPSSAA Class 4A West (4A),Green,Gold,#00843D,#FFD700,TRUE
+6274,20,11,1149,Walter Johnson,Bethesda,Wildcats,4A,MPSSAA Class 4A West (4A),Green,White,#00843D,#FFFFFF,TRUE
+6275,20,12,1150,Arundel,Gambrills,Wildcats,4A/3A,MPSSAA Class 4A3A East (4A/3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+6276,20,12,1150,Crofton,Gambrills,Cardinal,4A/3A,MPSSAA Class 4A3A East (4A/3A),Red,Black,#BF1E2E,#000000,TRUE
+6277,20,12,1150,Great Mills,Great Mills,Hornets,4A/3A,MPSSAA Class 4A3A East (4A/3A),Green,Gold,#00843D,#FFD700,TRUE
+6278,20,12,1150,Leonardtown,Leonardtown,Raiders,4A/3A,MPSSAA Class 4A3A East (4A/3A),Blue,White,#003DA5,#FFFFFF,TRUE
+6279,20,12,1150,North Point,Waldorf,Eagles,4A/3A,MPSSAA Class 4A3A East (4A/3A),Red,Black,#C8102E,#000000,TRUE
+6280,20,12,1150,Old Mill,Millersville,Patriots,4A/3A,MPSSAA Class 4A3A East (4A/3A),Blue,Red,#003DA5,#C8102E,TRUE
+6281,20,12,1150,Severn Run,Severn,Wolves,4A/3A,MPSSAA Class 4A3A East (4A/3A),Navy Blue,Orange,#021E5B,#FC6D00,TRUE
+6282,20,12,1150,Severna Park,Severna Park,Falcons,4A/3A,MPSSAA Class 4A3A East (4A/3A),Blue,Gold,#003DA5,#FFD700,TRUE
+6283,20,12,1151,Digital Harbor,Baltimore,Rams,4A/3A,MPSSAA Class 4A3A North (4A/3A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+6284,20,12,1151,Dulaney,Timonium,Lions,4A/3A,MPSSAA Class 4A3A North (4A/3A),Red,Black,#C8102E,#000000,TRUE
+6285,20,12,1151,Kenwood,Baltimore,Bluebirds,4A/3A,MPSSAA Class 4A3A North (4A/3A),Blue,White,#003DA5,#FFFFFF,TRUE
+6286,20,12,1151,Mergenthaler Vo-Tech,Baltimore,Mustangs,4A/3A,MPSSAA Class 4A3A North (4A/3A),Blue,Gold,#003DA5,#FFD700,TRUE
+6287,20,12,1151,Parkville,Baltimore,Knights,4A/3A,MPSSAA Class 4A3A North (4A/3A),Gold,Black,#FFD700,#000000,TRUE
+6288,20,12,1151,Perry Hall,Baltimore,Gators,4A/3A,MPSSAA Class 4A3A North (4A/3A),Blue,Gold,#003DA5,#FFD700,TRUE
+6289,20,12,1151,Woodlawn,Baltimore,Warriors,4A/3A,MPSSAA Class 4A3A North (4A/3A),Red,Black,#C8102E,#000000,TRUE
+6290,20,12,1152,Einstein,Kensington,Titans,4A/3A,MPSSAA Class 4A3A South (4A/3A),Blue,Red,#003DA5,#C8102E,TRUE
+6291,20,12,1152,Kennedy,Silver Spring,Cavaliers,4A/3A,MPSSAA Class 4A3A South (4A/3A),Green,Gold,#00843D,#FFD700,TRUE
+6292,20,12,1152,Oxon Hill,Oxon Hill,Clippers,4A/3A,MPSSAA Class 4A3A South (4A/3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+6293,20,12,1152,Potomac,Oxon Hill,Wolverines,4A/3A,MPSSAA Class 4A3A South (4A/3A),Blue,Gold,#003DA5,#FFD700,TRUE
+6294,20,12,1152,Sherwood,Sandy Spring,Warriors,4A/3A,MPSSAA Class 4A3A South (4A/3A),Blue,White,#003DA5,#FFFFFF,TRUE
+6295,20,12,1152,Springbrook,Silver Spring,Blue Devils,4A/3A,MPSSAA Class 4A3A South (4A/3A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+6296,20,12,1152,Whitman,Bethesda,Vikings,4A/3A,MPSSAA Class 4A3A South (4A/3A),Black,White,#000000,#FFFFFF,TRUE
+6297,20,12,1153,Frederick,Frederick,Cadets,4A/3A,MPSSAA Class 4A3A West (4A/3A),Gold,Black,#FFD700,#000000,TRUE
+6298,20,12,1153,Governor Thomas Johnson,Frederick,Patriots,4A/3A,MPSSAA Class 4A3A West (4A/3A),Blue,Red,#003DA5,#C8102E,TRUE
+6299,20,12,1153,Magruder,Rockville,Colonels,4A/3A,MPSSAA Class 4A3A West (4A/3A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+6300,20,12,1153,Marriotts Ridge,Marriottsville,Mustangs,4A/3A,MPSSAA Class 4A3A West (4A/3A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+6301,20,12,1153,South Hagerstown,Hagerstown,Rebels,4A/3A,MPSSAA Class 4A3A West (4A/3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+6302,20,12,1153,Tuscarora,Frederick,Titans,4A/3A,MPSSAA Class 4A3A West (4A/3A),Dark Green,Silver,#006341,#C0C0C0,TRUE
+6303,20,12,1153,Urbana,Ijamsville,Hawks,4A/3A,MPSSAA Class 4A3A West (4A/3A),Blue,Gray,#003DA5,#808080,TRUE
+6304,20,12,1153,Wootton,Rockville,Patriots,4A/3A,MPSSAA Class 4A3A West (4A/3A),Blue,Red,#003DA5,#C8102E,TRUE
+6305,20,13,1154,Bishop McNamara,Forestville,Mustangs,Capital,WCAC Capital (Capital),Maroon,Gold,#800000,#FFD700,TRUE
+6306,20,13,1154,DeMatha,Hyattsville,Stags,Capital,WCAC Capital (Capital),Blue,Red,#003DA5,#C8102E,TRUE
+6307,20,13,1154,Our Lady of Good Counsel,Olney,Falcons,Capital,WCAC Capital (Capital),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6308,20,14,1155,St. Mary's Ryken,Leonardtown,Knights,Metro,WCAC Metro (Metro),Navy Blue,Dark Green,#002D62,#006341,TRUE

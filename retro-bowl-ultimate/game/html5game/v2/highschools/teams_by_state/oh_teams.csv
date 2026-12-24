@@ -1,0 +1,710 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+9391,35,1,2103,C4 Lions,Trenton,Lions,Independent,Independent Freelance (Independent),Navy Blue,White,#1B365D,#FFFFFF,FALSE
+9392,35,1,2104,Cincinnati,Cincinnati,Eagles,Independent,Independent Independent (Independent),Blue,Black,#003DA5,#000000,TRUE
+9393,35,1,2104,Columbus Crusaders,Galena,Crusaders,Independent,Independent Independent (Independent),Red,Black,#C8102E,#000000,TRUE
+9394,35,2,2109,McKinley,Canton,Bulldogs,Division I,OHSAA Region 1 (Division I),Red,Black,#C8102E,#000000,TRUE
+9395,35,2,2110,Fairmont,Kettering,Firebirds,Division I,OHSAA Region 2 (Division I),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+9396,35,2,2111,Hayes,Delaware,Pacers,Division I,OHSAA Region 3 (Division I),Orange,Black,#F56600,#000000,TRUE
+9397,35,2,2111,Lincoln,Gahanna,Lions,Division I,OHSAA Region 3 (Division I),Blue,Yellow,#003DA5,#FFCD00,TRUE
+9398,35,2,2109,Austintown-Fitch,Youngstown,Falcons,Division I,OHSAA Region 1 (Division I),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+9399,35,2,2109,Berea-Midpark,Berea,Titans,Division I,OHSAA Region 1 (Division I),Navy Blue,Orange,#002D62,#F56600,TRUE
+9400,35,2,2109,Brunswick,Brunswick,Blue Devils,Division I,OHSAA Region 1 (Division I),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9401,35,2,2109,Cleveland Heights,Cleveland Heights,Tigers,Division I,OHSAA Region 1 (Division I),Gold,Black,#FFD700,#000000,TRUE
+9402,35,2,2109,Elyria,Elyria,Pioneers,Division I,OHSAA Region 1 (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+9403,35,2,2109,Euclid,Euclid,Panthers,Division I,OHSAA Region 1 (Division I),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9404,35,2,2109,GlenOak,Canton,Golden Eagles,Division I,OHSAA Region 1 (Division I),Green,Gold,#00843D,#FFD700,TRUE
+9405,35,2,2109,Hudson,Hudson,Explorers,Division I,OHSAA Region 1 (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+9406,35,2,2109,Jackson,Massillon,Polar Bears,Division I,OHSAA Region 1 (Division I),Purple,Gold,#582C83,#FFD700,TRUE
+9407,35,2,2109,Lorain,Lorain,Titans,Division I,OHSAA Region 1 (Division I),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+9408,35,2,2109,Medina,Medina,Bees,Division I,OHSAA Region 1 (Division I),Green,White,#00843D,#FFFFFF,TRUE
+9409,35,2,2109,Mentor,Mentor,Cardinals,Division I,OHSAA Region 1 (Division I),Scarlet,Gray,#CC0022,#808080,TRUE
+9410,35,2,2109,Solon,Solon,Comets,Division I,OHSAA Region 1 (Division I),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9411,35,2,2109,St. Edward,Lakewood,Eagles,Division I,OHSAA Region 1 (Division I),Green,Gold,#00843D,#FFD700,TRUE
+9412,35,2,2109,St. Ignatius,Cleveland,Wildcats,Division I,OHSAA Region 1 (Division I),Blue,Gold,#003DA5,#FFD700,TRUE
+9413,35,2,2109,Stow-Munroe Falls,Stow,Bulldogs,Division I,OHSAA Region 1 (Division I),Maroon,Gold,#800000,#FFD700,TRUE
+9414,35,2,2109,Strongsville,Strongsville,Mustangs,Division I,OHSAA Region 1 (Division I),Forest Green,White,#006341,#FFFFFF,TRUE
+9415,35,2,2110,Beavercreek,Beavercreek,Beavers,Division I,OHSAA Region 2 (Division I),Orange,Black,#F56600,#000000,TRUE
+9416,35,2,2110,Centerville,Centerville,Elks,Division I,OHSAA Region 2 (Division I),Gold,Black,#FFD700,#000000,TRUE
+9417,35,2,2110,Central Crossing,Grove City,Comets,Division I,OHSAA Region 2 (Division I),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+9418,35,2,2110,Dublin Coffman,Dublin,Rocks,Division I,OHSAA Region 2 (Division I),Green,White,#00843D,#FFFFFF,TRUE
+9419,35,2,2110,Dublin Jerome,Dublin,Celtics,Division I,OHSAA Region 2 (Division I),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+9420,35,2,2110,Dublin Scioto,Dublin,Irish,Division I,OHSAA Region 2 (Division I),Green,White,#00843D,#FFFFFF,TRUE
+9421,35,2,2110,Grove City,Grove City,Greyhounds,Division I,OHSAA Region 2 (Division I),Crimson,Blue,#9E1B32,#003DA5,TRUE
+9422,35,2,2110,Hilliard Bradley,Hilliard,Jaguars,Division I,OHSAA Region 2 (Division I),Royal Blue,Black,#0033A0,#000000,TRUE
+9423,35,2,2110,Hilliard Darby,Hilliard,Panthers,Division I,OHSAA Region 2 (Division I),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+9424,35,2,2110,Hilliard Davidson,Hilliard,Wildcats,Division I,OHSAA Region 2 (Division I),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9425,35,2,2110,Marysville,Marysville,Monarchs,Division I,OHSAA Region 2 (Division I),Red,Blue,#C8102E,#003DA5,TRUE
+9426,35,2,2110,Miamisburg,Miamisburg,Vikings,Division I,OHSAA Region 2 (Division I),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9427,35,2,2110,Northmont,Clayton,Thunderbolts,Division I,OHSAA Region 2 (Division I),Green,White,#00843D,#FFFFFF,TRUE
+9428,35,2,2110,Perrysburg,Perrysburg,Yellow Jackets,Division I,OHSAA Region 2 (Division I),Old Gold,Black,#CFB53B,#000000,TRUE
+9429,35,2,2110,Springfield,Springfield,Wildcats,Division I,OHSAA Region 2 (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+9430,35,2,2110,St. John's Jesuit,Toledo,Titans,Division I,OHSAA Region 2 (Division I),Blue,Gold,#003DA5,#FFD700,TRUE
+9431,35,2,2110,Wayne,Huber Heights,Warriors,Division I,OHSAA Region 2 (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+9432,35,2,2110,Westland,Galloway,Cougars,Division I,OHSAA Region 2 (Division I),Green,White,#00843D,#FFFFFF,TRUE
+9433,35,2,2110,Whitmer,Toledo,Panthers,Division I,OHSAA Region 2 (Division I),Maize,Blue,#FFCB05,#003DA5,TRUE
+9434,35,2,2111,Groveport-Madison,Groveport,Cruisers,Division I,OHSAA Region 3 (Division I),Red,Black,#C8102E,#000000,TRUE
+9435,35,2,2111,Lancaster,Lancaster,Golden Gales,Division I,OHSAA Region 3 (Division I),Navy Blue,Maize,#002D62,#FFCB05,TRUE
+9436,35,2,2111,Licking Heights,Pataskala,Hornets,Division I,OHSAA Region 3 (Division I),Maroon,Gold,#800000,#FFD700,TRUE
+9437,35,2,2111,Newark,Newark,Wildcats,Division I,OHSAA Region 3 (Division I),Crimson,White,#9E1B32,#FFFFFF,TRUE
+9438,35,2,2111,Olentangy,Lewis Center,Braves,Division I,OHSAA Region 3 (Division I),Blue,Gold,#003DA5,#FFD700,TRUE
+9439,35,2,2111,Olentangy Berlin,Delaware,Bears,Division I,OHSAA Region 3 (Division I),Royal Blue,Light Blue,#0033A0,#ADD8E6,TRUE
+9440,35,2,2111,Olentangy Liberty,Powell,Patriots,Division I,OHSAA Region 3 (Division I),Blue,Silver,#003DA5,#C0C0C0,TRUE
+9441,35,2,2111,Olentangy Orange,Lewis Center,Pioneers,Division I,OHSAA Region 3 (Division I),Blue,Orange,#003DA5,#F56600,TRUE
+9442,35,2,2111,Pickerington Central,Pickerington,Tigers,Division I,OHSAA Region 3 (Division I),Purple,White,#582C83,#FFFFFF,TRUE
+9443,35,2,2111,Pickerington North,Pickerington,Panthers,Division I,OHSAA Region 3 (Division I),Purple,Black,#582C83,#000000,TRUE
+9444,35,2,2111,Reynoldsburg,Reynoldsburg,Raiders,Division I,OHSAA Region 3 (Division I),Purple,Gold,#582C83,#FFD700,TRUE
+9445,35,2,2111,St. Charles,Columbus,Cardinals,Division I,OHSAA Region 3 (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+9446,35,2,2111,Thomas Worthington,Worthington,CARDINALS,Division I,OHSAA Region 3 (Division I),Blue,Red,#003DA5,#C8102E,TRUE
+9447,35,2,2111,Upper Arlington,Columbus,Golden Bears,Division I,OHSAA Region 3 (Division I),Gold,Black,#FFD700,#000000,TRUE
+9448,35,2,2111,Westerville Central,Westerville,Warhawks,Division I,OHSAA Region 3 (Division I),Silver,Black,#C0C0C0,#000000,TRUE
+9449,35,2,2111,Westerville North,Westerville,Warriors,Division I,OHSAA Region 3 (Division I),Cardinal,Gold,#9D2235,#FFD700,TRUE
+9450,35,2,2111,Westerville South,Westerville,Wildcats,Division I,OHSAA Region 3 (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+9451,35,2,2111,Worthington Kilbourne,Columbus,Wolves,Division I,OHSAA Region 3 (Division I),Royal Blue,Black,#0033A0,#000000,TRUE
+9452,35,2,2112,Archbishop Moeller,Cincinnati,Fighting Crusaders,Division I,OHSAA Region 4 (Division I),Blue,Gold,#003DA5,#FFD700,TRUE
+9453,35,2,2112,Colerain,Cincinnati,Cardinals,Division I,OHSAA Region 4 (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+9454,35,2,2112,Elder,Cincinnati,Panthers,Division I,OHSAA Region 4 (Division I),Purple,White,#582C83,#FFFFFF,TRUE
+9455,35,2,2112,Fairfield,Fairfield,Indians,Division I,OHSAA Region 4 (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+9456,35,2,2112,Hamilton,Hamilton,Big Blue,Division I,OHSAA Region 4 (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+9457,35,2,2112,Lakota East,Liberty Township,Thunderhawks,Division I,OHSAA Region 4 (Division I),White,Black,#FFFFFF,#000000,TRUE
+9458,35,2,2112,Lakota West,West Chester,Firebirds,Division I,OHSAA Region 4 (Division I),Red,Black,#C8102E,#000000,TRUE
+9459,35,2,2112,Lebanon,Lebanon,Warriors,Division I,OHSAA Region 4 (Division I),Maroon,White,#800000,#FFFFFF,TRUE
+9460,35,2,2112,Little Miami,Morrow,Panthers,Division I,OHSAA Region 4 (Division I),Green,Gold,#00843D,#FFD700,TRUE
+9461,35,2,2112,Mason,Mason,Comets,Division I,OHSAA Region 4 (Division I),Green,White,#00843D,#FFFFFF,TRUE
+9462,35,2,2112,Middletown,Middletown,Middies,Division I,OHSAA Region 4 (Division I),Purple,White,#582C83,#FFFFFF,TRUE
+9463,35,2,2112,Milford,Milford,Eagles,Division I,OHSAA Region 4 (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+9464,35,2,2112,Oak Hills,Cincinnati,Highlanders,Division I,OHSAA Region 4 (Division I),Red,Black,#C8102E,#000000,TRUE
+9465,35,2,2112,Princeton,Cincinnati,Vikings,Division I,OHSAA Region 4 (Division I),Scarlet,Gray,#CC0022,#808080,TRUE
+9466,35,2,2112,Springboro,Springboro,Panthers,Division I,OHSAA Region 4 (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+9467,35,2,2112,St. Xavier,Cincinnati,Bombers,Division I,OHSAA Region 4 (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+9468,35,2,2112,Sycamore,Cincinnati,Aviators,Division I,OHSAA Region 4 (Division I),Forest Green,Gold,#006341,#FFD700,TRUE
+9469,35,2,2112,Walnut Hills,Cincinnati,Eagles,Division I,OHSAA Region 4 (Division I),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+9470,35,2,2112,West Clermont,Cincinnati,Wolves,Division I,OHSAA Region 4 (Division I),Blue,Gray,#003DA5,#808080,TRUE
+9471,35,2,2112,Western Hills,Cincinnati,Mustangs,Division I,OHSAA Region 4 (Division I),Maroon,Cream,#800000,#FFFDD0,TRUE
+9472,35,2,2112,Winton Woods,Cincinnati,Warriors,Division I,OHSAA Region 4 (Division I),Green,Blue,#00843D,#003DA5,TRUE
+9473,35,3,2116,Northview,Sylvania,Wildcats,Division II,OHSAA Region 6 (Division II),Yellow,Black,#FFCD00,#000000,TRUE
+9474,35,3,2116,Southview,Sylvania,Cougars,Division II,OHSAA Region 6 (Division II),Orange,Brown,#F56600,#5C4033,TRUE
+9475,35,3,2115,Archbishop Hoban,Akron,Knights,Division II,OHSAA Region 5 (Division II),Blue,Gold,#003DA5,#FFD700,TRUE
+9476,35,3,2115,Barberton,Barberton,Magics,Division II,OHSAA Region 5 (Division II),Purple,White,#582C83,#FFFFFF,TRUE
+9477,35,3,2115,Boardman,Youngstown,Spartans,Division II,OHSAA Region 5 (Division II),Maroon,White,#800000,#FFFFFF,TRUE
+9478,35,3,2115,Brush,Lyndhurst,Arcs,Division II,OHSAA Region 5 (Division II),Brown,Gold,#5C4033,#FFD700,TRUE
+9479,35,3,2115,Cuyahoga Falls,Cuyahoga Falls,Black Tigers,Division II,OHSAA Region 5 (Division II),Gold,Black,#FFD700,#000000,TRUE
+9480,35,3,2115,Ellet,Akron,Orangemen,Division II,OHSAA Region 5 (Division II),Orange,White,#F56600,#FFFFFF,TRUE
+9481,35,3,2115,Firestone,Akron,Falcons,Division II,OHSAA Region 5 (Division II),Green,Gold,#00843D,#FFD700,TRUE
+9482,35,3,2115,Highland,Medina,Hornets,Division II,OHSAA Region 5 (Division II),Green,Black,#00843D,#000000,TRUE
+9483,35,3,2115,Mayfield,Mayfield,Wildcats,Division II,OHSAA Region 5 (Division II),Green,White,#00843D,#FFFFFF,TRUE
+9484,35,3,2115,Nordonia,Macedonia,Knights,Division II,OHSAA Region 5 (Division II),Green,White,#00843D,#FFFFFF,TRUE
+9485,35,3,2115,North,Akron,Vikings,Division II,OHSAA Region 5 (Division II),Gold,Black,#FFD700,#000000,TRUE
+9486,35,3,2115,North,Eastlake,Rangers,Division II,OHSAA Region 5 (Division II),Orange,Black,#F56600,#000000,TRUE
+9487,35,3,2115,North Royalton,North Royalton,Bears,Division II,OHSAA Region 5 (Division II),Purple,Gold,#582C83,#FFD700,TRUE
+9488,35,3,2115,Riverside,Painesville,Beavers,Division II,OHSAA Region 5 (Division II),Gold,Black,#FFD700,#000000,TRUE
+9489,35,3,2115,Shaker Heights,Shaker Heights,Raiders,Division II,OHSAA Region 5 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9490,35,3,2115,Twinsburg,Twinsburg,Tigers,Division II,OHSAA Region 5 (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+9491,35,3,2115,Villa Angela-St. Joseph,Cleveland,Vikings,Division II,OHSAA Region 5 (Division II),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+9492,35,3,2115,Wadsworth,Wadsworth,Grizzlies,Division II,OHSAA Region 5 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9493,35,3,2115,Walsh Jesuit,Cuyahoga Falls,Warriors,Division II,OHSAA Region 5 (Division II),Maroon,Gold,#800000,#FFD700,TRUE
+9494,35,3,2115,Youngstown,Youngstown,Defenders,Division II,OHSAA Region 5 (Division II),Red,Yellow,#C8102E,#FFCD00,TRUE
+9495,35,3,2116,Anthony Wayne,Whitehouse,Generals,Division II,OHSAA Region 6 (Division II),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9496,35,3,2116,Avon,Avon,Eagles,Division II,OHSAA Region 6 (Division II),Purple,Gold,#582C83,#FFD700,TRUE
+9497,35,3,2116,Avon Lake,Avon Lake,Shoremen,Division II,OHSAA Region 6 (Division II),Maroon,Gold,#800000,#FFD700,TRUE
+9498,35,3,2116,Bowsher,Toledo,Blue Racers,Division II,OHSAA Region 6 (Division II),Blue,Red,#003DA5,#C8102E,TRUE
+9499,35,3,2116,Central Catholic,Toledo,Irish,Division II,OHSAA Region 6 (Division II),Scarlet,Gray,#CC0022,#808080,TRUE
+9500,35,3,2116,Clay,Oregon,Eagles,Division II,OHSAA Region 6 (Division II),Green,Yellow,#00843D,#FFCD00,TRUE
+9501,35,3,2116,Findlay,Findlay,Trojans,Division II,OHSAA Region 6 (Division II),Blue,Gold,#003DA5,#FFD700,TRUE
+9502,35,3,2116,Lakewood,Lakewood,Rangers,Division II,OHSAA Region 6 (Division II),Purple,Gold,#582C83,#FFD700,TRUE
+9503,35,3,2116,Normandy,Parma,Invaders,Division II,OHSAA Region 6 (Division II),Orange,White,#F56600,#FFFFFF,TRUE
+9504,35,3,2116,North Olmsted,North Olmsted,Eagles,Division II,OHSAA Region 6 (Division II),Orange,Black,#F56600,#000000,TRUE
+9505,35,3,2116,North Ridgeville,North Ridgeville,Rangers,Division II,OHSAA Region 6 (Division II),Blue,Gold,#003DA5,#FFD700,TRUE
+9506,35,3,2116,Olmsted Falls,Olmsted Falls,Bulldogs,Division II,OHSAA Region 6 (Division II),Blue,Gold,#003DA5,#FFD700,TRUE
+9507,35,3,2116,Rogers,Toledo,Rams,Division II,OHSAA Region 6 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9508,35,3,2116,Sandusky,Sandusky,Blue Streaks,Division II,OHSAA Region 6 (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+9509,35,3,2116,Springfield,Holland,Blue Devils,Division II,OHSAA Region 6 (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+9510,35,3,2116,St. Francis de Sales,Toledo,Knights,Division II,OHSAA Region 6 (Division II),Red,Blue,#C8102E,#003DA5,TRUE
+9511,35,3,2116,Start,Toledo,Spartans,Division II,OHSAA Region 6 (Division II),Green,White,#00843D,#FFFFFF,TRUE
+9512,35,3,2116,Steele,Amherst,Comets,Division II,OHSAA Region 6 (Division II),Green,Gold,#00843D,#FFD700,TRUE
+9513,35,3,2116,Valley Forge,Parma Heights,Patriots,Division II,OHSAA Region 6 (Division II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9514,35,3,2116,Waite,Toledo,Indians,Division II,OHSAA Region 6 (Division II),Purple,Gold,#582C83,#FFD700,TRUE
+9515,35,3,2116,Westlake,Westlake,Demons,Division II,OHSAA Region 6 (Division II),Green,White,#00843D,#FFFFFF,TRUE
+9516,35,3,2117,Ashland,Ashland,Arrows,Division II,OHSAA Region 7 (Division II),Orange,Black,#F56600,#000000,TRUE
+9517,35,3,2117,Big Walnut,Sunbury,Golden Eagles,Division II,OHSAA Region 7 (Division II),Red,Gold,#C8102E,#FFD700,TRUE
+9518,35,3,2117,Bishop Watterson,Columbus,Eagles,Division II,OHSAA Region 7 (Division II),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+9519,35,3,2117,Canal Winchester,Canal Winchester,Indians,Division II,OHSAA Region 7 (Division II),Maroon,White,#800000,#FFFFFF,TRUE
+9520,35,3,2117,Green,Uniontown,Bulldogs,Division II,OHSAA Region 7 (Division II),Burnt Orange,Black,#BF5700,#000000,TRUE
+9521,35,3,2117,Hamilton Township,Columbus,Rangers,Division II,OHSAA Region 7 (Division II),Dark Green,Gold,#006341,#FFD700,TRUE
+9522,35,3,2117,Hoover,North Canton,Vikings,Division II,OHSAA Region 7 (Division II),Orange,Black,#F56600,#000000,TRUE
+9523,35,3,2117,Independence,Columbus,76ers,Division II,OHSAA Region 7 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9524,35,3,2117,Lake,Uniontown,Blue Streaks,Division II,OHSAA Region 7 (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+9525,35,3,2117,Logan,Logan,Chieftains,Division II,OHSAA Region 7 (Division II),Purple,White,#582C83,#FFFFFF,TRUE
+9526,35,3,2117,Louisville,Louisville,Leopards,Division II,OHSAA Region 7 (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+9527,35,3,2117,Marion Harding,Marion,Presidents,Division II,OHSAA Region 7 (Division II),Red,Black,#C8102E,#000000,TRUE
+9528,35,3,2117,Mifflin,Columbus,Punchers,Division II,OHSAA Region 7 (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+9529,35,3,2117,Mt. Vernon,Mt. Vernon,Yellowjackets,Division II,OHSAA Region 7 (Division II),Orange,Black,#F56600,#000000,TRUE
+9530,35,3,2117,New Albany,New Albany,Eagles,Division II,OHSAA Region 7 (Division II),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+9531,35,3,2117,Northland,Columbus,Vikings,Division II,OHSAA Region 7 (Division II),Green,Gold,#00843D,#FFD700,TRUE
+9532,35,3,2117,Perry,Massillon,Panthers,Division II,OHSAA Region 7 (Division II),Gold,Black,#FFD700,#000000,TRUE
+9533,35,3,2117,St. Francis DeSales,Columbus,Stallions,Division II,OHSAA Region 7 (Division II),Purple,White,#582C83,#FFFFFF,TRUE
+9534,35,3,2117,Teays Valley,Ashville,Vikings,Division II,OHSAA Region 7 (Division II),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+9535,35,3,2117,Walnut Ridge,Columbus,Scots,Division II,OHSAA Region 7 (Division II),Red,Gray,#C8102E,#808080,TRUE
+9536,35,3,2117,Washington,Massillon,Tigers,Division II,OHSAA Region 7 (Division II),Orange,Black,#F56600,#000000,TRUE
+9537,35,3,2117,Watkins Memorial,Pataskala,Warriors,Division II,OHSAA Region 7 (Division II),Yellow,Black,#FFCD00,#000000,TRUE
+9538,35,3,2117,Whetstone,Columbus,Braves,Division II,OHSAA Region 7 (Division II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9539,35,3,2117,Whitehall-Yearling,Whitehall,Rams,Division II,OHSAA Region 7 (Division II),Black,White,#000000,#FFFFFF,TRUE
+9540,35,3,2117,Wooster,Wooster,Generals,Division II,OHSAA Region 7 (Division II),Blue,Gold,#003DA5,#FFD700,TRUE
+9541,35,3,2118,Aiken,Cincinnati,Falcons,Division II,OHSAA Region 8 (Division II),Purple,White,#582C83,#FFFFFF,TRUE
+9542,35,3,2118,Anderson,Cincinnati,Raptors,Division II,OHSAA Region 8 (Division II),Orange,Black,#F56600,#000000,TRUE
+9543,35,3,2118,Badin,Hamilton,Rams,Division II,OHSAA Region 8 (Division II),Green,White,#00843D,#FFFFFF,TRUE
+9544,35,3,2118,Belmont,Dayton,Bison,Division II,OHSAA Region 8 (Division II),Red,Columbia Blue,#C8102E,#9BCBEB,TRUE
+9545,35,3,2118,Briggs,Columbus,Bruins,Division II,OHSAA Region 8 (Division II),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+9546,35,3,2118,Butler,Vandalia,Aviators,Division II,OHSAA Region 8 (Division II),Purple,Gold,#582C83,#FFD700,TRUE
+9547,35,3,2118,Edgewood,Trenton,Cougars,Division II,OHSAA Region 8 (Division II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9548,35,3,2118,Fairborn,Fairborn,Skyhawks,Division II,OHSAA Region 8 (Division II),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+9549,35,3,2118,Franklin Heights,Columbus,Falcons,Division II,OHSAA Region 8 (Division II),Gold,Black,#FFD700,#000000,TRUE
+9550,35,3,2118,Harrison,Harrison,Wildcats,Division II,OHSAA Region 8 (Division II),Green,White,#00843D,#FFFFFF,TRUE
+9551,35,3,2118,Kings,Kings Mill,Knights,Division II,OHSAA Region 8 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9552,35,3,2118,La Salle,Cincinnati,Lancers,Division II,OHSAA Region 8 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9553,35,3,2118,Lima Senior,Lima,Spartans,Division II,OHSAA Region 8 (Division II),Scarlet,Gray,#CC0022,#808080,TRUE
+9554,35,3,2118,Loveland,Loveland,Tigers,Division II,OHSAA Region 8 (Division II),Orange,Black,#F56600,#000000,TRUE
+9555,35,3,2118,Piqua,Piqua,Indians,Division II,OHSAA Region 8 (Division II),Red,Blue,#C8102E,#003DA5,TRUE
+9556,35,3,2116,Ross,Fremont,Little Giants,Division II,OHSAA Region 6 (Division II),Purple,White,#582C83,#FFFFFF,TRUE
+9557,35,3,2118,Ross,Hamilton,Rams,Division II,OHSAA Region 8 (Division II),Maroon,Gold,#800000,#FFD700,TRUE
+9558,35,3,2118,Sidney,Sidney,Yellowjackets,Division II,OHSAA Region 8 (Division II),Gold,Black,#FFD700,#000000,TRUE
+9559,35,3,2118,Stebbins,Riverside,Indians,Division II,OHSAA Region 8 (Division II),Scarlet,Gray,#CC0022,#808080,TRUE
+9560,35,3,2118,Talawanda,Oxford,Brave,Division II,OHSAA Region 8 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9561,35,3,2118,Trotwood-Madison,Trotwood,Rams,Division II,OHSAA Region 8 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9562,35,3,2118,Troy,Troy,Trojans,Division II,OHSAA Region 8 (Division II),Scarlet,Gray,#CC0022,#808080,TRUE
+9563,35,3,2118,Turpin,Cincinnati,Spartans,Division II,OHSAA Region 8 (Division II),Maroon,Gold,#800000,#FFD700,TRUE
+9564,35,3,2118,West,Columbus,Cowboys,Division II,OHSAA Region 8 (Division II),Brown,White,#5C4033,#FFFFFF,TRUE
+9565,35,3,2118,Withrow,Cincinnati,Tigers,Division II,OHSAA Region 8 (Division II),Orange,Black,#F56600,#000000,TRUE
+9566,35,3,2118,Xenia,Xenia,Buccaneers,Division II,OHSAA Region 8 (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+9567,35,3,2115,John Hay,Cleveland,Hornets,Division II,OHSAA Region 5 (Division II),Green,Gold,#00843D,#FFD700,TRUE
+9568,35,3,2116,John Marshall,Cleveland,Lawyers,Division II,OHSAA Region 6 (Division II),Red,White,#C8102E,#FFFFFF,TRUE
+9569,35,3,2116,Rhodes,Cleveland,Rams,Division II,OHSAA Region 6 (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+9570,35,3,2115,Harding,Warren,Raiders,Division II,OHSAA Region 5 (Division II),Gold,White,#FFD700,#FFFFFF,TRUE
+9571,35,3,2115,Brecksville-Broadview Heights,Broadview Heights,Bees,Division II,OHSAA Region 5 (Division II),Red,Gold,#C8102E,#FFD700,TRUE
+9572,35,4,2126,Chaminade Julienne Catholic,Dayton,Eagles,Division III,OHSAA Region 12 (Division III),Green,Blue,#00843D,#003DA5,TRUE
+9573,35,4,2127,Roosevelt,Kent,Rough Riders,Division III,OHSAA Region 9 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9574,35,4,2124,Bowling Green,Bowling Green,Bobcats,Division III,OHSAA Region 10 (Division III),Scarlet,Gray,#CC0022,#808080,TRUE
+9575,35,4,2124,Buchtel,Akron,Griffins,Division III,OHSAA Region 10 (Division III),Black,White,#000000,#FFFFFF,TRUE
+9576,35,4,2124,Celina,Celina,Bulldogs,Division III,OHSAA Region 10 (Division III),Green,White,#00843D,#FFFFFF,TRUE
+9577,35,4,2124,Cloverleaf,Lodi,Colts,Division III,OHSAA Region 10 (Division III),Green,White,#00843D,#FFFFFF,TRUE
+9578,35,4,2124,Columbian,Tiffin,Tornadoes,Division III,OHSAA Region 10 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9579,35,4,2124,Copley,Copley,Indians,Division III,OHSAA Region 10 (Division III),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9580,35,4,2124,Defiance,Defiance,Bulldogs,Division III,OHSAA Region 10 (Division III),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9581,35,4,2124,Elyria Catholic,Elyria,Panthers,Division III,OHSAA Region 10 (Division III),Green,White,#00843D,#FFFFFF,TRUE
+9582,35,4,2124,Holy Name,Parma Heights,Green Wave,Division III,OHSAA Region 10 (Division III),Green,White,#00843D,#FFFFFF,TRUE
+9583,35,4,2124,Lexington,Lexington,Minutemen,Division III,OHSAA Region 10 (Division III),Purple,Gold,#582C83,#FFD700,TRUE
+9584,35,4,2124,Lutheran West,Rocky River,Longhorns,Division III,OHSAA Region 10 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9585,35,4,2124,Madison Comprehensive,Mansfield,Rams,Division III,OHSAA Region 10 (Division III),Forest Green,White,#006341,#FFFFFF,TRUE
+9586,35,4,2124,Mansfield Senior,Mansfield,Tygers,Division III,OHSAA Region 10 (Division III),Orange,Brown,#F56600,#5C4033,TRUE
+9587,35,4,2124,Maumee,Maumee,Panthers,Division III,OHSAA Region 10 (Division III),Purple,Gold,#582C83,#FFD700,TRUE
+9588,35,4,2124,Midview,Grafton,Middies,Division III,OHSAA Region 10 (Division III),Blue,Silver,#003DA5,#C0C0C0,TRUE
+9589,35,4,2124,Norwalk,Norwalk,Truckers,Division III,OHSAA Region 10 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9590,35,4,2124,Ontario,Ontario,Warriors,Division III,OHSAA Region 10 (Division III),Blue,Yellow,#003DA5,#FFCD00,TRUE
+9591,35,4,2124,Padua Franciscan,Parma,Bruins,Division III,OHSAA Region 10 (Division III),Brown,White,#5C4033,#FFFFFF,TRUE
+9592,35,4,2124,Revere,Richfield,Minutemen,Division III,OHSAA Region 10 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9593,35,4,2124,Scott,Toledo,Bulldogs,Division III,OHSAA Region 10 (Division III),Maroon,White,#800000,#FFFFFF,TRUE
+9594,35,4,2124,Shawnee,Lima,Indians,Division III,OHSAA Region 10 (Division III),Red,Black,#C8102E,#000000,TRUE
+9595,35,4,2124,St. Vincent-St. Mary,Akron,Fighting Irish,Division III,OHSAA Region 10 (Division III),Green,Gold,#00843D,#FFD700,TRUE
+9596,35,4,2124,Wapakoneta,Wapakoneta,Redskins,Division III,OHSAA Region 10 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9597,35,4,2124,Woodward,Toledo,Polar Bears,Division III,OHSAA Region 10 (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+9598,35,4,2125,Athens,The Plains,Bulldogs,Division III,OHSAA Region 11 (Division III),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+9599,35,4,2125,Beechcroft,Columbus,Cougars,Division III,OHSAA Region 11 (Division III),Brown,Yellow,#5C4033,#FFCD00,TRUE
+9600,35,4,2125,Bexley,Columbus,Lions,Division III,OHSAA Region 11 (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+9601,35,4,2125,Bishop Hartley,Columbus,Hawks,Division III,OHSAA Region 11 (Division III),Red,Blue,#C8102E,#003DA5,TRUE
+9602,35,4,2125,Bloom-Carroll,Carroll,Bulldogs,Division III,OHSAA Region 11 (Division III),Purple,Yellow,#582C83,#FFCD00,TRUE
+9603,35,4,2125,Centennial,Columbus,Stars,Division III,OHSAA Region 11 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9604,35,4,2125,Dover,Dover,Crimson Tornadoes,Division III,OHSAA Region 11 (Division III),Crimson,Gray,#9E1B32,#808080,TRUE
+9605,35,4,2125,East,Columbus,Tigers,Division III,OHSAA Region 11 (Division III),Orange,Black,#F56600,#000000,TRUE
+9606,35,4,2125,Eastmoor Academy,Columbus,Warriors,Division III,OHSAA Region 11 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9607,35,4,2125,Gallia Academy,Gallipolis,Blue Devils,Division III,OHSAA Region 11 (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+9608,35,4,2125,Granville,Granville,Blue Aces,Division III,OHSAA Region 11 (Division III),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9609,35,4,2125,Jackson,Jackson,Ironman/Ironladies,Division III,OHSAA Region 11 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9610,35,4,2125,Jonathan Alder,Plain City,Pioneers,Division III,OHSAA Region 11 (Division III),Red,Black,#C8102E,#000000,TRUE
+9611,35,4,2125,KIPP Columbus,Columbus,Jaguars,Division III,OHSAA Region 11 (Division III),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9612,35,4,2125,Licking Valley,Newark,Panthers,Division III,OHSAA Region 11 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9613,35,4,2125,Linden-McKinley,Columbus,Panthers,Division III,OHSAA Region 11 (Division III),Maroon,White,#800000,#FFFFFF,TRUE
+9614,35,4,2125,Marietta,Marietta,Tigers,Division III,OHSAA Region 11 (Division III),Orange,Black,#F56600,#000000,TRUE
+9615,35,4,2125,Maysville,Zanesville,Panthers,Division III,OHSAA Region 11 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9616,35,4,2125,New Philadelphia,New Philadelphia,Quakers,Division III,OHSAA Region 11 (Division III),Red,Black,#C8102E,#000000,TRUE
+9617,35,4,2125,Sheridan,Thornville,Generals,Division III,OHSAA Region 11 (Division III),Red,Gray,#C8102E,#808080,TRUE
+9618,35,4,2125,South,Columbus,Bulldogs,Division III,OHSAA Region 11 (Division III),Blue,Gray,#003DA5,#808080,TRUE
+9619,35,4,2125,Steubenville,Steubenville,Big Red,Division III,OHSAA Region 11 (Division III),Red,Black,#C8102E,#000000,TRUE
+9620,35,4,2125,Tri-Valley,Dresden,Scotties,Division III,OHSAA Region 11 (Division III),Gold,Black,#FFD700,#000000,TRUE
+9621,35,4,2125,Warren,Vincent,Warriors,Division III,OHSAA Region 11 (Division III),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9622,35,4,2125,Zanesville,Zanesville,Blue Devils,Division III,OHSAA Region 11 (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+9623,35,4,2126,Archbishop Alter,Kettering,Knights,Division III,OHSAA Region 12 (Division III),Brown,Gold,#5C4033,#FFD700,TRUE
+9624,35,4,2126,Archbishop McNicholas,Cincinnati,Rockets,Division III,OHSAA Region 12 (Division III),Green,White,#00843D,#FFFFFF,TRUE
+9625,35,4,2126,Batavia,Batavia,Bulldogs,Division III,OHSAA Region 12 (Division III),Dark Green,White,#006341,#FFFFFF,TRUE
+9626,35,4,2126,Bellbrook,Bellbrook,Golden Eagles,Division III,OHSAA Region 12 (Division III),Purple,Yellow,#582C83,#FFCD00,TRUE
+9627,35,4,2126,Bellefontaine,Bellefontaine,Chieftains,Division III,OHSAA Region 12 (Division III),Red,Black,#C8102E,#000000,TRUE
+9628,35,4,2126,Bethel,Tipp City,Bees,Division III,OHSAA Region 12 (Division III),Green,White,#00843D,#FFFFFF,TRUE
+9629,35,4,2126,Carroll,Dayton,Patriots,Division III,OHSAA Region 12 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9630,35,4,2126,Chillicothe,Chillicothe,Cavaliers,Division III,OHSAA Region 12 (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+9631,35,4,2126,Franklin,Franklin,Wildcats,Division III,OHSAA Region 12 (Division III),Red,Black,#C8102E,#000000,TRUE
+9632,35,4,2126,Goshen,Goshen,Warriors,Division III,OHSAA Region 12 (Division III),Scarlet,Gray,#CC0022,#808080,TRUE
+9633,35,4,2126,Greenville,Greenville,Green Wave,Division III,OHSAA Region 12 (Division III),Green,White,#00843D,#FFFFFF,TRUE
+9634,35,4,2126,Hillsboro,Hillsboro,Indians,Division III,OHSAA Region 12 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9635,35,4,2126,Hughes,Cincinnati,BIG RED,Division III,OHSAA Region 12 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9636,35,4,2126,Indian Hill,Cincinnati,Braves,Division III,OHSAA Region 12 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9637,35,4,2126,Miami Trace,Washington Court House,Panthers,Division III,OHSAA Region 12 (Division III),Black,White,#000000,#FFFFFF,TRUE
+9638,35,4,2126,Monroe,Monroe,Hornets,Division III,OHSAA Region 12 (Division III),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+9639,35,4,2126,Mt. Healthy,Cincinnati,Fighting Owls,Division III,OHSAA Region 12 (Division III),Red,Black,#C8102E,#000000,TRUE
+9640,35,4,2126,Northwest,Cincinnati,Knights,Division III,OHSAA Region 12 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9641,35,4,2126,Tecumseh,New Carlisle,Arrows,Division III,OHSAA Region 12 (Division III),Red,Black,#C8102E,#000000,TRUE
+9642,35,4,2126,Thurgood Marshall,Dayton,Cougars,Division III,OHSAA Region 12 (Division III),Purple,White,#582C83,#FFFFFF,TRUE
+9643,35,4,2126,Tippecanoe,Tipp City,Red Devils,Division III,OHSAA Region 12 (Division III),Red,White,#C8102E,#FFFFFF,TRUE
+9644,35,4,2126,Unioto,Chillicothe,Shermans,Division III,OHSAA Region 12 (Division III),Purple,Gold,#582C83,#FFD700,TRUE
+9645,35,4,2126,West Carrollton,West Carrollton,Pirates,Division III,OHSAA Region 12 (Division III),Red,Black,#C8102E,#000000,TRUE
+9646,35,4,2126,Western Brown,Mt. Orab,Broncos,Division III,OHSAA Region 12 (Division III),Brown,Gold,#5C4033,#FFD700,TRUE
+9647,35,4,2127,Alliance,Alliance,Aviators,Division III,OHSAA Region 9 (Division III),Red,Columbia Blue,#C8102E,#9BCBEB,TRUE
+9648,35,4,2127,Aurora,Aurora,Greenmen,Division III,OHSAA Region 9 (Division III),Dark Green,White,#006341,#FFFFFF,TRUE
+9649,35,4,2127,Bedford,Bedford,Bearcats,Division III,OHSAA Region 9 (Division III),Green,White,#00843D,#FFFFFF,TRUE
+9650,35,4,2127,Benedictine,Cleveland,Bengals,Division III,OHSAA Region 9 (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+9651,35,4,2127,Canfield,Canfield,Cardinals,Division III,OHSAA Region 9 (Division III),Red,Black,#C8102E,#000000,TRUE
+9652,35,4,2127,Chardon,Chardon,Hilltoppers,Division III,OHSAA Region 9 (Division III),Red,Black,#C8102E,#000000,TRUE
+9653,35,4,2127,Cuyahoga Valley Christian Academy,Cuyahoga Falls,Royals,Division III,OHSAA Region 9 (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+9654,35,4,2127,Garfield Heights,Garfield Heights,Bulldogs,Division III,OHSAA Region 9 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9655,35,4,2127,Geneva,Geneva,Eagles,Division III,OHSAA Region 9 (Division III),Scarlet,Gray,#CC0022,#808080,TRUE
+9656,35,4,2127,Gilmour Academy,Gates Mills,Lancers,Division III,OHSAA Region 9 (Division III),Blue,Gray,#003DA5,#808080,TRUE
+9657,35,4,2127,Glenville,Cleveland,Tarblooders,Division III,OHSAA Region 9 (Division III),Red,Black,#C8102E,#000000,TRUE
+9658,35,4,2127,Harvey,Painesville,Red Raiders,Division III,OHSAA Region 9 (Division III),Red,Black,#C8102E,#000000,TRUE
+9659,35,4,2127,Hawken,Gates Mills,Hawks,Division III,OHSAA Region 9 (Division III),Red,Gray,#C8102E,#808080,TRUE
+9660,35,4,2127,Howland,Warren,Tigers,Division III,OHSAA Region 9 (Division III),Orange,Black,#F56600,#000000,TRUE
+9661,35,4,2127,Kenston,Chagrin Falls,Bombers,Division III,OHSAA Region 9 (Division III),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+9662,35,4,2127,Lake Catholic,Mentor,Cougars,Division III,OHSAA Region 9 (Division III),Green,Gray,#00843D,#808080,TRUE
+9663,35,4,2127,Lakeside,Ashtabula,Dragons,Division III,OHSAA Region 9 (Division III),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+9664,35,4,2127,Madison,Madison,Blue Streaks,Division III,OHSAA Region 9 (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+9665,35,6,2141,Madison,Middletown,Mohawks,Division V,OHSAA Region 20 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9666,35,4,2127,Maple Heights,Maple Heights,Mustangs,Division III,OHSAA Region 9 (Division III),Maroon,White,#800000,#FFFFFF,TRUE
+9667,35,4,2127,Notre Dame-Cathedral Latin,Chardon,Lions,Division III,OHSAA Region 9 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9668,35,4,2127,Salem,Salem,Quakers,Division III,OHSAA Region 9 (Division III),Red,Black,#C8102E,#000000,TRUE
+9669,35,4,2127,South,Willoughby,Rebels,Division III,OHSAA Region 9 (Division III),Columbia Blue,Gray,#9BCBEB,#808080,TRUE
+9670,35,4,2127,Tallmadge,Tallmadge,Blue Devils,Division III,OHSAA Region 9 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9671,35,4,2127,University School,Hunting Valley,Preppers,Division III,OHSAA Region 9 (Division III),Maroon,Black,#800000,#000000,TRUE
+9672,35,4,2127,Ursuline,Youngstown,Fighting Irish,Division III,OHSAA Region 9 (Division III),Green,Gold,#00843D,#FFD700,TRUE
+9673,35,4,2126,Ponitz Career Tech,Dayton,Golden Panthers,Division III,OHSAA Region 12 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9674,35,5,2135,Beaver Local,Lisbon,Beavers,Division IV,OHSAA Region 15 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9675,35,5,2136,Shroder Paideia Academy,Cincinnati,Jaguars,Division IV,OHSAA Region 16 (Division IV),Red,Gold,#C8102E,#FFD700,TRUE
+9676,35,5,2135,Johnstown-Monroe,Johnstown,Johnnies,Division IV,OHSAA Region 15 (Division IV),Red,Gray,#C8102E,#808080,TRUE
+9677,35,5,2133,McKinley,Niles,Red Dragons,Division IV,OHSAA Region 13 (Division IV),Blue,Red,#003DA5,#C8102E,TRUE
+9678,35,5,2133,Cleveland Central Catholic,Cleveland,Ironmen,Division IV,OHSAA Region 13 (Division IV),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9679,35,5,2133,Coventry,Akron,Comets,Division IV,OHSAA Region 13 (Division IV),Blue,Gold,#003DA5,#FFD700,TRUE
+9680,35,5,2133,East,Akron,Dragons,Division IV,OHSAA Region 13 (Division IV),Scarlet,Gray,#CC0022,#808080,TRUE
+9681,35,5,2133,Edgewood,Ashtabula,Warriors,Division IV,OHSAA Region 13 (Division IV),Scarlet,Gray,#CC0022,#808080,TRUE
+9682,35,5,2133,Field,Mogadore,Falcons,Division IV,OHSAA Region 13 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9683,35,5,2133,Hubbard,Hubbard,Eagles,Division IV,OHSAA Region 13 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9684,35,5,2133,Jefferson Area,Jefferson,Falcons,Division IV,OHSAA Region 13 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9685,35,5,2133,John F. Kennedy,Cleveland,Fighting Eagles,Division IV,OHSAA Region 13 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9686,35,5,2133,Lutheran East,Cleveland Heights,Falcons,Division IV,OHSAA Region 13 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9687,35,5,2133,Marlington,Alliance,Dukes,Division IV,OHSAA Region 13 (Division IV),Orange,Black,#F56600,#000000,TRUE
+9688,35,5,2133,Northwest,Canal Fulton,Indians,Division IV,OHSAA Region 13 (Division IV),Scarlet,Gray,#CC0022,#808080,TRUE
+9689,35,5,2133,Norton,Norton,Panthers,Division IV,OHSAA Region 13 (Division IV),Red,Black,#C8102E,#000000,TRUE
+9690,35,5,2133,Orange,Pepper Pike,Lions,Division IV,OHSAA Region 13 (Division IV),Orange,Black,#F56600,#000000,TRUE
+9691,35,5,2133,Orrville,Orrville,Red Riders,Division IV,OHSAA Region 13 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9692,35,5,2133,Poland Seminary,Poland,Bulldogs,Division IV,OHSAA Region 13 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9693,35,5,2133,Rocky River,Rocky River,Pirates,Division IV,OHSAA Region 13 (Division IV),Maroon,White,#800000,#FFFFFF,TRUE
+9694,35,5,2133,Springfield,Akron,Spartans,Division IV,OHSAA Region 13 (Division IV),Red,Gray,#C8102E,#808080,TRUE
+9695,35,5,2133,Streetsboro,Streetsboro,Rockets,Division IV,OHSAA Region 13 (Division IV),Blue,Gold,#003DA5,#FFD700,TRUE
+9696,35,5,2133,Struthers,Struthers,Wildcats,Division IV,OHSAA Region 13 (Division IV),Red,Black,#C8102E,#000000,TRUE
+9697,35,5,2133,Trinity,Garfield Heights,Trojans,Division IV,OHSAA Region 13 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9698,35,5,2133,Warrensville Heights,Warrensville,Tigers,Division IV,OHSAA Region 13 (Division IV),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9699,35,5,2133,West Branch,Beloit,Warriors,Division IV,OHSAA Region 13 (Division IV),Green,White,#00843D,#FFFFFF,TRUE
+9700,35,5,2133,West Geauga,Chesterland,Wolverines,Division IV,OHSAA Region 13 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9701,35,5,2133,Woodridge,Peninsula,Bulldogs,Division IV,OHSAA Region 13 (Division IV),Maroon,Silver,#800000,#C0C0C0,TRUE
+9702,35,5,2134,Bay,Bay Village,Rockets,Division IV,OHSAA Region 14 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9703,35,5,2134,Bellevue,Bellevue,Redmen,Division IV,OHSAA Region 14 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9704,35,5,2134,Benjamin Logan,Bellefontaine,Raiders,Division IV,OHSAA Region 14 (Division IV),Old Gold,Black,#CFB53B,#000000,TRUE
+9705,35,5,2134,Brookside,Sheffield,Cardinals,Division IV,OHSAA Region 14 (Division IV),Red,Black,#C8102E,#000000,TRUE
+9706,35,5,2134,Bryan,Bryan,Golden Bears,Division IV,OHSAA Region 14 (Division IV),Purple,Gold,#582C83,#FFD700,TRUE
+9707,35,5,2134,Buckeye,Medina,Bucks,Division IV,OHSAA Region 14 (Division IV),Brown,Orange,#5C4033,#F56600,TRUE
+9708,35,5,2134,Clear Fork,Bellville,Colts,Division IV,OHSAA Region 14 (Division IV),Green,White,#00843D,#FFFFFF,TRUE
+9709,35,5,2134,Clearview,Lorain,Clippers,Division IV,OHSAA Region 14 (Division IV),Blue,Gold,#003DA5,#FFD700,TRUE
+9710,35,5,2134,Clyde,Clyde,Fliers,Division IV,OHSAA Region 14 (Division IV),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+9711,35,5,2134,Elida,Elida,Bulldogs,Division IV,OHSAA Region 14 (Division IV),Orange,Black,#F56600,#000000,TRUE
+9712,35,5,2134,Firelands,Oberlin,Falcons,Division IV,OHSAA Region 14 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9713,35,5,2134,Fostoria,Fostoria,Redmen,Division IV,OHSAA Region 14 (Division IV),Red,Black,#C8102E,#000000,TRUE
+9714,35,5,2134,Highland,Marengo,Fighting Scots,Division IV,OHSAA Region 14 (Division IV),Red,Blue,#C8102E,#003DA5,TRUE
+9715,35,5,2134,Kenton,Kenton,Wildcats,Division IV,OHSAA Region 14 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9716,35,5,2134,Lake,Millbury,Flyers,Division IV,OHSAA Region 14 (Division IV),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9717,35,5,2134,Napoleon,Napoleon,Wildcats,Division IV,OHSAA Region 14 (Division IV),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9718,35,5,2134,Otsego,Tontogany,Knights,Division IV,OHSAA Region 14 (Division IV),Orange,White,#F56600,#FFFFFF,TRUE
+9719,35,5,2134,Ottawa-Glandorf,Ottawa,Titans,Division IV,OHSAA Region 14 (Division IV),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9720,35,5,2134,Perkins,Sandusky,Pirates,Division IV,OHSAA Region 14 (Division IV),Black,White,#000000,#FFFFFF,TRUE
+9721,35,5,2134,River Valley,Caledonia,Vikings,Division IV,OHSAA Region 14 (Division IV),Blue,Gold,#003DA5,#FFD700,TRUE
+9722,35,5,2134,Rossford,Rossford,Bulldogs,Division IV,OHSAA Region 14 (Division IV),Maroon,Gray,#800000,#808080,TRUE
+9723,35,5,2134,Shelby,Shelby,Whippets,Division IV,OHSAA Region 14 (Division IV),Red,Gray,#C8102E,#808080,TRUE
+9724,35,5,2134,Upper Sandusky,Upper Sandusky,Rams,Division IV,OHSAA Region 14 (Division IV),Orange,Black,#F56600,#000000,TRUE
+9725,35,5,2134,Van Wert,Van Wert,Cougars,Division IV,OHSAA Region 14 (Division IV),Scarlet,Gray,#CC0022,#808080,TRUE
+9726,35,5,2134,Wauseon,Wauseon,Indians,Division IV,OHSAA Region 14 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9727,35,5,2135,Alexander,Albany,Spartans,Division IV,OHSAA Region 15 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9728,35,5,2135,Bishop Ready,Columbus,Silver Knights,Division IV,OHSAA Region 15 (Division IV),Silver,Blue,#C0C0C0,#003DA5,TRUE
+9729,35,5,2135,Buckeye Valley,Delaware,Barons,Division IV,OHSAA Region 15 (Division IV),Brown,Gold,#5C4033,#FFD700,TRUE
+9730,35,5,2135,Cambridge,Cambridge,Bobcats,Division IV,OHSAA Region 15 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9731,35,5,2135,Canton South,Canton,Wildcats,Division IV,OHSAA Region 15 (Division IV),Red,Gray,#C8102E,#808080,TRUE
+9732,35,5,2135,Carrollton,Carrollton,Warriors,Division IV,OHSAA Region 15 (Division IV),Black,White,#000000,#FFFFFF,TRUE
+9733,35,5,2135,Circleville,Circleville,Tigers,Division IV,OHSAA Region 15 (Division IV),Red,Black,#C8102E,#000000,TRUE
+9734,35,5,2135,Claymont,Uhrichsville,Mustangs,Division IV,OHSAA Region 15 (Division IV),Brown,White,#5C4033,#FFFFFF,TRUE
+9735,35,5,2135,East Liverpool,East Liverpool,Potters,Division IV,OHSAA Region 15 (Division IV),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9736,35,5,2135,Fairfield Union,Lancaster,Falcons,Division IV,OHSAA Region 15 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9737,35,5,2135,Heath,Heath,Bulldogs,Division IV,OHSAA Region 15 (Division IV),Brown,White,#5C4033,#FFFFFF,TRUE
+9738,35,5,2135,Indian Creek,Wintersville,Redskins,Division IV,OHSAA Region 15 (Division IV),Red,Gold,#C8102E,#FFD700,TRUE
+9739,35,5,2135,Indian Valley,Gnadenhutten,Braves,Division IV,OHSAA Region 15 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9740,35,5,2135,John Glenn,New Concord,Muskies,Division IV,OHSAA Region 15 (Division IV),Maroon,White,#800000,#FFFFFF,TRUE
+9741,35,5,2135,Lakewood,Hebron,Lancers,Division IV,OHSAA Region 15 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9742,35,5,2135,Marion-Franklin,Columbus,Red Devils,Division IV,OHSAA Region 15 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9743,35,5,2135,Minerva,Minerva,Lions,Division IV,OHSAA Region 15 (Division IV),Crimson,Gray,#9E1B32,#808080,TRUE
+9744,35,5,2135,New Lexington,New Lexington,Panthers,Division IV,OHSAA Region 15 (Division IV),Orange,Black,#F56600,#000000,TRUE
+9745,35,5,2135,Philo,Duncan Falls,Electrics,Division IV,OHSAA Region 15 (Division IV),Blue,Gold,#003DA5,#FFD700,TRUE
+9746,35,5,2135,St. Clairsville,St. Clairsville,Red Devils,Division IV,OHSAA Region 15 (Division IV),Scarlet,Gray,#CC0022,#808080,TRUE
+9747,35,5,2135,Union Local,Belmont,Jets,Division IV,OHSAA Region 15 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9748,35,5,2135,Waverly,Waverly,Tigers,Division IV,OHSAA Region 15 (Division IV),Orange,Black,#F56600,#000000,TRUE
+9749,35,5,2135,West Holmes,Millersburg,Knights,Division IV,OHSAA Region 15 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9750,35,5,2135,West Muskingum,Zanesville,Tornadoes,Division IV,OHSAA Region 15 (Division IV),Blue,Gold,#003DA5,#FFD700,TRUE
+9751,35,5,2136,Cincinnati Hills Christian Academy,Cincinnati,Eagles,Division IV,OHSAA Region 16 (Division IV),Purple,Black,#582C83,#000000,TRUE
+9752,35,5,2136,Clark Montessori,Cincinnati,Cougars,Division IV,OHSAA Region 16 (Division IV),Royal Blue,Black,#0033A0,#000000,TRUE
+9753,35,5,2136,Clinton-Massie,Clarksville,Falcons,Division IV,OHSAA Region 16 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9754,35,5,2136,Dunbar,Dayton,Wolverines,Division IV,OHSAA Region 16 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9755,35,5,2136,Eaton,Eaton,Eagles,Division IV,OHSAA Region 16 (Division IV),Purple,Gold,#582C83,#FFD700,TRUE
+9756,35,5,2136,Kenton Ridge,Springfield,Cougars,Division IV,OHSAA Region 16 (Division IV),Brown,Gold,#5C4033,#FFD700,TRUE
+9757,35,5,2136,London,London,Red Raiders,Division IV,OHSAA Region 16 (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+9758,35,5,2136,McClain,Greenfield,Tigers,Division IV,OHSAA Region 16 (Division IV),Purple,Gold,#582C83,#FFD700,TRUE
+9759,35,5,2136,Meadowdale,Dayton,Lions,Division IV,OHSAA Region 16 (Division IV),Gold,Black,#FFD700,#000000,TRUE
+9760,35,5,2136,New Richmond,New Richmond,Lions,Division IV,OHSAA Region 16 (Division IV),Red,Black,#C8102E,#000000,TRUE
+9761,35,5,2136,North College Hill,Cincinnati,Trojans,Division IV,OHSAA Region 16 (Division IV),Scarlet,Gold,#CC0022,#FFD700,TRUE
+9762,35,5,2136,Northridge,Dayton,Polar Bears,Division IV,OHSAA Region 16 (Division IV),Scarlet,Gray,#CC0022,#808080,TRUE
+9763,35,5,2136,Norwood,Norwood,Indians,Division IV,OHSAA Region 16 (Division IV),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+9764,35,5,2136,Oakwood,Dayton,Lumberjacks & Jills,Division IV,OHSAA Region 16 (Division IV),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9765,35,5,2136,Reading,Reading,Blue Devils,Division IV,OHSAA Region 16 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9766,35,5,2136,Roger Bacon,Cincinnati,Spartans,Division IV,OHSAA Region 16 (Division IV),Brown,White,#5C4033,#FFFFFF,TRUE
+9767,35,5,2136,Shawnee,Springfield,Braves,Division IV,OHSAA Region 16 (Division IV),Gold,Black,#FFD700,#000000,TRUE
+9768,35,5,2136,Taft,Cincinnati,Senators,Division IV,OHSAA Region 16 (Division IV),Green,Gold,#00843D,#FFD700,TRUE
+9769,35,5,2136,Taylor,Cleves,Yellowjackets,Division IV,OHSAA Region 16 (Division IV),Yellow,Black,#FFCD00,#000000,TRUE
+9770,35,5,2136,Urbana,Urbana,Hillclimbers,Division IV,OHSAA Region 16 (Division IV),Maroon,White,#800000,#FFFFFF,TRUE
+9771,35,5,2136,Valley View,Germantown,Spartans,Division IV,OHSAA Region 16 (Division IV),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9772,35,5,2136,Washington,Washington Court House,Blue Lions,Division IV,OHSAA Region 16 (Division IV),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9773,35,5,2136,Wilmington,Wilmington,Hurricane,Division IV,OHSAA Region 16 (Division IV),Orange,Black,#F56600,#000000,TRUE
+9774,35,5,2136,Woodward,Cincinnati,Bulldogs,Division IV,OHSAA Region 16 (Division IV),Blue,White,#003DA5,#FFFFFF,TRUE
+9775,35,5,2136,Wyoming,Cincinnati,Cowboys,Division IV,OHSAA Region 16 (Division IV),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9776,35,6,2141,Gamble Montessori,Cincinnati,Gators,Division V,OHSAA Region 20 (Division V),Kelly Green,Purple,#00843D,#582C83,TRUE
+9777,35,6,2138,Barnesville,Barnesville,Shamrocks,Division V,OHSAA Region 17 (Division V),Kelly Green,Red,#00843D,#C8102E,TRUE
+9778,35,6,2138,Beachwood,Beachwood,Bison,Division V,OHSAA Region 17 (Division V),Gold,White,#FFD700,#FFFFFF,TRUE
+9779,35,6,2138,Bellaire,Bellaire,Big Reds,Division V,OHSAA Region 17 (Division V),Red,Black,#C8102E,#000000,TRUE
+9780,35,6,2138,Berkshire,Burton,Badgers,Division V,OHSAA Region 17 (Division V),Purple,Gold,#582C83,#FFD700,TRUE
+9781,35,6,2138,Buckeye Local,Rayland,Panthers,Division V,OHSAA Region 17 (Division V),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+9782,35,6,2138,Canton Central Catholic,Canton,Crusaders,Division V,OHSAA Region 17 (Division V),Green,White,#00843D,#FFFFFF,TRUE
+9783,35,6,2138,Cardinal Mooney,Youngstown,Cardinals,Division V,OHSAA Region 17 (Division V),Red,Gold,#C8102E,#FFD700,TRUE
+9784,35,6,2138,Chagrin Falls,Chagrin Falls,Tigers,Division V,OHSAA Region 17 (Division V),Orange,Black,#F56600,#000000,TRUE
+9785,35,6,2138,Conneaut,Conneaut,Spartans,Division V,OHSAA Region 17 (Division V),Blue,Gold,#003DA5,#FFD700,TRUE
+9786,35,6,2138,Crestview,Columbiana,Rebels,Division V,OHSAA Region 17 (Division V),Gold,Black,#FFD700,#000000,TRUE
+9787,35,6,2138,Crestwood,Mantua,Red Devils,Division V,OHSAA Region 17 (Division V),Red,Gray,#C8102E,#808080,TRUE
+9788,35,6,2138,East Tech,Cleveland,Scarabs,Division V,OHSAA Region 17 (Division V),Brown,Gold,#5C4033,#FFD700,TRUE
+9789,35,6,2138,Edison,Richmond,Wildcats,Division V,OHSAA Region 17 (Division V),Silver,Black,#C0C0C0,#000000,TRUE
+9790,35,6,2138,Fairless,Navarre,Falcons,Division V,OHSAA Region 17 (Division V),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+9791,35,3,2115,Garfield,Akron,Rams,Division II,OHSAA Region 5 (Division II),Maroon,Gold,#800000,#FFD700,TRUE
+9792,35,6,2138,Garfield,Garrettsville,G-Men,Division V,OHSAA Region 17 (Division V),Gold,Black,#FFD700,#000000,TRUE
+9793,35,6,2138,Girard,Girard,Indians,Division V,OHSAA Region 17 (Division V),Red,Black,#C8102E,#000000,TRUE
+9794,35,6,2138,Harrison Central,Cadiz,Huskies,Division V,OHSAA Region 17 (Division V),Royal Blue,Black,#0033A0,#000000,TRUE
+9795,35,6,2138,Lakeview,Cortland,Bulldogs,Division V,OHSAA Region 17 (Division V),Blue,White,#003DA5,#FFFFFF,TRUE
+9796,35,6,2138,Liberty,Youngstown,Leopards,Division V,OHSAA Region 17 (Division V),Maroon,Gold,#800000,#FFD700,TRUE
+9797,35,6,2138,Manchester,Akron,Panthers,Division V,OHSAA Region 17 (Division V),Red,Black,#C8102E,#000000,TRUE
+9798,35,6,2138,Martins Ferry,Martins Ferry,Purple Riders,Division V,OHSAA Region 17 (Division V),Purple,White,#582C83,#FFFFFF,TRUE
+9799,35,6,2138,Perry,Perry,Pirates,Division V,OHSAA Region 17 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9800,35,6,2138,Ravenna,Ravenna,Ravens,Division V,OHSAA Region 17 (Division V),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9801,35,6,2138,Sandy Valley,Magnolia,Cardinals,Division V,OHSAA Region 17 (Division V),Red,Gray,#C8102E,#808080,TRUE
+9802,35,6,2138,Shaw,East Cleveland,Cardinals,Division V,OHSAA Region 17 (Division V),Red,Black,#C8102E,#000000,TRUE
+9803,35,6,2138,Southeast,Ravenna,Pirates,Division V,OHSAA Region 17 (Division V),Maroon,Gold,#800000,#FFD700,TRUE
+9804,35,6,2138,Tuscarawas Valley,Zoarville,Trojans,Division V,OHSAA Region 17 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9805,35,6,2138,Tuslaw,Massillon,Mustangs,Division V,OHSAA Region 17 (Division V),Blue,White,#003DA5,#FFFFFF,TRUE
+9806,35,6,2139,Archbold,Archbold,Blue Streaks,Division V,OHSAA Region 18 (Division V),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9807,35,6,2139,Bath,Lima,Wildcats,Division V,OHSAA Region 18 (Division V),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+9808,35,6,2139,Bluffton,Bluffton,Pirates,Division V,OHSAA Region 18 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9809,35,6,2139,Brooklyn,Brooklyn,Hurricanes,Division V,OHSAA Region 18 (Division V),Blue,Yellow,#003DA5,#FFCD00,TRUE
+9810,35,6,2139,Coldwater,Coldwater,Cavaliers,Division V,OHSAA Region 18 (Division V),Orange,Black,#F56600,#000000,TRUE
+9811,35,6,2139,Eastwood,Pemberville,Eagles,Division V,OHSAA Region 18 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9812,35,6,2139,Edison,Milan,Chargers,Division V,OHSAA Region 18 (Division V),Blue,Orange,#003DA5,#F56600,TRUE
+9813,35,6,2139,Fairview,Fairview Park,Warriors,Division V,OHSAA Region 18 (Division V),Scarlet,Gray,#CC0022,#808080,TRUE
+9814,35,6,2139,Galion,Galion,Tigers,Division V,OHSAA Region 18 (Division V),Orange,Blue,#F56600,#003DA5,TRUE
+9815,35,6,2139,Genoa Area,Genoa,Comets,Division V,OHSAA Region 18 (Division V),Maroon,Gray,#800000,#808080,TRUE
+9816,35,6,2139,Indian Lake,Lewistown,Lakers,Division V,OHSAA Region 18 (Division V),Red,Black,#C8102E,#000000,TRUE
+9817,35,6,2139,Keystone,La Grange,Wildcats,Division V,OHSAA Region 18 (Division V),Purple,White,#582C83,#FFFFFF,TRUE
+9818,35,6,2139,Liberty-Benton,Findlay,Eagles,Division V,OHSAA Region 18 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9819,35,6,2139,Margaretta,Castalia,Polar Bears,Division V,OHSAA Region 18 (Division V),Green,White,#00843D,#FFFFFF,TRUE
+9820,35,6,2139,North Union,Richwood,Wildcats,Division V,OHSAA Region 18 (Division V),Orange,Black,#F56600,#000000,TRUE
+9821,35,6,2139,Northwood,Northwood,Rangers,Division V,OHSAA Region 18 (Division V),Blue,Gold,#003DA5,#FFD700,TRUE
+9822,35,6,2139,Norwayne,Creston,Bobcats,Division V,OHSAA Region 18 (Division V),Scarlet,Gray,#CC0022,#808080,TRUE
+9823,35,6,2139,Oak Harbor,Oak Harbor,Rockets,Division V,OHSAA Region 18 (Division V),Red,Green,#C8102E,#00843D,TRUE
+9824,35,6,2139,Pleasant,Marion,Spartans,Division V,OHSAA Region 18 (Division V),Red,Black,#C8102E,#000000,TRUE
+9825,35,6,2139,Port Clinton,Port Clinton,Redskins,Division V,OHSAA Region 18 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9826,35,6,2139,Swanton,Swanton,Bulldogs,Division V,OHSAA Region 18 (Division V),Purple,White,#582C83,#FFFFFF,TRUE
+9827,35,6,2139,Triway,Wooster,Titans,Division V,OHSAA Region 18 (Division V),Purple,Gray,#582C83,#808080,TRUE
+9828,35,6,2139,Vermilion,Vermilion,Sailors,Division V,OHSAA Region 18 (Division V),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+9829,35,6,2139,Waynedale,Apple Creek,Golden Bears,Division V,OHSAA Region 18 (Division V),Brown,Gold,#5C4033,#FFD700,TRUE
+9830,35,6,2139,Willard,Willard,Crimson Flashes,Division V,OHSAA Region 18 (Division V),Crimson,White,#9E1B32,#FFFFFF,TRUE
+9831,35,6,2140,Africentric Early College,Columbus,Nubians,Division V,OHSAA Region 19 (Division V),Purple,Black,#582C83,#000000,TRUE
+9832,35,6,2140,Amanda-Clearcreek,Amanda,Aces,Division V,OHSAA Region 19 (Division V),Orange,Black,#F56600,#000000,TRUE
+9833,35,6,2140,Chesapeake,Chesapeake,Panthers,Division V,OHSAA Region 19 (Division V),Purple,White,#582C83,#FFFFFF,TRUE
+9834,35,6,2140,Columbus Academy,Gahanna,Vikings,Division V,OHSAA Region 19 (Division V),Maroon,Gray,#800000,#808080,TRUE
+9835,35,6,2140,Coshocton,Coshocton,Redskins,Division V,OHSAA Region 19 (Division V),Red,Black,#C8102E,#000000,TRUE
+9836,35,6,2140,Dawson-Bryant,Coal Grove,Hornets,Division V,OHSAA Region 19 (Division V),Red,Black,#C8102E,#000000,TRUE
+9837,35,6,2140,Fairbanks,Milford Center,Panthers,Division V,OHSAA Region 19 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9838,35,6,2140,Fairland,Proctorville,Dragons,Division V,OHSAA Region 19 (Division V),Green,White,#00843D,#FFFFFF,TRUE
+9839,35,6,2140,Fort Frye,Beverly,Cadets,Division V,OHSAA Region 19 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9840,35,6,2140,Grove City Christian,Grove City,Eagles,Division V,OHSAA Region 19 (Division V),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9841,35,6,2140,Ironton,Ironton,Fighting Tigers,Division V,OHSAA Region 19 (Division V),Orange,Black,#F56600,#000000,TRUE
+9842,35,6,2140,Logan Elm,Circleville,Braves,Division V,OHSAA Region 19 (Division V),Red,Black,#C8102E,#000000,TRUE
+9843,35,6,2140,Meadowbrook,Byesville,Colts,Division V,OHSAA Region 19 (Division V),Orange,Brown,#F56600,#5C4033,TRUE
+9844,35,6,2140,Meigs,Pomeroy,Marauders,Division V,OHSAA Region 19 (Division V),Maroon,Gold,#800000,#FFD700,TRUE
+9845,35,6,2140,Morgan,McConnelsville,Raiders,Division V,OHSAA Region 19 (Division V),Blue,Gray,#003DA5,#808080,TRUE
+9846,35,6,2140,Piketon,Piketon,Redstreaks,Division V,OHSAA Region 19 (Division V),Scarlet,Gray,#CC0022,#808080,TRUE
+9847,35,6,2140,Portsmouth,Portsmouth,Trojans,Division V,OHSAA Region 19 (Division V),Red,Blue,#C8102E,#003DA5,TRUE
+9848,35,6,2140,Ridgewood,West Lafayette,Generals,Division V,OHSAA Region 19 (Division V),Orange,Black,#F56600,#000000,TRUE
+9849,35,6,2140,River Valley,Bidwell,Raiders,Division V,OHSAA Region 19 (Division V),Black,Gray,#000000,#808080,TRUE
+9850,35,6,2140,River View,Warsaw,Black Bears,Division V,OHSAA Region 19 (Division V),Gold,Black,#FFD700,#000000,TRUE
+9851,35,6,2140,South Point,South Point,Pointers,Division V,OHSAA Region 19 (Division V),Blue,Gold,#003DA5,#FFD700,TRUE
+9852,35,6,2140,Utica,Utica,Redskins,Division V,OHSAA Region 19 (Division V),Scarlet,Gray,#CC0022,#808080,TRUE
+9853,35,6,2140,Vinton County,McArthur,Vikings,Division V,OHSAA Region 19 (Division V),Maroon,White,#800000,#FFFFFF,TRUE
+9854,35,6,2140,Wellston,Wellston,Golden Rockets,Division V,OHSAA Region 19 (Division V),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+9855,35,6,2140,Westfall,Williamsport,Mustangs,Division V,OHSAA Region 19 (Division V),Scarlet,Gray,#CC0022,#808080,TRUE
+9856,35,6,2140,Wheelersburg,Wheelersburg,Pirates,Division V,OHSAA Region 19 (Division V),Orange,Black,#F56600,#000000,TRUE
+9857,35,6,2140,Worthington Christian,Worthington,Warriors,Division V,OHSAA Region 19 (Division V),Red,Gold,#C8102E,#FFD700,TRUE
+9858,35,6,2141,Arcanum,Arcanum,Trojans,Division V,OHSAA Region 20 (Division V),Orange,Black,#F56600,#000000,TRUE
+9859,35,6,2141,Bethel-Tate,Bethel,Tigers,Division V,OHSAA Region 20 (Division V),Scarlet,Gray,#CC0022,#808080,TRUE
+9860,35,6,2141,Bishop Fenwick,Franklin,Falcons,Division V,OHSAA Region 20 (Division V),Crimson,Gold,#9E1B32,#FFD700,TRUE
+9861,35,6,2141,Blanchester,Blanchester,Wildcats,Division V,OHSAA Region 20 (Division V),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9862,35,6,2141,Brookville,Brookville,Blue Devils,Division V,OHSAA Region 20 (Division V),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9863,35,6,2141,Carlisle,Carlisle,Indians,Division V,OHSAA Region 20 (Division V),Red,Gray,#C8102E,#808080,TRUE
+9864,35,6,2141,Clermont Northeastern,Batavia,Rockets,Division V,OHSAA Region 20 (Division V),Blue,Gold,#003DA5,#FFD700,TRUE
+9865,35,6,2141,Dayton Christian,Miamisburg,WARRIORS,Division V,OHSAA Region 20 (Division V),Purple,Gold,#582C83,#FFD700,TRUE
+9866,35,6,2141,East Clinton,Sabina,Astros,Division V,OHSAA Region 20 (Division V),Scarlet,Gray,#CC0022,#808080,TRUE
+9867,35,6,2141,Graham Local,St. Paris,Falcons,Division V,OHSAA Region 20 (Division V),Black,White,#000000,#FFFFFF,TRUE
+9868,35,6,2141,Greeneview,Jamestown,Rams,Division V,OHSAA Region 20 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9869,35,6,2141,Greenon,Springfield,Knights,Division V,OHSAA Region 20 (Division V),Red,Black,#C8102E,#000000,TRUE
+9870,35,6,2141,Madeira,Cincinnati,Mustangs and Amazons,Division V,OHSAA Region 20 (Division V),Blue,Yellow,#003DA5,#FFCD00,TRUE
+9871,35,6,2141,Mariemont,Cincinnati,Warriors,Division V,OHSAA Region 20 (Division V),Blue,Gold,#003DA5,#FFD700,TRUE
+9872,35,6,2141,Miami East,Casstown,Vikings,Division V,OHSAA Region 20 (Division V),Blue,White,#003DA5,#FFFFFF,TRUE
+9873,35,6,2141,Milton-Union,West Milton,Bulldogs,Division V,OHSAA Region 20 (Division V),Red,White,#C8102E,#FFFFFF,TRUE
+9874,35,6,2141,Northwestern,Springfield,Warriors,Division V,OHSAA Region 20 (Division V),Red,Blue,#C8102E,#003DA5,TRUE
+9875,35,6,2141,Preble Shawnee,Camden,Arrows,Division V,OHSAA Region 20 (Division V),Red,Black,#C8102E,#000000,TRUE
+9876,35,6,2141,Purcell Marian,Cincinnati,Cavaliers,Division V,OHSAA Region 20 (Division V),Red,Gold,#C8102E,#FFD700,TRUE
+9877,35,6,2141,Stivers School for the Arts,Dayton,Tigers,Division V,OHSAA Region 20 (Division V),Orange,Black,#F56600,#000000,TRUE
+9878,35,6,2141,Summit Country Day,Cincinnati,Silver Knights,Division V,OHSAA Region 20 (Division V),Silver,Blue,#C0C0C0,#003DA5,TRUE
+9879,35,6,2141,Waynesville,Waynesville,Spartans,Division V,OHSAA Region 20 (Division V),Orange,Black,#F56600,#000000,TRUE
+9880,35,6,2141,West Liberty-Salem,West Liberty,Tigers,Division V,OHSAA Region 20 (Division V),Orange,Black,#F56600,#000000,TRUE
+9881,35,6,2141,Williamsburg,Williamsburg,Wildcats,Division V,OHSAA Region 20 (Division V),Blue,White,#003DA5,#FFFFFF,TRUE
+9882,35,7,2148,Cincinnati College Prep Academy,Cincinnati,Lions,Division VI,OHSAA Region 24 (Division VI),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9883,35,7,2147,Harvest Prep,Canal Winchester,Warriors,Division VI,OHSAA Region 23 (Division VI),Maroon,Gray,#800000,#808080,TRUE
+9884,35,7,2145,Aquinas,Louisville,Knights,Division VI,OHSAA Region 21 (Division VI),Gold,Black,#FFD700,#000000,TRUE
+9885,35,7,2145,John F. Kennedy Catholic,Warren,Eagles,Division VI,OHSAA Region 21 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9886,35,7,2145,Black River,Sullivan,Pirates,Division VI,OHSAA Region 21 (Division VI),Gold,Black,#FFD700,#000000,TRUE
+9887,35,7,2145,Brookfield,Brookfield,Warriors,Division VI,OHSAA Region 21 (Division VI),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9888,35,7,2145,Champion,Warren,Golden Flashes,Division VI,OHSAA Region 21 (Division VI),Purple,Gold,#582C83,#FFD700,TRUE
+9889,35,7,2145,Chippewa,Doylestown,Chipps,Division VI,OHSAA Region 21 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9890,35,7,2145,Columbia,Columbia Station,Raiders,Division VI,OHSAA Region 21 (Division VI),Kelly Green,White,#00843D,#FFFFFF,TRUE
+9891,35,7,2145,Columbiana,Columbiana,Clippers,Division VI,OHSAA Region 21 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9892,35,7,2145,David Anderson,Lisbon,Blue Devils,Division VI,OHSAA Region 21 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9893,35,7,2145,East Palestine,East Palestine,Bulldogs,Division VI,OHSAA Region 21 (Division VI),Brown,White,#5C4033,#FFFFFF,TRUE
+9894,35,7,2145,Grand Valley,Orwell,Mustangs,Division VI,OHSAA Region 21 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9895,35,7,2145,Hillsdale,Jeromesville,Falcons,Division VI,OHSAA Region 21 (Division VI),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+9896,35,7,2145,Kirtland,Kirtland,Hornets,Division VI,OHSAA Region 21 (Division VI),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9897,35,7,2145,LaBrae,Leavittsburg,Vikings,Division VI,OHSAA Region 21 (Division VI),Scarlet,Gray,#CC0022,#808080,TRUE
+9898,35,7,2145,Memorial,Campbell,Red Devils,Division VI,OHSAA Region 21 (Division VI),Red,Black,#C8102E,#000000,TRUE
+9899,35,4,2124,Memorial,St. Marys,Roughriders,Division III,OHSAA Region 10 (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+9900,35,7,2145,Mineral Ridge,Mineral Ridge,Rams,Division VI,OHSAA Region 21 (Division VI),Orange,Black,#F56600,#000000,TRUE
+9901,35,7,2145,Newton Falls,Newton Falls,Tigers,Division VI,OHSAA Region 21 (Division VI),Orange,Black,#F56600,#000000,TRUE
+9902,35,7,2145,Northwestern,West Salem,Huskies,Division VI,OHSAA Region 21 (Division VI),Blue,Gray,#003DA5,#808080,TRUE
+9903,35,7,2145,Pymatuning Valley,Andover,Lakers,Division VI,OHSAA Region 21 (Division VI),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+9904,35,7,2145,Richmond Heights,Richmond Heights,Spartans,Division VI,OHSAA Region 21 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9905,35,7,2145,Rootstown,Rootstown,Rovers,Division VI,OHSAA Region 21 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9906,35,7,2145,Smithville,Smithville,Smithies,Division VI,OHSAA Region 21 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9907,35,7,2145,South Range,Canfield,Raiders,Division VI,OHSAA Region 21 (Division VI),Burgundy,Gold,#800020,#FFD700,TRUE
+9908,35,7,2145,United,Hanoverton,Golden Eagles,Division VI,OHSAA Region 21 (Division VI),Blue,Gold,#003DA5,#FFD700,TRUE
+9909,35,7,2145,Valley Christian,Youngstown,Eagles,Division VI,OHSAA Region 21 (Division VI),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9910,35,7,2145,Wellington,Wellington,Dukes,Division VI,OHSAA Region 21 (Division VI),Maroon,White,#800000,#FFFFFF,TRUE
+9911,35,7,2145,Wickliffe,Wickliffe,Blue Devils,Division VI,OHSAA Region 21 (Division VI),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9912,35,7,2146,Ada,Ada,Bulldogs,Division VI,OHSAA Region 22 (Division VI),Purple,Gold,#582C83,#FFD700,TRUE
+9913,35,7,2146,Allen East,Harrod,Mustangs,Division VI,OHSAA Region 22 (Division VI),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9914,35,7,2146,Bucyrus,Bucyrus,Redmen,Division VI,OHSAA Region 22 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9915,35,7,2146,Carey,Carey,Blue Devils,Division VI,OHSAA Region 22 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9916,35,7,2146,Columbus Grove,Columbus Grove,Bulldogs,Division VI,OHSAA Region 22 (Division VI),Scarlet,Gray,#CC0022,#808080,TRUE
+9917,35,7,2146,Crestview,Ashland,Cougars,Division VI,OHSAA Region 22 (Division VI),Red,Black,#C8102E,#000000,TRUE
+9918,35,7,2146,Crestview,Convoy,Knights,Division VI,OHSAA Region 22 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9919,35,7,2146,Delta,Delta,Panthers,Division VI,OHSAA Region 22 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9920,35,7,2146,Elmwood,Bloomdale,Royals,Division VI,OHSAA Region 22 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9921,35,7,2146,Evergreen,Metamora,Vikings,Division VI,OHSAA Region 22 (Division VI),Green,Gold,#00843D,#FFD700,TRUE
+9922,35,7,2146,Fairview,Sherwood,Apaches,Division VI,OHSAA Region 22 (Division VI),Gold,Black,#FFD700,#000000,TRUE
+9923,35,7,2146,Huron,Huron,Tigers,Division VI,OHSAA Region 22 (Division VI),Red,Gray,#C8102E,#808080,TRUE
+9924,35,7,2146,Lakota,Kansas,Raiders,Division VI,OHSAA Region 22 (Division VI),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9925,35,7,2146,Liberty Center,Liberty Center,Tigers,Division VI,OHSAA Region 22 (Division VI),Orange,Black,#F56600,#000000,TRUE
+9926,35,7,2146,Lima Central Catholic,Lima,Thunderbirds,Division VI,OHSAA Region 22 (Division VI),Scarlet,Turquoise,#CC0022,#30D5C8,TRUE
+9927,35,7,2146,Ottawa Hills,Toledo,Green Bears,Division VI,OHSAA Region 22 (Division VI),Kelly Green,White,#00843D,#FFFFFF,TRUE
+9928,35,7,2146,Parkway,Rockford,Panthers,Division VI,OHSAA Region 22 (Division VI),Gold,Black,#FFD700,#000000,TRUE
+9929,35,7,2146,Patrick Henry,Hamler,Patriots,Division VI,OHSAA Region 22 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9930,35,7,2146,Paulding,Paulding,Panthers,Division VI,OHSAA Region 22 (Division VI),Maroon,White,#800000,#FFFFFF,TRUE
+9931,35,7,2146,Perry,Lima,Commodores,Division VI,OHSAA Region 22 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9932,35,7,2146,Seneca East,Attica,Tigers,Division VI,OHSAA Region 22 (Division VI),Orange,Black,#F56600,#000000,TRUE
+9933,35,7,2146,Spencerville,Spencerville,Bearcats,Division VI,OHSAA Region 22 (Division VI),Red,Black,#C8102E,#000000,TRUE
+9934,35,7,2146,Tinora,Defiance,Rams,Division VI,OHSAA Region 22 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9935,35,7,2146,Van Buren,Van Buren,Black Knights,Division VI,OHSAA Region 22 (Division VI),Orange,Black,#F56600,#000000,TRUE
+9936,35,7,2146,Western Reserve,Collins,Roughriders,Division VI,OHSAA Region 22 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9937,35,7,2146,Woodmore,Elmore,Wildcats,Division VI,OHSAA Region 22 (Division VI),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+9938,35,7,2146,Wynford,Bucyrus,Royals,Division VI,OHSAA Region 22 (Division VI),Royal Blue,Gray,#0033A0,#808080,TRUE
+9939,35,7,2147,Berne Union,Sugar Grove,Rockets,Division VI,OHSAA Region 23 (Division VI),Maroon,Gold,#800000,#FFD700,TRUE
+9940,35,7,2147,Bridgeport,Bridgeport,Bulldogs,Division VI,OHSAA Region 23 (Division VI),Blue,Black,#003DA5,#000000,TRUE
+9941,35,7,2147,Buckeye Trail,Lore City,Warriors,Division VI,OHSAA Region 23 (Division VI),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9942,35,7,2147,Caldwell,Caldwell,Redskins,Division VI,OHSAA Region 23 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9943,35,7,2147,Cardington-Lincoln,Cardington,Pirates,Division VI,OHSAA Region 23 (Division VI),Red,Black,#C8102E,#000000,TRUE
+9944,35,7,2147,Centerburg,Centerburg,Trojans,Division VI,OHSAA Region 23 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9945,35,7,2147,Colonel Crawford,North Robinson,Eagles,Division VI,OHSAA Region 23 (Division VI),Gold,Black,#FFD700,#000000,TRUE
+9946,35,7,2147,Crooksville,Crooksville,Ceramics,Division VI,OHSAA Region 23 (Division VI),Red,Black,#C8102E,#000000,TRUE
+9947,35,7,2147,East Knox,Howard,Bulldogs,Division VI,OHSAA Region 23 (Division VI),Purple,White,#582C83,#FFFFFF,TRUE
+9948,35,7,2147,Elgin,Marion,Comets,Division VI,OHSAA Region 23 (Division VI),Scarlet,Gray,#CC0022,#808080,TRUE
+9949,35,7,2147,Fredericktown,Fredericktown,Freddies,Division VI,OHSAA Region 23 (Division VI),Red,Gray,#C8102E,#808080,TRUE
+9950,35,7,2147,Garaway,Sugarcreek,Pirates,Division VI,OHSAA Region 23 (Division VI),Red,Blue,#C8102E,#003DA5,TRUE
+9951,35,7,2147,Grandview Heights,Columbus,Bobcats,Division VI,OHSAA Region 23 (Division VI),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9952,35,7,2147,Liberty Union,Baltimore,Lions,Division VI,OHSAA Region 23 (Division VI),Red,Black,#C8102E,#000000,TRUE
+9953,35,7,2147,Monroe Central,Woodsfield,Seminoles,Division VI,OHSAA Region 23 (Division VI),Red,Black,#C8102E,#000000,TRUE
+9954,35,7,2147,Mt. Gilead,Mt. Gilead,Indians,Division VI,OHSAA Region 23 (Division VI),Purple,White,#582C83,#FFFFFF,TRUE
+9955,35,7,2147,Nelsonville-York,Nelsonville,Buckeyes,Division VI,OHSAA Region 23 (Division VI),Brown,Orange,#5C4033,#F56600,TRUE
+9956,35,7,2147,Newark Catholic,Newark,Green Wave,Division VI,OHSAA Region 23 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9957,35,7,2147,Newcomerstown,Newcomerstown,Trojans,Division VI,OHSAA Region 23 (Division VI),Orange,Black,#F56600,#000000,TRUE
+9958,35,7,2147,Northmor,Galion,Golden Knights,Division VI,OHSAA Region 23 (Division VI),Gold,Black,#FFD700,#000000,TRUE
+9959,35,7,2147,Northridge,Johnstown,Vikings,Division VI,OHSAA Region 23 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9960,35,7,2147,River,Hannibal,Pilots,Division VI,OHSAA Region 23 (Division VI),Red,Gray,#C8102E,#808080,TRUE
+9961,35,7,2147,Shenandoah,Sarahsville,Zeps,Division VI,OHSAA Region 23 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9962,35,7,2147,Waterford,Waterford,Wildcats,Division VI,OHSAA Region 23 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9963,35,7,2147,West Jefferson,West Jefferson,Roughriders,Division VI,OHSAA Region 23 (Division VI),Chocolate,Yellow,#5B342E,#FFCD00,TRUE
+9964,35,7,2148,Adena,Frankfort,Warriors,Division VI,OHSAA Region 24 (Division VI),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+9965,35,7,2148,Anna,Anna,Rockets,Division VI,OHSAA Region 24 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9966,35,7,2148,Covington,Covington,Buccaneers,Division VI,OHSAA Region 24 (Division VI),Black,White,#000000,#FFFFFF,TRUE
+9967,35,7,2148,Deer Park,Cincinnati,Wildcats,Division VI,OHSAA Region 24 (Division VI),Scarlet,Gray,#CC0022,#808080,TRUE
+9968,35,7,2148,Dixie,New Lebanon,Greyhounds,Division VI,OHSAA Region 24 (Division VI),Scarlet,Gray,#CC0022,#808080,TRUE
+9969,35,7,2148,Fayetteville-Perry,Fayetteville,Rockets,Division VI,OHSAA Region 24 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9970,35,7,2148,Finneytown,Cincinnati,Wildcats,Division VI,OHSAA Region 24 (Division VI),Blue,Red,#003DA5,#C8102E,TRUE
+9971,35,7,2148,Huntington,Chillicothe,Huntsmen,Division VI,OHSAA Region 24 (Division VI),Green,White,#00843D,#FFFFFF,TRUE
+9972,35,7,2148,Madison Plains,London,Golden Eagles,Division VI,OHSAA Region 24 (Division VI),Hunter Green,Yellow,#154734,#FFCD00,TRUE
+9973,35,7,2148,Mechanicsburg,Mechanicsburg,Indians,Division VI,OHSAA Region 24 (Division VI),Purple,Gold,#582C83,#FFD700,TRUE
+9974,35,7,2148,Miami Valley Christian Academy,Cincinnati,Lions,Division VI,OHSAA Region 24 (Division VI),Purple,Gray,#582C83,#808080,TRUE
+9975,35,7,2148,Minford,Minford,Falcons,Division VI,OHSAA Region 24 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9976,35,7,2148,National Trail,New Paris,Blazers,Division VI,OHSAA Region 24 (Division VI),Orange,Brown,#F56600,#5C4033,TRUE
+9977,35,7,2148,Northeastern,Springfield,Jets,Division VI,OHSAA Region 24 (Division VI),Cardinal,Gold,#9D2235,#FFD700,TRUE
+9978,35,7,2148,Northwest,McDermott,Mohawks,Division VI,OHSAA Region 24 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9979,35,7,2148,Oak Hill,Oak Hill,Oaks,Division VI,OHSAA Region 24 (Division VI),Black,White,#000000,#FFFFFF,TRUE
+9980,35,7,2148,Portsmouth West,West Portsmouth,Senators,Division VI,OHSAA Region 24 (Division VI),Orange,Black,#F56600,#000000,TRUE
+9981,35,7,2148,Rock Hill,Ironton,Redmen,Division VI,OHSAA Region 24 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9982,35,7,2148,Southeastern,Chillicothe,Panthers,Division VI,OHSAA Region 24 (Division VI),Blue,White,#003DA5,#FFFFFF,TRUE
+9983,35,7,2148,St. Bernard-Elmwood Place,St. Bernard,Titans,Division VI,OHSAA Region 24 (Division VI),Gold,Black,#FFD700,#000000,TRUE
+9984,35,7,2148,St. Henry,St. Henry,Redskins,Division VI,OHSAA Region 24 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9985,35,7,2148,Tri-Village,New Madison,Patriots,Division VI,OHSAA Region 24 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9986,35,7,2148,Troy Christian,Troy,Eagles,Division VI,OHSAA Region 24 (Division VI),Forest Green,Gold,#006341,#FFD700,TRUE
+9987,35,7,2148,Valley,Lucasville,Indians,Division VI,OHSAA Region 24 (Division VI),Purple,Gold,#582C83,#FFD700,TRUE
+9988,35,7,2148,Versailles,Versailles,Tigers,Division VI,OHSAA Region 24 (Division VI),Orange,Black,#F56600,#000000,TRUE
+9989,35,7,2148,Zane Trace,Chillicothe,Pioneers,Division VI,OHSAA Region 24 (Division VI),Red,White,#C8102E,#FFFFFF,TRUE
+9990,35,7,2145,John Adams,Cleveland,Rebels,Division VI,OHSAA Region 21 (Division VI),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+9991,35,8,2153,Harding,Fairport Harbor,Skippers,Division VII,OHSAA Region 25 (Division VII),Maroon,White,#800000,#FFFFFF,TRUE
+9992,35,8,2154,Plymouth,Plymouth,Big Red,Division VII,OHSAA Region 26 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+9993,35,8,2153,Windham,Windham,Bombers,Division VII,OHSAA Region 25 (Division VII),Gold,Black,#FFD700,#000000,TRUE
+9994,35,8,2153,Cardinal,Middlefield,Huskies,Division VII,OHSAA Region 25 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+9995,35,8,2153,Cuyahoga Heights,Cleveland,Red Wolves,Division VII,OHSAA Region 25 (Division VII),Scarlet,Gray,#CC0022,#808080,TRUE
+9996,35,8,2153,Dalton,Dalton,Bulldogs,Division VII,OHSAA Region 25 (Division VII),Orange,Black,#F56600,#000000,TRUE
+9997,35,8,2153,East Canton,East Canton,Hornets,Division VII,OHSAA Region 25 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+9998,35,8,2153,Independence,Independence,Blue Devils,Division VII,OHSAA Region 25 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+9999,35,8,2153,Jackson-Milton,North Jackson,Bluejays,Division VII,OHSAA Region 25 (Division VII),Blue,White,#003DA5,#FFFFFF,TRUE
+10000,35,8,2153,Leetonia,Leetonia,Bears,Division VII,OHSAA Region 25 (Division VII),Blue,White,#003DA5,#FFFFFF,TRUE
+10001,35,8,2153,Lowellville,Lowellville,Rockets,Division VII,OHSAA Region 25 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10002,35,8,2153,Malvern,Malvern,Hornets,Division VII,OHSAA Region 25 (Division VII),Green,White,#00843D,#FFFFFF,TRUE
+10003,35,8,2153,Mapleton,Ashland,Mounties,Division VII,OHSAA Region 25 (Division VII),Royal Blue,Red,#0033A0,#C8102E,TRUE
+10004,35,8,2153,Mathews,Vienna,Mustangs,Division VII,OHSAA Region 25 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10005,35,8,2153,McDonald,McDonald,Blue Devils,Division VII,OHSAA Region 25 (Division VII),Blue,White,#003DA5,#FFFFFF,TRUE
+10006,35,8,2153,Mogadore,Mogadore,Wildcats,Division VII,OHSAA Region 25 (Division VII),Green,White,#00843D,#FFFFFF,TRUE
+10007,35,8,2153,Monroeville,Monroeville,Eagles,Division VII,OHSAA Region 25 (Division VII),Gold,Black,#FFD700,#000000,TRUE
+10008,35,8,2153,New London,New London,Wildcats,Division VII,OHSAA Region 25 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10009,35,8,2153,Rittman,Rittman,Indians,Division VII,OHSAA Region 25 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10010,35,8,2153,South Central,Greenwich,Trojans,Division VII,OHSAA Region 25 (Division VII),Gold,White,#FFD700,#FFFFFF,TRUE
+10011,35,8,2153,Springfield,New Middletown,Tigers,Division VII,OHSAA Region 25 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10012,35,8,2153,St. John,Ashtabula,Heralds,Division VII,OHSAA Region 25 (Division VII),Navy Blue,White,#002D62,#FFFFFF,TRUE
+10013,35,8,2153,St. Paul,Norwalk,Flyers,Division VII,OHSAA Region 25 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10014,35,8,2153,Waterloo,Atwater,Vikings,Division VII,OHSAA Region 25 (Division VII),Crimson,White,#9E1B32,#FFFFFF,TRUE
+10015,35,8,2153,Wellsville,Wellsville,Tigers,Division VII,OHSAA Region 25 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10016,35,8,2153,Western Reserve,Berlin Center,Blue Devils,Division VII,OHSAA Region 25 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10017,35,8,2154,Antwerp,Antwerp,Archers,Division VII,OHSAA Region 26 (Division VII),Blue,White,#003DA5,#FFFFFF,TRUE
+10018,35,8,2154,Arcadia,Arcadia,Redskins,Division VII,OHSAA Region 26 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10019,35,8,2154,Arlington,Arlington,Red Devils,Division VII,OHSAA Region 26 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10020,35,8,2154,Ayersville,Defiance,Pilots,Division VII,OHSAA Region 26 (Division VII),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+10021,35,8,2154,Buckeye Central,New Washington,Bucks,Division VII,OHSAA Region 26 (Division VII),Red,Gray,#C8102E,#808080,TRUE
+10022,35,8,2154,Calvert,Tiffin,Senecas,Division VII,OHSAA Region 26 (Division VII),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10023,35,8,2154,Cory-Rawson,Rawson,Fighting Hornets,Division VII,OHSAA Region 26 (Division VII),Kelly Green,Yellow,#00843D,#FFCD00,TRUE
+10024,35,8,2154,Edgerton,Edgerton,Bulldogs,Division VII,OHSAA Region 26 (Division VII),Maroon,Gold,#800000,#FFD700,TRUE
+10025,35,8,2154,Edon,Edon,Bombers,Division VII,OHSAA Region 26 (Division VII),Blue,Silver,#003DA5,#C0C0C0,TRUE
+10026,35,8,2154,Gibsonburg,Gibsonburg,Golden Bears,Division VII,OHSAA Region 26 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10027,35,8,2154,Hicksville,Hicksville,Aces,Division VII,OHSAA Region 26 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10028,35,8,2154,Hilltop,West Unity,Cadets,Division VII,OHSAA Region 26 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10029,35,8,2154,Hopewell-Loudon,Bascom,Chieftains,Division VII,OHSAA Region 26 (Division VII),Scarlet,Gray,#CC0022,#808080,TRUE
+10030,35,8,2154,Jefferson,Delphos,Wildcats,Division VII,OHSAA Region 26 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10031,35,8,2154,Leipsic,Leipsic,Vikings,Division VII,OHSAA Region 26 (Division VII),Purple,Gold,#582C83,#FFD700,TRUE
+10032,35,8,2154,McComb,McComb,Panthers,Division VII,OHSAA Region 26 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10033,35,8,2154,Mohawk,Sycamore,Warriors,Division VII,OHSAA Region 26 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10034,35,8,2154,Montpelier,Montpelier,Locomotives,Division VII,OHSAA Region 26 (Division VII),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+10035,35,8,2154,North Baltimore,North Baltimore,Tigers,Division VII,OHSAA Region 26 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10036,35,8,2154,North Central,Pioneer,Eagles,Division VII,OHSAA Region 26 (Division VII),Black,White,#000000,#FFFFFF,TRUE
+10037,35,8,2154,Pandora-Gilboa,Pandora,Rockets,Division VII,OHSAA Region 26 (Division VII),Scarlet,Gray,#CC0022,#808080,TRUE
+10038,35,8,2154,Riverdale,Mt. Blanchard,Falcons,Division VII,OHSAA Region 26 (Division VII),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+10039,35,8,2154,St. John's,Delphos,Bluejays,Division VII,OHSAA Region 26 (Division VII),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+10040,35,8,2154,Toledo Christian,Toledo,Eagles,Division VII,OHSAA Region 26 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10041,35,8,2154,Vanlue,Vanlue,Wildcats,Division VII,OHSAA Region 26 (Division VII),Scarlet,Gray,#CC0022,#808080,TRUE
+10042,35,8,2154,Wayne Trace,Haviland,Raiders,Division VII,OHSAA Region 26 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10043,35,8,2155,Belpre,Belpre,Golden Eagles,Division VII,OHSAA Region 27 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10044,35,8,2155,Bishop Rosecrans,Zanesville,Bishops,Division VII,OHSAA Region 27 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10045,35,8,2155,Catholic Central,Steubenville,Crusaders,Division VII,OHSAA Region 27 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10046,35,8,2155,Conotton Valley,Bowerston,Rockets,Division VII,OHSAA Region 27 (Division VII),Green,White,#00843D,#FFFFFF,TRUE
+10047,35,8,2155,Crestline,Crestline,Bulldogs,Division VII,OHSAA Region 27 (Division VII),Blue,White,#003DA5,#FFFFFF,TRUE
+10048,35,8,2155,Danville,Danville,Blue Devils,Division VII,OHSAA Region 27 (Division VII),Blue,White,#003DA5,#FFFFFF,TRUE
+10049,35,8,2155,Eastern,Beaver,Eagles,Division VII,OHSAA Region 27 (Division VII),Brown,White,#5C4033,#FFFFFF,TRUE
+10050,35,8,2155,Eastern,Reedsville,Eagles,Division VII,OHSAA Region 27 (Division VII),Kelly Green,White,#00843D,#FFFFFF,TRUE
+10051,35,8,2155,Fairfield Christian Academy,Lancaster,Knights,Division VII,OHSAA Region 27 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10052,35,8,2155,Federal Hocking,Stewart,Lancers,Division VII,OHSAA Region 27 (Division VII),Maroon,Gold,#800000,#FFD700,TRUE
+10053,35,8,2155,Fisher Catholic,Lancaster,Irish,Division VII,OHSAA Region 27 (Division VII),Green,White,#00843D,#FFFFFF,TRUE
+10054,35,8,2155,Frontier,New Matamoras,Cougars,Division VII,OHSAA Region 27 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10055,35,8,2155,Green,Franklin Furnace,Bobcats,Division VII,OHSAA Region 27 (Division VII),Green,White,#00843D,#FFFFFF,TRUE
+10056,35,8,2155,Loudonville,Loudonville,Redbirds,Division VII,OHSAA Region 27 (Division VII),Scarlet,Gray,#CC0022,#808080,TRUE
+10057,35,8,2155,Lucas,Lucas,Cubs,Division VII,OHSAA Region 27 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10058,35,8,2155,Miller,Corning,Falcons,Division VII,OHSAA Region 27 (Division VII),Purple,White,#582C83,#FFFFFF,TRUE
+10059,35,8,2155,Millersport,Millersport,Lakers,Division VII,OHSAA Region 27 (Division VII),Purple,Gold,#582C83,#FFD700,TRUE
+10060,35,8,2155,Notre Dame,Portsmouth,Titans,Division VII,OHSAA Region 27 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10061,35,8,2155,Shadyside,Shadyside,Tigers,Division VII,OHSAA Region 27 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10062,35,8,2155,South Gallia,Crown City,Rebels,Division VII,OHSAA Region 27 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10063,35,8,2155,Southern,Racine,Tornadoes,Division VII,OHSAA Region 27 (Division VII),Purple,Gold,#582C83,#FFD700,TRUE
+10064,35,8,2153,Southern,Salineville,Indians,Division VII,OHSAA Region 25 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10065,35,8,2155,Strasburg-Franklin,Strasburg,Tigers,Division VII,OHSAA Region 27 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10066,35,8,2155,Symmes Valley,Willow Wood,Vikings,Division VII,OHSAA Region 27 (Division VII),Scarlet,Gray,#CC0022,#808080,TRUE
+10067,35,8,2155,Toronto,Toronto,Red Knights,Division VII,OHSAA Region 27 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10068,35,8,2155,Trimble,Glouster,Tomcats,Division VII,OHSAA Region 27 (Division VII),Gray,Red,#808080,#C8102E,TRUE
+10069,35,8,2155,Tuscarawas Central Catholic,New Philadelphia,Saints,Division VII,OHSAA Region 27 (Division VII),Gold,Black,#FFD700,#000000,TRUE
+10070,35,8,2156,Ansonia,Ansonia,Tigers,Division VII,OHSAA Region 28 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10071,35,8,2156,Bradford,Bradford,Railroaders,Division VII,OHSAA Region 28 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10072,35,8,2156,Catholic Central,Springfield,Irish,Division VII,OHSAA Region 28 (Division VII),Green,Gold,#00843D,#FFD700,TRUE
+10073,35,8,2156,Cedarville,Cedarville,Indians,Division VII,OHSAA Region 28 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10074,35,8,2156,Cincinnati Country Day,Cincinnati,Nighthawks,Division VII,OHSAA Region 28 (Division VII),Navy Blue,White,#002D62,#FFFFFF,TRUE
+10075,35,8,2156,Fort Loramie,Fort Loramie,Redskins,Division VII,OHSAA Region 28 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10076,35,8,2156,Fort Recovery,Fort Recovery,Indians,Division VII,OHSAA Region 28 (Division VII),Purple,White,#582C83,#FFFFFF,TRUE
+10077,35,8,2156,Hardin Northern,Dola,Polar Bears,Division VII,OHSAA Region 28 (Division VII),Gold,Black,#FFD700,#000000,TRUE
+10078,35,8,2156,Lehman Catholic,Sidney,Cavaliers,Division VII,OHSAA Region 28 (Division VII),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+10079,35,8,2156,Manchester,Manchester,Greyhounds,Division VII,OHSAA Region 28 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10080,35,8,2156,Marion Local,Maria Stein,Flyers,Division VII,OHSAA Region 28 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10081,35,8,2156,Minster,Minster,Wildcats,Division VII,OHSAA Region 28 (Division VII),Orange,Black,#F56600,#000000,TRUE
+10082,35,8,2156,Mississinawa Valley,Union City,Blackhawks,Division VII,OHSAA Region 28 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10083,35,8,2156,New Bremen,New Bremen,Cardinals,Division VII,OHSAA Region 28 (Division VII),Crimson,Gold,#9E1B32,#FFD700,TRUE
+10084,35,8,2156,New Miami,Hamilton,Vikings,Division VII,OHSAA Region 28 (Division VII),Green,White,#00843D,#FFFFFF,TRUE
+10085,35,8,2156,Paint Valley,Bainbridge,Bearcats,Division VII,OHSAA Region 28 (Division VII),Gold,Black,#FFD700,#000000,TRUE
+10086,35,8,2156,Ridgedale,Morral,Rockets,Division VII,OHSAA Region 28 (Division VII),Red,Blue,#C8102E,#003DA5,TRUE
+10087,35,8,2156,Ridgemont,Mount Victory,Golden Gophers,Division VII,OHSAA Region 28 (Division VII),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+10088,35,8,2156,Riverside,De Graff,Pirates,Division VII,OHSAA Region 28 (Division VII),Red,Royal Blue,#C8102E,#0033A0,TRUE
+10089,35,8,2156,Southeastern Local,South Charleston,Trojans,Division VII,OHSAA Region 28 (Division VII),Red,Gray,#C8102E,#808080,TRUE
+10090,35,8,2156,Tri-County North,Lewisburg,Panthers,Division VII,OHSAA Region 28 (Division VII),Scarlet,Gray,#CC0022,#808080,TRUE
+10091,35,8,2156,Triad,North Lewisburg,Cardinals,Division VII,OHSAA Region 28 (Division VII),Red,White,#C8102E,#FFFFFF,TRUE
+10092,35,8,2156,Twin Valley South,West Alexandria,Panthers,Division VII,OHSAA Region 28 (Division VII),Scarlet,Gray,#CC0022,#808080,TRUE
+10093,35,8,2156,Upper Scioto Valley,McGuffey,Rams,Division VII,OHSAA Region 28 (Division VII),Red,Black,#C8102E,#000000,TRUE
+10094,35,8,2156,Waynesfield-Goshen,Waynesfield,Tigers,Division VII,OHSAA Region 28 (Division VII),Blue,Gold,#003DA5,#FFD700,TRUE
+10095,35,8,2155,East,Sciotoville,Tartans,Division VII,OHSAA Region 27 (Division VII),Blue,Gray,#003DA5,#808080,TRUE
+10096,35,9,2158,Foxfire,Zanesville,Phoenix,Club 11-man,SOIL Southern Ohio Independent (Club 11-man),Red,Black,#C8102E,#000000,TRUE
+10097,35,9,2158,North Adams,Seaman,Green Devils,Club 11-man,SOIL Southern Ohio Independent (Club 11-man),Dark Green,Gold,#006341,#FFD700,TRUE
+10098,35,9,2158,Peebles,Peebles,Indians,Club 11-man,SOIL Southern Ohio Independent (Club 11-man),Red,White,#C8102E,#FFFFFF,TRUE
+10099,35,9,2158,West Union,West Union,Dragons,Club 11-man,SOIL Southern Ohio Independent (Club 11-man),Kelly Green,Gold,#00843D,#FFD700,TRUE

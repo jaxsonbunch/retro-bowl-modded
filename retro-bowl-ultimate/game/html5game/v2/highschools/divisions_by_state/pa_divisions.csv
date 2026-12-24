@@ -1,0 +1,189 @@
+division_name,state_id,league_id,conf_id
+PA Independent Prep Independent | Freelance,38,1,1691
+PA Independent Prep Independent | Inter-Academic,38,1,1692
+PA Independent Prep Independent Prep | Mid-Atlantic Prep,38,2,1693
+PA Independent Prep Independent Prep | NEPSAC Freelance,38,2,1694
+PA PIAA 1A | Bicentennial,38,3,1695
+PA PIAA 1A | District 10 Region 1,38,3,1696
+PA PIAA 1A | District 10 Region 2,38,3,1697
+PA PIAA 1A | District 9 Region 2,38,3,1698
+PA PIAA 1A | District 9 Region 3,38,3,1699
+PA PIAA 1A | District 9 Region 4,38,3,1700
+PA PIAA 1A | Heritage,38,3,1701
+PA PIAA 1A | Independent,38,3,1702
+PA PIAA 1A | Inter-County - North,38,3,1703
+PA PIAA 1A | Inter-County - South,38,3,1704
+PA PIAA 1A | Lackawanna 3,38,3,1705
+PA PIAA 1A | Laurel Highlands - East 1,38,3,1706
+PA PIAA 1A | Laurel Highlands - West 1,38,3,1707
+PA PIAA 1A | Mid-Penn - Capital,38,3,1708
+PA PIAA 1A | Northern Tier - Small,38,3,1709
+PA PIAA 1A | Philadelphia Public - Independence,38,3,1710
+PA PIAA 1A | Schuylkill - Division 2,38,3,1711
+PA PIAA 1A | WPIAL 1A Section 1,38,3,1712
+PA PIAA 1A | WPIAL 1A Section 2,38,3,1713
+PA PIAA 1A | WPIAL 1A Section 3,38,3,1714
+PA PIAA 1A | WPIAL 1A Section 4,38,3,1715
+PA PIAA 1A | York-Adams 3,38,3,1716
+PA PIAA 2A | Bicentennial,38,4,1717
+PA PIAA 2A | District 10 Region 1,38,4,1718
+PA PIAA 2A | District 10 Region 2,38,4,1719
+PA PIAA 2A | District 10 Region 3,38,4,1720
+PA PIAA 2A | District 9 Region 1,38,4,1721
+PA PIAA 2A | District 9 Region 3,38,4,1722
+PA PIAA 2A | District 9 Region 4,38,4,1723
+PA PIAA 2A | Freelance,38,4,1724
+PA PIAA 2A | Heartland II,38,4,1725
+PA PIAA 2A | Heartland III,38,4,1726
+PA PIAA 2A | Heritage,38,4,1727
+PA PIAA 2A | Independent,38,4,1728
+PA PIAA 2A | Inter-County - North,38,4,1729
+PA PIAA 2A | Inter-County - South,38,4,1730
+PA PIAA 2A | Lackawanna 2,38,4,1731
+PA PIAA 2A | Lackawanna 3,38,4,1732
+PA PIAA 2A | Lancaster-Lebanon 5,38,4,1733
+PA PIAA 2A | Laurel Highlands - East 1,38,4,1734
+PA PIAA 2A | Laurel Highlands - East 2,38,4,1735
+PA PIAA 2A | Laurel Highlands - West 1,38,4,1736
+PA PIAA 2A | Laurel Highlands - West 2,38,4,1737
+PA PIAA 2A | Mid-Penn - Capital,38,4,1738
+PA PIAA 2A | Northern Tier - Large,38,4,1739
+PA PIAA 2A | Northern Tier - Small,38,4,1740
+PA PIAA 2A | Philadelphia Catholic - Blue,38,4,1741
+PA PIAA 2A | Philadelphia Public - American,38,4,1742
+PA PIAA 2A | Pittsburgh City,38,4,1743
+PA PIAA 2A | Schuylkill - Division 2,38,4,1744
+PA PIAA 2A | WPIAL 2A Section 1,38,4,1745
+PA PIAA 2A | WPIAL 2A Section 2,38,4,1746
+PA PIAA 2A | WPIAL 2A Section 3,38,4,1747
+PA PIAA 2A | York-Adams 3,38,4,1748
+PA PIAA 3A | District 10 Region 3,38,5,1749
+PA PIAA 3A | District 10 Region 4,38,5,1750
+PA PIAA 3A | District 9 Region 1,38,5,1751
+PA PIAA 3A | District 9 Region 2,38,5,1752
+PA PIAA 3A | Freelance,38,5,1753
+PA PIAA 3A | Heartland II,38,5,1754
+PA PIAA 3A | Heartland III,38,5,1755
+PA PIAA 3A | Heritage,38,5,1756
+PA PIAA 3A | Independent,38,5,1757
+PA PIAA 3A | Lackawanna 1,38,5,1758
+PA PIAA 3A | Lackawanna 2,38,5,1759
+PA PIAA 3A | Lackawanna 3,38,5,1760
+PA PIAA 3A | Lancaster-Lebanon 4,38,5,1761
+PA PIAA 3A | Lancaster-Lebanon 5,38,5,1762
+PA PIAA 3A | Laurel Highlands - East 1,38,5,1763
+PA PIAA 3A | Laurel Highlands - East 2,38,5,1764
+PA PIAA 3A | Laurel Highlands - West 1,38,5,1765
+PA PIAA 3A | Laurel Highlands - West 2,38,5,1766
+PA PIAA 3A | Mid-Penn - Capital,38,5,1767
+PA PIAA 3A | Mid-Penn - Colonial,38,5,1768
+PA PIAA 3A | Northern Tier - Large,38,5,1769
+PA PIAA 3A | Philadelphia Catholic - Blue,38,5,1770
+PA PIAA 3A | Philadelphia Public - American,38,5,1771
+PA PIAA 3A | Philadelphia Public - Liberty,38,5,1772
+PA PIAA 3A | Philadelphia Public - National,38,5,1773
+PA PIAA 3A | Pittsburgh City,38,5,1774
+PA PIAA 3A | Schuylkill - Division 1,38,5,1775
+PA PIAA 3A | WPIAL 3A Section 1,38,5,1776
+PA PIAA 3A | WPIAL 3A Section 2,38,5,1777
+PA PIAA 3A | WPIAL 3A Section 3,38,5,1778
+PA PIAA 3A | WPIAL 3A Section 4,38,5,1779
+PA PIAA 3A | Wyoming Valley 3,38,5,1780
+PA PIAA 3A | York-Adams 2,38,5,1781
+PA PIAA 3A | York-Adams 3,38,5,1782
+PA PIAA 4A | Ches-Mont - North,38,6,1783
+PA PIAA 4A | Ches-Mont - South,38,6,1784
+PA PIAA 4A | Delaware Valley,38,6,1785
+PA PIAA 4A | District 10 Region 5,38,6,1786
+PA PIAA 4A | District 9 Region 2,38,6,1787
+PA PIAA 4A | Eastern Pennsylvania - Lehigh,38,6,1788
+PA PIAA 4A | Eastern Pennsylvania - Monroe,38,6,1789
+PA PIAA 4A | Eastern Pennsylvania - Northampton,38,6,1790
+PA PIAA 4A | Heartland I,38,6,1791
+PA PIAA 4A | Heartland II,38,6,1792
+PA PIAA 4A | Heartland III,38,6,1793
+PA PIAA 4A | Independent,38,6,1794
+PA PIAA 4A | Inter-County - North,38,6,1795
+PA PIAA 4A | Lackawanna 1,38,6,1796
+PA PIAA 4A | Lackawanna 2,38,6,1797
+PA PIAA 4A | Lackawanna 3,38,6,1798
+PA PIAA 4A | Lancaster-Lebanon 3,38,6,1799
+PA PIAA 4A | Lancaster-Lebanon 4,38,6,1800
+PA PIAA 4A | Lancaster-Lebanon 5,38,6,1801
+PA PIAA 4A | Laurel Highlands - East 2,38,6,1802
+PA PIAA 4A | Laurel Highlands - West 1,38,6,1803
+PA PIAA 4A | Laurel Highlands - West 2,38,6,1804
+PA PIAA 4A | Mid-Penn - Colonial,38,6,1805
+PA PIAA 4A | PIAA District IV,38,6,1806
+PA PIAA 4A | Philadelphia Catholic - Blue,38,6,1807
+PA PIAA 4A | Philadelphia Catholic - Red,38,6,1808
+PA PIAA 4A | Philadelphia Public - Liberty,38,6,1809
+PA PIAA 4A | Philadelphia Public - National,38,6,1810
+PA PIAA 4A | Pioneer - Frontier,38,6,1811
+PA PIAA 4A | Pioneer - Liberty,38,6,1812
+PA PIAA 4A | Pittsburgh City,38,6,1813
+PA PIAA 4A | Schuylkill - Division 1,38,6,1814
+PA PIAA 4A | Suburban One - American,38,6,1815
+PA PIAA 4A | WPIAL 4A Section 1,38,6,1816
+PA PIAA 4A | WPIAL 4A Section 2,38,6,1817
+PA PIAA 4A | WPIAL 4A Section 3,38,6,1818
+PA PIAA 4A | Wyoming Valley 2,38,6,1819
+PA PIAA 4A | Wyoming Valley 3,38,6,1820
+PA PIAA 4A | York-Adams 2,38,6,1821
+PA PIAA 4A | York-Adams 3,38,6,1822
+PA PIAA 5A | Central,38,7,1823
+PA PIAA 5A | Ches-Mont - Central,38,7,1824
+PA PIAA 5A | Ches-Mont - South,38,7,1825
+PA PIAA 5A | Delaware Valley,38,7,1826
+PA PIAA 5A | District 9 Region 1,38,7,1827
+PA PIAA 5A | Eastern Pennsylvania - Monroe,38,7,1828
+PA PIAA 5A | Freelance,38,7,1829
+PA PIAA 5A | Independent,38,7,1830
+PA PIAA 5A | Lackawanna 1,38,7,1831
+PA PIAA 5A | Lancaster-Lebanon 2,38,7,1832
+PA PIAA 5A | Lancaster-Lebanon 3,38,7,1833
+PA PIAA 5A | Mid-Penn - Colonial,38,7,1834
+PA PIAA 5A | Mid-Penn - Keystone,38,7,1835
+PA PIAA 5A | Philadelphia Public - American,38,7,1836
+PA PIAA 5A | Philadelphia Public - Independence,38,7,1837
+PA PIAA 5A | Philadelphia Public - Liberty,38,7,1838
+PA PIAA 5A | Philadelphia Public - National,38,7,1839
+PA PIAA 5A | Pioneer - Frontier,38,7,1840
+PA PIAA 5A | Pioneer - Liberty,38,7,1841
+PA PIAA 5A | Suburban One - American,38,7,1842
+PA PIAA 5A | Suburban One - Continental,38,7,1843
+PA PIAA 5A | WPIAL 5A Section 1,38,7,1844
+PA PIAA 5A | WPIAL 5A Section 2,38,7,1845
+PA PIAA 5A | WPIAL 5A Section 3,38,7,1846
+PA PIAA 5A | Wyoming Valley 1,38,7,1847
+PA PIAA 5A | York-Adams 1,38,7,1848
+PA PIAA 5A | York-Adams 2,38,7,1849
+PA PIAA 6A | Central,38,8,1850
+PA PIAA 6A | Ches-Mont - North,38,8,1851
+PA PIAA 6A | Delaware Valley,38,8,1852
+PA PIAA 6A | District 10 Region 6,38,8,1853
+PA PIAA 6A | Eastern Pennsylvania - Lehigh,38,8,1854
+PA PIAA 6A | Eastern Pennsylvania - Monroe,38,8,1855
+PA PIAA 6A | Eastern Pennsylvania - Northampton,38,8,1856
+PA PIAA 6A | Freelance,38,8,1857
+PA PIAA 6A | Heartland I,38,8,1858
+PA PIAA 6A | Inter-Academic,38,8,1859
+PA PIAA 6A | Lackawanna 1,38,8,1860
+PA PIAA 6A | Lancaster-Lebanon 1,38,8,1861
+PA PIAA 6A | Lancaster-Lebanon 2,38,8,1862
+PA PIAA 6A | Mid-Penn - Commonwealth,38,8,1863
+PA PIAA 6A | Mid-Penn - Keystone,38,8,1864
+PA PIAA 6A | Philadelphia Catholic - Red,38,8,1865
+PA PIAA 6A | Philadelphia Public - American,38,8,1866
+PA PIAA 6A | Philadelphia Public - Independence,38,8,1867
+PA PIAA 6A | Philadelphia Public - Liberty,38,8,1868
+PA PIAA 6A | Pioneer - Frontier,38,8,1869
+PA PIAA 6A | Pioneer - Liberty,38,8,1870
+PA PIAA 6A | Pittsburgh City,38,8,1871
+PA PIAA 6A | Suburban One - American,38,8,1872
+PA PIAA 6A | Suburban One - Continental,38,8,1873
+PA PIAA 6A | Suburban One - National,38,8,1874
+PA PIAA 6A | WPIAL 6A Section 1,38,8,1875
+PA PIAA 6A | Wyoming Valley 1,38,8,1876
+PA PIAA 6A | York-Adams 1,38,8,1877
+PA PIAA 6A | York-Adams 3,38,8,1878

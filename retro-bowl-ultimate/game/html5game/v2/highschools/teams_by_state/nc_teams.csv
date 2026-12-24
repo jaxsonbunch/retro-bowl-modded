@@ -1,0 +1,415 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+3608,33,1,580,Hoggard,Wilmington,Vikings,8A,NCHSAA Carolina Coast 6A/7A/8A (8A),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+3609,33,1,580,Laney,Wilmington,Buccaneers,8A,NCHSAA Carolina Coast 6A/7A/8A (8A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+3610,33,1,581,Northwest Guilford,Greensboro,Vikings,8A,NCHSAA Central Piedmont 7A/8A (8A),Red,Black,#C8102E,#000000,TRUE
+3611,33,1,581,West Forsyth,Clemmons,Titans,8A,NCHSAA Central Piedmont 7A/8A (8A),Green,Yellow,#00843D,#FFCD00,TRUE
+3612,33,1,582,Garinger,Charlotte,Wildcats,8A,NCHSAA Greater Charlotte 7A/8A (8A),Blue,Gray,#003DA5,#808080,TRUE
+3613,33,1,582,Hough,Cornelius,Huskies,8A,NCHSAA Greater Charlotte 7A/8A (8A),Black,Gray,#000000,#808080,TRUE
+3614,33,1,582,Myers Park,Charlotte,Mustangs,8A,NCHSAA Greater Charlotte 7A/8A (8A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+3615,33,1,582,South Mecklenburg,Charlotte,Sabres,8A,NCHSAA Greater Charlotte 7A/8A (8A),Red,White,#C8102E,#FFFFFF,TRUE
+3616,33,1,583,Chambers,Charlotte,Cougars,8A,NCHSAA Meck Power Six 7A/8A (8A),Orange,Navy Blue,#F56600,#002D62,TRUE
+3617,33,1,583,Mallard Creek,Charlotte,Mavericks,8A,NCHSAA Meck Power Six 7A/8A (8A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+3618,33,1,583,West Charlotte,Charlotte,Mighty Lions,8A,NCHSAA Meck Power Six 7A/8A (8A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+3619,33,1,584,Hoke County,Raeford,Bucks,8A,NCHSAA Mid-South 7A/8A (8A),Red,White,#C8102E,#FFFFFF,TRUE
+3620,33,1,584,Pinecrest,Southern Pines,Patriots,8A,NCHSAA Mid-South 7A/8A (8A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+3621,33,1,585,Ardrey Kell,Charlotte,Knights,8A,NCHSAA Southwestern 7A/8A (8A),Purple,White,#582C83,#FFFFFF,TRUE
+3622,33,1,585,East Mecklenburg,Charlotte,Eagles,8A,NCHSAA Southwestern 7A/8A (8A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3623,33,1,585,Palisades,Charlotte,Pumas,8A,NCHSAA Southwestern 7A/8A (8A),Teal,Purple,#008C95,#582C83,TRUE
+3624,33,1,585,Providence,Charlotte,Panthers,8A,NCHSAA Southwestern 7A/8A (8A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3625,33,1,586,Athens Drive,Raleigh,Jaguars,8A,NCHSAA CAP 8A (8A),Orange,Blue,#F56600,#003DA5,TRUE
+3626,33,1,586,Broughton,Raleigh,Capitals,8A,NCHSAA CAP 8A (8A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+3627,33,1,586,Corinth Holders,Wendell,Pirates,8A,NCHSAA CAP 8A (8A),Purple,Yellow,#582C83,#FFCD00,TRUE
+3628,33,1,586,Enloe,Raleigh,Eagles,8A,NCHSAA CAP 8A (8A),Forest Green,Old Gold,#006341,#CFB53B,TRUE
+3629,33,1,586,Leesville Road,Raleigh,Pride,8A,NCHSAA CAP 8A (8A),Blue,Green,#003DA5,#00843D,TRUE
+3630,33,1,586,Millbrook,Raleigh,Wildcats,8A,NCHSAA CAP 8A (8A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3631,33,1,586,Rolesville,Rolesville,Rams,8A,NCHSAA CAP 8A (8A),Red,Black,#C8102E,#000000,TRUE
+3632,33,1,586,Wakefield,Raleigh,Wolverines,8A,NCHSAA CAP 8A (8A),Maroon,Black,#800000,#000000,TRUE
+3633,33,1,587,Apex,Apex,Cougars,8A,NCHSAA Quad City Seven 8A (8A),Dark Green,Gold,#006341,#FFD700,TRUE
+3634,33,1,587,Apex Friendship,Apex,Patriots,8A,NCHSAA Quad City Seven 8A (8A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3635,33,1,587,Green Hope,Cary,Falcons,8A,NCHSAA Quad City Seven 8A (8A),Dark Green,Burgundy,#006341,#800020,TRUE
+3636,33,1,587,Green Level,Cary,Gators,8A,NCHSAA Quad City Seven 8A (8A),Navy Blue,Green,#002D62,#00843D,TRUE
+3637,33,1,587,Jordan,Durham,Falcons,8A,NCHSAA Quad City Seven 8A (8A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3638,33,1,587,Panther Creek,Cary,Catamounts,8A,NCHSAA Quad City Seven 8A (8A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+3639,33,1,587,Willow Spring,Fuquay-Varina,Storm,8A,NCHSAA Quad City Seven 8A (8A),Navy Blue,Sky Blue,#002D62,#87CEEB,TRUE
+3640,33,2,588,D H Conley,Greenville,Vikings,7A,NCHSAA Big Carolina 6A/7A (7A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3641,33,2,588,New Bern,New Bern,Bears,7A,NCHSAA Big Carolina 6A/7A (7A),Red,Black,#C8102E,#000000,TRUE
+3642,33,2,588,South Central,Winterville,Falcons,7A,NCHSAA Big Carolina 6A/7A (7A),Cardinal,Black,#9D2235,#000000,TRUE
+3643,33,2,589,Ashley,Wilmington,Screaming Eagle,7A,NCHSAA Carolina Coast 6A/7A/8A (7A),Garnet,Vegas Gold,#73000A,#C5B358,TRUE
+3644,33,2,589,New Hanover,Wilmington,Wildcats,7A,NCHSAA Carolina Coast 6A/7A/8A (7A),Texas Orange,Black,#BF5700,#000000,TRUE
+3645,33,2,589,North Brunswick,Leland,Scorpions,7A,NCHSAA Carolina Coast 6A/7A/8A (7A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3646,33,2,589,Topsail,Hampstead,Pirates,7A,NCHSAA Carolina Coast 6A/7A/8A (7A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3647,33,2,590,A L Brown,Kannapolis,Wonders,7A,NCHSAA Greater Metro (GMAC) 6A/7A (7A),Green,White,#00843D,#FFFFFF,TRUE
+3648,33,2,590,Cox Mill,Concord,Chargers,7A,NCHSAA Greater Metro (GMAC) 6A/7A (7A),Teal,Purple,#008C95,#582C83,TRUE
+3649,33,2,590,Hickory Ridge,Harrisburg,Bulls,7A,NCHSAA Greater Metro (GMAC) 6A/7A (7A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3650,33,2,590,West Cabarrus,Concord,Wolverines,7A,NCHSAA Greater Metro (GMAC) 6A/7A (7A),Red,Black,#C8102E,#000000,TRUE
+3651,33,2,591,Grimsley,Greensboro,Whirlies,7A,NCHSAA Metro 6A/7A (7A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3652,33,2,591,Page,Greensboro,Pirates,7A,NCHSAA Metro 6A/7A (7A),Red,White,#C8102E,#FFFFFF,TRUE
+3653,33,2,591,Southwest Guilford,High Point,Cowboys,7A,NCHSAA Metro 6A/7A (7A),Green,Black,#00843D,#000000,TRUE
+3654,33,2,592,Davie County,Mocksville,War Eagles,7A,NCHSAA North Piedmont 6A/7A (7A),Orange,Black,#F56600,#000000,TRUE
+3655,33,2,592,Lake Norman,Mooresville,Wildcats,7A,NCHSAA North Piedmont 6A/7A (7A),Midnight Blue,White,#191970,#FFFFFF,TRUE
+3656,33,2,592,Mooresville,Mooresville,Blue Devils,7A,NCHSAA North Piedmont 6A/7A (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+3657,33,2,592,South Iredell,Statesville,Vikings,7A,NCHSAA North Piedmont 6A/7A (7A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+3658,33,2,593,East Wake,Wendell,Warriors,7A,NCHSAA Northern Six 6A/7A (7A),Blue,Gold,#003DA5,#FFD700,TRUE
+3659,33,2,593,Heritage,Wake Forest,Huskies,7A,NCHSAA Northern Six 6A/7A (7A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3660,33,2,593,Knightdale,Knightdale,Knights,7A,NCHSAA Northern Six 6A/7A (7A),Gold,Black,#FFD700,#000000,TRUE
+3661,33,2,593,Wake Forest,Wake Forest,Cougars,7A,NCHSAA Northern Six 6A/7A (7A),Red,Blue,#C8102E,#003DA5,TRUE
+3662,33,2,594,McDowell,Marion,Titans,7A,NCHSAA Northwestern 6A/7A (7A),Blue,Gray,#003DA5,#808080,TRUE
+3663,33,2,595,Cuthbertson,Waxhaw,Cavaliers,7A,NCHSAA Southern Carolina 6A/7A (7A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3664,33,2,595,Marvin Ridge,Waxhaw,Mavericks,7A,NCHSAA Southern Carolina 6A/7A (7A),Orange,Blue,#F56600,#003DA5,TRUE
+3665,33,2,595,Porter Ridge,Indian Trail,Pirates,7A,NCHSAA Southern Carolina 6A/7A (7A),Purple,White,#582C83,#FFFFFF,TRUE
+3666,33,2,595,Weddington,Matthews,Warriors,7A,NCHSAA Southern Carolina 6A/7A (7A),Kelly Green,Navy Blue,#00843D,#002D62,TRUE
+3667,33,2,596,Chapel Hill,Chapel Hill,Tigers,7A,NCHSAA Tobacco Road 6A/7A (7A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3668,33,2,596,Hillside,Durham,Hornets,7A,NCHSAA Tobacco Road 6A/7A (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+3669,33,2,596,Riverside,Durham,Pirates,7A,NCHSAA Tobacco Road 6A/7A (7A),Purple,White,#582C83,#FFFFFF,TRUE
+3670,33,2,596,Southern School of Energy and Sustainability,Durham,Spartans,7A,NCHSAA Tobacco Road 6A/7A (7A),Red,White,#C8102E,#FFFFFF,TRUE
+3671,33,2,597,Cape Fear,Fayetteville,Colts,7A,NCHSAA Tri-County 6A/7A (7A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3672,33,2,597,Lumberton,Lumberton,Pirates,7A,NCHSAA Tri-County 6A/7A (7A),Maroon,Gold,#800000,#FFD700,TRUE
+3673,33,2,597,Purnell Swett,Pembroke,Rams,7A,NCHSAA Tri-County 6A/7A (7A),Navy Blue,Gray,#002D62,#808080,TRUE
+3674,33,2,598,Cardinal Gibbons,Raleigh,Crusaders,7A,NCHSAA Triangle Six 6A/7A (7A),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+3675,33,2,598,Cary,Cary,Imps,7A,NCHSAA Triangle Six 6A/7A (7A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+3676,33,2,598,Holly Springs,Holly Springs,Golden Hawks,7A,NCHSAA Triangle Six 6A/7A (7A),Gold,Black,#FFD700,#000000,TRUE
+3677,33,2,598,Sanderson,Raleigh,Spartans,7A,NCHSAA Triangle Six 6A/7A (7A),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+3678,33,2,599,East Forsyth,Kernersville,Eagles,7A,NCHSAA Central Piedmont 7A/8A (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+3679,33,2,599,Parkland,Winston-Salem,Mustangs,7A,NCHSAA Central Piedmont 7A/8A (7A),Red,Blue,#C8102E,#003DA5,TRUE
+3680,33,2,599,R.J. Reynolds,Winston-Salem,Demons,7A,NCHSAA Central Piedmont 7A/8A (7A),Gold,Black,#FFD700,#000000,TRUE
+3681,33,2,599,Reagan,Pfafftown,Raiders,7A,NCHSAA Central Piedmont 7A/8A (7A),Teal,Black,#008C95,#000000,TRUE
+3682,33,2,600,Hopewell,Huntersville,Titans,7A,NCHSAA Greater Charlotte 7A/8A (7A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+3683,33,2,600,West Mecklenburg,Charlotte,Hawks,7A,NCHSAA Greater Charlotte 7A/8A (7A),Maroon,White,#800000,#FFFFFF,TRUE
+3684,33,2,601,Clayton,Clayton,Comets,7A,NCHSAA Greater Neuse River 7A (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+3685,33,2,601,Cleveland,Clayton,Rams,7A,NCHSAA Greater Neuse River 7A (7A),Light Blue,Blue,#ADD8E6,#003DA5,TRUE
+3686,33,2,601,Fuquay-Varina,Fuquay-Varina,Bengals,7A,NCHSAA Greater Neuse River 7A (7A),Athletic Gold,Black,#FA9F32,#040707,TRUE
+3687,33,2,601,Garner,Garner,Trojans,7A,NCHSAA Greater Neuse River 7A (7A),Blue,Gold,#003DA5,#FFD700,TRUE
+3688,33,2,601,Smithfield-Selma,Smithfield,Spartans,7A,NCHSAA Greater Neuse River 7A (7A),Vegas Gold,Blue,#C5B358,#003DA5,TRUE
+3689,33,2,601,South Garner,Garner,Titans,7A,NCHSAA Greater Neuse River 7A (7A),Platinum,Purple,#E5E4E2,#582C83,TRUE
+3690,33,2,601,Southeast Raleigh,Raleigh,Bulldogs,7A,NCHSAA Greater Neuse River 7A (7A),Blue,Green,#003DA5,#00843D,TRUE
+3691,33,2,602,Butler,Matthews,Bulldogs,7A,NCHSAA Meck Power Six 7A/8A (7A),Red,Platinum,#C8102E,#E5E4E2,TRUE
+3692,33,2,602,Independence,Charlotte,Patriots,7A,NCHSAA Meck Power Six 7A/8A (7A),Vegas Gold,Green,#C5B358,#00843D,TRUE
+3693,33,2,602,North Mecklenburg,Huntersville,Vikings,7A,NCHSAA Meck Power Six 7A/8A (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+3694,33,2,603,Jack Britt,Fayetteville,Buccaneers,7A,NCHSAA Mid-South 7A/8A (7A),Vegas Gold,Purple,#C5B358,#582C83,TRUE
+3695,33,2,603,Overhills,Spring Lake,Jaguars,7A,NCHSAA Mid-South 7A/8A (7A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+3696,33,2,603,Pine Forest,Fayetteville,Trojans,7A,NCHSAA Mid-South 7A/8A (7A),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+3697,33,2,603,Richmond,Rockingham,Raiders,7A,NCHSAA Mid-South 7A/8A (7A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3698,33,2,604,Ballantyne Ridge,Charlotte,Wolves,7A,NCHSAA Southwestern 7A/8A (7A),Carolina Blue,Orange,#7BAFD4,#F56600,TRUE
+3699,33,2,604,Rocky River,Mint Hill,Ravens,7A,NCHSAA Southwestern 7A/8A (7A),Orange,Black,#F56600,#000000,TRUE
+3700,33,3,605,Southern Alamance,Graham,Patriots,6A,NCHSAA Mid-Carolina 4A/5A/6A (6A),Red,White,#C8102E,#FFFFFF,TRUE
+3701,33,3,605,Williams,Burlington,Bulldogs,6A,NCHSAA Mid-Carolina 4A/5A/6A (6A),Gold,Black,#FFD700,#000000,TRUE
+3702,33,3,606,Northern Nash,Rocky Mount,Knights,6A,NCHSAA Big East 5A/6A (6A),Green,Gold,#008000,#FFD700,TRUE
+3703,33,3,607,Ashbrook,Gastonia,Greenwave,6A,NCHSAA Big South 5A/6A (6A),Green,White,#00843D,#FFFFFF,TRUE
+3704,33,3,607,Kings Mountain,Kings Mountain,Mountaineers,6A,NCHSAA Big South 5A/6A (6A),Yellow,Black,#FFCD00,#000000,TRUE
+3705,33,3,608,Swansboro,Swansboro,Pirates,6A,NCHSAA Coastal 5A/6A (6A),Columbia Blue,Gray,#85CCE8,#837E7C,TRUE
+3706,33,3,609,E E Smith,Fayetteville,Golden Bulls,6A,NCHSAA Eastern Sandhills 5A/6A (6A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+3707,33,3,609,Seventy-First,Fayetteville,Falcons,6A,NCHSAA Eastern Sandhills 5A/6A (6A),Red,White,#C8102E,#FFFFFF,TRUE
+3708,33,3,609,South View,Hope Mills,Tigers,6A,NCHSAA Eastern Sandhills 5A/6A (6A),Orange,Black,#F56600,#000000,TRUE
+3709,33,3,609,Westover,Fayetteville,Wolverines,6A,NCHSAA Eastern Sandhills 5A/6A (6A),Blue,Gray,#003DA5,#808080,TRUE
+3710,33,3,610,Asheville,Asheville,Cougars,6A,NCHSAA Mountain 5A/6A (6A),Crimson,Black,#9E1B32,#000000,TRUE
+3711,33,3,610,A.C. Reynolds,Asheville,Rockets,6A,NCHSAA Mountain 5A/6A (6A),Green,White,#00843D,#FFFFFF,TRUE
+3712,33,3,610,T.C. Roberson,Asheville,Rams,6A,NCHSAA Mountain 5A/6A (6A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3713,33,3,611,Glenn,Kernersville,Bobcats,6A,NCHSAA Piedmont Triad 5A/6A (6A),Orange,Blue,#F56600,#003DA5,TRUE
+3714,33,3,611,Mount Tabor,Winston-Salem,Spartans,6A,NCHSAA Piedmont Triad 5A/6A (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+3715,33,3,612,Asheboro,Asheboro,Blue Comets,6A,NCHSAA TAAC Six 5A/6A (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+3716,33,3,612,Eastern Guilford,Gibsonville,Wildcats,6A,NCHSAA TAAC Six 5A/6A (6A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3717,33,3,612,Northern Guilford,Greensboro,Nighthawks,6A,NCHSAA TAAC Six 5A/6A (6A),Purple,Black,#582C83,#000000,TRUE
+3718,33,3,612,Southeast Guilford,Greensboro,Falcons,6A,NCHSAA TAAC Six 5A/6A (6A),Orange,Black,#F56600,#000000,TRUE
+3719,33,3,613,Jacksonville,Jacksonville,Cardinals,6A,NCHSAA Big Carolina 6A/7A (6A),Red,White,#C8102E,#FFFFFF,TRUE
+3720,33,3,613,J.H. Rose,Greenville,Rampants,6A,NCHSAA Big Carolina 6A/7A (6A),Kelly Green,Columbia Blue,#00843D,#9BCBEB,TRUE
+3721,33,3,613,White Oak,Jacksonville,Vikings,6A,NCHSAA Big Carolina 6A/7A (6A),Green,Gold,#00843D,#FFD700,TRUE
+3722,33,3,614,West Brunswick,Shallotte,Trojans,6A,NCHSAA Carolina Coast 6A/7A/8A (6A),Green,Black,#00843D,#000000,TRUE
+3723,33,3,615,Harnett Central,Angier,Trojans,6A,NCHSAA Carolina Pines 6A (6A),Burgundy,Vegas Gold,#800020,#C5B358,TRUE
+3724,33,3,615,Lee County,Sanford,Yellow Jackets,6A,NCHSAA Carolina Pines 6A (6A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3725,33,3,615,South Johnston,Four Oaks,Trojans,6A,NCHSAA Carolina Pines 6A (6A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3726,33,3,615,Southern Lee,Sanford,Cavaliers,6A,NCHSAA Carolina Pines 6A (6A),Blue,Burnt Orange,#003DA5,#BF5700,TRUE
+3727,33,3,615,Triton,Erwin,Hawks,6A,NCHSAA Carolina Pines 6A (6A),Blue,Gray,#003DA5,#808080,TRUE
+3728,33,3,615,Union Pines,Cameron,Vikings,6A,NCHSAA Carolina Pines 6A (6A),Light Blue,Navy Blue,#ADD8E6,#002D62,TRUE
+3729,33,3,615,West Johnston,Benson,Wildcats,6A,NCHSAA Carolina Pines 6A (6A),Teal,Silver,#008C95,#C0C0C0,TRUE
+3730,33,3,615,Western Harnett,Lillington,Eagles,6A,NCHSAA Carolina Pines 6A (6A),Red,Blue,#C8102E,#003DA5,TRUE
+3731,33,3,616,Central Cabarrus,Concord,Vikings,6A,NCHSAA Greater Metro (GMAC) 6A/7A (6A),Hunter Green,Yellow,#154734,#FFCD00,TRUE
+3732,33,3,616,Harding University,Charlotte,Rams,6A,NCHSAA Greater Metro (GMAC) 6A/7A (6A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+3733,33,3,616,Olympic,Charlotte,Trojans,6A,NCHSAA Greater Metro (GMAC) 6A/7A (6A),Red,Columbia Blue,#C8102E,#9BCBEB,TRUE
+3734,33,3,616,Phillip O Berry Academy of Technology,Charlotte,Cardinals,6A,NCHSAA Greater Metro (GMAC) 6A/7A (6A),Cardinal,Black,#9D2235,#000000,TRUE
+3735,33,3,617,Ben L. Smith,Greensboro,Golden Eagles,6A,NCHSAA Metro 6A/7A (6A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3736,33,3,617,Dudley,Greensboro,Panthers,6A,NCHSAA Metro 6A/7A (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+3737,33,3,617,Ragsdale,Jamestown,Tigers,6A,NCHSAA Metro 6A/7A (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+3738,33,3,617,Western Guilford,Greensboro,Hornets,6A,NCHSAA Metro 6A/7A (6A),Gold,Black,#FFD700,#000000,TRUE
+3739,33,3,618,North Iredell,Olin,Raiders,6A,NCHSAA North Piedmont 6A/7A (6A),Red,Carolina Blue,#C8102E,#7BAFD4,TRUE
+3740,33,3,618,Statesville,Statesville,Greyhounds,6A,NCHSAA North Piedmont 6A/7A (6A),Blue,Gray,#003DA5,#808080,TRUE
+3741,33,3,619,Franklinton,Franklinton,Red Rams,6A,NCHSAA Northern Six 6A/7A (6A),Red,White,#C8102E,#FFFFFF,TRUE
+3742,33,3,619,Vance County,Henderson,Vipers,6A,NCHSAA Northern Six 6A/7A (6A),Green,Black,#00843D,#000000,TRUE
+3743,33,3,620,Alexander Central,Taylorsville,Cougars,6A,NCHSAA Northwestern 6A/7A (6A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3744,33,3,620,Freedom,Morganton,Patriots,6A,NCHSAA Northwestern 6A/7A (6A),Red,Blue,#C8102E,#003DA5,TRUE
+3745,33,3,620,Saint Stephens,Hickory,Indians,6A,NCHSAA Northwestern 6A/7A (6A),Red,Gray,#C8102E,#808080,TRUE
+3746,33,3,620,South Caldwell,Hudson,Spartans,6A,NCHSAA Northwestern 6A/7A (6A),Maroon,Platinum,#800000,#E5E4E2,TRUE
+3747,33,3,620,Watauga,Boone,Pioneers,6A,NCHSAA Northwestern 6A/7A (6A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+3748,33,3,621,Charlotte Catholic,Charlotte,Cougars,6A,NCHSAA Southern Carolina 6A/7A (6A),Red,Carolina Blue,#C8102E,#7BAFD4,TRUE
+3749,33,3,621,Piedmont,Monroe,Panthers,6A,NCHSAA Southern Carolina 6A/7A (6A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+3750,33,3,621,Sun Valley,Monroe,Spartans,6A,NCHSAA Southern Carolina 6A/7A (6A),Maroon,White,#800000,#FFFFFF,TRUE
+3751,33,3,622,East Chapel Hill,Chapel Hill,Wildcats,6A,NCHSAA Tobacco Road 6A/7A (6A),Gray,Black,#808080,#000000,TRUE
+3752,33,3,622,Northern,Durham,Knights,6A,NCHSAA Tobacco Road 6A/7A (6A),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+3753,33,3,623,Gray's Creek,Hope Mills,Bears,6A,NCHSAA Tri-County 6A/7A (6A),Gold,Black,#FFD700,#000000,TRUE
+3754,33,3,623,Scotland,Laurinburg,Scots,6A,NCHSAA Tri-County 6A/7A (6A),Blue,Red,#003DA5,#C8102E,TRUE
+3755,33,3,623,Terry Sanford,Fayetteville,Bulldogs,6A,NCHSAA Tri-County 6A/7A (6A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3756,33,3,624,Felton Grove,Apex,Galaxy,6A,NCHSAA Triangle Six 6A/7A (6A),Carolina Blue,Red,#7BAFD4,#C8102E,TRUE
+3757,33,3,624,Middle Creek,Apex,Mustangs,6A,NCHSAA Triangle Six 6A/7A (6A),Red,White,#C8102E,#FFFFFF,TRUE
+3758,33,4,625,Rockingham County,Wentworth,Cougars,5A,NCHSAA Mid-State 3A/4A/5A (5A),Platinum,Black,#E5E4E2,#000000,TRUE
+3759,33,4,626,Currituck County,Barco,Knights,5A,NCHSAA Northeastern Coastal 3A/4A/5A (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+3760,33,4,627,South Brunswick,Southport,Cougars,5A,NCHSAA Southeastern 3A/4A/5A (5A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+3761,33,4,628,Cedar Ridge,Hillsborough,Fighting Red Wolves,5A,NCHSAA Big Seven 4A/5A (5A),Gray,Cardinal,#808080,#9D2235,TRUE
+3762,33,4,628,J. F. Webb,Oxford,Warriors,5A,NCHSAA Big Seven 4A/5A (5A),Red,Black,#C8102E,#000000,TRUE
+3763,33,4,628,Orange,Hillsborough,Panthers,5A,NCHSAA Big Seven 4A/5A (5A),Orange,Black,#F56600,#000000,TRUE
+3764,33,4,628,Seaforth,Pittsboro,Hawks,5A,NCHSAA Big Seven 4A/5A (5A),Burgundy,Silver,#800020,#C0C0C0,TRUE
+3765,33,4,628,South Granville,Creedmoor,Vikings,5A,NCHSAA Big Seven 4A/5A (5A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+3766,33,4,629,Eastern Alamance,Mebane,Eagles,5A,NCHSAA Mid-Carolina 4A/5A/6A (5A),Kelly Green,Yellow,#00843D,#FFCD00,TRUE
+3767,33,4,629,Person,Roxboro,Rockets,5A,NCHSAA Mid-Carolina 4A/5A/6A (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+3768,33,4,629,Southeast Alamance,Haw River,Stallions,5A,NCHSAA Mid-Carolina 4A/5A/6A (5A),Blue,Orange,#003DA5,#F56600,TRUE
+3769,33,4,629,Western Alamance,Elon,Warriors,5A,NCHSAA Mid-Carolina 4A/5A/6A (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3770,33,4,630,Franklin,Franklin,Panthers,5A,NCHSAA Mountain Eight 4A/5A (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+3771,33,4,630,North Henderson,Hendersonville,Knights,5A,NCHSAA Mountain Eight 4A/5A (5A),Purple,Gold,#582C83,#FFD700,TRUE
+3772,33,4,630,Smoky Mountain,Sylva,Mustangs,5A,NCHSAA Mountain Eight 4A/5A (5A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3773,33,4,630,West Henderson,Hendersonville,Falcons,5A,NCHSAA Mountain Eight 4A/5A (5A),Blue,Red,#003DA5,#C8102E,TRUE
+3774,33,4,631,Montgomery Central,Troy,Timberwolves,5A,NCHSAA PAC Seven 4A/5A (5A),Gold,Black,#FFD700,#000000,TRUE
+3775,33,4,632,Forest Hills,Marshville,Yellow Jackets,5A,NCHSAA Rocky River 4A/5A (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3776,33,4,632,Monroe,Monroe,Redhawks,5A,NCHSAA Rocky River 4A/5A (5A),Red,Silver,#C8102E,#C0C0C0,TRUE
+3777,33,4,632,Parkwood,Monroe,Wolf Pack,5A,NCHSAA Rocky River 4A/5A (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+3778,33,4,633,Carson,China Grove,Cougars,5A,NCHSAA South Piedmont 4A/5A (5A),Orange,Midnight Blue,#F56600,#191970,TRUE
+3779,33,4,633,Concord,Concord,Spiders,5A,NCHSAA South Piedmont 4A/5A (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3780,33,4,633,East Rowan,Salisbury,Mustangs,5A,NCHSAA South Piedmont 4A/5A (5A),Red,Blue,#C8102E,#003DA5,TRUE
+3781,33,4,633,Jay M Robinson,Concord,Bulldogs,5A,NCHSAA South Piedmont 4A/5A (5A),Maroon,Gold,#800000,#FFD700,TRUE
+3782,33,4,633,Northwest Cabarrus,Concord,Trojans,5A,NCHSAA South Piedmont 4A/5A (5A),Orange,Black,#F56600,#000000,TRUE
+3783,33,4,633,West Rowan,Mt. Ulla,Falcons,5A,NCHSAA South Piedmont 4A/5A (5A),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+3784,33,4,634,East Lincoln,Denver,Mustangs,5A,NCHSAA Western Foothills 4A/5A (5A),Orange,Green,#F56600,#00843D,TRUE
+3785,33,4,634,Hickory,Hickory,Tornadoes,5A,NCHSAA Western Foothills 4A/5A (5A),Garnet,Vegas Gold,#73000A,#C5B358,TRUE
+3786,33,4,634,North Lincoln,Lincolnton,Knights,5A,NCHSAA Western Foothills 4A/5A (5A),Navy Blue,Silver,#002366,#C0C0C0,TRUE
+3787,33,4,635,C.B. Aycock,Pikeville,Golden Falcons,5A,NCHSAA Big East 5A/6A (5A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3788,33,4,635,Fike,Wilson,Demons,5A,NCHSAA Big East 5A/6A (5A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3789,33,4,635,Hunt,Wilson,Warriors,5A,NCHSAA Big East 5A/6A (5A),Blue,Platinum,#003DA5,#E5E4E2,TRUE
+3790,33,4,635,Rocky Mount,Rocky Mount,Gryphons,5A,NCHSAA Big East 5A/6A (5A),Royal Blue,Gold,#000080,#FFD700,TRUE
+3791,33,4,635,Southern Nash,Bailey,Firebirds,5A,NCHSAA Big East 5A/6A (5A),Red,Blue,#C8102E,#003DA5,TRUE
+3792,33,4,635,Southern Wayne,Dudley,Saints,5A,NCHSAA Big East 5A/6A (5A),Red,Blue,#C8102E,#003DA5,TRUE
+3793,33,4,636,Crest,Shelby,Chargers,5A,NCHSAA Big South 5A/6A (5A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3794,33,4,636,Forestview,Gastonia,Jaguars,5A,NCHSAA Big South 5A/6A (5A),Platinum,Black,#E5E4E2,#000000,TRUE
+3795,33,4,636,Huss,Gastonia,Huskies,5A,NCHSAA Big South 5A/6A (5A),Light Blue,White,#ADD8E6,#FFFFFF,TRUE
+3796,33,4,636,North Gaston,Dallas,Wildcats,5A,NCHSAA Big South 5A/6A (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3797,33,4,636,South Point,Belmont,Red Raiders,5A,NCHSAA Big South 5A/6A (5A),Red,Black,#C8102E,#000000,TRUE
+3798,33,4,637,Croatan,Newport,Cougars,5A,NCHSAA Coastal 5A/6A (5A),Gold,Black,#FFD700,#000000,TRUE
+3799,33,4,637,Dixon,Holly Ridge,Bulldogs,5A,NCHSAA Coastal 5A/6A (5A),Maroon,Old Gold,#770000,#D3A625,TRUE
+3800,33,4,637,Havelock,Havelock,Rams,5A,NCHSAA Coastal 5A/6A (5A),Black,White,#000000,#FFFFFF,TRUE
+3801,33,4,637,Northside,Jacksonville,Monarchs,5A,NCHSAA Coastal 5A/6A (5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3802,33,4,637,Richlands,Richlands,Wildcats,5A,NCHSAA Coastal 5A/6A (5A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+3803,33,4,637,West Carteret,Morehead City,Patriots,5A,NCHSAA Coastal 5A/6A (5A),Red,White,#C8102E,#FFFFFF,TRUE
+3804,33,4,638,Douglas Byrd,Fayetteville,Eagles,5A,NCHSAA Eastern Sandhills 5A/6A (5A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+3805,33,4,638,Saint Pauls,St. Pauls,Bulldogs,5A,NCHSAA Eastern Sandhills 5A/6A (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+3806,33,4,639,Enka,Enka,Jets,5A,NCHSAA Mountain 5A/6A (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+3807,33,4,639,Erwin,Asheville,Warriors,5A,NCHSAA Mountain 5A/6A (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+3808,33,4,639,North Buncombe,Weaverville,Black Hawks,5A,NCHSAA Mountain 5A/6A (5A),Sapphire,Black,#0F52BA,#000000,TRUE
+3809,33,4,640,Atkins,Winston-Salem,Camels,5A,NCHSAA Piedmont Triad 5A/6A (5A),Maroon,Gold,#800000,#FFD700,TRUE
+3810,33,4,640,North Davidson,Lexington,Knights,5A,NCHSAA Piedmont Triad 5A/6A (5A),Orange,Black,#F56600,#000000,TRUE
+3811,33,4,640,North Forsyth Magnet,Winston-Salem,Vikings,5A,NCHSAA Piedmont Triad 5A/6A (5A),Crimson,Columbia Blue,#9E1B32,#9BCBEB,TRUE
+3812,33,4,640,Oak Grove,Winston-Salem,Grizzlies,5A,NCHSAA Piedmont Triad 5A/6A (5A),Blue,Black,#003DA5,#000000,TRUE
+3813,33,4,641,Northeast Guilford,McLeansville,Rams,5A,NCHSAA TAAC Six 5A/6A (5A),Midnight Blue,Platinum,#191970,#E5E4E2,TRUE
+3814,33,4,641,Southern Guilford,Greensboro,Storm,5A,NCHSAA TAAC Six 5A/6A (5A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+3815,33,5,642,Lake Norman Charter,Huntersville,Knights,4A,NCHSAA Catawba Shores 2A/3A/4A (4A),Blue,Kelly Green,#003DA5,#00843D,TRUE
+3816,33,5,642,Lincoln Charter,Denver,Eagles,4A,NCHSAA Catawba Shores 2A/3A/4A (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3817,33,5,643,Ashe County,West Jefferson,Huskies,4A,NCHSAA Mountain Valley 2A/3A/4A (4A),Purple,White,#582C83,#FFFFFF,TRUE
+3818,33,5,643,Wilkes Central,Wilkesboro,Eagles,4A,NCHSAA Mountain Valley 2A/3A/4A (4A),Green,Gold,#00843D,#FFD700,TRUE
+3819,33,5,644,Bunn,Bunn,Wildcats,4A,NCHSAA Quad County 2A/3A/4A (4A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3820,33,5,644,Nash Central,Rocky Mount,Bulldogs,4A,NCHSAA Quad County 2A/3A/4A (4A),Brown,Gray,#371009,#808080,TRUE
+3821,33,5,644,Roanoke Rapids,Roanoke Rapids,Yellowjackets,4A,NCHSAA Quad County 2A/3A/4A (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3822,33,5,645,Burns,Lawndale,Bulldogs,4A,NCHSAA Southern Piedmont 2A/3A/4A (4A),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+3823,33,5,645,East Gaston,Mt. Holly,Warriors,4A,NCHSAA Southern Piedmont 2A/3A/4A (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3824,33,5,645,Stuart W Cramer,Belmont,Storm,4A,NCHSAA Southern Piedmont 2A/3A/4A (4A),Purple,Silver,#582C83,#C0C0C0,TRUE
+3825,33,5,646,Clinton,Clinton,Dark Horses,4A,NCHSAA East Central 3A/4A (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3826,33,5,646,East Duplin,Beulaville,Panthers,4A,NCHSAA East Central 3A/4A (4A),Midnight Blue,White,#191970,#FFFFFF,TRUE
+3827,33,5,646,Southwest,Jacksonville,Stallions,4A,NCHSAA East Central 3A/4A (4A),Orange,Black,#F56600,#000000,TRUE
+3828,33,5,647,Jordan-Matthews,Siler City,Jets,4A,NCHSAA Four Rivers 3A/4A (4A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3829,33,5,647,Southwestern Randolph,Asheboro,Cougars,4A,NCHSAA Four Rivers 3A/4A (4A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+3830,33,5,648,Carver,Winston-Salem,Yellowjackets,4A,NCHSAA Mid-State 3A/4A/5A (4A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+3831,33,5,648,Morehead,Eden,Panthers,4A,NCHSAA Mid-State 3A/4A/5A (4A),Red,Black,#C8102E,#000000,TRUE
+3832,33,5,648,Reidsville,Reidsville,Rams,4A,NCHSAA Mid-State 3A/4A/5A (4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3833,33,5,649,First Flight,Outer Banks,Nighthawks,4A,NCHSAA Northeastern Coastal 3A/4A/5A (4A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+3834,33,5,650,Forbush,East Bend,Falcons,4A,NCHSAA Northwest 3A/4A (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3835,33,5,650,North Surry,Mount Airy,Greyhounds,4A,NCHSAA Northwest 3A/4A (4A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3836,33,5,650,West Stokes,King,Wildcats,4A,NCHSAA Northwest 3A/4A (4A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+3837,33,5,651,Fairmont,Fairmont,Golden Torandoes,4A,NCHSAA Southeastern 3A/4A/5A (4A),Gold,Black,#FFD700,#000000,TRUE
+3838,33,5,651,Red Springs,Red Springs,Red Devils,4A,NCHSAA Southeastern 3A/4A/5A (4A),Red,Black,#C8102E,#000000,TRUE
+3839,33,5,652,East Burke,Connelly Springs,Cavaliers,4A,NCHSAA Western Piedmont 3A/4A (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3840,33,5,652,Hibriten,Lenoir,Panthers,4A,NCHSAA Western Piedmont 3A/4A (4A),Scarlet,Black,#CC0022,#000000,TRUE
+3841,33,5,652,R-S Central,Rutherfordton,Hilltoppers,4A,NCHSAA Western Piedmont 3A/4A (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+3842,33,5,653,Carrboro,Carrboro,Jaguars,4A,NCHSAA Big Seven 4A/5A (4A),Purple,Black,#582C83,#000000,TRUE
+3843,33,5,654,Cummings,Burlington,Cavaliers,4A,NCHSAA Mid-Carolina 4A/5A/6A (4A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3844,33,5,655,Brevard,Brevard,Blue Devils,4A,NCHSAA Mountain Eight 4A/5A (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+3845,33,5,655,East Henderson,East Flat Rock,Eagles,4A,NCHSAA Mountain Eight 4A/5A (4A),Dark Green,White,#006341,#FFFFFF,TRUE
+3846,33,5,655,Pisgah,Canton,Bears,4A,NCHSAA Mountain Eight 4A/5A (4A),Red,Black,#C8102E,#000000,TRUE
+3847,33,5,655,Tuscola,Waynesville,Mountaineers,4A,NCHSAA Mountain Eight 4A/5A (4A),Gold,Black,#FFD700,#000000,TRUE
+3848,33,5,656,Central Davidson,Lexington,Spartans,4A,NCHSAA PAC Seven 4A/5A (4A),Red,Black,#C8102E,#000000,TRUE
+3849,33,5,656,Ledford,Thomasville,Panthers,4A,NCHSAA PAC Seven 4A/5A (4A),Black,Silver,#000000,#C0C0C0,TRUE
+3850,33,5,656,Lexington,Lexington,Yellowjackets,4A,NCHSAA PAC Seven 4A/5A (4A),Blue,Orange,#003DA5,#F56600,TRUE
+3851,33,5,656,Randleman,Randleman,Tigers,4A,NCHSAA PAC Seven 4A/5A (4A),Royal Blue,Orange,#0000FF,#FF7F00,TRUE
+3852,33,5,656,T.W. Andrews,High Point,Red Raiders,4A,NCHSAA PAC Seven 4A/5A (4A),Red,Royal Blue,#C8102E,#0033A0,TRUE
+3853,33,5,657,Anson,Wadesboro,Bearcats,4A,NCHSAA Rocky River 4A/5A (4A),Orange,Royal Blue,#FF7F00,#000080,TRUE
+3854,33,5,657,Mount Pleasant,Mount Pleasant,Tigers,4A,NCHSAA Rocky River 4A/5A (4A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+3855,33,5,657,West Stanly,Oakboro,Colts,4A,NCHSAA Rocky River 4A/5A (4A),Kelly Green,Gold,#00843D,#FFD700,TRUE
+3856,33,5,658,Salisbury,Salisbury,Hornets,4A,NCHSAA South Piedmont 4A/5A (4A),Red,Black,#C8102E,#000000,TRUE
+3857,33,5,658,South Rowan,China Grove,Raiders,4A,NCHSAA South Piedmont 4A/5A (4A),Red,Black,#C8102E,#000000,TRUE
+3858,33,5,659,Eastern Wayne,Goldsboro,Warriors,4A,NCHSAA Three Rivers 4A (4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3859,33,5,659,North Johnston,Kenly,Panthers,4A,NCHSAA Three Rivers 4A (4A),Red,Gray,#C8102E,#808080,TRUE
+3860,33,5,659,North Lenoir,LaGrange,Hawks,4A,NCHSAA Three Rivers 4A (4A),Kelly Green,Black,#00843D,#000000,TRUE
+3861,33,5,659,North Pitt,Bethel,Panthers,4A,NCHSAA Three Rivers 4A (4A),Navy Blue,Orange,#002D62,#F56600,TRUE
+3862,33,5,659,SouthWest Edgecombe,Pinetops,Cougars,4A,NCHSAA Three Rivers 4A (4A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+3863,33,5,659,Washington,Washington,Pam Pack,4A,NCHSAA Three Rivers 4A (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3864,33,5,659,West Craven,Vanceboro,Eagles,4A,NCHSAA Three Rivers 4A (4A),Blue,Red,#003DA5,#C8102E,TRUE
+3865,33,5,660,Bandys,Catawba,Trojans,4A,NCHSAA Western Foothills 4A/5A (4A),Green,Old Gold,#228B22,#CFB53B,TRUE
+3866,33,5,660,Bunker Hill,Claremont,Bears,4A,NCHSAA Western Foothills 4A/5A (4A),Cardinal,Black,#9D2235,#000000,TRUE
+3867,33,5,660,Foard,Newton,Tigers,4A,NCHSAA Western Foothills 4A/5A (4A),Carolina Blue,White,#75B2DD,#FFFFFF,TRUE
+3868,33,5,660,Maiden,Maiden,Blue Devils,4A,NCHSAA Western Foothills 4A/5A (4A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+3869,33,5,660,Newton-Conover,Newton,Red Devils,4A,NCHSAA Western Foothills 4A/5A (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+3870,33,5,660,West Iredell,Statesville,Warriors,4A,NCHSAA Western Foothills 4A/5A (4A),Green,Gold,#00843D,#FFD700,TRUE
+3871,33,6,661,Pine Lake Preparatory,Mooresville,Pride,3A,NCHSAA Catawba Shores 2A/3A/4A (3A),Navy Blue,Gray,#002D62,#808080,TRUE
+3872,33,6,662,Ayden-Grifton,Ayden,Chargers,3A,NCHSAA Eastern Plains 2A/3A (3A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3873,33,6,662,Beddingfield,Wilson,Bruins,3A,NCHSAA Eastern Plains 2A/3A (3A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3874,33,6,662,Farmville Central,Farmville,Jaguars,3A,NCHSAA Eastern Plains 2A/3A (3A),Gold,Black,#FFD700,#000000,TRUE
+3875,33,6,662,Greene Central,Snow Hill,Rams,3A,NCHSAA Eastern Plains 2A/3A (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+3876,33,6,662,Kinston,Kinston,Vikings,3A,NCHSAA Eastern Plains 2A/3A (3A),Old Gold,Green,#CFB53B,#228B22,TRUE
+3877,33,6,663,North Wilkes,Hays,Vikings,3A,NCHSAA Mountain Valley 2A/3A/4A (3A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+3878,33,6,663,West Wilkes,Millers Creek,Blackhawks,3A,NCHSAA Mountain Valley 2A/3A/4A (3A),Orange,Black,#F56600,#000000,TRUE
+3879,33,6,664,Louisburg,Louisburg,Warriors,3A,NCHSAA Quad County 2A/3A/4A (3A),Blue,Orange,#003DA5,#F56600,TRUE
+3880,33,6,664,Wake Preparatory Academy,Wake Forest,Guardians,3A,NCHSAA Quad County 2A/3A/4A (3A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3881,33,6,665,Bessemer City,Bessemer City,Yellow Jackets,3A,NCHSAA Southern Piedmont 2A/3A/4A (3A),Green,Yellow,#00843D,#FFCD00,TRUE
+3882,33,6,665,Lincolnton,Lincolnton,Wolves,3A,NCHSAA Southern Piedmont 2A/3A/4A (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3883,33,6,665,Shelby,Shelby,Golden Lions,3A,NCHSAA Southern Piedmont 2A/3A/4A (3A),Old Gold,Black,#CFB53B,#000000,TRUE
+3884,33,6,665,West Lincoln,Lincolnton,Rebels,3A,NCHSAA Southern Piedmont 2A/3A/4A (3A),Scarlet,Gray,#FF0000,#808080,TRUE
+3885,33,6,666,Goldsboro,Goldsboro,Cougars,3A,NCHSAA Swine Valley 2A/3A (3A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+3886,33,6,666,James Kenan,Warsaw,Tigers,3A,NCHSAA Swine Valley 2A/3A (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3887,33,6,666,Midway,Dunn,Raiders,3A,NCHSAA Swine Valley 2A/3A (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3888,33,6,666,Princeton,Princeton,Bulldogs,3A,NCHSAA Swine Valley 2A/3A (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+3889,33,6,666,Wallace-Rose Hill,Teachey,Bulldogs,3A,NCHSAA Swine Valley 2A/3A (3A),Orange,Black,#F56600,#000000,TRUE
+3890,33,6,667,Hendersonville,Hendersonville,Bearcats,3A,NCHSAA Western Highlands 2A/3A (3A),Red,White,#C8102E,#FFFFFF,TRUE
+3891,33,6,667,Madison,Marshall,Patriots,3A,NCHSAA Western Highlands 2A/3A (3A),Scarlet,Silver,#FF0000,#C0C0C0,TRUE
+3892,33,6,667,Mountain Heritage,Burnsville,Cougars,3A,NCHSAA Western Highlands 2A/3A (3A),Green,Black,#4CBB17,#000000,TRUE
+3893,33,6,667,Owen,Black Mountain,Warhorses,3A,NCHSAA Western Highlands 2A/3A (3A),Maroon,White,#800000,#FFFFFF,TRUE
+3894,33,6,667,Polk County,Columbus,Wolverines,3A,NCHSAA Western Highlands 2A/3A (3A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3895,33,6,668,North Stanly,New London,Comets,3A,NCHSAA Yadkin Valley 2A/3A (3A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+3896,33,6,668,Union Academy,Monroe,Cardinals,3A,NCHSAA Yadkin Valley 2A/3A (3A),Red,Navy Blue,#C8102E,#002D62,TRUE
+3897,33,6,669,East Davidson,Thomasville,Golden Eagles,3A,NCHSAA Central Carolina 3A (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3898,33,6,669,Providence Grove,Franklinville,Patriots,3A,NCHSAA Central Carolina 3A (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3899,33,6,669,Thomasville,Thomasville,Bulldogs,3A,NCHSAA Central Carolina 3A (3A),Red,Black,#C8102E,#000000,TRUE
+3900,33,6,669,Trinity,Trinity,Bulldogs,3A,NCHSAA Central Carolina 3A (3A),Light Blue,Black,#ADD8E6,#000000,TRUE
+3901,33,6,669,West Davidson,Lexington,Dragons,3A,NCHSAA Central Carolina 3A (3A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3902,33,6,669,Wheatmore,Trinity,Warriors,3A,NCHSAA Central Carolina 3A (3A),Red,White,#C8102E,#FFFFFF,TRUE
+3903,33,6,670,Heide Trask,Rocky Point,Titans,3A,NCHSAA East Central 3A/4A (3A),Royal Blue,Black,#0033A0,#000000,TRUE
+3904,33,6,670,Pender,Burgaw,Patriots,3A,NCHSAA East Central 3A/4A (3A),Red,Royal Blue,#C8102E,#0033A0,TRUE
+3905,33,6,670,South Lenoir,Deep Run,Blue Devils,3A,NCHSAA East Central 3A/4A (3A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+3906,33,6,671,Eastern Randolph,Ramseur,Wildcats,3A,NCHSAA Four Rivers 3A/4A (3A),Vegas Gold,Forest Green,#C5B358,#006341,TRUE
+3907,33,6,671,North Moore,Robbins,Mustangs,3A,NCHSAA Four Rivers 3A/4A (3A),Forest Green,Old Gold,#006341,#CFB53B,TRUE
+3908,33,6,671,Northwood,Pittsboro,Chargers,3A,NCHSAA Four Rivers 3A/4A (3A),Forest Green,Old Gold,#006341,#CFB53B,TRUE
+3909,33,6,672,Bartlett Yancey,Yanceyville,Buccaneers,3A,NCHSAA Mid-State 3A/4A/5A (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3910,33,6,672,McMichael,Mayodan,Phoenix,3A,NCHSAA Mid-State 3A/4A/5A (3A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3911,33,6,672,Walkertown,Walkertown,Wolfpack,3A,NCHSAA Mid-State 3A/4A/5A (3A),Red,Black,#C8102E,#000000,TRUE
+3912,33,6,673,Hertford County,Ahoskie,Bears,3A,NCHSAA Northeastern Coastal 3A/4A/5A (3A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3913,33,6,673,Martin County,Williamston,Gators,3A,NCHSAA Northeastern Coastal 3A/4A/5A (3A),Black,Silver,#000000,#C0C0C0,TRUE
+3914,33,6,673,Northeastern,Elizabeth City,Eagles,3A,NCHSAA Northeastern Coastal 3A/4A/5A (3A),Green,Gold,#008000,#FFD700,TRUE
+3915,33,6,673,Pasquotank County,Elizabeth City,Panthers,3A,NCHSAA Northeastern Coastal 3A/4A/5A (3A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+3916,33,6,674,East Surry,Pilot Mountain,Cardinals,3A,NCHSAA Northwest 3A/4A (3A),Red,White,#C8102E,#FFFFFF,TRUE
+3917,33,6,674,Mount Airy,Mount Airy,Bears,3A,NCHSAA Northwest 3A/4A (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3918,33,6,674,Surry Central,Dobson,Golden Eagles,3A,NCHSAA Northwest 3A/4A (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3919,33,6,675,South Columbus,Tabor City,Stallions,3A,NCHSAA Southeastern 3A/4A/5A (3A),Black,Silver,#000000,#C0C0C0,TRUE
+3920,33,6,675,West Bladen,Bladenboro,Knights,3A,NCHSAA Southeastern 3A/4A/5A (3A),Silver,Purple,#C0C0C0,#800080,TRUE
+3921,33,6,675,Whiteville,Whiteville,Wolfpack,3A,NCHSAA Southeastern 3A/4A/5A (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+3922,33,6,676,Chase,Forest City,Trojans,3A,NCHSAA Western Piedmont 3A/4A (3A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3923,33,6,676,Draughn,Valdese,Wildcats,3A,NCHSAA Western Piedmont 3A/4A (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3924,33,6,676,East Rutherford,Bostic,Cavaliers,3A,NCHSAA Western Piedmont 3A/4A (3A),Red,Black,#C8102E,#000000,TRUE
+3925,33,6,676,Patton,Morganton,Panthers,3A,NCHSAA Western Piedmont 3A/4A (3A),Red,Black,#C8102E,#000000,TRUE
+3926,33,7,677,East Bladen,Elizabethown,Eagles,2A,NCHSAA Carolina 1A/2A (2A),Royal Blue,White,#0000E0,#FFFFFF,TRUE
+3927,33,7,677,Hobbton,Newton Grove,Wildcats,2A,NCHSAA Carolina 1A/2A (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3928,33,7,677,Lakewood,Roseboro,Leopards,2A,NCHSAA Carolina 1A/2A (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3929,33,7,677,North Duplin,Calypso,Rebels,2A,NCHSAA Carolina 1A/2A (2A),Vegas Gold,Hunter Green,#C5B358,#154734,TRUE
+3930,33,7,677,Union,Rose Hill,Spartans,2A,NCHSAA Carolina 1A/2A (2A),Red,White,#C8102E,#FFFFFF,TRUE
+3931,33,7,677,West Columbus,Cerro Gordo,Vikings,2A,NCHSAA Carolina 1A/2A (2A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+3932,33,7,678,Mountain Island Charter,Mt. Holly,Raptors,2A,NCHSAA Catawba River 1A/2A/3A (2A),Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+3933,33,7,679,East Carteret,Beaufort,Mariners,2A,NCHSAA Coastal Plains 1A/2A (2A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3934,33,7,679,Lejeune,Camp Lejeune,Devil Pups,2A,NCHSAA Coastal Plains 1A/2A (2A),Cardinal,Gold,#A53130,#FFD700,TRUE
+3935,33,7,679,Pamlico County,Bayboro,Hurricanes,2A,NCHSAA Coastal Plains 1A/2A (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+3936,33,7,679,Southside,Chocowinity,Seahawks,2A,NCHSAA Coastal Plains 1A/2A (2A),Navy Blue,Teal,#002D62,#008C95,TRUE
+3937,33,7,680,Triangle Math and Science Academy,Apex,Tigers,2A,NCHSAA Diamond Nine 1A/2A/3A (2A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+3938,33,7,681,Bishop McGuinness,Kernersville,Villains,2A,NCHSAA Greater Triad 1A/2A (2A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+3939,33,7,681,South Stokes,Walnut Cove,Sauras,2A,NCHSAA Greater Triad 1A/2A (2A),Maroon,Gold,#800000,#FFD700,TRUE
+3940,33,7,682,Northampton County,Gaston,Jaguars,2A,NCHSAA Roanoke River 1A/2A (2A),Teal,White,#017F7E,#CBE5E5,TRUE
+3941,33,7,682,Northwest Halifax Collegiate and Technical Academy,Littleton,Vikings,2A,NCHSAA Roanoke River 1A/2A (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+3942,33,7,682,Warren County,Warrenton,Eagles,2A,NCHSAA Roanoke River 1A/2A (2A),Burgundy,Gray,#800020,#808080,TRUE
+3943,33,7,683,Cherokee,Cherokee,Braves,2A,NCHSAA Smoky Mountain 1A/2A (2A),Maroon,Gold,#800000,#FFD700,TRUE
+3944,33,7,683,Hayesville,Hayesville,Yellow Jackets,2A,NCHSAA Smoky Mountain 1A/2A (2A),Gold,Black,#FFD700,#000000,TRUE
+3945,33,7,683,Murphy,Murphy,Bulldogs,2A,NCHSAA Smoky Mountain 1A/2A (2A),Yellow,Black,#FFCD00,#000000,TRUE
+3946,33,7,683,Swain County,Bryson City,Maroon Devils,2A,NCHSAA Smoky Mountain 1A/2A (2A),Maroon,White,#800000,#FFFFFF,TRUE
+3947,33,7,684,Bertie,Windsor,Falcons,2A,NCHSAA Albemarle (AAC) 2A (2A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+3948,33,7,684,Camden County,Camden,Bruins,2A,NCHSAA Albemarle (AAC) 2A (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+3949,33,7,684,Gates County,Gatesville,Red Barons,2A,NCHSAA Albemarle (AAC) 2A (2A),Red,White,#C8102E,#FFFFFF,TRUE
+3950,33,7,684,Holmes,Edenton,Aces,2A,NCHSAA Albemarle (AAC) 2A (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3951,33,7,684,Manteo,Manteo,Redskins,2A,NCHSAA Albemarle (AAC) 2A (2A),Gold,Black,#FFD700,#000000,TRUE
+3952,33,7,684,Perquimans County,Hertford,Pirates,2A,NCHSAA Albemarle (AAC) 2A (2A),Yellow,Black,#FFCD00,#000000,TRUE
+3953,33,7,685,Bradford Preparatory,Charlotte,Bears,2A,NCHSAA Catawba Shores 2A/3A/4A (2A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+3954,33,7,685,Christ the King,Huntersville,Crusaders,2A,NCHSAA Catawba Shores 2A/3A/4A (2A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+3955,33,7,685,Community School of Davidson,Davidson,Spartans,2A,NCHSAA Catawba Shores 2A/3A/4A (2A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3956,33,7,685,Corvian Community,Charlotte,Cardinals,2A,NCHSAA Catawba Shores 2A/3A/4A (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3957,33,7,685,Langtree Charter Academy,Mooresville,Lions,2A,NCHSAA Catawba Shores 2A/3A/4A (2A),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+3958,33,7,686,Tarboro,Tarboro,Vikings,2A,NCHSAA Eastern Plains 2A/3A (2A),Purple,Yellow,#582C83,#FFCD00,TRUE
+3959,33,7,687,Alleghany,Sparta,Trojans,2A,NCHSAA Mountain Valley 2A/3A/4A (2A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3960,33,7,687,East Wilkes,Ronda,Cardinals,2A,NCHSAA Mountain Valley 2A/3A/4A (2A),Red,White,#C8102E,#FFFFFF,TRUE
+3961,33,7,687,Elkin,Elkin,Bucking Elks,2A,NCHSAA Mountain Valley 2A/3A/4A (2A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3962,33,7,687,Starmount,Boonville,Rams,2A,NCHSAA Mountain Valley 2A/3A/4A (2A),Navy Blue,Orange,#002D62,#F56600,TRUE
+3963,33,7,688,American Leadership Academy - Johnston,Clayton,Patriots,2A,NCHSAA Quad County 2A/3A/4A (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3964,33,7,689,Cherryville,Cherryville,Ironmen,2A,NCHSAA Southern Piedmont 2A/3A/4A (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+3965,33,7,689,Highland Tech,Gastonia,Rams,2A,NCHSAA Southern Piedmont 2A/3A/4A (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+3966,33,7,690,Rosewood,Goldsboro,Eagles,2A,NCHSAA Swine Valley 2A/3A (2A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+3967,33,7,691,Avery County,Newland,Vikings,2A,NCHSAA Western Highlands 2A/3A (2A),Red,Black,#C8102E,#000000,TRUE
+3968,33,7,691,Mitchell,Bakersville,Mountaineers,2A,NCHSAA Western Highlands 2A/3A (2A),Purple,White,#582C83,#FFFFFF,TRUE
+3969,33,7,692,Albemarle,Albemarle,Bulldogs,2A,NCHSAA Yadkin Valley 2A/3A (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+3970,33,7,692,North Rowan,Spencer,Cavaliers,2A,NCHSAA Yadkin Valley 2A/3A (2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+3971,33,7,692,South Stanly,Norwood,Bulls,2A,NCHSAA Yadkin Valley 2A/3A (2A),Red,Gray,#C8102E,#808080,TRUE
+3972,33,8,693,Bear Grass Charter,Williamston,Bears,1A,NCHSAA Atlantic 1A (1A),Midnight Blue,White,#191970,#FFFFFF,TRUE
+3973,33,8,693,Columbia,Columbia,Wildcats,1A,NCHSAA Atlantic 1A (1A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3974,33,8,693,Hobgood Charter,Hobgood,Raiders,1A,NCHSAA Atlantic 1A (1A),Orange,Navy Blue,#F56600,#002D62,TRUE
+3975,33,8,693,Mattamuskeet,Swan Quarter,Lakers,1A,NCHSAA Atlantic 1A (1A),Gold,Black,#FFD700,#000000,TRUE
+3976,33,8,694,East Columbus Junior-Senior,Lake Waccamaw,Gators,1A,NCHSAA Carolina 1A/2A (1A),Green,Orange,#00843D,#F56600,TRUE
+3977,33,8,695,Bonnie Cone Leadership Academy,Huntersville,Eagles,1A,NCHSAA Catawba River 1A/2A/3A (1A),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+3978,33,8,695,Thomas Jefferson Classical Academy,Mooresboro,Gryphons,1A,NCHSAA Catawba River 1A/2A/3A (1A),Burgundy,Gold,#800020,#FFD700,TRUE
+3979,33,8,696,Jones,Trenton,Trojans,1A,NCHSAA Coastal Plains 1A/2A (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3980,33,8,696,Northside,Pinetown,Panthers,1A,NCHSAA Coastal Plains 1A/2A (1A),Black,White,#000000,#FFFFFF,TRUE
+3981,33,8,697,North East Carolina Prep,Tarboro,Huskies,1A,NCHSAA Eastern Carolina 1A (1A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+3982,33,8,697,North Edgecombe,Tarboro,Warriors,1A,NCHSAA Eastern Carolina 1A (1A),Orange,Black,#F56600,#000000,TRUE
+3983,33,8,697,Rocky Mount Preparatory,Rocky Mount,Jaguars,1A,NCHSAA Eastern Carolina 1A (1A),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+3984,33,8,697,Sallie B Howard,Wilson,Eagles,1A,NCHSAA Eastern Carolina 1A (1A),Navy Blue,Red,#002D62,#C8102E,TRUE
+3985,33,8,697,Washington County,Plymouth,Panthers,1A,NCHSAA Eastern Carolina 1A (1A),Carolina Blue,White,#7BAFD4,#FFFFFF,TRUE
+3986,33,8,697,Wilson Preparatory Academy,Wilson,Tigers,1A,NCHSAA Eastern Carolina 1A (1A),Navy Blue,Orange,#002D62,#F56600,TRUE
+3987,33,8,698,Chatham Central,Bear Creek,Bears,1A,NCHSAA Greater Triad 1A/2A (1A),Red,White,#C8102E,#FFFFFF,TRUE
+3988,33,8,698,College Prep and Leadership Academy,Jamestown,Royals,1A,NCHSAA Greater Triad 1A/2A (1A),Orange,Navy Blue,#F56600,#002D62,TRUE
+3989,33,8,698,North Stokes,Danbury,Vikings,1A,NCHSAA Greater Triad 1A/2A (1A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+3990,33,8,698,South Davidson,Denton,Wildcats,1A,NCHSAA Greater Triad 1A/2A (1A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+3991,33,8,698,Winston-Salem Preparatory Academy,Winston-Salem,Phoenix,1A,NCHSAA Greater Triad 1A/2A (1A),Cardinal,Black,#9D2235,#000000,TRUE
+3992,33,8,699,KIPP Pride,Gaston,Pride,1A,NCHSAA Roanoke River 1A/2A (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+3993,33,8,699,Southeast Collegiate Prep Academy,Halifax,Trojans,1A,NCHSAA Roanoke River 1A/2A (1A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+3994,33,8,699,Weldon STEM,Weldon,Chargers,1A,NCHSAA Roanoke River 1A/2A (1A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+3995,33,8,700,Andrews,Andrews,Wildcats,1A,NCHSAA Smoky Mountain 1A/2A (1A),Red,Black,#C8102E,#000000,TRUE
+3996,33,8,700,Robbinsville,Robbinsville,Black Knights,1A,NCHSAA Smoky Mountain 1A/2A (1A),Black,White,#000000,#FFFFFF,TRUE
+3997,33,8,700,Rosman,Rosman,Tigers,1A,NCHSAA Smoky Mountain 1A/2A (1A),Orange,Black,#F56600,#000000,TRUE
+3998,33,9,701,North Raleigh Christian Academy,Raleigh,Knights,NCISAA-I,NCISAA Big East (NCISAA-I),Navy Blue,White,#002D62,#FFFFFF,TRUE
+3999,33,9,701,Ravenscroft,Raleigh,Ravens,NCISAA-I,NCISAA Big East (NCISAA-I),Hunter Green,Old Gold,#243424,#CFB53B,TRUE
+4000,33,9,702,Charlotte Christian,Charlotte,Knights,NCISAA-I,NCISAA Big South (NCISAA-I),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4001,33,9,702,Charlotte Country Day School,Charlotte,Buccaneers,NCISAA-I,NCISAA Big South (NCISAA-I),Dark Green,White,#006341,#FFFFFF,TRUE
+4002,33,9,702,Charlotte Latin,Charlotte,Hawks,NCISAA-I,NCISAA Big South (NCISAA-I),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4003,33,9,702,Providence Day,Charlotte,Chargers,NCISAA-I,NCISAA Big South (NCISAA-I),Navy Blue,Red,#002D62,#C8102E,TRUE
+4004,33,9,703,Cannon/Concord Academy,Concord,Cougars,NCISAA-I,NCISAA Western (NCISAA-I),Maroon,Gold,#800000,#FFD700,TRUE
+4005,33,9,703,Christ School,Arden,Greenies,NCISAA-I,NCISAA Western (NCISAA-I),Green,White,#228B22,#FFFFFF,TRUE
+4006,33,9,703,Metrolina Christian Academy,Indian Trail,Warriors,NCISAA-I,NCISAA Western (NCISAA-I),Scarlet,White,#FF0000,#FFFFFF,TRUE
+4007,33,10,704,Asheville School,Asheville,Blues,NCISAA-II,NCISAA Big 6 (NCISAA-II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4008,33,10,704,Covenant Day,Matthews,Lions,NCISAA-II,NCISAA Big 6 (NCISAA-II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4009,33,10,704,Hickory Grove Christian,Charlotte,Lions,NCISAA-II,NCISAA Big 6 (NCISAA-II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4010,33,10,704,High Point Christian Academy,High Point,Cougars,NCISAA-II,NCISAA Big 6 (NCISAA-II),Navy Blue,Hunter Green,#002D62,#154734,TRUE
+4011,33,10,704,SouthLake Christian Academy,Huntersville,Eagles,NCISAA-II,NCISAA Big 6 (NCISAA-II),Navy Blue,Maize,#002D62,#FFCB05,TRUE
+4012,33,10,705,Harrells Christian Academy,Harrells,Crusaders,NCISAA-II,NCISAA Big East (NCISAA-II),Kelly Green,Gold,#00843D,#FFD700,TRUE
+4013,33,10,705,Trinity Christian,Fayetteville,Crusaders,NCISAA-II,NCISAA Big East (NCISAA-II),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4014,33,10,706,Wayne Christian,Goldsboro,Eagles,NCISAA-II,NCISAA Freelance (NCISAA-II),Navy Blue,Red,#002D62,#C8102E,TRUE
+4015,33,10,707,GRACE Christian,Raleigh,Eagles,NCISAA-II,NCISAA North Carolina Independent (NCISAA-II),Navy Blue,Orange,#002D62,#F56600,TRUE
+4016,33,11,708,Ambassador Christian School,Huntersville,Lions,Independent-11-Man,Independent Independent (Independent-11-Man),Purple,White,#582C83,#FFFFFF,TRUE
+4017,33,11,708,Asheville Christian Academy,Swannanoa,Lions,Independent-11-Man,Independent Independent (Independent-11-Man),Navy Blue,Teal,#002D62,#008C95,TRUE
+4018,33,11,708,Cabarrus Stallions,Concord,Stallions,Independent-11-Man,Independent Independent (Independent-11-Man),Red,Black,#C8102E,#000000,TRUE
+4019,33,11,708,Mount Zion Christian Academy,Durham,Warriors,Independent-11-Man,Independent Independent (Independent-11-Man),Yellow,Maroon,#FFCD00,#800000,TRUE
+4020,33,11,709,North Wake Saints,Wake Forest,Saints,Independent-11-Man,Independent North Carolina Independent (Independent-11-Man),Scarlet,Black,#CC0022,#000000,TRUE
+4021,33,11,709,South Wake Christian Athletics,Cary,Lions,Independent-11-Man,Independent North Carolina Independent (Independent-11-Man),Purple,Vegas Gold,#582C83,#C5B358,TRUE

@@ -1,0 +1,321 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+10934,14,1,2468,Bowman Academy,Gary,Eagles,1A,IHSAA Sectional 41 (1A),Brown,Gray,#371009,#808080,TRUE
+10935,14,1,2468,Culver Community,Culver,Cavaliers,1A,IHSAA Sectional 41 (1A),Burnt Orange,Black,#9A4002,#000000,TRUE
+10936,14,1,2468,North Judson-San Pierre,North Judson,Blue Jays,1A,IHSAA Sectional 41 (1A),Gold,Royal Blue,#FFD700,#0000FF,TRUE
+10937,14,1,2468,North Newton,Morocco,Spartans,1A,IHSAA Sectional 41 (1A),Royal Blue,Orange,#000080,#FF7F00,TRUE
+10938,14,1,2468,South Central,Union Mills,Satellites,1A,IHSAA Sectional 41 (1A),Royal Blue,Scarlet,#000080,#FF0000,TRUE
+10939,14,1,2468,Triton,Bourbon,Trojans,1A,IHSAA Sectional 41 (1A),Navy Blue,Gold,#002366,#FFD700,TRUE
+10940,14,1,2468,West Central,Francesville,Trojans,1A,IHSAA Sectional 41 (1A),Red,Black,#C41E3A,#000000,TRUE
+10941,14,1,2468,Winamac,Winamac,Warriors,1A,IHSAA Sectional 41 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+10942,14,1,2469,Carroll,Flora,Cougars,1A,IHSAA Sectional 42 (1A),Navy Blue,White,#002366,#FFFFFF,TRUE
+10943,14,1,2469,Clinton Prairie,Frankfort,Gophers,1A,IHSAA Sectional 42 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10944,14,1,2469,Faith Christian,Lafayette,Eagles,1A,IHSAA Sectional 42 (1A),Silver,Burgundy,#A8AAAE,#5D002C,TRUE
+10945,14,1,2469,Frontier,Chalmers,Falcons,1A,IHSAA Sectional 42 (1A),Black,White,#0B0B0B,#F4F4F3,TRUE
+10946,14,1,2469,Lafayette Central Catholic,Lafayette,Knights,1A,IHSAA Sectional 42 (1A),Silver,Purple,#E4E4EB,#34327B,TRUE
+10947,14,1,2469,North White,Monon,Vikings,1A,IHSAA Sectional 42 (1A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10948,14,1,2469,South Newton,Kentland,Rebels,1A,IHSAA Sectional 42 (1A),Scarlet,Gray,#FF0000,#808080,TRUE
+10949,14,1,2469,Tri-County,Wolcott,Cavaliers,1A,IHSAA Sectional 42 (1A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10950,14,1,2470,Caston,Fulton,Comets,1A,IHSAA Sectional 43 (1A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10951,14,1,2470,Clinton Central,Michigantown,Bulldogs,1A,IHSAA Sectional 43 (1A),Green,White,#00824B,#FFFFFF,TRUE
+10952,14,1,2470,Madison-Grant,Fairmount,Argylls,1A,IHSAA Sectional 43 (1A),Gold,Black,#FFD700,#000000,TRUE
+10953,14,1,2470,North Miami,Denver,Warriors,1A,IHSAA Sectional 43 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10954,14,1,2470,Pioneer,Royal Center,Panthers,1A,IHSAA Sectional 43 (1A),Gold,Black,#FFD700,#000000,TRUE
+10955,14,1,2470,Sheridan,Sheridan,Blackhawks,1A,IHSAA Sectional 43 (1A),Red,Silver,#C6012D,#9B9C9B,TRUE
+10956,14,1,2470,Taylor,Kokomo,Titans,1A,IHSAA Sectional 43 (1A),Scarlet,Black,#CC0000,#000000,TRUE
+10957,14,1,2470,Tri-Central,Sharpsville,Trojans,1A,IHSAA Sectional 43 (1A),Navy Blue,Gold,#002366,#FFD700,TRUE
+10958,14,1,2471,Churubusco,Churubusco,Eagles,1A,IHSAA Sectional 44 (1A),Old Gold,Black,#CFB53B,#000000,TRUE
+10959,14,1,2471,Fort Wayne Blackhawk Christian,Fort Wayne,Braves,1A,IHSAA Sectional 44 (1A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10960,14,1,2471,Fremont,Fremont,Eagles,1A,IHSAA Sectional 44 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10961,14,1,2471,Northfield,Wabash,Norse,1A,IHSAA Sectional 44 (1A),Navy Blue,Gray,#002366,#808080,TRUE
+10962,14,1,2471,South Adams,Berne,Starfires,1A,IHSAA Sectional 44 (1A),Gold,Black,#FFD700,#000000,TRUE
+10963,14,1,2471,Southern Wells,Poneto,Raiders,1A,IHSAA Sectional 44 (1A),Royal Blue,White,#0101FB,#F4F4F3,TRUE
+10964,14,1,2471,Southwood,Wabash,Knights,1A,IHSAA Sectional 44 (1A),Cardinal,Royal Blue,#A53130,#000080,TRUE
+10965,14,1,2471,Whitko,South Whitley,Wildcats,1A,IHSAA Sectional 44 (1A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10966,14,1,2472,Cambridge City Lincoln,Cambridge City,Golden Eagles,1A,IHSAA Sectional 45 (1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+10967,14,1,2472,Knightstown,Knightstown,Panthers,1A,IHSAA Sectional 45 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10968,14,1,2472,Monroe Central,Parker City,Golden Bears,1A,IHSAA Sectional 45 (1A),Crimson,Gold,#A52A2A,#FFD700,TRUE
+10969,14,1,2472,Tindley,Indianapolis,Tigers,1A,IHSAA Sectional 45 (1A),Red,White,#DC143C,#FFFFFF,TRUE
+10970,14,1,2472,Tri,Straughn,Titans,1A,IHSAA Sectional 45 (1A),Scarlet,Black,#CC0000,#000000,TRUE
+10971,14,1,2472,Union City,Union City,Indians,1A,IHSAA Sectional 45 (1A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10972,14,1,2472,Wes-Del,Gaston,Warriors,1A,IHSAA Sectional 45 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+10973,14,1,2473,Edinburgh,Edinburgh,Lancers,1A,IHSAA Sectional 46 (1A),Silver,Gray,#ABABAB,#838383,TRUE
+10974,14,1,2473,Greenwood Christian Academy,Greenwood,Cougars,1A,IHSAA Sectional 46 (1A),Hunter Green,Tan,#243424,#A08B60,TRUE
+10975,14,1,2473,Milan,Milan,Indians,1A,IHSAA Sectional 46 (1A),Gold,Black,#FFD700,#000000,TRUE
+10976,14,1,2473,North Decatur,Greensburg,Chargers,1A,IHSAA Sectional 46 (1A),Royal Blue,Black,#010080,#000000,TRUE
+10977,14,1,2473,South Decatur,Greensburg,Cougars,1A,IHSAA Sectional 46 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+10978,14,1,2473,Trinity Lutheran,Seymour,Cougars,1A,IHSAA Sectional 46 (1A),Royal Blue,Gold,#000080,#FFD700,TRUE
+10979,14,1,2473,Union County,Liberty,Patriots,1A,IHSAA Sectional 46 (1A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10980,14,1,2474,Attica,Attica,Red Ramblers,1A,IHSAA Sectional 47 (1A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+10981,14,1,2474,Cloverdale,Cloverdale,Clovers,1A,IHSAA Sectional 47 (1A),Green,White,#4CBB17,#FFFFFF,TRUE
+10982,14,1,2474,Covington,Covington,Trojans,1A,IHSAA Sectional 47 (1A),Tan,Black,#A08B60,#000000,TRUE
+10983,14,1,2474,Fountain Central,Veedersburg,Mustangs,1A,IHSAA Sectional 47 (1A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+10984,14,1,2474,North Central,Farmersburg,Thunderbirds,1A,IHSAA Sectional 47 (1A),Green,White,#4CBB17,#FFFFFF,TRUE
+10985,14,1,2474,North Vermillion,Cayuga,Falcons,1A,IHSAA Sectional 47 (1A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+10986,14,1,2474,Parke Heritage,Rockville,Wolves,1A,IHSAA Sectional 47 (1A),Silver,Black,#ACB5BA,#0B0B0C,TRUE
+10987,14,1,2474,Riverton Parke,Montezuma,Panthers,1A,IHSAA Sectional 47 (1A),Brown,Royal Blue,#371009,#000080,TRUE
+10988,14,1,2475,Crawford County,Marengo,Wolfpack,1A,IHSAA Sectional 48 (1A),Burnt Orange,Crimson,#9A4002,#A52A2A,TRUE
+10989,14,1,2475,Forest Park,Ferdinand,Rangers,1A,IHSAA Sectional 48 (1A),Green,Gold,#228B22,#FFD700,TRUE
+10990,14,1,2475,Henryville,Henryville,Hornets,1A,IHSAA Sectional 48 (1A),Gold,Black,#FFD700,#000000,TRUE
+10991,14,1,2475,North Daviess,Elnora,Cougars,1A,IHSAA Sectional 48 (1A),Orange,Black,#FF7F00,#000000,TRUE
+10992,14,1,2475,North Knox,Bicknell,Warriors,1A,IHSAA Sectional 48 (1A),Scarlet,Black,#FF0000,#000000,TRUE
+10993,14,1,2475,Springs Valley,French Lick,Sparkplugs,1A,IHSAA Sectional 48 (1A),Crimson,Gold,#A52A2A,#FFD700,TRUE
+10994,14,1,2475,Tecumseh,Lynnville,Braves,1A,IHSAA Sectional 48 (1A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10995,14,1,2475,West Washington,Campbellsburg,Senators,1A,IHSAA Sectional 48 (1A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+10996,14,2,2484,Eastern,Pekin,Musketeers,2A,IHSAA Sectional 39 (2A),Purple,Gold,#800080,#FFD700,TRUE
+10997,14,2,2480,Eastern,Greentown,Comets,2A,IHSAA Sectional 35 (2A),Green,Gold,#008000,#FFD700,TRUE
+10998,14,2,2478,Boone Grove,Valparaiso,Wolves,2A,IHSAA Sectional 33 (2A),Navy Blue,White,#002366,#FFFFFF,TRUE
+10999,14,2,2478,Knox,Knox,Redskins,2A,IHSAA Sectional 33 (2A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11000,14,2,2478,Lake Station Edison,Lake Station,Fighting Eagles,2A,IHSAA Sectional 33 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11001,14,2,2478,LaVille,Lakeville,Lancers,2A,IHSAA Sectional 33 (2A),Navy Blue,Navy Blue,#0B3A7A,#051D40,TRUE
+11002,14,2,2478,Rensselaer Central,Rensselaer,Bombers,2A,IHSAA Sectional 33 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11003,14,2,2478,Wheeler,Valparaiso,Bearcats,2A,IHSAA Sectional 33 (2A),Green,Orange,#008000,#FF7F00,TRUE
+11004,14,2,2478,Whiting,Whiting,Oilers,2A,IHSAA Sectional 33 (2A),Green,White,#008000,#FFFFFF,TRUE
+11005,14,2,2479,Bremen,Bremen,Lions,2A,IHSAA Sectional 34 (2A),Green,White,#4CBB17,#FFFFFF,TRUE
+11006,14,2,2479,Central Noble,Albion,Cougars,2A,IHSAA Sectional 34 (2A),Burgundy,Silver,#661F2A,#EAE5E6,TRUE
+11007,14,2,2479,Eastside,Butler,Blazers,2A,IHSAA Sectional 34 (2A),Green,White,#008000,#FFFFFF,TRUE
+11008,14,2,2479,Lakeland,LaGrange,Lakers,2A,IHSAA Sectional 34 (2A),Carolina Blue,Cardinal,#75B2DD,#A53130,TRUE
+11009,14,2,2479,Manchester,North Manchester,Squires,2A,IHSAA Sectional 34 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11010,14,2,2479,Prairie Heights,LaGrange,Panthers,2A,IHSAA Sectional 34 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11011,14,2,2479,Rochester,Rochester,Zebras,2A,IHSAA Sectional 34 (2A),Old Gold,Black,#CFB53B,#000000,TRUE
+11012,14,2,2479,Wabash,Wabash,Apaches,2A,IHSAA Sectional 34 (2A),Orange,Black,#FF7F00,#000000,TRUE
+11013,14,2,2480,Delphi Community,Delphi,Oracles,2A,IHSAA Sectional 35 (2A),Old Gold,Black,#CFB53B,#000000,TRUE
+11014,14,2,2480,Elwood,Elwood,Panthers,2A,IHSAA Sectional 35 (2A),Scarlet,Navy Blue,#FF0000,#002366,TRUE
+11015,14,2,2480,Lewis Cass,Walton,Kings,2A,IHSAA Sectional 35 (2A),Scarlet,Navy Blue,#CC0022,#022C66,TRUE
+11016,14,2,2480,Oak Hill,Converse,Golden Eagles,2A,IHSAA Sectional 35 (2A),Royal Blue,Tan,#000080,#A08B60,TRUE
+11017,14,2,2480,Peru,Peru,Tigers,2A,IHSAA Sectional 35 (2A),Old Gold,Black,#CFB53B,#000000,TRUE
+11018,14,2,2480,Seeger,West Lebanon,Patriots,2A,IHSAA Sectional 35 (2A),Cardinal,Royal Blue,#A53130,#000080,TRUE
+11019,14,2,2480,Tipton,Tipton,Blue Devils,2A,IHSAA Sectional 35 (2A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11020,14,2,2481,Alexandria-Monroe,Alexandria,Tigers,2A,IHSAA Sectional 36 (2A),Red,Gold,#C41E3A,#FFD700,TRUE
+11021,14,2,2481,Blackford,Hartford City,Bruins,2A,IHSAA Sectional 36 (2A),Scarlet,Black,#CC0022,#222222,TRUE
+11022,14,2,2481,Frankton,Frankton,Eagles,2A,IHSAA Sectional 36 (2A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+11023,14,2,2481,Hagerstown,Hagerstown,Tigers,2A,IHSAA Sectional 36 (2A),Purple,Gold,#800080,#FFD700,TRUE
+11024,14,2,2481,Lapel,Lapel,Bulldogs,2A,IHSAA Sectional 36 (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+11025,14,2,2481,Northeastern,Fountain City,Knights,2A,IHSAA Sectional 36 (2A),Green,Gold,#228B22,#FFD700,TRUE
+11026,14,2,2481,Shenandoah,Middletown,Raiders,2A,IHSAA Sectional 36 (2A),Navy Blue,Gold,#022C66,#FFD700,TRUE
+11027,14,2,2481,Winchester Community,Winchester,Golden Falcons,2A,IHSAA Sectional 36 (2A),Old Gold,Black,#CFB53B,#000000,TRUE
+11028,14,2,2482,Christel House,Indianapolis,Redskins,2A,IHSAA Sectional 37 (2A),Navy Blue,Scarlet,#002143,#ED1C24,TRUE
+11029,14,2,2482,Covenant Christian,Indianapolis,Warriors,2A,IHSAA Sectional 37 (2A),Hunter Green,Maroon,#243424,#800000,TRUE
+11030,14,2,2482,Eastern Hancock,Charlottesville,Royals,2A,IHSAA Sectional 37 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11031,14,2,2482,Indianapolis Cardinal Ritter,Indianapolis,Raiders,2A,IHSAA Sectional 37 (2A),Crimson,Black,#AB192E,#040101,TRUE
+11032,14,2,2482,Indianapolis Lutheran,Indianapolis,Saints,2A,IHSAA Sectional 37 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+11033,14,2,2482,Indianapolis Scecina Memorial,Indianapolis,Crusaders,2A,IHSAA Sectional 37 (2A),Red,Gold,#C41E3A,#FFD700,TRUE
+11034,14,2,2482,Park Tudor,Indianapolis,Panthers,2A,IHSAA Sectional 37 (2A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+11035,14,2,2482,Triton Central,Fairland,Tigers,2A,IHSAA Sectional 37 (2A),Green,White,#4CBB17,#FFFFFF,TRUE
+11036,14,2,2483,Cascade,Clayton,Cadets,2A,IHSAA Sectional 38 (2A),Carolina Blue,Black,#75B2DD,#000000,TRUE
+11037,14,2,2483,Greencastle,Greencastle,Tiger Cubs,2A,IHSAA Sectional 38 (2A),Purple,Gray,#800080,#808080,TRUE
+11038,14,2,2483,Monrovia,Monrovia,Bulldogs,2A,IHSAA Sectional 38 (2A),Green,White,#008000,#FFFFFF,TRUE
+11039,14,2,2483,North Putnam,Roachdale,Cougars,2A,IHSAA Sectional 38 (2A),Orange,Royal Blue,#FF7F00,#000080,TRUE
+11040,14,2,2483,South Putnam,Greencastle,Eagles,2A,IHSAA Sectional 38 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+11041,14,2,2483,South Vermillion,Clinton,Wildcats,2A,IHSAA Sectional 38 (2A),Old Gold,Black,#CFB53B,#000000,TRUE
+11042,14,2,2483,Southmont,Crawfordsville,Mounties,2A,IHSAA Sectional 38 (2A),Cardinal,Gray,#A53130,#808080,TRUE
+11043,14,2,2483,West Vigo,West Terre Haute,Vikings,2A,IHSAA Sectional 38 (2A),Gold,Black,#F9ED32,#131313,TRUE
+11044,14,2,2484,Brown County,Nashville,Eagles,2A,IHSAA Sectional 39 (2A),Navy Blue,Gold,#002366,#FFDF00,TRUE
+11045,14,2,2484,Brownstown Central,Brownstown,Braves/Lady,2A,IHSAA Sectional 39 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11046,14,2,2484,Clarksville,Clarksville,Generals,2A,IHSAA Sectional 39 (2A),Athletic Gold,White,#F7B219,#FFFFFF,TRUE
+11047,14,2,2484,Mitchell,Mitchell,Bluejackets,2A,IHSAA Sectional 39 (2A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11048,14,2,2484,Providence,Clarksville,Pioneers,2A,IHSAA Sectional 39 (2A),Purple,Tan,#000154,#EEDD9C,TRUE
+11049,14,2,2484,Salem,Salem,Lions,2A,IHSAA Sectional 39 (2A),Old Gold,Black,#CFB53B,#000000,TRUE
+11050,14,2,2484,Switzerland County,Vevay,Golden Arrows,2A,IHSAA Sectional 39 (2A),Purple,Tan,#800080,#A08B60,TRUE
+11051,14,2,2485,Eastern Greene,Bloomfield,Thunderbirds,2A,IHSAA Sectional 40 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11052,14,2,2485,Linton-Stockton,Linton,Miners,2A,IHSAA Sectional 40 (2A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11053,14,2,2485,North Posey,Poseyville,Vikings,2A,IHSAA Sectional 40 (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11054,14,2,2485,Paoli,Paoli,Rams,2A,IHSAA Sectional 40 (2A),Purple,Gold,#800080,#FFD700,TRUE
+11055,14,2,2485,Perry Central,Leopold,Commodores,2A,IHSAA Sectional 40 (2A),Green,White,#4CBB17,#FFFFFF,TRUE
+11056,14,2,2485,Pike Central,Petersburg,Chargers,2A,IHSAA Sectional 40 (2A),Brown,Gold,#371009,#FFD700,TRUE
+11057,14,2,2485,South Spencer,Rockport,Rebels,2A,IHSAA Sectional 40 (2A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11058,14,2,2485,Tell City,Tell City,Marksmen,2A,IHSAA Sectional 40 (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11059,14,3,2493,Indianapolis Washington,Indianapolis,Continentals,3A,IHSAA Sectional 29 (3A),Purple,White,#800080,#FFFFFF,TRUE
+11060,14,3,2493,Purdue Polytechnic,Indianapolis,Techies,3A,IHSAA Sectional 29 (3A),Gray,Red,#546376,#D42741,TRUE
+11061,14,3,2494,Rushville,Rushville,Lions,3A,IHSAA Sectional 30 (3A),Scarlet,Black,#FF0000,#000000,TRUE
+11062,14,7,2525,Calumet Christian,Griffith,Patriots,Independent,Independent Independent (Independent),Royal Blue,White,#000080,#FFFFFF,TRUE
+11063,14,3,2489,Andrean,Merrillville,59ers,3A,IHSAA Sectional 25 (3A),Scarlet,Gold,#FF0000,#FFD700,TRUE
+11064,14,3,2489,Benton Central,Oxford,Bison,3A,IHSAA Sectional 25 (3A),Forest Green,Athletic Gold,#024B22,#EBB01D,TRUE
+11065,14,3,2489,Griffith,Griffith,Panthers,3A,IHSAA Sectional 25 (3A),Gold,Black,#FFD700,#000000,TRUE
+11066,14,3,2489,Hammond Bishop Noll,Hammond,Warriors,3A,IHSAA Sectional 25 (3A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11067,14,3,2489,River Forest,Hobart,Ingots,3A,IHSAA Sectional 25 (3A),Red,Gold,#C41E3A,#FFD700,TRUE
+11068,14,3,2489,Twin Lakes,Monticello,Indians,3A,IHSAA Sectional 25 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11069,14,3,2490,Angola,Angola,Hornets,3A,IHSAA Sectional 26 (3A),Royal Blue,Athletic Gold,#754ACC,#F5B612,TRUE
+11070,14,3,2490,Fairfield,Goshen,Falcons,3A,IHSAA Sectional 26 (3A),Navy Blue,Copper,#022C66,#C8880A,TRUE
+11071,14,3,2490,Glenn,Walkerton,Falcons,3A,IHSAA Sectional 26 (3A),Scarlet,Black,#FF0000,#000000,TRUE
+11072,14,3,2490,Jimtown,Elkhart,Jimmies,3A,IHSAA Sectional 26 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+11073,14,3,2490,Mishawaka Marian,Mishawaka,Knights,3A,IHSAA Sectional 26 (3A),Navy Blue,White,#005CAB,#DEEBF5,TRUE
+11074,14,3,2490,South Bend Washington,South Bend,Panthers,3A,IHSAA Sectional 26 (3A),Forest Green,White,#22552A,#F4F4F4,TRUE
+11075,14,3,2490,Tippecanoe Valley,Akron,Vikings,3A,IHSAA Sectional 26 (3A),Green,Gold,#008000,#FFD700,TRUE
+11076,14,3,2490,West Noble,Ligonier,Chargers,3A,IHSAA Sectional 26 (3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11077,14,3,2491,Adams Central,Monroe,Jets,3A,IHSAA Sectional 27 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11078,14,3,2491,Bellmont,Decatur,Braves,3A,IHSAA Sectional 27 (3A),Red,Royal Blue,#DC143C,#000080,TRUE
+11079,14,3,2491,Bluffton,Bluffton,Tigers,3A,IHSAA Sectional 27 (3A),Scarlet,Black,#FF0000,#000000,TRUE
+11080,14,3,2491,Fort Wayne Concordia Lutheran,Fort Wayne,Cadets,3A,IHSAA Sectional 27 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+11081,14,3,2491,Garrett,Garrett,Railroaders,3A,IHSAA Sectional 27 (3A),Maroon,Royal Blue,#800000,#0000FF,TRUE
+11082,14,3,2491,Heritage,Monroeville,Patriots,3A,IHSAA Sectional 27 (3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11083,14,3,2491,Norwell,Ossian,Knights,3A,IHSAA Sectional 27 (3A),Royal Blue,Gold,#000080,#FFD700,TRUE
+11084,14,3,2491,Woodlan,Woodburn,Warriors,3A,IHSAA Sectional 27 (3A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11085,14,3,2492,Eastbrook,Marion,Panthers,3A,IHSAA Sectional 28 (3A),Scarlet,Black,#FF0000,#000000,TRUE
+11086,14,3,2492,Hamilton Heights,Arcadia,Huskies,3A,IHSAA Sectional 28 (3A),Orange,Crimson,#FF7F00,#A52A2A,TRUE
+11087,14,3,2492,Maconaquah,Bunker Hill,Braves,3A,IHSAA Sectional 28 (3A),Scarlet,Carolina Blue,#FF0000,#75B2DD,TRUE
+11088,14,3,2492,Mississinewa,Gas City,Indians,3A,IHSAA Sectional 28 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11089,14,3,2492,Northwestern,Kokomo,Tigers,3A,IHSAA Sectional 28 (3A),Purple,White,#800080,#FFFFFF,TRUE
+11090,14,3,2492,West Lafayette,West Lafayette,Red Devils,3A,IHSAA Sectional 28 (3A),Cardinal,Gray,#A53130,#808080,TRUE
+11091,14,3,2492,Western,Russiaville,Panthers,3A,IHSAA Sectional 28 (3A),Black,White,#000000,#FFFFFF,TRUE
+11092,14,3,2493,Crawfordsville,Crawfordsville,Athenians,3A,IHSAA Sectional 29 (3A),Navy Blue,Gold,#002366,#FFDF00,TRUE
+11093,14,3,2493,Heritage Christian,Indianapolis,Defenders,3A,IHSAA Sectional 29 (3A),Royal Blue,Silver,#000080,#C0C0C0,TRUE
+11094,14,3,2493,North Montgomery,Crawfordsville,Chargers,3A,IHSAA Sectional 29 (3A),Scarlet,Navy Blue,#EE453C,#131447,TRUE
+11095,14,3,2493,Speedway,Speedway,Sparkplugs,3A,IHSAA Sectional 29 (3A),Scarlet,Gray,#FF0000,#808080,TRUE
+11096,14,3,2493,Tri-West Hendricks,Lizton,Bruins,3A,IHSAA Sectional 29 (3A),Royal Blue,Tan,#000080,#A08B60,TRUE
+11097,14,3,2493,Western Boone,Thorntown,Stars,3A,IHSAA Sectional 29 (3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11098,14,3,2494,Batesville,Batesville,Bulldogs,3A,IHSAA Sectional 30 (3A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11099,14,3,2494,Centerville,Centerville,Bulldogs,3A,IHSAA Sectional 30 (3A),Navy Blue,White,#002366,#FFFFFF,TRUE
+11100,14,3,2494,Franklin County,Brookville,Wildcats,3A,IHSAA Sectional 30 (3A),Royal Blue,White,#183F9A,#FFFFFF,TRUE
+11101,14,3,2494,Greensburg,Greensburg,Pirates,3A,IHSAA Sectional 30 (3A),Navy Blue,Black,#336699,#000000,TRUE
+11102,14,3,2494,Lawrenceburg,Lawrenceburg,Tigers,3A,IHSAA Sectional 30 (3A),Orange,Black,#FF7F00,#000000,TRUE
+11103,14,3,2494,New Castle,New Castle,Trojans,3A,IHSAA Sectional 30 (3A),Green,White,#008000,#FFFFFF,TRUE
+11104,14,3,2494,South Dearborn,Aurora,Knights,3A,IHSAA Sectional 30 (3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11105,14,3,2495,Edgewood,Ellettsville,Mustangs,3A,IHSAA Sectional 31 (3A),Scarlet,Black,#FF0000,#000000,TRUE
+11106,14,3,2495,Indian Creek,Trafalgar,Braves,3A,IHSAA Sectional 31 (3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11107,14,3,2495,Owen Valley,Spencer,Patriots,3A,IHSAA Sectional 31 (3A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11108,14,3,2495,Scottsburg,Scottsburg,Warriors,3A,IHSAA Sectional 31 (3A),Athletic Gold,Purple,#FEBF0F,#3A1155,TRUE
+11109,14,3,2495,Sullivan,Sullivan,Crusaders,3A,IHSAA Sectional 31 (3A),Royal Blue,Vegas Gold,#000080,#EAC469,TRUE
+11110,14,3,2495,Vincennes Lincoln,Vincennes,Alices,3A,IHSAA Sectional 31 (3A),Green,White,#008000,#FFFFFF,TRUE
+11111,14,3,2495,Washington,Washington,Hatchets,3A,IHSAA Sectional 31 (3A),Old Gold,Black,#CFB53B,#000000,TRUE
+11112,14,3,2496,Corydon Central,Corydon,Panthers,3A,IHSAA Sectional 32 (3A),Old Gold,Black,#CFB53B,#000000,TRUE
+11113,14,3,2496,Evansville Mater Dei,Evansville,Wildcats,3A,IHSAA Sectional 32 (3A),Scarlet,Gold,#FF0000,#FFD700,TRUE
+11114,14,3,2496,Gibson Southern,Fort Branch,Titans,3A,IHSAA Sectional 32 (3A),Maroon,Gold,#800000,#FFD700,TRUE
+11115,14,5,2511,Mt. Vernon,Fortville,Marauders,5A,IHSAA Sectional 13 (5A),Vegas Gold,Black,#B09A57,#000000,TRUE
+11116,14,3,2496,Mt. Vernon,Mt Vernon,Wildcats,3A,IHSAA Sectional 32 (3A),Maroon,Gray,#800000,#808080,TRUE
+11117,14,3,2496,North Harrison,Ramsey,Cougars/Ladycat,3A,IHSAA Sectional 32 (3A),Navy Blue,White,#002366,#FFFFFF,TRUE
+11118,14,3,2496,Princeton,Princeton,Tigers,3A,IHSAA Sectional 32 (3A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+11119,14,3,2496,Southridge,Huntingburg,Raiders,3A,IHSAA Sectional 32 (3A),Scarlet,Black,#FF0000,#000000,TRUE
+11120,14,3,2496,Evansville Memorial,Evansville,Tigers,3A,IHSAA Sectional 32 (3A),Navy Blue,White,#002366,#FFFFFF,TRUE
+11121,14,4,2505,Madison,Madison,Cubs,4A,IHSAA Sectional 23 (4A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+11122,14,4,2499,East Chicago Central,East Chicago,Cardinals,4A,IHSAA Sectional 17 (4A),Red,Royal Blue,#C41E3A,#000080,TRUE
+11123,14,4,2499,Gary West Side,Gary,Cougars,4A,IHSAA Sectional 17 (4A),Orange,Royal Blue,#FF7F00,#0000FF,TRUE
+11124,14,4,2499,Hammond Morton,Hammond,Governors,4A,IHSAA Sectional 17 (4A),Cardinal,Gray,#A53130,#808080,TRUE
+11125,14,4,2499,Hanover Central,Cedar Lake,Wildcats,4A,IHSAA Sectional 17 (4A),Carolina Blue,Navy Blue,#4D7FA7,#151B45,TRUE
+11126,14,4,2499,Highland,Highland,Trojans,4A,IHSAA Sectional 17 (4A),Navy Blue,Yellow,#0A4076,#F7C826,TRUE
+11127,14,4,2499,Hobart,Hobart,Brickies,4A,IHSAA Sectional 17 (4A),Purple,Gold,#800080,#FFD700,TRUE
+11128,14,4,2499,Kankakee Valley,Wheatfield,Kougars,4A,IHSAA Sectional 17 (4A),Scarlet,White,#DC1114,#FFFFFF,TRUE
+11129,14,4,2499,Lowell,Lowell,Red Devils,4A,IHSAA Sectional 17 (4A),Red,Black,#C41E3A,#000000,TRUE
+11130,14,4,2500,Culver Academies,Culver,Eagles,4A,IHSAA Sectional 18 (4A),Maroon,White,#8F0018,#FFFFFF,TRUE
+11131,14,4,2500,Mishawaka,Mishawaka,Cavemen,4A,IHSAA Sectional 18 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+11132,14,4,2500,New Prairie,New Carlisle,Cougars,4A,IHSAA Sectional 18 (4A),Royal Blue,Old Gold,#000080,#CFB53B,TRUE
+11133,14,4,2500,Northridge,Middlebury,Raiders,4A,IHSAA Sectional 18 (4A),Vegas Gold,White,#FDEA92,#FDFEF6,TRUE
+11134,14,4,2500,NorthWood,Nappanee,Panthers,4A,IHSAA Sectional 18 (4A),Scarlet,Black,#FF0000,#000000,TRUE
+11135,14,4,2500,Plymouth,Plymouth,Pilgrims,4A,IHSAA Sectional 18 (4A),Black,Silver,#1E1E1E,#9D9D9D,TRUE
+11136,14,4,2500,South Bend Riley,South Bend,Wildcats,4A,IHSAA Sectional 18 (4A),Royal Blue,Athletic Gold,#02157A,#E2B305,TRUE
+11137,14,4,2500,South Bend Saint Joseph,South Bend,Indians,4A,IHSAA Sectional 18 (4A),Gray,Red,#546376,#D42741,TRUE
+11138,14,4,2501,Columbia City,Columbia City,Eagles,4A,IHSAA Sectional 19 (4A),Maroon,Tan,#800000,#A08B60,TRUE
+11139,14,4,2501,DeKalb,Waterloo,Barons,4A,IHSAA Sectional 19 (4A),Scarlet,Black,#FF0000,#000000,TRUE
+11140,14,4,2501,East Noble,Kendallville,Knights,4A,IHSAA Sectional 19 (4A),Navy Blue,Gold,#002366,#FFD700,TRUE
+11141,14,4,2501,Fort Wayne Bishop Dwenger,Fort Wayne,Saints,4A,IHSAA Sectional 19 (4A),Old Gold,White,#CFB53B,#FFFFFF,TRUE
+11142,14,4,2501,Fort Wayne North Side,Fort Wayne,Legends,4A,IHSAA Sectional 19 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+11143,14,4,2501,Leo,Leo,Lions,4A,IHSAA Sectional 19 (4A),Purple,White,#800080,#FFFFFF,TRUE
+11144,14,4,2501,New Haven,New Haven,Bulldogs,4A,IHSAA Sectional 19 (4A),Gold,Purple,#FFD700,#800080,TRUE
+11145,14,4,2501,Wawasee,Syracuse,Warriors,4A,IHSAA Sectional 19 (4A),Vegas Gold,Vegas Gold,#A48C33,#D4B55A,TRUE
+11146,14,4,2502,Delta,Muncie,Eagles,4A,IHSAA Sectional 20 (4A),Royal Blue,Gold,#000080,#FFD700,TRUE
+11147,14,4,2502,Fort Wayne Bishop Luers,Fort Wayne,Knights,4A,IHSAA Sectional 20 (4A),Scarlet,Black,#FF0000,#000000,TRUE
+11148,14,4,2502,Jay County,Portland,Patriots,4A,IHSAA Sectional 20 (4A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11149,14,4,2502,Kokomo,Kokomo,Wildkats,4A,IHSAA Sectional 20 (4A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11150,14,4,2502,Logansport,Logansport,Berries,4A,IHSAA Sectional 20 (4A),Scarlet,Black,#FF0000,#000000,TRUE
+11151,14,4,2502,Marion,Marion,Giants,4A,IHSAA Sectional 20 (4A),Purple,Gold,#800080,#FFD700,TRUE
+11152,14,4,2502,Muncie Central,Muncie,Bearcats,4A,IHSAA Sectional 20 (4A),Purple,White,#800080,#FFFFFF,TRUE
+11153,14,4,2502,Yorktown,Yorktown,Tigers,4A,IHSAA Sectional 20 (4A),Green,White,#4CBB17,#FFFFFF,TRUE
+11154,14,4,2503,Brebeuf Jesuit Preparatory,Indianapolis,Braves,4A,IHSAA Sectional 21 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+11155,14,4,2503,Danville,Danville,Warriors,4A,IHSAA Sectional 21 (4A),Maroon,Black,#970000,#000000,TRUE
+11156,14,4,2503,Frankfort,Frankfort,Hot Dogs,4A,IHSAA Sectional 21 (4A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11157,14,4,2503,Guerin Catholic,Noblesville,Golden Eagles,4A,IHSAA Sectional 21 (4A),Purple,Gold,#800080,#FFD700,TRUE
+11158,14,4,2503,Indianapolis Bishop Chatard,Indianapolis,Trojans,4A,IHSAA Sectional 21 (4A),Navy Blue,White,#002366,#FFFFFF,TRUE
+11159,14,4,2503,Indianapolis Shortridge,Indianapolis,Blue Devils,4A,IHSAA Sectional 21 (4A),Navy Blue,White,#002366,#FFFFFF,TRUE
+11160,14,4,2503,Lebanon,Lebanon,Tigers,4A,IHSAA Sectional 21 (4A),Tan,Black,#B5A66B,#000000,TRUE
+11161,14,4,2503,Northview,Brazil,Knights,4A,IHSAA Sectional 21 (4A),Maroon,Black,#800000,#000000,TRUE
+11162,14,4,2504,Beech Grove,Beech Grove,Hornets,4A,IHSAA Sectional 22 (4A),Orange,Black,#FF7F00,#000000,TRUE
+11163,14,4,2504,Connersville,Connersville,Spartans,4A,IHSAA Sectional 22 (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11164,14,4,2504,Greenwood,Greenwood,Woodmen,4A,IHSAA Sectional 22 (4A),Forest Green,Gold,#006341,#FFD700,TRUE
+11165,14,4,2504,Indianapolis Crispus Attucks,Indianapolis,Tigers,4A,IHSAA Sectional 22 (4A),Green,Gold,#008000,#FFD700,TRUE
+11166,14,4,2504,Martinsville,Martinsville,Artesians,4A,IHSAA Sectional 22 (4A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11167,14,4,2504,Mooresville,Mooresville,Pioneers,4A,IHSAA Sectional 22 (4A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11168,14,4,2504,Richmond,Richmond,Red Devils,4A,IHSAA Sectional 22 (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11169,14,4,2504,Roncalli,Indianapolis,Royals,4A,IHSAA Sectional 22 (4A),Red,Navy Blue,#C8102E,#002D62,TRUE
+11170,14,4,2505,Charlestown,Charlestown,Pirates,4A,IHSAA Sectional 23 (4A),Navy Blue,White,#002366,#FFFFFF,TRUE
+11171,14,4,2505,Columbus East,Columbus,Olympians,4A,IHSAA Sectional 23 (4A),Crimson,Orange,#A52A2A,#FF7F00,TRUE
+11172,14,4,2505,East Central,St. Leon,Trojans,4A,IHSAA Sectional 23 (4A),Red,Black,#C8102E,#000000,TRUE
+11173,14,4,2505,Jennings County,North Vernon,Panthers,4A,IHSAA Sectional 23 (4A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11174,14,4,2505,Shelbyville,Shelbyville,Golden Bears,4A,IHSAA Sectional 23 (4A),Old Gold,Black,#CFB53B,#000000,TRUE
+11175,14,4,2505,Silver Creek,Sellersburg,Dragons,4A,IHSAA Sectional 23 (4A),Royal Blue,Orange,#05297B,#D84B0B,TRUE
+11176,14,4,2506,Bedford North Lawrence,Bedford,Stars,4A,IHSAA Sectional 24 (4A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11177,14,4,2506,Boonville,Boonville,Pioneers,4A,IHSAA Sectional 24 (4A),Tan,Black,#A08B60,#000000,TRUE
+11178,14,4,2506,Evansville Bosse,Evansville,Bulldogs,4A,IHSAA Sectional 24 (4A),Cardinal,Gray,#A53130,#808080,TRUE
+11179,14,4,2506,Evansville Central,Evansville,Bears,4A,IHSAA Sectional 24 (4A),Crimson,Gold,#A52A2A,#FFD700,TRUE
+11180,14,4,2506,Evansville Harrison,Evansville,Warriors,4A,IHSAA Sectional 24 (4A),Scarlet,Black,#FF0000,#000000,TRUE
+11181,14,4,2506,Heritage Hills,Lincoln City,Patriots,4A,IHSAA Sectional 24 (4A),Navy Blue,Red,#333365,#CC3433,TRUE
+11182,14,4,2506,Jasper,Jasper,Wildcats,4A,IHSAA Sectional 24 (4A),Gold,Black,#FFD700,#000000,TRUE
+11183,14,4,2506,Evansville Reitz,Evansville,Panthers,4A,IHSAA Sectional 24 (4A),Royal Blue,Gray,#0000FF,#808080,TRUE
+11184,14,5,2508,Concord,Elkhart,Minutemen,5A,IHSAA Sectional 10 (5A),Burgundy,Silver,#670134,#EADBE3,TRUE
+11185,14,5,2508,Goshen,Goshen,RedHawks,5A,IHSAA Sectional 10 (5A),Scarlet,Gray,#FF0000,#808080,TRUE
+11186,14,5,2508,La Porte,La Porte,Slicers,5A,IHSAA Sectional 10 (5A),Orange,Black,#FF6501,#0C0B0B,TRUE
+11187,14,5,2508,South Bend Adams,South Bend,Eagles,5A,IHSAA Sectional 10 (5A),Cardinal,Navy Blue,#A53130,#002366,TRUE
+11188,14,5,2509,Fort Wayne Snider,Fort Wayne,Panthers,5A,IHSAA Sectional 11 (5A),Gold,Black,#FFD700,#000000,TRUE
+11189,14,5,2509,Fort Wayne South Side,Fort Wayne,Archers,5A,IHSAA Sectional 11 (5A),Green,White,#4CBB17,#FFFFFF,TRUE
+11190,14,5,2509,Fort Wayne Wayne,Fort Wayne,Generals,5A,IHSAA Sectional 11 (5A),Carolina Blue,Scarlet,#75B2DD,#FF0000,TRUE
+11191,14,5,2509,Warsaw,Warsaw,Tigers,5A,IHSAA Sectional 11 (5A),Orange,Black,#FF7F00,#000000,TRUE
+11192,14,5,2510,Anderson,Anderson,Indians,5A,IHSAA Sectional 12 (5A),Scarlet,Green,#FF0000,#008000,TRUE
+11193,14,5,2510,Huntington North,Huntington,Vikings,5A,IHSAA Sectional 12 (5A),Scarlet,Black,#FF0000,#000000,TRUE
+11194,14,5,2510,Lafayette Jefferson,Lafayette,Bronchos,5A,IHSAA Sectional 12 (5A),Red,Black,#C4202B,#0B0B0C,TRUE
+11195,14,5,2510,McCutcheon,Lafayette,Mavericks,5A,IHSAA Sectional 12 (5A),Red,Gold,#C41E3A,#FFD700,TRUE
+11196,14,5,2511,Cathedral,Indianapolis,Fighting Irish,5A,IHSAA Sectional 13 (5A),Old Gold,Navy Blue,#CFB53B,#002D62,TRUE
+11197,14,5,2511,Greenfield-Central,Greenfield,Cougars,5A,IHSAA Sectional 13 (5A),Navy Blue,Gold,#002366,#FFDF00,TRUE
+11198,14,5,2511,New Palestine,New Palestine,Dragons,5A,IHSAA Sectional 13 (5A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11199,14,5,2511,Pendleton Heights,Pendleton,Arabians,5A,IHSAA Sectional 13 (5A),Green,White,#008000,#FFFFFF,TRUE
+11200,14,5,2512,Indianapolis Arsenal Technical,Indianapolis,Titans,5A,IHSAA Sectional 14 (5A),Green,White,#00824B,#FFFFFF,TRUE
+11201,14,5,2512,Plainfield,Plainfield,Quakers,5A,IHSAA Sectional 14 (5A),Cardinal,Navy Blue,#A53130,#002366,TRUE
+11202,14,5,2512,Terre Haute North Vigo,Terre Haute,Patriots,5A,IHSAA Sectional 14 (5A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11203,14,5,2512,Terre Haute South Vigo,Terre Haute,Braves,5A,IHSAA Sectional 14 (5A),Scarlet,Black,#FF0000,#000000,TRUE
+11204,14,5,2513,Bloomington North,Bloomington,Panthers,5A,IHSAA Sectional 15 (5A),Purple,White,#800080,#FFFFFF,TRUE
+11205,14,5,2513,Bloomington South,Bloomington,Panthers,5A,IHSAA Sectional 15 (5A),Purple,White,#582C83,#FFFFFF,TRUE
+11206,14,5,2513,Franklin Community,Franklin,Grizzly Cubs,5A,IHSAA Sectional 15 (5A),Royal Blue,Brown,#003A94,#534B21,TRUE
+11207,14,5,2513,Seymour,Seymour,Owls,5A,IHSAA Sectional 15 (5A),Navy Blue,White,#342243,#F3F3F4,TRUE
+11208,14,5,2514,Castle,Newburgh,Knights,5A,IHSAA Sectional 16 (5A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11209,14,5,2514,Evansville North,Evansville,Huskies,5A,IHSAA Sectional 16 (5A),Green,White,#008000,#FFFFFF,TRUE
+11210,14,5,2514,Floyd Central,Floyds Knobs,Highlanders,5A,IHSAA Sectional 16 (5A),Green,Yellow,#08B25E,#E0BE00,TRUE
+11211,14,5,2514,New Albany,New Albany,Bulldogs,5A,IHSAA Sectional 16 (5A),Scarlet,Black,#FF0000,#000000,TRUE
+11212,14,5,2515,Chesterton,Chesterton,Trojans,5A,IHSAA Sectional 9 (5A),Maroon,Gold,#800000,#FFD700,TRUE
+11213,14,5,2515,Hammond Central,Hammond,Wolves,5A,IHSAA Sectional 9 (5A),Black,White,#000000,#FFFFFF,TRUE
+11214,14,5,2515,Michigan City,Michigan City,Wolves,5A,IHSAA Sectional 9 (5A),Silver,Navy Blue,#BBBABA,#004490,TRUE
+11215,14,5,2515,Munster,Munster,Mustangs,5A,IHSAA Sectional 9 (5A),Scarlet,White,#FF0000,#FFF3F3,TRUE
+11216,14,6,2516,Crown Point,Crown Point,Bulldogs,6A,IHSAA Sectional 1 (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11217,14,6,2516,Harrison,West Lafayette,Raiders,6A,IHSAA Sectional 1 (6A),Scarlet,Royal Blue,#CB3000,#001380,TRUE
+11218,14,6,2516,Lake Central,St. John,Indians,6A,IHSAA Sectional 1 (6A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11219,14,6,2516,Merrillville,Merrillville,Pirates,6A,IHSAA Sectional 1 (6A),Royal Blue,Black,#6609A4,#1A1514,TRUE
+11220,14,6,2517,Elkhart,Elkhart,Chargers,6A,IHSAA Sectional 2 (6A),Maroon,Old Gold,#A31115,#D3AA1E,TRUE
+11221,14,6,2517,Penn,Mishawaka,Kingsmen,6A,IHSAA Sectional 2 (6A),Old Gold,Black,#CFB53B,#000000,TRUE
+11222,14,6,2517,Portage,Portage,Indians,6A,IHSAA Sectional 2 (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11223,14,6,2517,Valparaiso,Valparaiso,Vikings,6A,IHSAA Sectional 2 (6A),Green,White,#4CBB17,#FFFFFF,TRUE
+11224,14,6,2518,Carmel,Carmel,Greyhounds,6A,IHSAA Sectional 3 (6A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11225,14,6,2518,Fishers,Fishers,Tigers,6A,IHSAA Sectional 3 (6A),Scarlet,White,#EF0000,#FFFAF0,TRUE
+11226,14,6,2518,Hamilton Southeastern,Fishers,Royals,6A,IHSAA Sectional 3 (6A),Royal Blue,Gray,#0033A0,#808080,TRUE
+11227,14,6,2518,Westfield,Westfield,Rocks,6A,IHSAA Sectional 3 (6A),Green,Gold,#00843D,#FFD700,TRUE
+11228,14,6,2519,Carroll,Fort Wayne,Chargers,6A,IHSAA Sectional 4 (6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11229,14,6,2519,Fort Wayne Northrop,Fort Wayne,Bruins,6A,IHSAA Sectional 4 (6A),Burnt Orange,Crimson,#9A4002,#A52A2A,TRUE
+11230,14,6,2519,Homestead,Fort Wayne,Spartans,6A,IHSAA Sectional 4 (6A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11231,14,6,2519,Noblesville,Noblesville,Millers,6A,IHSAA Sectional 4 (6A),Old Gold,Black,#CFB53B,#000000,TRUE
+11232,14,6,2520,Avon,Avon,Orioles,6A,IHSAA Sectional 5 (6A),Gold,Black,#FFD700,#000000,TRUE
+11233,14,6,2520,Ben Davis,Indianapolis,Giants,6A,IHSAA Sectional 5 (6A),Purple,White,#582C83,#FFFFFF,TRUE
+11234,14,6,2520,Brownsburg,Brownsburg,Bulldogs,6A,IHSAA Sectional 5 (6A),Purple,White,#582C83,#FFFFFF,TRUE
+11235,14,6,2520,Zionsville,Zionsville,Eagles,6A,IHSAA Sectional 5 (6A),Green,Silver,#228B22,#C0C0C0,TRUE
+11236,14,6,2521,Lawrence Central,Indianapolis,Bears,6A,IHSAA Sectional 6 (6A),Maroon,Gray,#800000,#808080,TRUE
+11237,14,6,2521,Lawrence North,Indianapolis,Wildcats,6A,IHSAA Sectional 6 (6A),Forest Green,Red,#006341,#C8102E,TRUE
+11238,14,6,2521,North Central,Indianapolis,Panthers,6A,IHSAA Sectional 6 (6A),Red,Burgundy,#CA1B2C,#74121C,TRUE
+11239,14,6,2521,Pike,Indianapolis,Red Devils,6A,IHSAA Sectional 6 (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11240,14,6,2522,Decatur Central,Indianapolis,Hawks,6A,IHSAA Sectional 7 (6A),Royal Blue,Tan,#000080,#A08B60,TRUE
+11241,14,6,2522,Franklin Central,Indianapolis,Flashes,6A,IHSAA Sectional 7 (6A),Navy Blue,White,#002366,#FFFFFF,TRUE
+11242,14,6,2522,Perry Meridian,Indianapolis,Falcons,6A,IHSAA Sectional 7 (6A),Carolina Blue,Silver,#75B2DD,#C0C0C0,TRUE
+11243,14,6,2522,Southport,Indianapolis,Cardinals,6A,IHSAA Sectional 7 (6A),Red,Gold,#BE1238,#F7D318,TRUE
+11244,14,6,2522,Warren Central,Indianapolis,Warriors,6A,IHSAA Sectional 7 (6A),Gold,Black,#FFD700,#000000,TRUE
+11245,14,6,2523,Center Grove,Greenwood,Trojans,6A,IHSAA Sectional 8 (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11246,14,6,2523,Columbus North,Columbus,Bulldogs,6A,IHSAA Sectional 8 (6A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11247,14,6,2523,Jeffersonville,Jeffersonville,Red Devils,6A,IHSAA Sectional 8 (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11248,14,6,2523,Whiteland,Whiteland,Warriors,6A,IHSAA Sectional 8 (6A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+11249,14,7,2524,Crimson Knights,Indianapolis,Crimson Knights,Independent,Independent Freelance (Independent),Crimson,Black,#9E1B32,#000000,TRUE
+11250,14,7,2524,Phalen Leadership Academy,Indianapolis,Falcons,Independent,Independent Freelance (Independent),Crimson,Tan,#9F1D22,#D3938E,TRUE
+11251,14,3,2489,Calumet New Tech,Gary,Warriors,3A,IHSAA Sectional 25 (3A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11252,14,7,2525,Noblesville Lions,Noblesville,Lions,Independent,Independent Independent (Independent),Blue,Silver,#003DA5,#C0C0C0,TRUE
+11253,14,7,2525,Osceola Grace Eagles,Osceola,Ocee the ,Independent,Independent Independent (Independent),Burnt Orange,Black,#BF5700,#000000,TRUE

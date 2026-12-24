@@ -1,0 +1,542 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+6747,32,1,1367,Fordham Prep,Bronx,Rams,CHSFL AA,CHSFL Catholic AA I (CHSFL AA),Maroon,White,#800000,#FFFFFF,TRUE
+6748,32,1,1367,Kellenberg Memorial,Uniondale,Firebirds,CHSFL AA,CHSFL Catholic AA I (CHSFL AA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+6749,32,1,1367,St. Francis Prep,Fresh Meadows,Terriers,CHSFL AA,CHSFL Catholic AA I (CHSFL AA),Blue,Red,#003DA5,#C8102E,TRUE
+6750,32,1,1367,St. John the Baptist,West Islip,Cougars,CHSFL AA,CHSFL Catholic AA I (CHSFL AA),Red,White,#C8102E,#FFFFFF,TRUE
+6751,32,1,1367,St. Joseph-by-the-Sea,Staten Island,Vikings,CHSFL AA,CHSFL Catholic AA I (CHSFL AA),Navy Blue,Gray,#002D62,#808080,TRUE
+6752,32,1,1367,St. Peter's,Staten Island,Eagles,CHSFL AA,CHSFL Catholic AA I (CHSFL AA),Blue,Gold,#003DA5,#FFD700,TRUE
+6753,32,1,1367,Xaverian,Brooklyn,Clippers,CHSFL AA,CHSFL Catholic AA I (CHSFL AA),Blue,Gold,#003DA5,#FFD700,TRUE
+6754,32,1,1367,Xavier,New York,Knights,CHSFL AA,CHSFL Catholic AA I (CHSFL AA),Maroon,Blue,#800000,#003DA5,TRUE
+6755,32,1,1368,Cardinal Spellman,Bronx,The Pilots,CHSFL AA,CHSFL Catholic AA II (CHSFL AA),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6756,32,1,1368,Christ the King,Middle Village,Royals,CHSFL AA,CHSFL Catholic AA II (CHSFL AA),Cardinal,Gold,#9D2235,#FFD700,TRUE
+6757,32,1,1368,Holy Cross,Flushing,Knights,CHSFL AA,CHSFL Catholic AA II (CHSFL AA),Green,Gold,#00843D,#FFD700,TRUE
+6758,32,1,1368,Kennedy Catholic,Somers,Gaels,CHSFL AA,CHSFL Catholic AA II (CHSFL AA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6759,32,1,1368,Mt. St. Michael Academy,Bronx,Mountaineers,CHSFL AA,CHSFL Catholic AA II (CHSFL AA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6760,32,1,1368,Nazareth,Brooklyn,Kingsmen,CHSFL AA,CHSFL Catholic AA II (CHSFL AA),Maroon,Gold,#800000,#FFD700,TRUE
+6761,32,1,1368,St. Dominic,Oyster Bay,Bayhawks,CHSFL AA,CHSFL Catholic AA II (CHSFL AA),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6762,32,2,1369,Archbishop Stepinac,White Plains,Crusaders,CHSFL AAA,CHSFL Catholic AAA (CHSFL AAA),Blue,White,#003DA5,#FFFFFF,TRUE
+6763,32,2,1369,Cardinal Hayes,Bronx,Cardinals,CHSFL AAA,CHSFL Catholic AAA (CHSFL AAA),Cardinal,Gold,#9D2235,#FFD700,TRUE
+6764,32,2,1369,Chaminade,Mineola,Flyers,CHSFL AAA,CHSFL Catholic AAA (CHSFL AAA),Crimson,Gold,#9E1B32,#FFD700,TRUE
+6765,32,2,1369,Iona Prep,New Rochelle,Gaels,CHSFL AAA,CHSFL Catholic AAA (CHSFL AAA),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+6766,32,2,1369,Monsignor Farrell,Staten Island,Lions,CHSFL AAA,CHSFL Catholic AAA (CHSFL AAA),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+6767,32,2,1369,St. Anthony's,Melville,Friars,CHSFL AAA,CHSFL Catholic AAA (CHSFL AAA),Gold,Black,#FFD700,#000000,TRUE
+6768,32,3,1370,Long Island Lutheran,Brookville,Crusaders,Independent Prep,Independent Prep Freelance (Independent Prep),Red,Black,#C8102E,#000000,TRUE
+6769,32,3,1371,Dalton,New York,Tigers,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Blue,White,#003DA5,#FFFFFF,TRUE
+6770,32,3,1371,Fieldston,Bronx,Eagles,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Orange,White,#F56600,#FFFFFF,TRUE
+6771,32,3,1371,Hackley,Tarrytown,Hornets,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Black,Gray,#000000,#808080,TRUE
+6772,32,3,1371,Horace Mann,Riverdale,Lions,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Brown,Brown,#330302,#330302,TRUE
+6773,32,3,1371,Poly Prep Country Day,Brooklyn,Blue Devils,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Blue,Gray,#003DA5,#808080,TRUE
+6774,32,3,1371,Riverdale Country,Bronx,Falcons,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Maroon,White,#800000,#FFFFFF,TRUE
+6775,32,3,1371,Rye Country Day,Rye,Wildcats,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Blue,Gold,#003DA5,#FFD700,TRUE
+6776,32,4,1372,Bishop Timon-St. Jude,Buffalo,Tigers,Monsignor Martin,Monsignor Martin Monsignor Martin A (Monsignor Martin),Green,Gold,#00843D,#FFD700,TRUE
+6777,32,4,1372,Canisius,Buffalo,Crusaders,Monsignor Martin,Monsignor Martin Monsignor Martin A (Monsignor Martin),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+6778,32,4,1372,St. Francis,Hamburg,Raiders /Red,Monsignor Martin,Monsignor Martin Monsignor Martin A (Monsignor Martin),Red,White,#C8102E,#FFFFFF,TRUE
+6779,32,4,1372,St. Joseph's Collegiate Institute,Buffalo,Marauders,Monsignor Martin,Monsignor Martin Monsignor Martin A (Monsignor Martin),Maroon,Silver,#800000,#C0C0C0,TRUE
+6780,32,4,1373,Cardinal O'Hara,Tonawanda,Hawks,Monsignor Martin,Monsignor Martin Monsignor Martin B (Monsignor Martin),Gold,Black,#FFD700,#000000,TRUE
+6781,32,4,1373,St. Mary's,Lancaster,Lancers,Monsignor Martin,Monsignor Martin Monsignor Martin B (Monsignor Martin),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+6782,32,5,1374,Trinity-Pawling School,Pawling,Pride,NEPSAC Class B,NEPSAC NEPSAC - Group B (NEPSAC Class B),Blue,Gold,#003DA5,#FFD700,TRUE
+6783,32,6,1375,Burnt Hills-Ballston Lake,Burnt Hills,Spartans,A,NYSPHSAA Independent (A),Maroon,White,#800000,#FFFFFF,TRUE
+6784,32,6,1376,Brewster,Brewster,Bears,A,NYSPHSAA Section 1 A - League A (A),Green,White,#00843D,#FFFFFF,TRUE
+6785,32,6,1376,Carmel,Carmel,Rams,A,NYSPHSAA Section 1 A - League A (A),Blue,Red,#003DA5,#C8102E,TRUE
+6786,32,6,1376,Lakeland,Shrub Oak,Hornets,A,NYSPHSAA Section 1 A - League A (A),Green,Gold,#00843D,#FFD700,TRUE
+6787,32,6,1376,Mahopac,Mahopac,Indians,A,NYSPHSAA Section 1 A - League A (A),Blue,Gold,#003DA5,#FFD700,TRUE
+6788,32,6,1376,Peekskill,Peekskill,Red Devils,A,NYSPHSAA Section 1 A - League A (A),Crimson,Blue,#9E1B32,#003DA5,TRUE
+6789,32,6,1376,Somers,Lincolndale,Tuskers,A,NYSPHSAA Section 1 A - League A (A),Red,Silver,#C8102E,#C0C0C0,TRUE
+6790,32,6,1376,Yorktown,Yorktown Heights,Huskers,A,NYSPHSAA Section 1 A - League A (A),Green,Black,#00843D,#000000,TRUE
+6791,32,6,1377,Clarkstown North,New City,Rams,A,NYSPHSAA Section 1 A - League B (A),Purple,Gold,#582C83,#FFD700,TRUE
+6792,32,6,1377,Eastchester,Eastchester,Eagles,A,NYSPHSAA Section 1 A - League B (A),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+6793,32,6,1377,Fox Lane,Bedford,Foxes,A,NYSPHSAA Section 1 A - League B (A),Red,White,#C8102E,#FFFFFF,TRUE
+6794,32,6,1377,Harrison,Harrison,Huskies,A,NYSPHSAA Section 1 A - League B (A),Maroon,White,#800000,#FFFFFF,TRUE
+6795,32,6,1377,Nyack,Upper Nyack,Indians,A,NYSPHSAA Section 1 A - League B (A),Cranberry,Black,#9E1B34,#000000,TRUE
+6796,32,6,1377,Rye,Rye,Garnets,A,NYSPHSAA Section 1 A - League B (A),Garnet,Black,#73000A,#000000,TRUE
+6797,32,6,1378,Amsterdam,Amsterdam,Rams,A,NYSPHSAA Section 2 A - Capital (A),Purple,Gold,#582C83,#FFD700,TRUE
+6798,32,6,1378,Columbia,East Greenbush,Blue Devils,A,NYSPHSAA Section 2 A - Capital (A),Carolina Blue,Red,#75B2DD,#D42741,TRUE
+6799,32,6,1378,Troy,Troy,Flying Horses,A,NYSPHSAA Section 2 A - Capital (A),Purple,Gold,#582C83,#FFD700,TRUE
+6800,32,6,1379,Ballston Spa,Ballston Spa,Scotties,A,NYSPHSAA Section 2 A - Grasso (A),Purple,Gold,#582C83,#FFD700,TRUE
+6801,32,6,1379,Bethlehem Central,Delmar,Eagles,A,NYSPHSAA Section 2 A - Grasso (A),Orange,Black,#F56600,#000000,TRUE
+6802,32,6,1379,Mohonasen,Schenectady,Warriors,A,NYSPHSAA Section 2 A - Grasso (A),Orange,Black,#F56600,#000000,TRUE
+6803,32,6,1379,Queensbury,Queensbury,Spartans,A,NYSPHSAA Section 2 A - Grasso (A),Blue,Gold,#003DA5,#FFD700,TRUE
+6804,32,6,1379,South Glens Falls,South Glens Falls,Bulldogs,A,NYSPHSAA Section 2 A - Grasso (A),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+6805,32,6,1380,La Salle Institute,Troy,Cadets,A,NYSPHSAA Section 2 B (A),Blue,White,#003DA5,#FFFFFF,TRUE
+6806,32,6,1381,Auburn,Auburn,Maroons,A,NYSPHSAA Section 3 A - American (A),Maroon,White,#800000,#FFFFFF,TRUE
+6807,32,6,1381,Central Square,Central Square,Redhawks,A,NYSPHSAA Section 3 A - American (A),Maroon,White,#800000,#FFFFFF,TRUE
+6808,32,6,1381,East Syracuse-Minoa,East Syracuse,Spartans,A,NYSPHSAA Section 3 A - American (A),Navy Blue,Orange,#002D62,#F56600,TRUE
+6809,32,6,1381,Fowler,Syracuse,Falcons,A,NYSPHSAA Section 3 A - American (A),Red,Black,#C8102E,#000000,TRUE
+6810,32,6,1381,Fulton,Fulton,Red Dragons,A,NYSPHSAA Section 3 A - American (A),Red,Green,#C8102E,#00843D,TRUE
+6811,32,6,1382,Corcoran,Syracuse,Cougars,A,NYSPHSAA Section 3 A - National (A),Maroon,White,#800000,#FFFFFF,TRUE
+6812,32,6,1382,Fayetteville-Manlius,Manlius,Hornets,A,NYSPHSAA Section 3 A - National (A),Dark Green,White,#006341,#FFFFFF,TRUE
+6813,32,6,1382,Nottingham,Syracuse,Bulldogs,A,NYSPHSAA Section 3 A - National (A),Orange,Royal Blue,#F56600,#0033A0,TRUE
+6814,32,6,1382,Watertown,Watertown,Cyclones,A,NYSPHSAA Section 3 A - National (A),Purple,White,#582C83,#FFFFFF,TRUE
+6815,32,6,1382,Whitesboro,Marcy,Warriors,A,NYSPHSAA Section 3 A - National (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6816,32,6,1383,Binghamton,Binghamton,Patriots,A,NYSPHSAA Section 4 A (A),Red,Blue,#C8102E,#003DA5,TRUE
+6817,32,6,1383,Horseheads,Horseheads,Blue Raiders,A,NYSPHSAA Section 4 A (A),Blue,White,#003DA5,#FFFFFF,TRUE
+6818,32,6,1383,Union-Endicott,Endicott,Tigers,A,NYSPHSAA Section 4 A (A),Orange,Black,#F56600,#000000,TRUE
+6819,32,6,1383,Vestal,Vestal,Golden Bears,A,NYSPHSAA Section 4 A (A),Dark Green,Vegas Gold,#006341,#C5B358,TRUE
+6820,32,6,1384,Brighton,Rochester,Bruins,A,NYSPHSAA Section 5 A (A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6821,32,6,1384,Brockport,Brockport,Blue Devils,A,NYSPHSAA Section 5 A (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6822,32,6,1384,Canandaigua Academy,Canandaigua,Gray Wolves,A,NYSPHSAA Section 5 A (A),Cherry,Gray,#B01B2E,#808080,TRUE
+6823,32,6,1384,Churchville-Chili,Churchville,Saints,A,NYSPHSAA Section 5 A (A),Orange,Black,#F56600,#000000,TRUE
+6824,32,6,1384,Gates Chili,Rochester,Spartans,A,NYSPHSAA Section 5 A (A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6825,32,6,1384,Greece Arcadia,Rochester,Titans,A,NYSPHSAA Section 5 A (A),Maroon,White,#800000,#FFFFFF,TRUE
+6826,32,6,1384,Greece Athena,Rochester,Trojans,A,NYSPHSAA Section 5 A (A),Gold,Black,#FFD700,#000000,TRUE
+6827,32,6,1384,Greece Olympia/Greece Odyssey,Rochester,Spartans,A,NYSPHSAA Section 5 A (A),Green,Gold,#00843D,#FFD700,TRUE
+6828,32,6,1384,Irondequoit,Rochester,Eagles,A,NYSPHSAA Section 5 A (A),Blue,Gold,#003DA5,#FFD700,TRUE
+6829,32,6,1384,Spencerport,Spencerport,Rangers,A,NYSPHSAA Section 5 A (A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6830,32,6,1384,Victor,Victor,Blue Devils,A,NYSPHSAA Section 5 A (A),Blue,Gold,#003DA5,#FFD700,TRUE
+6831,32,6,1384,Webster Schroeder,Webster,Warriors,A,NYSPHSAA Section 5 A (A),Blue,Gold,#003DA5,#FFD700,TRUE
+6832,32,6,1384,Webster Thomas,Webster,Titans,A,NYSPHSAA Section 5 A (A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6833,32,6,1385,East/World of Inquiry,Rochester,Eagles,A,NYSPHSAA Section 5 B (A),Purple,Gold,#582C83,#FFD700,TRUE
+6834,32,6,1386,Clarence,Clarence,Red Devils,A,NYSPHSAA Section 6 A - 1 (A),Red,Black,#C8102E,#000000,TRUE
+6835,32,6,1386,Frontier,Hamburg,Falcons,A,NYSPHSAA Section 6 A - 1 (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6836,32,6,1386,Niagara-Wheatfield,Sanborn,Falcons,A,NYSPHSAA Section 6 A - 1 (A),Red,Black,#C8102E,#000000,TRUE
+6837,32,6,1386,West Seneca West,West Seneca,Indians,A,NYSPHSAA Section 6 A - 1 (A),Blue,Gold,#003DA5,#FFD700,TRUE
+6838,32,6,1386,Williamsville North,Williamsville,Spartans,A,NYSPHSAA Section 6 A - 1 (A),Green,Gold,#00843D,#FFD700,TRUE
+6839,32,6,1387,Hamburg,Hamburg,Bulldogs,A,NYSPHSAA Section 6 A - 2 (A),Purple,White,#582C83,#FFFFFF,TRUE
+6840,32,6,1387,Kenmore West,Buffalo,Blue Devils,A,NYSPHSAA Section 6 A - 2 (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6841,32,6,1387,North Tonawanda,North Tonawanda,Lumberjacks,A,NYSPHSAA Section 6 A - 2 (A),Red,Blue,#C8102E,#003DA5,TRUE
+6842,32,6,1387,Starpoint,Lockport,Spartans,A,NYSPHSAA Section 6 A - 2 (A),Garnet,Gray,#73000A,#808080,TRUE
+6843,32,6,1387,Sweet Home,Amherst,Panthers,A,NYSPHSAA Section 6 A - 2 (A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+6844,32,6,1387,Williamsville East,East Amherst,Flames,A,NYSPHSAA Section 6 A - 2 (A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+6845,32,6,1388,McKinley,Buffalo,Macks,A,NYSPHSAA Section 6 B - 1 (A),Orange,Black,#F56600,#000000,TRUE
+6846,32,6,1389,Minisink Valley,Slate Hill,Warriors,A,NYSPHSAA Section 9 A-1 (A),Green,White,#00843D,#FFFFFF,TRUE
+6847,32,6,1389,Roosevelt,Hyde Park,Presidents,A,NYSPHSAA Section 9 A-1 (A),Green,Gold,#00843D,#FFD700,TRUE
+6848,32,6,1389,Warwick,Warwick,Wildcats,A,NYSPHSAA Section 9 A-1 (A),Purple,Gold,#582C83,#FFD700,TRUE
+6849,32,6,1389,Washingtonville,Washingtonville,Wizards,A,NYSPHSAA Section 9 A-1 (A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+6850,32,6,1390,Cornwall Central,New Windsor,Dragons,A,NYSPHSAA Section 9 A-2 (A),Green,White,#00843D,#FFFFFF,TRUE
+6851,32,6,1390,Goshen Central,Goshen,Gladiators,A,NYSPHSAA Section 9 A-2 (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6852,32,6,1390,Our Lady of Lourdes,Poughkeepsie,Warriors,A,NYSPHSAA Section 9 A-2 (A),Blue,Gold,#003DA5,#FFD700,TRUE
+6853,32,6,1390,Wallkill,Wallkill,Panthers,A,NYSPHSAA Section 9 A-2 (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6854,32,6,1391,Beacon,Beacon,Bulldogs,A,NYSPHSAA Section 9 B-1 (A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+6855,32,6,1392,Monticello,Monticello,Panthers,A,NYSPHSAA Section 9 Freelance (A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6856,32,7,1393,Clarkstown South,West Nyack,Vikings,AA,NYSPHSAA Section 1 A - League B (AA),Brown,Gold,#5C4033,#FFD700,TRUE
+6857,32,7,1394,Arlington,LaGrangeville,Admirals,AA,NYSPHSAA Section 1 AA - League A (AA),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+6858,32,7,1394,John Jay,Hopewell Junction,Patriots,AA,NYSPHSAA Section 1 AA - League A (AA),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+6859,32,7,1394,Ketcham,Wappingers Falls,Indians,AA,NYSPHSAA Section 1 AA - League A (AA),Red,Blue,#C8102E,#003DA5,TRUE
+6860,32,7,1394,Mamaroneck,Mamaroneck,Tigers,AA,NYSPHSAA Section 1 AA - League A (AA),Orange,Black,#F56600,#000000,TRUE
+6861,32,7,1394,New Rochelle,New Rochelle,Huguenots,AA,NYSPHSAA Section 1 AA - League A (AA),Purple,White,#582C83,#FFFFFF,TRUE
+6862,32,7,1394,North Rockland,Thiells,Raiders,AA,NYSPHSAA Section 1 AA - League A (AA),Red,White,#C8102E,#FFFFFF,TRUE
+6863,32,7,1394,Scarsdale,Scarsdale,Raiders,AA,NYSPHSAA Section 1 AA - League A (AA),Maroon,White,#800000,#FFFFFF,TRUE
+6864,32,7,1394,Suffern,Suffern,Mounties,AA,NYSPHSAA Section 1 AA - League A (AA),Blue,White,#003DA5,#FFFFFF,TRUE
+6865,32,7,1395,Mount Vernon,Mount Vernon,Knights,AA,NYSPHSAA Section 1 AA - League B (AA),Maroon,Gold,#800000,#FFD700,TRUE
+6866,32,7,1395,Ossining,Ossining,Pride,AA,NYSPHSAA Section 1 AA - League B (AA),Maroon,White,#800000,#FFFFFF,TRUE
+6867,32,7,1395,Ramapo,Spring Valley,Gryphons,AA,NYSPHSAA Section 1 AA - League B (AA),Forest Green,Gold,#006341,#FFD700,TRUE
+6868,32,7,1395,White Plains,White Plains,Tigers,AA,NYSPHSAA Section 1 AA - League B (AA),Orange,Black,#F56600,#000000,TRUE
+6869,32,7,1396,Albany,Albany,Falcons,AA,NYSPHSAA Section 2 AA (AA),Blue,Gray,#003DA5,#808080,TRUE
+6870,32,7,1396,Christian Brothers Academy,Albany,Brothers,AA,NYSPHSAA Section 2 AA (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+6871,32,7,1396,Colonie Central,Albany,Wolfpack,AA,NYSPHSAA Section 2 AA (AA),Garnet,Gold,#73000A,#FFD700,TRUE
+6872,32,7,1396,Guilderland,Guilderland Center,Flyin Dutchman,AA,NYSPHSAA Section 2 AA (AA),Red,White,#C8102E,#FFFFFF,TRUE
+6873,32,7,1396,Niskayuna,Niskayuna,Silver Warriors,AA,NYSPHSAA Section 2 AA (AA),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+6874,32,7,1396,Saratoga Springs,Saratoga Springs,Blue Streaks,AA,NYSPHSAA Section 2 AA (AA),Blue,White,#003DA5,#FFFFFF,TRUE
+6875,32,7,1396,Schenectady,Schenectady,Patriots,AA,NYSPHSAA Section 2 AA (AA),Red,Blue,#C8102E,#003DA5,TRUE
+6876,32,7,1396,Shaker,Latham,Bison,AA,NYSPHSAA Section 2 AA (AA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6877,32,7,1396,Shenendehowa,Clifton Park,Mustangs,AA,NYSPHSAA Section 2 AA (AA),Green,White,#00843D,#FFFFFF,TRUE
+6878,32,7,1397,West Genesee,Camillus,Wildcats,AA,NYSPHSAA Section 3 A - American (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+6879,32,7,1398,Baldwinsville,Baldwinsville,Bees,AA,NYSPHSAA Section 3 AA 1 (AA),Red,White,#C8102E,#FFFFFF,TRUE
+6880,32,7,1398,Christian Brothers Academy,Syracuse,Brothers,AA,NYSPHSAA Section 3 AA 1 (AA),Purple,Gold,#582C83,#FFD700,TRUE
+6881,32,7,1399,Cicero-North Syracuse,Cicero,Northstars,AA,NYSPHSAA Section 3 AA 2 (AA),Royal Blue,Green,#0033A0,#00843D,TRUE
+6882,32,7,1399,Henninger,Syracuse,Knights,AA,NYSPHSAA Section 3 AA 2 (AA),Gold,Black,#FFD700,#000000,TRUE
+6883,32,7,1399,Liverpool,Liverpool,Legends,AA,NYSPHSAA Section 3 AA 2 (AA),Orange,Blue,#F56600,#003DA5,TRUE
+6884,32,7,1399,Proctor,Utica,Raiders,AA,NYSPHSAA Section 3 AA 2 (AA),Red,Black,#C8102E,#000000,TRUE
+6885,32,7,1399,Rome Free Academy,Rome,Black Knights,AA,NYSPHSAA Section 3 AA 2 (AA),Orange,Black,#F56600,#000000,TRUE
+6886,32,7,1400,Corning-Painted Post,Corning,Hawks,AA,NYSPHSAA Section 4 AA (AA),Gold,Black,#FFD700,#000000,TRUE
+6887,32,7,1400,Elmira/Southside,Elmira,Express,AA,NYSPHSAA Section 4 AA (AA),Cardinal,White,#9D2235,#FFFFFF,TRUE
+6888,32,7,1400,Ithaca,Ithaca,Little Red,AA,NYSPHSAA Section 4 AA (AA),Cardinal,Gold,#9D2235,#FFD700,TRUE
+6889,32,7,1401,Hilton,Hilton,Cadets,AA,NYSPHSAA Section 5 A (AA),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6890,32,7,1402,Aquinas Institute,Rochester,Little Irish,AA,NYSPHSAA Section 5 AA (AA),Maroon,White,#800000,#FFFFFF,TRUE
+6891,32,7,1402,Edison Tech,Rochester,Inventors,AA,NYSPHSAA Section 5 AA (AA),Maroon,Gray,#800000,#808080,TRUE
+6892,32,7,1402,Fairport,Fairport,Red Raiders,AA,NYSPHSAA Section 5 AA (AA),Scarlet,Royal Blue,#CC0022,#0033A0,TRUE
+6893,32,7,1402,McQuaid Jesuit,Rochester,Knights,AA,NYSPHSAA Section 5 AA (AA),Gold,Black,#FFD700,#000000,TRUE
+6894,32,7,1402,Penfield,Penfield,Patriots,AA,NYSPHSAA Section 5 AA (AA),Red,White,#C8102E,#FFFFFF,TRUE
+6895,32,7,1402,Pittsford,Pittsford,Panthers,AA,NYSPHSAA Section 5 AA (AA),Blue,White,#003DA5,#FFFFFF,TRUE
+6896,32,7,1402,Rush-Henrietta,Henrietta,Royal Comets,AA,NYSPHSAA Section 5 AA (AA),Green,Black,#00843D,#000000,TRUE
+6897,32,7,1402,University Prep,Rochester,Griffins,AA,NYSPHSAA Section 5 AA (AA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6898,32,7,1403,Hutchinson-Central Tech/Emerson Vo-Tech/City Honors,Buffalo,Engineers,AA,NYSPHSAA Section 6 AA (AA),Maroon,White,#800000,#FFFFFF,TRUE
+6899,32,7,1403,Jamestown,Jamestown,Red Raiders,AA,NYSPHSAA Section 6 AA (AA),Red,Green,#C8102E,#00843D,TRUE
+6900,32,7,1403,Lancaster,Lancaster,Legends,AA,NYSPHSAA Section 6 AA (AA),Red,Black,#C8102E,#000000,TRUE
+6901,32,7,1403,Lewis J. Bennett/Olmsted/Middle Early College/East,Buffalo,Tigers,AA,NYSPHSAA Section 6 AA (AA),Blue,Orange,#003DA5,#F56600,TRUE
+6902,32,7,1403,Lockport,Lockport,Lions,AA,NYSPHSAA Section 6 AA (AA),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+6903,32,7,1403,Niagara Falls,Niagara Falls,Wolverines,AA,NYSPHSAA Section 6 AA (AA),Blue,Gold,#003DA5,#FFD700,TRUE
+6904,32,7,1403,Orchard Park,Orchard Park,Quakers,AA,NYSPHSAA Section 6 AA (AA),Maroon,White,#800000,#FFFFFF,TRUE
+6905,32,7,1404,Kingston,Kingston,Tigers,AA,NYSPHSAA Section 9 AA (AA),Maroon,White,#800000,#FFFFFF,TRUE
+6906,32,7,1404,Middletown,Middletown,Middie Bears,AA,NYSPHSAA Section 9 AA (AA),Blue,White,#003DA5,#FFFFFF,TRUE
+6907,32,7,1404,Monroe-Woodbury,Central Valley,Crusaders,AA,NYSPHSAA Section 9 AA (AA),Purple,White,#582C83,#FFFFFF,TRUE
+6908,32,7,1404,Newburgh Free Academy,Newburgh,Goldbacks,AA,NYSPHSAA Section 9 AA (AA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6909,32,7,1404,Pine Bush,Pine Bush,Bushmen,AA,NYSPHSAA Section 9 AA (AA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6910,32,7,1404,Valley Central,Montgomery,Vikings,AA,NYSPHSAA Section 9 AA (AA),Blue,White,#003DA5,#FFFFFF,TRUE
+6911,32,8,1405,Oneida,Oneida,Express,B,NYSPHSAA Independent (B),Orange,Blue,#F56600,#003DA5,TRUE
+6912,32,8,1406,Tappan Zee,Orangeburg,Dutchmen,B,NYSPHSAA Section 1 B - League A (B),Red,Silver,#C8102E,#C0C0C0,TRUE
+6913,32,8,1407,Sleepy Hollow,Sleepy Hollow,Horsemen,B,NYSPHSAA Section 1 B - League B (B),Red,White,#C8102E,#FFFFFF,TRUE
+6914,32,8,1408,Ardsley,Ardsley,Panthers,B,NYSPHSAA Section 1 B/C/D (B),Blue,Gold,#003DA5,#FFD700,TRUE
+6915,32,8,1408,Briarcliff/Hamilton,Briarcliff Manor,Bears,B,NYSPHSAA Section 1 B/C/D (B),Navy Blue,Orange,#002D62,#F56600,TRUE
+6916,32,8,1408,Byram Hills,Armonk,Bobcats,B,NYSPHSAA Section 1 B/C/D (B),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+6917,32,8,1408,Edgemont,Scarsdale,Panthers,B,NYSPHSAA Section 1 B/C/D (B),Blue,Black,#003DA5,#000000,TRUE
+6918,32,8,1408,Hendrick Hudson,Montrose,Sailors,B,NYSPHSAA Section 1 B/C/D (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6919,32,8,1408,Irvington,Irvington,Bulldogs,B,NYSPHSAA Section 1 B/C/D (B),Green,White,#00843D,#FFFFFF,TRUE
+6920,32,8,1408,John Jay,Cross River,Wolves,B,NYSPHSAA Section 1 B/C/D (B),Purple,White,#582C83,#FFFFFF,TRUE
+6921,32,8,1408,Nanuet,Nanuet,Golden Knights,B,NYSPHSAA Section 1 B/C/D (B),Gold,Black,#FFD700,#000000,TRUE
+6922,32,8,1408,Pearl River,Pearl River,Pirates,B,NYSPHSAA Section 1 B/C/D (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6923,32,8,1408,Pelham Memorial,Pelham,Pelicans,B,NYSPHSAA Section 1 B/C/D (B),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6924,32,8,1408,Pleasantville,Pleasantville,Panthers,B,NYSPHSAA Section 1 B/C/D (B),Dark Green,White,#006341,#FFFFFF,TRUE
+6925,32,8,1408,Westlake,Thornwood,Wildcats,B,NYSPHSAA Section 1 B/C/D (B),Blue,White,#003DA5,#FFFFFF,TRUE
+6926,32,8,1409,Canton,Canton,Golden Bears,B,NYSPHSAA Section 10 (B),Gold,Brown,#FFD700,#5C4033,TRUE
+6927,32,8,1409,Franklin Academy,Malone,Huskies,B,NYSPHSAA Section 10 (B),Forest Green,White,#006341,#FFFFFF,TRUE
+6928,32,8,1409,Massena,Massena,Red Raiders,B,NYSPHSAA Section 10 (B),Red,White,#C8102E,#FFFFFF,TRUE
+6929,32,8,1409,St. Lawrence Central,Brasher Falls,Larries,B,NYSPHSAA Section 10 (B),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6930,32,8,1410,Averill Park,Averill Park,Golden Knights,B,NYSPHSAA Section 2 B (B),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6931,32,8,1410,Cohoes,Cohoes,Tigers,B,NYSPHSAA Section 2 B (B),Blue,Gold,#003DA5,#FFD700,TRUE
+6932,32,8,1410,Glens Falls,Glens Falls,Black Bears,B,NYSPHSAA Section 2 B (B),Red,Black,#C8102E,#000000,TRUE
+6933,32,8,1410,Gloversville,Gloversville,Dragons,B,NYSPHSAA Section 2 B (B),Maroon,White,#800000,#FFFFFF,TRUE
+6934,32,8,1410,Green Tech,Albany,Eagles,B,NYSPHSAA Section 2 B (B),Dark Green,Black,#006341,#000000,TRUE
+6935,32,8,1410,Ichabod Crane,Valatie,Riders,B,NYSPHSAA Section 2 B (B),Blue,White,#003DA5,#FFFFFF,TRUE
+6936,32,8,1410,Lansingburgh,Troy,Knights,B,NYSPHSAA Section 2 B (B),Maroon,White,#800000,#FFFFFF,TRUE
+6937,32,8,1410,Ravena-Coeymans-Selkirk,Ravena,Ravens,B,NYSPHSAA Section 2 B (B),Green,Gold,#00843D,#FFD700,TRUE
+6938,32,8,1410,Schalmont,Schenectady,Sabres,B,NYSPHSAA Section 2 B (B),Green,White,#00843D,#FFFFFF,TRUE
+6939,32,8,1410,Scotia-Glenville,Scotia,Tartans,B,NYSPHSAA Section 2 B (B),Crimson,White,#9E1B32,#FFFFFF,TRUE
+6940,32,8,1411,Oswego,Oswego,Buccaneer,B,NYSPHSAA Section 3 A - American (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6941,32,8,1412,Carthage,Carthage,Comets,B,NYSPHSAA Section 3 A - National (B),Scarlet,Gray,#CC0022,#808080,TRUE
+6942,32,8,1413,Homer,Homer,Trojans,B,NYSPHSAA Section 3 B - 1 (B),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6943,32,8,1413,Indian River,Philadelphia,Wolves,B,NYSPHSAA Section 3 B - 1 (B),Blue,White,#003DA5,#FFFFFF,TRUE
+6944,32,8,1413,Institute of Tech,Syracuse,Eagles,B,NYSPHSAA Section 3 B - 1 (B),Navy Blue,Red,#002D62,#C8102E,TRUE
+6945,32,8,1413,New Hartford,New Hartford,Spartans,B,NYSPHSAA Section 3 B - 1 (B),Red,Blue,#C8102E,#003DA5,TRUE
+6946,32,8,1414,Central Valley Academy,Ilion,Thunder,B,NYSPHSAA Section 3 B - 2 (B),Royal Blue,Powder Blue,#0033A0,#B0E0E6,TRUE
+6947,32,8,1414,Chittenango,Chittenango,Bears,B,NYSPHSAA Section 3 B - 2 (B),Red,Black,#C8102E,#000000,TRUE
+6948,32,8,1414,South Jefferson,Adams,Spartans,B,NYSPHSAA Section 3 B - 2 (B),Gold,Black,#FFD700,#000000,TRUE
+6949,32,8,1414,Vernon-Verona-Sherrill,Verona,Red Devils,B,NYSPHSAA Section 3 B - 2 (B),Red,White,#C8102E,#FFFFFF,TRUE
+6950,32,8,1415,Camden,Camden,Blue Devils,B,NYSPHSAA Section 3 B - 3 (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6951,32,8,1415,Cortland,Cortland,Tigers,B,NYSPHSAA Section 3 B - 3 (B),Purple,White,#582C83,#FFFFFF,TRUE
+6952,32,8,1415,Jamesville-DeWitt,DeWitt,Red Rams,B,NYSPHSAA Section 3 B - 3 (B),Red,White,#C8102E,#FFFFFF,TRUE
+6953,32,8,1415,Mexico,Mexico,Tigers,B,NYSPHSAA Section 3 B - 3 (B),Orange,Black,#F56600,#000000,TRUE
+6954,32,8,1416,Westhill,Syracuse,Wolf Pack,B,NYSPHSAA Section 3 C - 3 (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6955,32,8,1417,Johnson City,Johnson City,Wildcats,B,NYSPHSAA Section 4 B (B),Maroon,White,#800000,#FFFFFF,TRUE
+6956,32,8,1417,Maine-Endwell,Endwell,Spartans,B,NYSPHSAA Section 4 B (B),Blue,Gold,#003DA5,#FFD700,TRUE
+6957,32,8,1417,Owego Free Academy,Owego,River Hawks,B,NYSPHSAA Section 4 B (B),Red,Blue,#C8102E,#003DA5,TRUE
+6958,32,8,1418,Chenango Valley,Binghamton,Warriors,B,NYSPHSAA Section 4 C-1 (B),Red,Gray,#C8102E,#808080,TRUE
+6959,32,8,1418,Norwich,Norwich,Tornadoes,B,NYSPHSAA Section 4 C-1 (B),Purple,White,#582C83,#FFFFFF,TRUE
+6960,32,8,1418,Oneonta,Oneonta,Yellowjackets,B,NYSPHSAA Section 4 C-1 (B),Blue,Gold,#003DA5,#FFD700,TRUE
+6961,32,8,1419,Eastridge,Rochester,Lancers,B,NYSPHSAA Section 5 A (B),Blue,Silver,#003DA5,#C0C0C0,TRUE
+6962,32,8,1419,Vertus,Rochester,Warriors,B,NYSPHSAA Section 5 A (B),Red,Black,#C8102E,#000000,TRUE
+6963,32,8,1420,Batavia,Batavia,Blue Devils,B,NYSPHSAA Section 5 B (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6964,32,8,1420,Honeoye Falls-Lima,Honeoye Falls,Cougars,B,NYSPHSAA Section 5 B (B),Gold,Black,#FFD700,#000000,TRUE
+6965,32,8,1420,Monroe,Rochester,Red Jackets,B,NYSPHSAA Section 5 B (B),Red,White,#C8102E,#FFFFFF,TRUE
+6966,32,8,1420,Rochester Prep,Rochester,Tigers,B,NYSPHSAA Section 5 B (B),Blue,White,#003DA5,#FFFFFF,TRUE
+6967,32,8,1421,Geneva,Geneva,Panthers,B,NYSPHSAA Section 5 Wayne-Finger Lakes - East (B),Red,Black,#C8102E,#000000,TRUE
+6968,32,8,1422,Grand Island,Grand Island,Vikings,B,NYSPHSAA Section 6 A - 2 (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6969,32,8,1422,Health Sciences/Buffalo Academy of Science/Global Concepts,Buffalo,Falcons,B,NYSPHSAA Section 6 A - 2 (B),Carolina Blue,Gray,#0C75BC,#828284,TRUE
+6970,32,8,1422,Kenmore East,Tonawanda,Bulldogs,B,NYSPHSAA Section 6 A - 2 (B),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6971,32,8,1422,South Park,Buffalo,Sparky Bears,B,NYSPHSAA Section 6 A - 2 (B),Red,Black,#C8102E,#000000,TRUE
+6972,32,8,1423,Albion,Albion,Purple Eagles,B,NYSPHSAA Section 6 B - 1 (B),Purple,White,#582C83,#FFFFFF,TRUE
+6973,32,8,1423,Amherst Central,Amherst,Tigers,B,NYSPHSAA Section 6 B - 1 (B),Orange,Black,#F56600,#000000,TRUE
+6974,32,8,1423,Lake Shore,Angola,Eagles,B,NYSPHSAA Section 6 B - 1 (B),Forest Green,White,#006341,#FFFFFF,TRUE
+6975,32,8,1423,Lewiston-Porter,Youngstown,Lancers,B,NYSPHSAA Section 6 B - 1 (B),Kelly Green,White,#00843D,#FFFFFF,TRUE
+6976,32,8,1423,Maryvale,Cheektowaga,Flyers,B,NYSPHSAA Section 6 B - 1 (B),Maroon,White,#800000,#FFFFFF,TRUE
+6977,32,8,1423,West Seneca East,West Seneca,Trojans,B,NYSPHSAA Section 6 B - 1 (B),Green,Gold,#00843D,#FFD700,TRUE
+6978,32,8,1423,Williamsville South,Williamsville,Billies,B,NYSPHSAA Section 6 B - 1 (B),Blue,White,#003DA5,#FFFFFF,TRUE
+6979,32,8,1424,Cheektowaga,Cheektowaga,Warriors,B,NYSPHSAA Section 6 B - 2 (B),Maroon,Gold,#800000,#FFD700,TRUE
+6980,32,8,1424,Depew,Depew,Wildcats,B,NYSPHSAA Section 6 B - 2 (B),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6981,32,8,1424,Dunkirk,Dunkirk,Marauders,B,NYSPHSAA Section 6 B - 2 (B),Maroon,White,#800000,#FFFFFF,TRUE
+6982,32,8,1424,East Aurora/Holland,East Aurora,Blue Devils,B,NYSPHSAA Section 6 B - 2 (B),Blue,White,#003DA5,#FFFFFF,TRUE
+6983,32,8,1424,Iroquois,Elma,Chiefs,B,NYSPHSAA Section 6 B - 2 (B),Red,Navy Blue,#C8102E,#002D62,TRUE
+6984,32,8,1424,Lackawanna,Lackawanna,Steelers,B,NYSPHSAA Section 6 B - 2 (B),Blue,Gray,#003DA5,#808080,TRUE
+6985,32,8,1424,Olean,Olean,Huskies,B,NYSPHSAA Section 6 B - 2 (B),Red,Gold,#C8102E,#FFD700,TRUE
+6986,32,8,1424,Pioneer,Yorkshire,Panthers,B,NYSPHSAA Section 6 B - 2 (B),Green,White,#00843D,#FFFFFF,TRUE
+6987,32,8,1425,Griffith Institute,Springville,Griffins,B,NYSPHSAA Section 6 C - North (B),Purple,Gold,#582C83,#FFD700,TRUE
+6988,32,8,1426,Beekmantown,Plattsburgh,Eagles,B,NYSPHSAA Section 7 (B),Red,Gray,#C8102E,#808080,TRUE
+6989,32,8,1426,Peru/AuSable Valley,Peru,Nighthawks,B,NYSPHSAA Section 7 (B),Blue,White,#003DA5,#FFFFFF,TRUE
+6990,32,8,1426,Plattsburgh,Plattsburgh,Hornets,B,NYSPHSAA Section 7 (B),Orange,Black,#F56600,#000000,TRUE
+6991,32,8,1427,Liberty,Liberty,Redhawks,B,NYSPHSAA Section 9 B-1 (B),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6992,32,8,1427,Marlboro Central,Marlboro,Dukes,B,NYSPHSAA Section 9 B-1 (B),Orange,Black,#F56600,#000000,TRUE
+6993,32,8,1427,New Paltz,New Paltz,Huguenots,B,NYSPHSAA Section 9 B-1 (B),Maroon,White,#800000,#FFFFFF,TRUE
+6994,32,8,1427,Port Jervis,Port Jervis,Red Raiders,B,NYSPHSAA Section 9 B-1 (B),Red,Black,#C8102E,#000000,TRUE
+6995,32,8,1427,Red Hook,Red Hook,Raiders,B,NYSPHSAA Section 9 B-1 (B),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6996,32,8,1427,Saugerties,Saugerties,Sawyers,B,NYSPHSAA Section 9 B-1 (B),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6997,32,8,1428,Highland,Highland,Huskies,B,NYSPHSAA Section 9 C (B),Blue,Gold,#003DA5,#FFD700,TRUE
+6998,32,8,1428,Rondout Valley,Accord,Ganders,B,NYSPHSAA Section 9 C (B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6999,32,8,1428,Spackenkill,Poughkeepsie,Spartans,B,NYSPHSAA Section 9 C (B),Green,White,#00843D,#FFFFFF,TRUE
+7000,32,9,1429,Southern Hills [Tully/LaFayette/Fabius Pompey],Tully,Storm,C,NYSPHSAA Independent (C),Forest Green,Black,#006341,#000000,TRUE
+7001,32,9,1429,Waverly,Waverly,Wolverines,C,NYSPHSAA Independent (C),Red,White,#C8102E,#FFFFFF,TRUE
+7002,32,9,1430,Bronxville,Bronxville,Broncos,C,NYSPHSAA Section 1 B/C/D (C),Blue,Gray,#003DA5,#808080,TRUE
+7003,32,9,1430,Dobbs Ferry,Dobbs Ferry,Eagles,C,NYSPHSAA Section 1 B/C/D (C),Blue,White,#003DA5,#FFFFFF,TRUE
+7004,32,9,1430,Hastings,Hastings on Hudson,Yellow Jackets,C,NYSPHSAA Section 1 B/C/D (C),Green,Old Gold,#00843D,#CFB53B,TRUE
+7005,32,9,1430,Putnam Valley,Putnam Valley,Tigers,C,NYSPHSAA Section 1 B/C/D (C),Blue,White,#003DA5,#FFFFFF,TRUE
+7006,32,9,1430,Rye Neck,Mamaroneck,Panthers,C,NYSPHSAA Section 1 B/C/D (C),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+7007,32,9,1430,Valhalla,Valhalla,Vikings,C,NYSPHSAA Section 1 B/C/D (C),Maroon,White,#800000,#FFFFFF,TRUE
+7008,32,9,1430,Woodlands,Hartsdale,Falcons,C,NYSPHSAA Section 1 B/C/D (C),Green,White,#00843D,#FFFFFF,TRUE
+7009,32,9,1431,Gouverneur,Gouverneur,Wildcats,C,NYSPHSAA Section 10 (C),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+7010,32,9,1431,Ogdensburg Free Academy,Ogdensburg,Blue Devils,C,NYSPHSAA Section 10 (C),Blue,White,#003DA5,#FFFFFF,TRUE
+7011,32,9,1431,Potsdam,Potsdam,Sandstoners,C,NYSPHSAA Section 10 (C),Orange,Blue,#F56600,#003DA5,TRUE
+7012,32,9,1432,Granville/Whitehall,Granville,Golden Horde,C,NYSPHSAA Section 2 C - East (C),Scarlet,White,#E62117,#FFFFFF,TRUE
+7013,32,9,1432,Hoosick Falls/Tamarac,Hoosick Falls,Wildcats,C,NYSPHSAA Section 2 C - East (C),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7014,32,9,1432,Mechanicville,Mechanicville,Red Raiders,C,NYSPHSAA Section 2 C - East (C),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7015,32,9,1432,Schuylerville,Schuylerville,Horses,C,NYSPHSAA Section 2 C - East (C),Orange,Black,#F56600,#000000,TRUE
+7016,32,9,1432,Voorheesville,Voorheesville,Blackbirds,C,NYSPHSAA Section 2 C - East (C),Purple,Gold,#582C83,#FFD700,TRUE
+7017,32,9,1432,Watervliet/Heatly,Watervliet,Cannoneers,C,NYSPHSAA Section 2 C - East (C),Garnet,Gray,#73000A,#808080,TRUE
+7018,32,9,1433,Cobleskill-Richmondville,Cobleskill,Bulldogs,C,NYSPHSAA Section 2 C - West (C),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+7019,32,9,1433,Coxsackie-Athens,Coxsackie,Riverhawks,C,NYSPHSAA Section 2 C - West (C),Blue,White,#003DA5,#FFFFFF,TRUE
+7020,32,9,1433,Fonda-Fultonville,Fonda,Valley Hawks,C,NYSPHSAA Section 2 C - West (C),Maroon,Gold,#800000,#FFD700,TRUE
+7021,32,9,1433,Hudson,Hudson,Bluehawks,C,NYSPHSAA Section 2 C - West (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7022,32,9,1433,Johnstown,Johnstown,Sir Bills,C,NYSPHSAA Section 2 C - West (C),Purple,Gold,#582C83,#FFD700,TRUE
+7023,32,9,1434,Canajoharie/Fort Plain,Canajoharie,Cougars,C,NYSPHSAA Section 2 D (C),Black,Gold,#000000,#FFD700,TRUE
+7024,32,9,1435,Canastota,Canastota,Raiders,C,NYSPHSAA Section 3 C - 1 (C),Maroon,Gold,#800000,#FFD700,TRUE
+7025,32,9,1435,Cazenovia,Cazenovia,Lakers,C,NYSPHSAA Section 3 C - 1 (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7026,32,9,1435,General Brown,Dexter,Lions,C,NYSPHSAA Section 3 C - 1 (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7027,32,9,1435,Lowville,Lowville,Red Raiders,C,NYSPHSAA Section 3 C - 1 (C),Red,White,#C8102E,#FFFFFF,TRUE
+7028,32,9,1436,Bishop Ludden/Syracuse Academy of Science,Syracuse,Gaelic Knights,C,NYSPHSAA Section 3 C - 2 (C),Green,White,#008000,#FFFFFF,TRUE
+7029,32,9,1436,Marcellus,Marcellus,Mustangs,C,NYSPHSAA Section 3 C - 2 (C),Green,Red,#00843D,#C8102E,TRUE
+7030,32,9,1436,Skaneateles,Skaneateles,Lakers,C,NYSPHSAA Section 3 C - 2 (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7031,32,9,1437,Adirondack,Boonville,Wildcats,C,NYSPHSAA Section 3 C - 3 (C),Green,White,#00843D,#FFFFFF,TRUE
+7032,32,9,1437,Holland Patent,Holland Patent,Golden Knights,C,NYSPHSAA Section 3 C - 3 (C),Gold,Purple,#FFD700,#582C83,TRUE
+7033,32,9,1437,Solvay,Solvay,Bearcats,C,NYSPHSAA Section 3 C - 3 (C),Navy Blue,Orange,#002D62,#F56600,TRUE
+7034,32,9,1438,Little Falls,Little Falls,Mounties,C,NYSPHSAA Section 3 D - East (C),Purple,White,#582C83,#FFFFFF,TRUE
+7035,32,9,1438,Onondaga,Nedrow,Tigers,C,NYSPHSAA Section 3 D - East (C),Green,White,#00843D,#FFFFFF,TRUE
+7036,32,9,1439,Altmar-Parish-Williamstown,Parish,Rebels,C,NYSPHSAA Section 3 D - North-West (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7037,32,9,1439,Port Byron,Port Byron,Panthers,C,NYSPHSAA Section 3 D - North-West (C),Maroon,White,#800000,#FFFFFF,TRUE
+7038,32,9,1440,Chenango Forks,Binghamton,Blue Devils,C,NYSPHSAA Section 4 C-2 (C),Red,Blue,#C8102E,#003DA5,TRUE
+7039,32,9,1440,Susquehanna Valley,Conklin,Sabers,C,NYSPHSAA Section 4 C-2 (C),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7040,32,9,1440,Whitney Point,Whitney Point,Eagles,C,NYSPHSAA Section 4 C-2 (C),Maroon,Gold,#800000,#FFD700,TRUE
+7041,32,9,1440,Windsor Central,Windsor,Black Knights,C,NYSPHSAA Section 4 C-2 (C),Gold,Black,#FFD700,#000000,TRUE
+7042,32,9,1441,Watkins Glen/Odessa-Montour,Watkins Glen,Storm,C,NYSPHSAA Section 4 D-2 (C),Blue,White,#003DA5,#FFFFFF,TRUE
+7043,32,9,1442,Alexander/Pembroke,Alexander,Defenders,C,NYSPHSAA Section 5 C (C),Green,Gold,#1E934E,#F1CE15,TRUE
+7044,32,9,1442,Haverling,Bath,Rams,C,NYSPHSAA Section 5 C (C),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7045,32,9,1442,Hornell/Arkport Central/Canaseraga,Hornell,Red Raiders,C,NYSPHSAA Section 5 C (C),Cardinal,Navy Blue,#A53130,#002366,TRUE
+7046,32,9,1442,Le Roy/Caledonia-Mumford,Le Roy,Rivals,C,NYSPHSAA Section 5 C (C),Red,Black,#C8102E,#000000,TRUE
+7047,32,9,1442,Livonia,Livonia,Bulldogs,C,NYSPHSAA Section 5 C (C),Orange,Blue,#F56600,#003DA5,TRUE
+7048,32,9,1442,Warsaw/Letchworth/Perry,Warsaw,Dawgs,C,NYSPHSAA Section 5 C (C),Red,Black,#C8102E,#000000,TRUE
+7049,32,9,1443,East Rochester-Gananda,East Rochester,Bombers,C,NYSPHSAA Section 5 Wayne-Finger Lakes - East (C),Brown,White,#5C4033,#FFFFFF,TRUE
+7050,32,9,1444,Akron,Akron,Tigers,C,NYSPHSAA Section 6 C - North (C),Orange,Black,#F56600,#000000,TRUE
+7051,32,9,1444,Alden,Alden,Bulldogs,C,NYSPHSAA Section 6 C - North (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7052,32,9,1444,Barker/Royalton-Hartland,Middleport,Bulls,C,NYSPHSAA Section 6 C - North (C),Maroon,White,#800000,#FFFFFF,TRUE
+7053,32,9,1444,Cleveland Hill,Cheektowaga,Golden Eagles,C,NYSPHSAA Section 6 C - North (C),Blue,Gold,#003DA5,#FFD700,TRUE
+7054,32,9,1444,Eden/North Collins,Eden,Raiders,C,NYSPHSAA Section 6 C - North (C),Maroon,White,#800000,#FFFFFF,TRUE
+7055,32,9,1444,Kennedy,Cheektowaga,Bears,C,NYSPHSAA Section 6 C - North (C),Gold,Black,#FFD700,#000000,TRUE
+7056,32,9,1444,Tonawanda,Tonawanda,Timberwolves,C,NYSPHSAA Section 6 C - North (C),Maroon,White,#800000,#FFFFFF,TRUE
+7057,32,9,1444,Western New York Maritime Charter/Tapestry,Buffalo,Seahawks,C,NYSPHSAA Section 6 C - North (C),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7058,32,9,1445,Chautauqua Lake/Westfield/Brocton,Mayville,Eagles,C,NYSPHSAA Section 6 C - South (C),Burgundy,Navy Blue,#800020,#002D62,TRUE
+7059,32,9,1445,Falconer/Cassadaga Valley/Maple Grove,Falconer,Herds,C,NYSPHSAA Section 6 C - South (C),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+7060,32,9,1445,Fredonia,Fredonia,Hillbillies,C,NYSPHSAA Section 6 C - South (C),Orange,Black,#F56600,#000000,TRUE
+7061,32,9,1445,Portville/Cuba-Rushford/Hinsdale Central,Portville,Panthers,C,NYSPHSAA Section 6 C - South (C),Burgundy,Black,#800020,#000000,TRUE
+7062,32,9,1445,Salamanca,Salamanca,Warriors,C,NYSPHSAA Section 6 C - South (C),Red,Gray,#C8102E,#808080,TRUE
+7063,32,9,1445,Southwestern/Frewsburg,Jamestown,Trojans,C,NYSPHSAA Section 6 C - South (C),Red,Yellow,#C8102E,#FFCD00,TRUE
+7064,32,9,1446,Saranac,Saranac,Spartans,C,NYSPHSAA Section 7 (C),Red,White,#C8102E,#FFFFFF,TRUE
+7065,32,9,1446,Saranac Lake,Saranac Lake,Red Storm,C,NYSPHSAA Section 7 (C),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7066,32,9,1447,Dover,Dover Plains,Dragons,C,NYSPHSAA Section 9 C (C),Orange,Black,#F56600,#000000,TRUE
+7067,32,9,1447,O'Neill,Highland Falls,Raiders,C,NYSPHSAA Section 9 C (C),Maroon,White,#800000,#FFFFFF,TRUE
+7068,32,9,1448,Chester-Seward,Chester,Hambletonians,C,NYSPHSAA Section 9 D (C),Orange,Black,#F56600,#000000,TRUE
+7069,32,10,1449,Haldane,Cold Spring,Blue Devils,D,NYSPHSAA Section 1 B/C/D (D),Blue,White,#003DA5,#FFFFFF,TRUE
+7070,32,10,1449,Tuckahoe,Eastchester,Tigers,D,NYSPHSAA Section 1 B/C/D (D),Orange,Black,#F56600,#000000,TRUE
+7071,32,10,1450,Greenwich,Greenwich,Witches,D,NYSPHSAA Section 2 D (D),Green,White,#00843D,#FFFFFF,TRUE
+7072,32,10,1451,Dolgeville,Dolgeville,Blue Devils,D,NYSPHSAA Section 3 D - East (D),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7073,32,10,1451,Herkimer,Herkimer,Magicians,D,NYSPHSAA Section 3 D - East (D),Green,White,#00843D,#FFFFFF,TRUE
+7074,32,10,1451,Mt. Markham,West Winfield,Mustangs,D,NYSPHSAA Section 3 D - East (D),Blue,Gold,#003DA5,#FFD700,TRUE
+7075,32,10,1451,Westmoreland,Westmoreland,Bulldogs,D,NYSPHSAA Section 3 D - East (D),Green,White,#00843D,#FFFFFF,TRUE
+7076,32,10,1452,Beaver River,Beaver Falls,Beavers,D,NYSPHSAA Section 3 D - North-West (D),Orange,Green,#F56600,#00843D,TRUE
+7077,32,10,1452,Cato-Meridian,Cato,Blue Devils,D,NYSPHSAA Section 3 D - North-West (D),Blue,Gold,#003DA5,#FFD700,TRUE
+7078,32,10,1452,Hannibal,Hannibal,Warriors,D,NYSPHSAA Section 3 D - North-West (D),Purple,White,#582C83,#FFFFFF,TRUE
+7079,32,10,1452,Pulaski,Pulaski,Blue Devils,D,NYSPHSAA Section 3 D - North-West (D),Crimson,Navy Blue,#9E1B32,#002D62,TRUE
+7080,32,10,1452,Sandy Creek,Sandy Creek,Comets,D,NYSPHSAA Section 3 D - North-West (D),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7081,32,10,1453,Bainbridge-Guilford,Bainbridge,Bobcats,D,NYSPHSAA Section 4 D-1 (D),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7082,32,10,1453,Delaware Academy,Delhi,Bulldogs,D,NYSPHSAA Section 4 D-1 (D),Maroon,White,#800000,#FFFFFF,TRUE
+7083,32,10,1453,Deposit-Hancock,Deposit,Lumberjacks,D,NYSPHSAA Section 4 D-1 (D),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7084,32,10,1453,Sidney,Sidney,Sabers,D,NYSPHSAA Section 4 D-1 (D),Maroon,White,#800000,#FFFFFF,TRUE
+7085,32,10,1453,Walton,Walton,Warriors,D,NYSPHSAA Section 4 D-1 (D),Orange,Black,#F56600,#000000,TRUE
+7086,32,10,1454,Newark Valley,Newark Valley,Cardinals,D,NYSPHSAA Section 4 D-2 (D),Red,White,#C8102E,#FFFFFF,TRUE
+7087,32,10,1454,Spencer-Van Etten/Candor,Spencer,Eagles,D,NYSPHSAA Section 4 D-2 (D),Purple,Black,#582C83,#000000,TRUE
+7088,32,10,1454,Tioga,Tioga Center,Tigers,D,NYSPHSAA Section 4 D-2 (D),Blue,Gold,#003DA5,#FFD700,TRUE
+7089,32,10,1455,Attica,Attica,Blue Devils,D,NYSPHSAA Section 5 D (D),Orange,Blue,#F56600,#003DA5,TRUE
+7090,32,10,1455,Avon,Avon,Braves,D,NYSPHSAA Section 5 D (D),Forest Green,White,#006341,#FFFFFF,TRUE
+7091,32,10,1455,Bishop Kearney,Rochester,Kings,D,NYSPHSAA Section 5 D (D),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+7092,32,10,1455,Canisteo-Greenwood,Canisteo,Redskins,D,NYSPHSAA Section 5 D (D),Red,White,#C8102E,#FFFFFF,TRUE
+7093,32,10,1455,Finney/Northstar Christian Academy,Penfield,Falcons,D,NYSPHSAA Section 5 D (D),Green,Gold,#00843D,#FFD700,TRUE
+7094,32,10,1455,Geneseo/Mount Morris,Geneseo,Blue Devils,D,NYSPHSAA Section 5 D (D),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7095,32,10,1455,Notre Dame,Batavia,Fighting Irish,D,NYSPHSAA Section 5 D (D),Blue,Gold,#003DA5,#FFD700,TRUE
+7096,32,10,1455,Oakfield-Alabama/Elba,Oakfield,Aggies,D,NYSPHSAA Section 5 D (D),Blue,Gold,#003DA5,#FFD700,TRUE
+7097,32,10,1455,York/Pavilion,Retsof,Golden Knights,D,NYSPHSAA Section 5 D (D),Purple,Gold,#582C83,#FFD700,TRUE
+7098,32,10,1456,Clyde-Savannah,Clyde,Golden Eagles,D,NYSPHSAA Section 5 Wayne-Finger Lakes - West (D),Purple,Gold,#582C83,#FFD700,TRUE
+7099,32,10,1457,Allegany-Limestone,Allegany,Gators,D,NYSPHSAA Section 6 C - South (D),Forest Green,Black,#006341,#000000,TRUE
+7100,32,10,1457,Clymer Central/Sherman/Panama,Clymer,Wolfpack,D,NYSPHSAA Section 6 C - South (D),Gray,Kelly Green,#808080,#00843D,TRUE
+7101,32,10,1458,Cattaraugus-Little Valley,Cattaraugus,Timerwolves,D,NYSPHSAA Section 6 D (D),Midnight Blue,Light Blue,#191970,#ADD8E6,TRUE
+7102,32,10,1458,Franklinville/Ellicottville,Franklinville,Titans,D,NYSPHSAA Section 6 D (D),Blue,Gold,#003DA5,#FFD700,TRUE
+7103,32,10,1458,Gowanda/Pine Valley Central,Gowanda,Panthers,D,NYSPHSAA Section 6 D (D),Blue,Black,#003DA5,#000000,TRUE
+7104,32,10,1458,Newfane,Newfane,Panthers,D,NYSPHSAA Section 6 D (D),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7105,32,10,1458,Randolph,Randolph,Cardinals,D,NYSPHSAA Section 6 D (D),Red,White,#C8102E,#FFFFFF,TRUE
+7106,32,10,1458,Silver Creek/Forestville Central,Silver Creek,Black Knights,D,NYSPHSAA Section 6 D (D),Gold,Silver,#FFD700,#C0C0C0,TRUE
+7107,32,10,1458,Wilson,Wilson,Lakemen,D,NYSPHSAA Section 6 D (D),Orange,Black,#F56600,#000000,TRUE
+7108,32,10,1459,Moriah,Port Henry,Vikings,D,NYSPHSAA Section 7 (D),Red,White,#C8102E,#FFFFFF,TRUE
+7109,32,10,1460,Burke Catholic,Goshen,Eagles,D,NYSPHSAA Section 9 D (D),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7110,32,11,1461,Plainview-Old Bethpage JFK,Plainview,Hawks,I,NYSPHSAA Independent (I),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7111,32,11,1462,Bay Shore,Bay Shore,Marauders,I,NYSPHSAA Section 11 Division I (I),Maroon,White,#800000,#FFFFFF,TRUE
+7112,32,11,1462,Brentwood,Brentwood,Indians,I,NYSPHSAA Section 11 Division I (I),Green,White,#00843D,#FFFFFF,TRUE
+7113,32,11,1462,Central Islip,Central Islip,Musketeers,I,NYSPHSAA Section 11 Division I (I),Purple,Gold,#582C83,#FFD700,TRUE
+7114,32,11,1462,Longwood,Middle Island,Lions,I,NYSPHSAA Section 11 Division I (I),Green,White,#00843D,#FFFFFF,TRUE
+7115,32,11,1462,Patchogue-Medford,Medford,Raiders,I,NYSPHSAA Section 11 Division I (I),Red,Black,#C8102E,#000000,TRUE
+7116,32,11,1462,Riverhead,Riverhead,Blue Waves,I,NYSPHSAA Section 11 Division I (I),Navy Blue,White,#002366,#FFFFFF,TRUE
+7117,32,11,1462,Sachem East,Farmingville,Arrows,I,NYSPHSAA Section 11 Division I (I),Scarlet,Black,#FF0000,#000000,TRUE
+7118,32,11,1462,Sachem North,Lake Ronkonkoma,Arrows,I,NYSPHSAA Section 11 Division I (I),Gold,Black,#FFD700,#000000,TRUE
+7119,32,11,1462,Walt Whitman,Huntington Station,Wildcats,I,NYSPHSAA Section 11 Division I (I),Maroon,White,#800000,#FFFFFF,TRUE
+7120,32,11,1462,Ward Melville,East Setauket,Patriots,I,NYSPHSAA Section 11 Division I (I),Green,Gold,#00843D,#FFD700,TRUE
+7121,32,11,1462,William Floyd,Mastic Beach,Colonials,I,NYSPHSAA Section 11 Division I (I),Dark Green,White,#006341,#FFFFFF,TRUE
+7122,32,11,1463,Connetquot,Bohemia,T-Birds,I,NYSPHSAA Section 11 Division II (I),Red,White,#C8102E,#FFFFFF,TRUE
+7123,32,11,1464,East Meadow,East Meadow,Jets,I,NYSPHSAA Section 8 Conference I (I),Blue,Gold,#003DA5,#FFD700,TRUE
+7124,32,11,1464,Farmingdale,Farmingdale,Dalers,I,NYSPHSAA Section 8 Conference I (I),Green,White,#00843D,#FFFFFF,TRUE
+7125,32,11,1464,Freeport,Freeport,Red Devils,I,NYSPHSAA Section 8 Conference I (I),Red,White,#C8102E,#FFFFFF,TRUE
+7126,32,11,1464,Hempstead,Hempstead,Tigers,I,NYSPHSAA Section 8 Conference I (I),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7127,32,11,1464,Herricks/Wheatley,New Hyde Park,Highlanders,I,NYSPHSAA Section 8 Conference I (I),Navy Blue,Silver,#002366,#C0C0C0,TRUE
+7128,32,11,1464,Hicksville,Hicksville,Comets,I,NYSPHSAA Section 8 Conference I (I),Orange,Black,#F56600,#000000,TRUE
+7129,32,11,1464,Massapequa,Massapequa,Chiefs,I,NYSPHSAA Section 8 Conference I (I),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7130,32,11,1464,Oceanside,Oceanside,Sailors,I,NYSPHSAA Section 8 Conference I (I),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7131,32,11,1464,Port Washington,Port Washington,Vikings,I,NYSPHSAA Section 8 Conference I (I),Blue,White,#003DA5,#FFFFFF,TRUE
+7132,32,11,1464,Syosset,Syosset,Syosset Athletics,I,NYSPHSAA Section 8 Conference I (I),Red,Black,#C8102E,#000000,TRUE
+7133,32,11,1464,Uniondale,Uniondale,Knights,I,NYSPHSAA Section 8 Conference I (I),Gold,Black,#FFD700,#000000,TRUE
+7134,32,11,1464,Westbury,Old Westbury,Green Dragons,I,NYSPHSAA Section 8 Conference I (I),Green,Gold,#00843D,#FFD700,TRUE
+7135,32,12,1465,Lindenhurst,Lindenhurst,Bulldogs,II,NYSPHSAA Section 11 Division I (II),Green,White,#00843D,#FFFFFF,TRUE
+7136,32,12,1466,Bellport,Brookhaven,Clippers,II,NYSPHSAA Section 11 Division II (II),Red,Blue,#C8102E,#003DA5,TRUE
+7137,32,12,1466,Centereach,Centereach,Cougars,II,NYSPHSAA Section 11 Division II (II),Blue,White,#003DA5,#FFFFFF,TRUE
+7138,32,12,1466,Commack,Commack,Cougars,II,NYSPHSAA Section 11 Division II (II),Gold,Black,#FFD700,#000000,TRUE
+7139,32,12,1466,Copiague,Copiague,Eagles,II,NYSPHSAA Section 11 Division II (II),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7140,32,12,1466,Deer Park,Deer Park,Falcons,II,NYSPHSAA Section 11 Division II (II),Maroon,Gray,#800000,#808080,TRUE
+7141,32,12,1466,Half Hollow Hills East,Dix Hills,RedHawks,II,NYSPHSAA Section 11 Division II (II),Red,Black,#C8102E,#000000,TRUE
+7142,32,12,1466,Huntington,Huntington,Blue Devils,II,NYSPHSAA Section 11 Division II (II),Blue,White,#003DA5,#FFFFFF,TRUE
+7143,32,12,1466,Newfield,Selden,Wolverines,II,NYSPHSAA Section 11 Division II (II),Red,White,#C8102E,#FFFFFF,TRUE
+7144,32,12,1466,North Babylon,North Babylon,Bulldogs,II,NYSPHSAA Section 11 Division II (II),Blue,White,#003DA5,#FFFFFF,TRUE
+7145,32,12,1466,Northport,Northport,Tigers,II,NYSPHSAA Section 11 Division II (II),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7146,32,12,1466,Smithtown East,Smithtown,Bulls,II,NYSPHSAA Section 11 Division II (II),Red,White,#C8102E,#FFFFFF,TRUE
+7147,32,12,1466,West Babylon,West Babylon,Eagles,II,NYSPHSAA Section 11 Division II (II),Blue,Gold,#003DA5,#FFD700,TRUE
+7148,32,12,1467,Baldwin,Baldwin,Bruins,II,NYSPHSAA Section 8 Conference II (II),Blue,Gold,#003DA5,#FFD700,TRUE
+7149,32,12,1467,Calhoun,Merrick,Colts,II,NYSPHSAA Section 8 Conference II (II),Blue,Gray,#003DA5,#808080,TRUE
+7150,32,12,1467,Garden City,Garden City,Trojans,II,NYSPHSAA Section 8 Conference II (II),Maroon,Gray,#800000,#808080,TRUE
+7151,32,12,1467,Glen Cove,Glen Cove,Big Red Covers,II,NYSPHSAA Section 8 Conference II (II),Cardinal,Kelly Green,#9D2235,#00843D,TRUE
+7152,32,12,1467,Jericho,Jericho,Jayhawks,II,NYSPHSAA Section 8 Conference II (II),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7153,32,12,1467,Long Beach,Long Beach,Marines,II,NYSPHSAA Section 8 Conference II (II),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7154,32,12,1467,MacArthur,Levittown,Generals,II,NYSPHSAA Section 8 Conference II (II),Red,Blue,#C8102E,#003DA5,TRUE
+7155,32,12,1467,Mepham,North Bellmore,Pirates,II,NYSPHSAA Section 8 Conference II (II),Garnet,Gray,#73000A,#808080,TRUE
+7156,32,12,1467,New Hyde Park Memorial,New Hyde Park,Gladiators,II,NYSPHSAA Section 8 Conference II (II),Blue,White,#003DA5,#FFFFFF,TRUE
+7157,32,12,1467,Roosevelt,Roosevelt,Roughriders,II,NYSPHSAA Section 8 Conference II (II),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+7158,32,12,1467,Valley Stream Central,Valley Stream,Eagles,II,NYSPHSAA Section 8 Conference II (II),Blue,White,#003DA5,#FFFFFF,TRUE
+7159,32,13,1468,East Islip,Islip Terrace,Redmen,III,NYSPHSAA Section 11 Division II (III),Red,White,#C8102E,#FFFFFF,TRUE
+7160,32,13,1469,Comsewogue,Port Jefferson Station,Spartans,III,NYSPHSAA Section 11 Division III (III),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+7161,32,13,1469,East Hampton-Bridgehampton-Pierson,East Hampton,Bonackers,III,NYSPHSAA Section 11 Division III (III),Maroon,Gray,#800000,#808080,TRUE
+7162,32,13,1469,Eastport-South Manor,Manorville,Sharks,III,NYSPHSAA Section 11 Division III (III),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+7163,32,13,1469,Half Hollow Hills West,Dix Hills,Colts,III,NYSPHSAA Section 11 Division III (III),Red,Vegas Gold,#C8102E,#C5B358,TRUE
+7164,32,13,1469,Hauppauge,Hauppauge,Eagles,III,NYSPHSAA Section 11 Division III (III),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7165,32,13,1469,Islip,Islip,Buccaneers,III,NYSPHSAA Section 11 Division III (III),Purple,Gold,#582C83,#FFD700,TRUE
+7166,32,13,1469,Rocky Point,Rocky Point,Eagles,III,NYSPHSAA Section 11 Division III (III),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+7167,32,13,1469,Smithtown West,Smithtown,Bulls,III,NYSPHSAA Section 11 Division III (III),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7168,32,13,1469,West Islip,West Islip,Lions,III,NYSPHSAA Section 11 Division III (III),Blue,Gold,#003DA5,#FFD700,TRUE
+7169,32,13,1469,Westhampton Beach,Westhampton Beach,Hurricanes,III,NYSPHSAA Section 11 Division III (III),Green,Gray,#00843D,#808080,TRUE
+7170,32,13,1470,Bethpage,Bethpage,Golden Eagles,III,NYSPHSAA Section 8 Conference III (III),Blue,Gold,#003DA5,#FFD700,TRUE
+7171,32,13,1470,Carey,Franklin Square,Seahawks,III,NYSPHSAA Section 8 Conference III (III),Orange,Black,#F56600,#000000,TRUE
+7172,32,13,1470,Clarke,Westbury,Rams,III,NYSPHSAA Section 8 Conference III (III),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+7173,32,13,1470,Division,Levittown,Blue Dragons,III,NYSPHSAA Section 8 Conference III (III),Blue,Gray,#003DA5,#808080,TRUE
+7174,32,13,1470,Elmont Memorial,Elmont,Spartans,III,NYSPHSAA Section 8 Conference III (III),Forest Green,White,#006341,#FFFFFF,TRUE
+7175,32,13,1470,Floral Park Memorial,Floral Park,Knights,III,NYSPHSAA Section 8 Conference III (III),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7176,32,13,1470,Hewlett,Hewlett,Bulldogs,III,NYSPHSAA Section 8 Conference III (III),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7177,32,13,1470,Manhasset,Manhasset,Indians,III,NYSPHSAA Section 8 Conference III (III),Blue,Orange,#003DA5,#F56600,TRUE
+7178,32,13,1470,Mineola,New Hyde Park,Mustangs,III,NYSPHSAA Section 8 Conference III (III),Red,White,#C8102E,#FFFFFF,TRUE
+7179,32,13,1470,Sewanhaka,Floral Park,Indians,III,NYSPHSAA Section 8 Conference III (III),Purple,Gold,#582C83,#FFD700,TRUE
+7180,32,13,1470,South Side,Rockville Centre,Cyclones,III,NYSPHSAA Section 8 Conference III (III),Red,Blue,#C8102E,#003DA5,TRUE
+7181,32,13,1470,Valley Stream North,Franklin Square,Spartans,III,NYSPHSAA Section 8 Conference III (III),Dark Green,White,#006341,#FFFFFF,TRUE
+7182,32,13,1470,Valley Stream South,Valley Stream,Falcons,III,NYSPHSAA Section 8 Conference III (III),Red,Gray,#C8102E,#808080,TRUE
+7183,32,14,1471,Greenport-Southold-Mattituck,Greenport,Porters,IV,NYSPHSAA Independent (IV),Blue,Gold,#003DA5,#FFD700,TRUE
+7184,32,14,1472,Sayville,Sayville,Golden Flashes,IV,NYSPHSAA Section 11 Division III (IV),Purple,Gold,#582C83,#FFD700,TRUE
+7185,32,14,1473,Babylon,Babylon,Panthers,IV,NYSPHSAA Section 11 Division IV (IV),Orange,Black,#F56600,#000000,TRUE
+7186,32,14,1473,Bayport-Blue Point,Bayport,Phantoms,IV,NYSPHSAA Section 11 Division IV (IV),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+7187,32,14,1473,Center Moriches,Center Moriches,Red Devils,IV,NYSPHSAA Section 11 Division IV (IV),Red,White,#C8102E,#FFFFFF,TRUE
+7188,32,14,1473,Hampton Bays,Hampton Bays,Baymen,IV,NYSPHSAA Section 11 Division IV (IV),Purple,White,#582C83,#FFFFFF,TRUE
+7189,32,14,1473,Harborfields,Greenlawn,Tornadoes,IV,NYSPHSAA Section 11 Division IV (IV),Dark Green,White,#006341,#FFFFFF,TRUE
+7190,32,14,1473,John Glenn,Elwood,Knights,IV,NYSPHSAA Section 11 Division IV (IV),Royal Blue,Black,#0033A0,#000000,TRUE
+7191,32,14,1473,Kings Park,Kings Park,Kingsmen,IV,NYSPHSAA Section 11 Division IV (IV),Maroon,Gold,#800000,#FFD700,TRUE
+7192,32,14,1473,Miller Place,Miller Place,Panthers,IV,NYSPHSAA Section 11 Division IV (IV),Red,Blue,#C8102E,#003DA5,TRUE
+7193,32,14,1473,Mount Sinai,Mount Sinai,Mustangs,IV,NYSPHSAA Section 11 Division IV (IV),Red,Black,#C8102E,#000000,TRUE
+7194,32,14,1473,Port Jefferson,Port Jefferson,Royals,IV,NYSPHSAA Section 11 Division IV (IV),Purple,White,#582C83,#FFFFFF,TRUE
+7195,32,14,1473,Shoreham-Wading River,Shoreham,Wildcats,IV,NYSPHSAA Section 11 Division IV (IV),Gold,Navy Blue,#FFD700,#002D62,TRUE
+7196,32,14,1473,Wyandanch,Wyandanch,Warriors,IV,NYSPHSAA Section 11 Division IV (IV),Green,White,#00843D,#FFFFFF,TRUE
+7197,32,14,1474,Carle Place,Carle Place,Frogs,IV,NYSPHSAA Section 8 Conference IV (IV),Kelly Green,White,#00843D,#FFFFFF,TRUE
+7198,32,14,1474,Cold Spring Harbor,Cold Spring Harbor,Seahawks,IV,NYSPHSAA Section 8 Conference IV (IV),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+7199,32,14,1474,East Rockaway,East Rockaway,Rocks,IV,NYSPHSAA Section 8 Conference IV (IV),Orange,Black,#F56600,#000000,TRUE
+7200,32,14,1474,Island Trees,Levittown,Bulldogs,IV,NYSPHSAA Section 8 Conference IV (IV),Red,White,#C8102E,#FFFFFF,TRUE
+7201,32,14,1474,Kennedy,Bellmore,Cougars,IV,NYSPHSAA Section 8 Conference IV (IV),Green,Gray,#00843D,#808080,TRUE
+7202,32,14,1474,Lawrence,Cedarhurst,Gldn Tornadoes,IV,NYSPHSAA Section 8 Conference IV (IV),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+7203,32,14,1474,Locust Valley,Locust Valley,Falcons,IV,NYSPHSAA Section 8 Conference IV (IV),Green,Black,#00843D,#000000,TRUE
+7204,32,14,1474,Lynbrook,Lynbrook,Owls,IV,NYSPHSAA Section 8 Conference IV (IV),Green,Gold,#00843D,#FFD700,TRUE
+7205,32,14,1474,Malverne,Malverne,Mules,IV,NYSPHSAA Section 8 Conference IV (IV),Royal Blue,Orange,#0033A0,#F56600,TRUE
+7206,32,14,1474,North Shore,Glen Head,Vikings,IV,NYSPHSAA Section 8 Conference IV (IV),Maroon,White,#800000,#FFFFFF,TRUE
+7207,32,14,1474,Oyster Bay,Oyster Bay,Baymen,IV,NYSPHSAA Section 8 Conference IV (IV),Purple,Gold,#582C83,#FFD700,TRUE
+7208,32,14,1474,Plainedge,Massapequa,Red Devils,IV,NYSPHSAA Section 8 Conference IV (IV),Red,White,#C8102E,#FFFFFF,TRUE
+7209,32,14,1474,Seaford,Seaford,Vikings,IV,NYSPHSAA Section 8 Conference IV (IV),Green,White,#00843D,#FFFFFF,TRUE
+7210,32,14,1474,Wantagh,Wantagh,Warriors,IV,NYSPHSAA Section 8 Conference IV (IV),Gold,Black,#FFD700,#000000,TRUE
+7211,32,15,1475,Birdlebough,Phoenix,Firebirds,Independent,NYSPHSAA Independent (Independent),Orange,Black,#F56600,#000000,TRUE
+7212,32,15,1475,Dansville/Wayland-Cohocton,Dansville,Mustangs,Independent,NYSPHSAA Independent (Independent),Scarlet,Black,#FF0000,#000000,TRUE
+7213,32,15,1475,Lyons/Sodus,Sodus,Lions,Independent,NYSPHSAA Independent (Independent),Purple,Gold,#582C83,#FFD700,TRUE
+7214,32,15,1475,Marcus Whitman/Bloomfield,Rushville,Wildcats,Independent,NYSPHSAA Independent (Independent),Blue,Gold,#003DA5,#FFD700,TRUE
+7215,32,15,1475,Palmyra-Macedon,Palmyra,Red Raiders,Independent,NYSPHSAA Independent (Independent),Red,White,#C8102E,#FFFFFF,TRUE
+7216,32,15,1475,Yonkers Guardians,Yonkers,Guardians,Independent,NYSPHSAA Independent (Independent),Red,White,#C8102E,#FFFFFF,TRUE
+7217,32,15,1476,Albertus Magnus,Bardonia,Falcons,Independent,NYSPHSAA Section 1 Hudson Valley (Independent),Maroon,Gray,#800000,#808080,TRUE
+7218,32,15,1476,Croton-Harmon,Croton on Hudson,Tigers,Independent,NYSPHSAA Section 1 Hudson Valley (Independent),Orange,Black,#F56600,#000000,TRUE
+7219,32,15,1476,Greeley,Chappaqua,Quakers,Independent,NYSPHSAA Section 1 Hudson Valley (Independent),Royal Blue,Orange,#0033A0,#F56600,TRUE
+7220,32,15,1476,Port Chester,Port Chester,Rams,Independent,NYSPHSAA Section 1 Hudson Valley (Independent),Blue,White,#003DA5,#FFFFFF,TRUE
+7221,32,15,1476,Walter Panas,Cortlandt Manor,Panthers,Independent,NYSPHSAA Section 1 Hudson Valley (Independent),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7222,32,15,1477,Newark/Marion,Newark,Reds,Independent,NYSPHSAA Section 5 Wayne-Finger Lakes - East (Independent),Maroon,Silver,#800000,#C0C0C0,TRUE
+7223,32,15,1477,Penn Yan Academy/Dundee,Penn Yan,Scottish Mustangs,Independent,NYSPHSAA Section 5 Wayne-Finger Lakes - East (Independent),Orange,Blue,#F56600,#003DA5,TRUE
+7224,32,15,1477,Waterloo/Mynderse Academy,Waterloo,Tigers,Independent,NYSPHSAA Section 5 Wayne-Finger Lakes - East (Independent),Orange,Black,#F56600,#000000,TRUE
+7225,32,15,1477,Wayne,Ontario Center,Eagles,Independent,NYSPHSAA Section 5 Wayne-Finger Lakes - East (Independent),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7226,32,15,1478,Midlakes,Clifton Springs,Screaming Eagles,Independent,NYSPHSAA Section 5 Wayne-Finger Lakes - West (Independent),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+7227,32,15,1478,South Seneca/Romulus,Ovid,Falcons,Independent,NYSPHSAA Section 5 Wayne-Finger Lakes - West (Independent),Gold,Black,#FFD700,#000000,TRUE
+7228,32,15,1479,Poughkeepsie,Poughkeepsie,Pioneers,Independent,NYSPHSAA Section 9 Freelance (Independent),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7229,32,16,1480,A-Tech,Brooklyn,Panthers,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7230,32,16,1480,Douglass Academy,New York,Lions,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Maroon,Gold,#800000,#FFD700,TRUE
+7231,32,16,1480,Evander Childs,Bronx,Tigers,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Orange,Black,#F56600,#000000,TRUE
+7232,32,16,1480,Grady,Brooklyn,Falcons,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Maroon,White,#800000,#FFFFFF,TRUE
+7233,32,16,1480,Information Technology,Long Island City,Blackhawks,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Gray,Black,#808080,#000000,TRUE
+7234,32,16,1480,Lafayette,Brooklyn,Patriots,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Maroon,White,#800000,#FFFFFF,TRUE
+7235,32,16,1480,Long Island City,Long Island City,Bulldogs,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+7236,32,16,1480,Martin,Jamaica,Falcons,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7237,32,16,1480,Mott Haven,Bronx,Mavericks,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Gold,Black,#FFD700,#000000,TRUE
+7238,32,16,1480,Petrides,Staten Island,Panthers,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Navy Blue,Black,#002366,#000000,TRUE
+7239,32,16,1480,Smith,Bronx,Warriors,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Green,White,#00843D,#FFFFFF,TRUE
+7240,32,16,1480,Stevenson,Bronx,Ambassadors,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Purple,Black,#582C83,#000000,TRUE
+7241,32,16,1480,Thomas Jefferson Campus,Brooklyn,Orange Wave,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Navy Blue,Orange,#002D62,#F56600,TRUE
+7242,32,16,1480,Tilden,Brooklyn,Blue Devils,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Blue,Gray,#003DA5,#808080,TRUE
+7243,32,16,1480,Washington,New York,Trojans,PSAL 1A,PSAL PSAL 1A (PSAL 1A),Orange,Black,#F56600,#000000,TRUE
+7244,32,16,1481,East Harlem,New York,Prides,PSAL 1A,PSAL PSAL 2A (PSAL 1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7245,32,17,1482,Beach Channel,Rockaway Park,Dolphins,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Blue,Gold,#003DA5,#FFD700,TRUE
+7246,32,17,1482,Boys & Girls,Brooklyn,Kangaroos,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Red,Black,#C8102E,#000000,TRUE
+7247,32,17,1482,Bryant,Queens,Owls,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Blue,Gold,#003DA5,#FFD700,TRUE
+7248,32,17,1482,Campus Magnet,Cambria Heights,Bulldogs,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Green,White,#00843D,#FFFFFF,TRUE
+7249,32,17,1482,Columbus,Bronx,Sharks,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7250,32,17,1482,Far Rockaway,Far Rockaway,Seahorses,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+7251,32,17,1482,Flushing,Flushing,Red Devils,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Red,White,#C8102E,#FFFFFF,TRUE
+7252,32,17,1482,Grand Street Campus,Brooklyn,Wolves,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+7253,32,17,1482,Jamaica,Jamaica,Beavers,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Red,Blue,#C8102E,#003DA5,TRUE
+7254,32,17,1482,KIPP NYC College Prep,New York,Bulldogs,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7255,32,17,1482,McKee Vo-Tech/Staten Island Tech,Staten Island,Seagulls,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Kelly Green,Gold,#00843D,#FFD700,TRUE
+7256,32,17,1482,Springfield Gardens,Springfield Gardens,Golden Eagles,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Green,Gold,#00843D,#FFD700,TRUE
+7257,32,17,1482,Transit Tech,Brooklyn,Express,PSAL 2A,PSAL PSAL 2A (PSAL 2A),Blue,Red,#003DA5,#C8102E,TRUE
+7258,32,17,1483,Roosevelt,Brooklyn,Cougars,PSAL 2A,PSAL PSAL 3A (PSAL 2A),Red,White,#C8102E,#FFFFFF,TRUE
+7259,32,18,1484,Bayside,Bayside,Commodores,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Orange,Blue,#F56600,#003DA5,TRUE
+7260,32,18,1484,Cardozo,Bayside,Judges,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Blue,Orange,#003DA5,#F56600,TRUE
+7261,32,18,1484,Eagle Academy III,Queens,Eagles,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Navy Blue,Maize,#002D62,#FFCB05,TRUE
+7262,32,18,1484,Frank J. Macchiarola,Brooklyn,Sharks,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Orange,Blue,#F56600,#003DA5,TRUE
+7263,32,18,1484,Jay,Brooklyn,Jaguars,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Blue,Gold,#003DA5,#FFD700,TRUE
+7264,32,18,1484,John Adams,Ozone Park,Spartans,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Blue,White,#003DA5,#FFFFFF,TRUE
+7265,32,18,1484,Lane,Brooklyn,Knights,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Blue,Gray,#003DA5,#808080,TRUE
+7266,32,18,1484,Lehman,Bronx,Lions,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Sapphire,Orange,#0F52BA,#F56600,TRUE
+7267,32,18,1484,Madison,Brooklyn,Golden Knights,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Gold,Black,#FFD700,#000000,TRUE
+7268,32,18,1484,Midwood,Brooklyn,Hornets,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Blue,White,#003DA5,#FFFFFF,TRUE
+7269,32,18,1484,New Utrecht,Brooklyn,Utes,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Green,White,#00843D,#FFFFFF,TRUE
+7270,32,18,1484,Newtown,Elmhurst,Pioneers,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Red,Black,#C8102E,#000000,TRUE
+7271,32,18,1484,Randolph Campus,New York,Cougars,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Dark Blue,Light Blue,#002D62,#ADD8E6,TRUE
+7272,32,18,1484,Stuyvesant,New York,Peglegs,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Blue,Red,#003DA5,#C8102E,TRUE
+7273,32,18,1484,Truman,Bronx,Mustangs,PSAL 3A,PSAL PSAL 3A (PSAL 3A),Green,White,#00843D,#FFFFFF,TRUE
+7274,32,19,1485,Brooklyn Technical,Brooklyn,Engineers,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Blue,White,#003DA5,#FFFFFF,TRUE
+7275,32,19,1485,Canarsie,Brooklyn,Wolfpack,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+7276,32,19,1485,Curtis,Staten Island,Warriors,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Maroon,White,#800000,#FFFFFF,TRUE
+7277,32,19,1485,DeWitt Clinton,Bronx,Governors,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Red,Black,#C8102E,#000000,TRUE
+7278,32,19,1485,Eagle Academy II,Brooklyn,Eagle,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Navy Blue,Gray,#002D62,#808080,TRUE
+7279,32,19,1485,Erasmus Hall,Brooklyn,Dutchmen,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Buff,Blue,#F0DC82,#003DA5,TRUE
+7280,32,19,1485,Fort Hamilton,Brooklyn,Tigers,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Blue,White,#003DA5,#FFFFFF,TRUE
+7281,32,19,1485,John F. Kennedy Campus,Bronx,Knights,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Red,White,#C8102E,#FFFFFF,TRUE
+7282,32,19,1485,Lincoln,Brooklyn,Railsplitters,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Navy Blue,Gray,#002D62,#808080,TRUE
+7283,32,19,1485,New Dorp,Staten Island,Central Cougars,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Green,Gold,#00843D,#FFD700,TRUE
+7284,32,19,1485,Port Richmond,Staten Island,Red Raiders,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Scarlet,Gray,#CC0022,#808080,TRUE
+7285,32,19,1485,South Shore,Brooklyn,Vikings,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Purple,Gold,#582C83,#FFD700,TRUE
+7286,32,19,1485,Tottenville,Staten Island,Pirates,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Purple,White,#582C83,#FFFFFF,TRUE
+7287,32,19,1485,Wagner,Staten Island,Falcons,PSAL 4A,PSAL PSAL 4A (PSAL 4A),Navy Blue,White,#002D62,#FFFFFF,TRUE

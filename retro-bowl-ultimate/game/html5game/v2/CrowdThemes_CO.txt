@@ -1,0 +1,505 @@
+UID	Team	Theme	Primary	Secondary	Source
+32	Boston College	colorout	98002E	98002E	Universal RBC27 option (lookup.csv primary)
+33	Clemson	colorout	F56600	F56600	Existing RBC27 crowd traditions
+34	Duke	colorout	012169	012169	Universal RBC27 option (lookup.csv primary)
+35	Florida State	colorout	782F40	782F40	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+36	Georgia Tech	colorout	B3A369	B3A369	Universal RBC27 option (lookup.csv primary)
+36	Georgia Tech	whiteout	FFFFFF	FFFFFF	https://www.ajc.com/sports/college/red-black-white-outs/HmaDrSdZ2ChQ8YB2WeKr5I/
+37	Louisville	colorout	AD0000	AD0000	Universal RBC27 option (lookup.csv primary)
+37	Louisville	blackout	000000	000000	Existing RBC27 crowd traditions
+38	Miami	colorout	005030	005030	Universal RBC27 option (lookup.csv primary)
+39	NC State	colorout	CC0000	CC0000	Universal RBC27 option (lookup.csv primary)
+40	North Carolina	colorout	4B9CD3	4B9CD3	Universal RBC27 option (lookup.csv primary)
+41	Pitt	colorout	003594	003594	Universal RBC27 option (lookup.csv primary)
+42	Syracuse	colorout	D44500	D44500	Universal RBC27 option (lookup.csv primary)
+43	Virginia	colorout	232D4B	232D4B	Universal RBC27 option (lookup.csv primary)
+44	Virginia Tech	colorout	630031	630031	Universal RBC27 option (lookup.csv primary)
+45	Wake Forest	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+46	Cincinnati	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+47	East Carolina	colorout	592A8A	592A8A	Universal RBC27 option (lookup.csv primary)
+47	East Carolina	stripeout	592A8A	FDC82F	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+48	Houston	colorout	C8102E	C8102E	Universal RBC27 option (lookup.csv primary)
+49	Memphis	colorout	003087	003087	Universal RBC27 option (lookup.csv primary)
+50	Navy	colorout	00205B	00205B	Universal RBC27 option (lookup.csv primary)
+51	SMU	colorout	C60C30	C60C30	Universal RBC27 option (lookup.csv primary)
+51	SMU	whiteout	FFFFFF	FFFFFF	https://smumustangs.com/news/2026/8/19/smu-announces-2026-football-promotional-schedule
+51	SMU	stripeout	CC0035	0033A0	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+52	South Florida	colorout	006747	006747	Universal RBC27 option (lookup.csv primary)
+52	South Florida	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+53	Temple	colorout	9E1B32	9E1B32	Universal RBC27 option (lookup.csv primary)
+54	Tulane	colorout	008E97	008E97	Universal RBC27 option (lookup.csv primary)
+55	Tulsa	colorout	007AC1	007AC1	Universal RBC27 option (lookup.csv primary)
+56	UCF	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+57	Baylor	colorout	154733	154733	Universal RBC27 option (lookup.csv primary)
+58	Iowa State	colorout	C8102E	C8102E	Universal RBC27 option (lookup.csv primary)
+59	Kansas	colorout	0051BA	0051BA	Universal RBC27 option (lookup.csv primary)
+60	Kansas State	colorout	512888	512888	Universal RBC27 option (lookup.csv primary)
+61	Oklahoma	colorout	841617	841617	Universal RBC27 option (lookup.csv primary)
+62	Oklahoma State	colorout	FF7300	FF7300	Universal RBC27 option (lookup.csv primary)
+63	TCU	colorout	4D1979	4D1979	Universal RBC27 option (lookup.csv primary)
+63	TCU	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+64	Texas	colorout	BF5700	BF5700	Universal RBC27 option (lookup.csv primary)
+65	Texas Tech	colorout	C8102E	C8102E	Universal RBC27 option (lookup.csv primary)
+65	Texas Tech	stripeout	CC0000	FFFFFF	https://www.kcbd.com/2023/08/17/stripe-out-called-texas-tech-home-opener-against-oregon/
+66	West Virginia	colorout	EAAA00	EAAA00	Universal RBC27 option (lookup.csv primary)
+66	West Virginia	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+66	West Virginia	stripeout	002855	EAAA00	Existing RBC27 crowd traditions
+67	Illinois	colorout	E84A27	E84A27	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+68	Indiana	colorout	990000	990000	Universal RBC27 option (lookup.csv primary)
+69	Iowa	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+69	Iowa	stripeout	FFCD00	000000	Existing RBC27 crowd traditions
+70	Maryland	colorout	E03A3E	E03A3E	Universal RBC27 option (lookup.csv primary)
+71	Michigan	colorout	00274C	00274C	https://www.maizenbrew.com/football/116252/michigan-football-2026-schedule-maize-out-oklahoma-sooners
+71	Michigan	stripeout	FFCB05	00274C	https://www.maizenbrew.com/football/116252/michigan-football-2026-schedule-maize-out-oklahoma-sooners
+72	Michigan St	colorout	18453B	18453B	Universal RBC27 option (lookup.csv primary)
+73	Minnesota	colorout	7A0019	7A0019	https://gophersports.com/news/2024/4/3/football-game-themes-for-2024-season-announced
+73	Minnesota	stripeout	7A0019	FFCC33	https://gophersports.com/news/2024/4/3/football-game-themes-for-2024-season-announced
+74	Nebraska	colorout	D00000	D00000	Universal RBC27 option (lookup.csv primary)
+75	Northwestern	colorout	4E2A84	4E2A84	Universal RBC27 option (lookup.csv primary)
+76	Ohio State	colorout	BB0000	BB0000	Universal RBC27 option (lookup.csv primary)
+76	Ohio State	blackout	000000	000000	Existing RBC27 crowd traditions
+77	Penn State	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+77	Penn State	whiteout	FFFFFF	FFFFFF	Existing RBC27 crowd traditions
+77	Penn State	stripeout	041E42	FFFFFF	Existing RBC27 crowd traditions
+78	Purdue	colorout	C28E0E	C28E0E	Universal RBC27 option (lookup.csv primary)
+79	Rutgers	colorout	CC0033	CC0033	Universal RBC27 option (lookup.csv primary)
+79	Rutgers	blackout	000000	000000	https://scarletknights.com/news/2025/6/24/don-t-miss-a-moment-football-announced-2025-themes-promotions
+80	Wisconsin	colorout	C5050C	C5050C	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+81	Charlotte	colorout	154734	154734	Universal RBC27 option (lookup.csv primary)
+82	FIU	colorout	081E3F	081E3F	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+82	FIU	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+83	Florida Atlantic	colorout	002855	002855	Universal RBC27 option (lookup.csv primary)
+84	Louisiana Tech	colorout	0046AD	0046AD	Universal RBC27 option (lookup.csv primary)
+85	Marshall	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+85	Marshall	whiteout	FFFFFF	FFFFFF	Existing RBC27 crowd traditions
+86	Middle Tennessee	colorout	005DAA	005DAA	Universal RBC27 option (lookup.csv primary)
+86	Middle Tennessee	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+87	North Texas	colorout	00853E	00853E	Universal RBC27 option (lookup.csv primary)
+87	North Texas	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+87	North Texas	stripeout	00853E	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+88	Old Dominion	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+89	Rice	colorout	00205B	00205B	Universal RBC27 option (lookup.csv primary)
+90	Southern Miss	colorout	FFC72C	FFC72C	Universal RBC27 option (lookup.csv primary)
+90	Southern Miss	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+91	UAB	colorout	006A4D	006A4D	Universal RBC27 option (lookup.csv primary)
+92	UTEP	colorout	041E42	041E42	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+92	UTEP	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+93	UTSA	colorout	0C2340	0C2340	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+93	UTSA	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+94	Western Kentucky	colorout	D50032	D50032	Universal RBC27 option (lookup.csv primary)
+95	Liberty	colorout	A6192E	A6192E	Universal RBC27 option (lookup.csv primary)
+96	Army	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+97	BYU	colorout	002E5D	002E5D	Universal RBC27 option (lookup.csv primary)
+98	New Mexico State	colorout	862633	862633	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+98	New Mexico State	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+98	New Mexico State	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+99	Notre Dame	colorout	0C2340	0C2340	Universal RBC27 option (lookup.csv primary)
+99	Notre Dame	greenout	00843D	00843D	Notre Dame green jersey color (RBC27)
+100	UConn	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+101	UMass	colorout	881C1C	881C1C	Universal RBC27 option (lookup.csv primary)
+102	Akron	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+103	Ball State	colorout	BA0C2F	BA0C2F	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+103	Ball State	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+103	Ball State	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+104	Bowling Green	colorout	FE5000	FE5000	Universal RBC27 option (lookup.csv primary)
+105	Buffalo	colorout	005BBB	005BBB	Universal RBC27 option (lookup.csv primary)
+106	Central Michigan	colorout	6A0032	6A0032	Universal RBC27 option (lookup.csv primary)
+107	Eastern Michigan	colorout	006633	006633	Universal RBC27 option (lookup.csv primary)
+107	Eastern Michigan	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+108	Kent State	colorout	FDC82F	FDC82F	Universal RBC27 option (lookup.csv primary)
+109	Miami (OH)	colorout	BA0C2F	BA0C2F	Universal RBC27 option (lookup.csv primary)
+109	Miami (OH)	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+110	Northern Illinois	colorout	C8102E	C8102E	Universal RBC27 option (lookup.csv primary)
+111	Ohio	colorout	006A4D	006A4D	Universal RBC27 option (lookup.csv primary)
+112	Toledo	colorout	15397F	15397F	Universal RBC27 option (lookup.csv primary)
+113	Western Michigan	colorout	5A3825	5A3825	Universal RBC27 option (lookup.csv primary)
+114	Air Force	colorout	0033A0	0033A0	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+114	Air Force	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+114	Air Force	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+115	Boise State	colorout	0033A0	0033A0	Universal RBC27 option (lookup.csv primary)
+115	Boise State	stripeout	D64309	0033A0	Existing RBC27 crowd traditions
+116	Colorado State	colorout	2A6833	2A6833	Universal RBC27 option (lookup.csv primary)
+117	Fresno State	colorout	D50032	D50032	Universal RBC27 option (lookup.csv primary)
+118	Hawaii	colorout	024731	024731	Universal RBC27 option (lookup.csv primary)
+118	Hawaii	whiteout	FFFFFF	FFFFFF	https://hawaiiathletics.com/sports/2026/8/19/2026-football-game-themes.aspx
+118	Hawaii	blackout	000000	000000	https://hawaiiathletics.com/sports/2026/8/19/2026-football-game-themes.aspx
+119	Nevada	colorout	003366	003366	Universal RBC27 option (lookup.csv primary)
+120	New Mexico	colorout	D50032	D50032	Universal RBC27 option (lookup.csv primary)
+121	San Diego State	colorout	A6192E	A6192E	Universal RBC27 option (lookup.csv primary)
+122	San Jose State	colorout	0055A2	0055A2	Universal RBC27 option (lookup.csv primary)
+122	San Jose State	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+123	UNLV	colorout	BA0C2F	BA0C2F	Universal RBC27 option (lookup.csv primary)
+124	Utah State	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+124	Utah State	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+125	Wyoming	colorout	FFC72C	FFC72C	Universal RBC27 option (lookup.csv primary)
+125	Wyoming	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+126	Arizona	colorout	CC0033	CC0033	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+126	Arizona	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+126	Arizona	stripeout	AB0520	0C234B	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+127	Arizona State	colorout	8C1D40	8C1D40	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+127	Arizona State	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+127	Arizona State	stripeout	8C1D40	FFC627	https://thesundevils.com/sun-devil-stadium-stripe-out
+128	California	colorout	003262	003262	Universal RBC27 option (lookup.csv primary)
+129	Colorado	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+129	Colorado	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+129	Colorado	stripeout	000000	CFB87C	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+130	Oregon	colorout	154733	154733	Existing RBC27 crowd traditions
+130	Oregon	stripeout	FEE123	154733	Existing RBC27 crowd traditions
+131	Oregon State	colorout	DC4405	DC4405	Universal RBC27 option (lookup.csv primary)
+132	Stanford	colorout	8C1515	8C1515	Universal RBC27 option (lookup.csv primary)
+133	UCLA	colorout	2774AE	2774AE	Universal RBC27 option (lookup.csv primary)
+134	USC	colorout	9D2235	9D2235	Universal RBC27 option (lookup.csv primary)
+135	Utah	colorout	CC0000	CC0000	Universal RBC27 option (lookup.csv primary)
+135	Utah	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+135	Utah	stripeout	CC0000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+136	Washington	colorout	4B2E83	4B2E83	Universal RBC27 option (lookup.csv primary)
+137	Washington State	colorout	981E32	981E32	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+138	Alabama	colorout	9E1B32	9E1B32	Existing RBC27 crowd traditions
+139	Arkansas	colorout	9D2235	9D2235	Universal RBC27 option (lookup.csv primary)
+140	Auburn	colorout	0C2340	0C2340	Universal RBC27 option (lookup.csv primary)
+140	Auburn	stripeout	E87722	0C2340	Existing RBC27 crowd traditions
+141	Florida	colorout	0021A5	0021A5	Universal RBC27 option (lookup.csv primary)
+142	Georgia	colorout	BA0C2F	BA0C2F	Universal RBC27 option (lookup.csv primary)
+142	Georgia	blackout	000000	000000	https://www.ajc.com/sports/college/red-black-white-outs/HmaDrSdZ2ChQ8YB2WeKr5I/
+142	Georgia	stripeout	BA0C2F	000000	Existing RBC27 crowd traditions
+143	Kentucky	colorout	0033A0	0033A0	https://www.aseaofblue.com/175025/2026-kentucky-football-promotional-schedule
+143	Kentucky	whiteout	FFFFFF	FFFFFF	https://www.aseaofblue.com/175025/2026-kentucky-football-promotional-schedule
+143	Kentucky	blackout	000000	000000	https://www.aseaofblue.com/175025/2026-kentucky-football-promotional-schedule
+143	Kentucky	stripeout	0033A0	FFFFFF	https://www.aseaofblue.com/175025/2026-kentucky-football-promotional-schedule
+144	LSU	colorout	FDD023	FDD023	Universal RBC27 option (lookup.csv primary)
+145	Mississippi State	colorout	660000	660000	Universal RBC27 option (lookup.csv primary)
+145	Mississippi State	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+146	Missouri	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+147	Ole Miss	colorout	CE1126	CE1126	Universal RBC27 option (lookup.csv primary)
+147	Ole Miss	whiteout	FFFFFF	FFFFFF	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+147	Ole Miss	stripeout	CE1126	14213D	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+148	South Carolina	colorout	73000A	73000A	Universal RBC27 option (lookup.csv primary)
+148	South Carolina	blackout	000000	000000	Existing RBC27 crowd traditions
+149	Tennessee	colorout	FF8200	FF8200	Existing RBC27 crowd traditions
+149	Tennessee	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+149	Tennessee	checkers	FF8200	FFFFFF	Existing RBC27 crowd traditions
+150	Texas A&M	colorout	500000	500000	Universal RBC27 option (lookup.csv primary)
+150	Texas A&M	whiteout	FFFFFF	FFFFFF	Existing RBC27 crowd traditions
+151	Vanderbilt	colorout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+152	App State	colorout	FFCC00	FFCC00	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+153	Arkansas State	colorout	CC092F	CC092F	Universal RBC27 option (lookup.csv primary)
+153	Arkansas State	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+154	Coastal Carolina	colorout	007C92	007C92	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+154	Coastal Carolina	whiteout	FFFFFF	FFFFFF	https://goccusports.com/news/2026/9/9/football-know-before-you-go-2026-home-opener-vs-fordham
+154	Coastal Carolina	blackout	000000	000000	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+155	Georgia Southern	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+156	Georgia State	colorout	0033A0	0033A0	Universal RBC27 option (lookup.csv primary)
+157	Louisiana	colorout	D50032	D50032	Universal RBC27 option (lookup.csv primary)
+158	UL Monroe	colorout	862633	862633	Universal RBC27 option (lookup.csv primary)
+159	South Alabama	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+160	Texas State	colorout	501214	501214	Universal RBC27 option (lookup.csv primary)
+161	Troy	colorout	841617	841617	Universal RBC27 option (lookup.csv primary)
+162	James Madison	colorout	450084	450084	Existing RBC27 crowd traditions
+162	James Madison	whiteout	FFFFFF	FFFFFF	https://www.whsv.com/content/misc/JMU-Fans-Can-Expect-National-Championship-Additions-443058713.html
+162	James Madison	blackout	000000	000000	https://www.whsv.com/content/misc/JMU-Fans-Can-Expect-National-Championship-Additions-443058713.html
+163	Austin Peay	colorout	C41E3A	C41E3A	Universal RBC27 option (lookup.csv primary)
+164	Central Arkansas	colorout	4F2D7F	4F2D7F	Universal RBC27 option (lookup.csv primary)
+165	Eastern Kentucky	colorout	660819	660819	Universal RBC27 option (lookup.csv primary)
+166	Jacksonville State	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+167	Kennesaw State	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+168	North Alabama	colorout	46166B	46166B	Universal RBC27 option (lookup.csv primary)
+169	Cal Poly	colorout	1E4D2B	1E4D2B	Universal RBC27 option (lookup.csv primary)
+170	Eastern Washington	colorout	A10022	A10022	Universal RBC27 option (lookup.csv primary)
+171	Idaho	colorout	B3995D	B3995D	Universal RBC27 option (lookup.csv primary)
+172	Idaho State	colorout	FF671F	FF671F	Universal RBC27 option (lookup.csv primary)
+173	Montana	colorout	660033	660033	https://kgrzmissoula.com/griz-football-themes-2025/
+173	Montana	blackout	000000	000000	https://gogriz.com/news/2024/9/1/football-griz-buckle-down-to-beat-missouri-state
+173	Montana	stripeout	5E001D	A7A8AA	https://kgrzmissoula.com/griz-football-themes-2025/
+174	Montana State	colorout	00205B	00205B	Existing RBC27 crowd traditions
+175	Northern Arizona	colorout	003466	003466	Universal RBC27 option (lookup.csv primary)
+176	Northern Colorado	colorout	013C65	013C65	Universal RBC27 option (lookup.csv primary)
+177	Portland State	colorout	154734	154734	Universal RBC27 option (lookup.csv primary)
+178	Sacramento State	colorout	043927	043927	Universal RBC27 option (lookup.csv primary)
+179	UC Davis	colorout	002855	002855	Universal RBC27 option (lookup.csv primary)
+180	Weber State	colorout	4B2682	4B2682	Universal RBC27 option (lookup.csv primary)
+181	Bryant	colorout	231F20	231F20	Universal RBC27 option (lookup.csv primary)
+182	Campbell	colorout	FF8931	FF8931	Universal RBC27 option (lookup.csv primary)
+183	Charleston Southern	colorout	2E3192	2E3192	Universal RBC27 option (lookup.csv primary)
+184	Gardner-Webb	colorout	C12535	C12535	Universal RBC27 option (lookup.csv primary)
+185	North Carolina A&T	colorout	F3B237	F3B237	Universal RBC27 option (lookup.csv primary)
+186	Robert Morris	colorout	00214D	00214D	Universal RBC27 option (lookup.csv primary)
+187	Albany	colorout	3D2777	3D2777	Universal RBC27 option (lookup.csv primary)
+188	Delaware	colorout	00539F	00539F	Universal RBC27 option (lookup.csv primary)
+189	Elon	colorout	73000A	73000A	Universal RBC27 option (lookup.csv primary)
+190	Hampton	colorout	0067AC	0067AC	Universal RBC27 option (lookup.csv primary)
+191	Maine	colorout	127DBE	127DBE	Universal RBC27 option (lookup.csv primary)
+192	New Hampshire	colorout	004990	004990	Universal RBC27 option (lookup.csv primary)
+193	Rhode Island	colorout	3691C6	3691C6	Universal RBC27 option (lookup.csv primary)
+194	Richmond	colorout	9E0712	9E0712	Universal RBC27 option (lookup.csv primary)
+195	Stony Brook	colorout	990000	990000	Universal RBC27 option (lookup.csv primary)
+196	Towson	colorout	FFC229	FFC229	Universal RBC27 option (lookup.csv primary)
+197	Villanova	colorout	00205B	00205B	Universal RBC27 option (lookup.csv primary)
+198	William & Mary	colorout	115740	115740	Universal RBC27 option (lookup.csv primary)
+199	Brown	colorout	4E3629	4E3629	Universal RBC27 option (lookup.csv primary)
+200	Columbia	colorout	003865	003865	Universal RBC27 option (lookup.csv primary)
+201	Cornell	colorout	B31B1B	B31B1B	Universal RBC27 option (lookup.csv primary)
+202	Dartmouth	colorout	046A38	046A38	Universal RBC27 option (lookup.csv primary)
+203	Harvard	colorout	A51C30	A51C30	Universal RBC27 option (lookup.csv primary)
+204	Penn	colorout	011F5B	011F5B	Universal RBC27 option (lookup.csv primary)
+205	Princeton	colorout	FF671F	FF671F	Universal RBC27 option (lookup.csv primary)
+206	Yale	colorout	00356B	00356B	Universal RBC27 option (lookup.csv primary)
+207	Delaware St	colorout	FF3630	FF3630	Universal RBC27 option (lookup.csv primary)
+208	Howard	colorout	9E0B0E	9E0B0E	Universal RBC27 option (lookup.csv primary)
+209	Morgan St	colorout	014786	014786	Universal RBC27 option (lookup.csv primary)
+210	Norfolk St	colorout	046546	046546	Universal RBC27 option (lookup.csv primary)
+211	NC Central	colorout	880023	880023	Universal RBC27 option (lookup.csv primary)
+212	South Carolina State	colorout	7D1315	7D1315	Universal RBC27 option (lookup.csv primary)
+212	South Carolina State	whiteout	FFFFFF	FFFFFF	https://www.scsuathletics.com/news/2026/7/10/sc-state-announces-2026-football-game-day-themes-and-fan-colors.aspx
+213	Illinois St	colorout	CE1126	CE1126	Universal RBC27 option (lookup.csv primary)
+214	Indiana St	colorout	00669A	00669A	Universal RBC27 option (lookup.csv primary)
+215	Missouri State	colorout	5E0009	5E0009	Universal RBC27 option (lookup.csv primary)
+216	North Dakota	colorout	00A26B	00A26B	Universal RBC27 option (lookup.csv primary)
+217	North Dakota State	colorout	0A5640	0A5640	Existing RBC27 crowd traditions
+217	North Dakota State	stripeout	FFC72A	0A5640	https://gobison.com/news/2026/8/26/football-north-dakota-state-kicks-off-fbs-era-saturday-hosting-jacksonville-state
+218	Northern Iowa	colorout	473282	473282	Universal RBC27 option (lookup.csv primary)
+219	South Dakota	colorout	AD0000	AD0000	Universal RBC27 option (lookup.csv primary)
+220	South Dakota State	colorout	005DAB	005DAB	Universal RBC27 option (lookup.csv primary)
+221	Southern Illinois	colorout	85283D	85283D	https://siusalukis.com/news/2026/8/4/saluki-football-announces-2026-game-day-themes
+221	Southern Illinois	whiteout	FFFFFF	FFFFFF	https://siusalukis.com/news/2026/8/4/saluki-football-announces-2026-game-day-themes
+222	Western Illinois	colorout	4E1E8A	4E1E8A	Universal RBC27 option (lookup.csv primary)
+223	Youngstown State	colorout	E51936	E51936	Universal RBC27 option (lookup.csv primary)
+224	Central Connecticut	colorout	1B49A2	1B49A2	Universal RBC27 option (lookup.csv primary)
+225	Duquesne	colorout	002D62	002D62	Universal RBC27 option (lookup.csv primary)
+226	LIU	colorout	69B3E7	69B3E7	Universal RBC27 option (lookup.csv primary)
+227	Merrimack	colorout	003767	003767	Universal RBC27 option (lookup.csv primary)
+228	Sacred Heart	colorout	A40012	A40012	Universal RBC27 option (lookup.csv primary)
+229	Saint Francis	colorout	BD1F25	BD1F25	Universal RBC27 option (lookup.csv primary)
+230	Stonehill	colorout	2F2975	2F2975	Universal RBC27 option (lookup.csv primary)
+231	Wagner	colorout	00483A	00483A	Universal RBC27 option (lookup.csv primary)
+232	Eastern Illinois	colorout	0675D0	0675D0	Universal RBC27 option (lookup.csv primary)
+233	Lindenwood	colorout	101820	101820	Universal RBC27 option (lookup.csv primary)
+234	Murray State	colorout	002148	002148	Universal RBC27 option (lookup.csv primary)
+235	Southeast Missouri State	colorout	CC0000	CC0000	Universal RBC27 option (lookup.csv primary)
+236	Tennessee State	colorout	383C84	383C84	Universal RBC27 option (lookup.csv primary)
+237	Tennessee Tech	colorout	5A4099	5A4099	Universal RBC27 option (lookup.csv primary)
+238	UT Martin	colorout	FF6700	FF6700	Universal RBC27 option (lookup.csv primary)
+239	Bucknell	colorout	000060	000060	Universal RBC27 option (lookup.csv primary)
+240	Colgate	colorout	8B011D	8B011D	Universal RBC27 option (lookup.csv primary)
+241	Fordham	colorout	830032	830032	Universal RBC27 option (lookup.csv primary)
+242	Georgetown	colorout	110E42	110E42	Universal RBC27 option (lookup.csv primary)
+243	Holy Cross	colorout	602D89	602D89	Universal RBC27 option (lookup.csv primary)
+244	Lafayette	colorout	790000	790000	Universal RBC27 option (lookup.csv primary)
+245	Lehigh	colorout	6C2B2A	6C2B2A	Universal RBC27 option (lookup.csv primary)
+246	Butler	colorout	0D1361	0D1361	Universal RBC27 option (lookup.csv primary)
+247	Davidson	colorout	E51937	E51937	Universal RBC27 option (lookup.csv primary)
+248	Dayton	colorout	004B8D	004B8D	Universal RBC27 option (lookup.csv primary)
+249	Drake	colorout	004477	004477	Universal RBC27 option (lookup.csv primary)
+250	Marist	colorout	E53730	E53730	Universal RBC27 option (lookup.csv primary)
+251	Morehead State	colorout	094FA3	094FA3	Universal RBC27 option (lookup.csv primary)
+252	Presbyterian	colorout	194896	194896	Universal RBC27 option (lookup.csv primary)
+253	St. Thomas	colorout	512773	512773	Universal RBC27 option (lookup.csv primary)
+254	San Diego	colorout	2F99D4	2F99D4	Universal RBC27 option (lookup.csv primary)
+255	Stetson	colorout	18581C	18581C	Universal RBC27 option (lookup.csv primary)
+256	Valparaiso	colorout	794500	794500	Universal RBC27 option (lookup.csv primary)
+257	Chattanooga	colorout	00386B	00386B	Universal RBC27 option (lookup.csv primary)
+258	The Citadel	colorout	002B5C	002B5C	Universal RBC27 option (lookup.csv primary)
+259	East Tennessee State	colorout	002D61	002D61	Universal RBC27 option (lookup.csv primary)
+260	Furman	colorout	4A2184	4A2184	Universal RBC27 option (lookup.csv primary)
+261	Mercer	colorout	FF7F29	FF7F29	Universal RBC27 option (lookup.csv primary)
+262	Samford	colorout	005485	005485	Universal RBC27 option (lookup.csv primary)
+263	Western Carolina	colorout	492F91	492F91	Universal RBC27 option (lookup.csv primary)
+263	Western Carolina	whiteout	FFFFFF	FFFFFF	https://catamountsports.com/news/2026/7/16/football-trio-of-color-themes-drones-highlight-2026-promo-schedule.aspx
+264	Wofford	colorout	533B23	533B23	Universal RBC27 option (lookup.csv primary)
+265	VMI	colorout	E52D37	E52D37	Universal RBC27 option (lookup.csv primary)
+266	Houston Christian	colorout	273A80	273A80	Universal RBC27 option (lookup.csv primary)
+267	Incarnate Word	colorout	CB333B	CB333B	Universal RBC27 option (lookup.csv primary)
+268	Lamar	colorout	ED1B2E	ED1B2E	Universal RBC27 option (lookup.csv primary)
+269	McNeese	colorout	00529C	00529C	Universal RBC27 option (lookup.csv primary)
+270	Nicholls	colorout	C41230	C41230	Universal RBC27 option (lookup.csv primary)
+271	Northwestern State	colorout	492F91	492F91	Universal RBC27 option (lookup.csv primary)
+272	Southeastern Louisiana	colorout	007550	007550	Universal RBC27 option (lookup.csv primary)
+273	East Texas A&M	colorout	003865	003865	Universal RBC27 option (lookup.csv primary)
+274	Alabama A&M	colorout	660000	660000	Universal RBC27 option (lookup.csv primary)
+275	Alabama State	colorout	E9A900	E9A900	Universal RBC27 option (lookup.csv primary)
+276	Bethune-Cookman	colorout	7B1831	7B1831	Universal RBC27 option (lookup.csv primary)
+277	Florida A&M	colorout	EE7624	EE7624	Universal RBC27 option (lookup.csv primary)
+278	Jackson State	colorout	123297	123297	Universal RBC27 option (lookup.csv primary)
+279	Mississippi Valley State	colorout	005328	005328	Universal RBC27 option (lookup.csv primary)
+280	Alcorn State	colorout	4B0058	4B0058	Universal RBC27 option (lookup.csv primary)
+281	Arkansas-Pine Bluff	colorout	E0AA0F	E0AA0F	Universal RBC27 option (lookup.csv primary)
+282	Grambling	colorout	EE8601	EE8601	Universal RBC27 option (lookup.csv primary)
+283	Prairie View A&M	colorout	5A185C	5A185C	Universal RBC27 option (lookup.csv primary)
+284	Southern	colorout	004B97	004B97	Universal RBC27 option (lookup.csv primary)
+285	Texas Southern	colorout	6A0403	6A0403	Universal RBC27 option (lookup.csv primary)
+286	Abilene Christian	colorout	4F2170	4F2170	Universal RBC27 option (lookup.csv primary)
+287	Sam Houston	colorout	E35205	E35205	https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb-27-title-update-august-6-2026
+288	Southern Utah	colorout	C41425	C41425	Universal RBC27 option (lookup.csv primary)
+289	Stephen F. Austin	colorout	393996	393996	Universal RBC27 option (lookup.csv primary)
+290	Tarleton State	colorout	472783	472783	Universal RBC27 option (lookup.csv primary)
+291	Utah Tech	colorout	BA1C21	BA1C21	Universal RBC27 option (lookup.csv primary)
+292	Monmouth	colorout	051844	051844	Universal RBC27 option (lookup.csv primary)
+293	Mercyhurst	colorout	07594D	07594D	Universal RBC27 option (lookup.csv primary)
+294	West Georgia	colorout	0065A6	0065A6	Universal RBC27 option (lookup.csv primary)
+295	New Haven	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+296	UT Rio Grande Valley	colorout	FFA300	FFA300	Universal RBC27 option (lookup.csv primary)
+297	Chicago State	colorout	0D5540	0D5540	Universal RBC27 option (lookup.csv primary)
+298	West Florida	colorout	007DC3	007DC3	Universal RBC27 option (lookup.csv primary)
+299	Bluefield State	colorout	13294B	13294B	Universal RBC27 option (lookup.csv primary)
+300	Bowie State	colorout	010101	010101	Universal RBC27 option (lookup.csv primary)
+301	Elizabeth City State	colorout	0039A6	0039A6	Universal RBC27 option (lookup.csv primary)
+302	Fayetteville State	colorout	1468B2	1468B2	Universal RBC27 option (lookup.csv primary)
+303	Johnson C. Smith	colorout	051C2C	051C2C	Universal RBC27 option (lookup.csv primary)
+304	Lincoln (PA)	colorout	001674	001674	Universal RBC27 option (lookup.csv primary)
+305	Livingstone	colorout	8DB9CA	8DB9CA	Universal RBC27 option (lookup.csv primary)
+306	Shaw	colorout	862633	862633	Universal RBC27 option (lookup.csv primary)
+307	Virginia State	colorout	E35205	E35205	Universal RBC27 option (lookup.csv primary)
+308	Virginia Union	colorout	9B2743	9B2743	Universal RBC27 option (lookup.csv primary)
+309	Winston-Salem State	colorout	C8102E	C8102E	Universal RBC27 option (lookup.csv primary)
+310	Charleston (WV)	colorout	992244	992244	Universal RBC27 option (lookup.csv primary)
+311	Concord	colorout	74033B	74033B	Universal RBC27 option (lookup.csv primary)
+312	Fairmont State	colorout	6F313C	6F313C	Universal RBC27 option (lookup.csv primary)
+313	Frostburg State	colorout	BA0C2F	BA0C2F	Universal RBC27 option (lookup.csv primary)
+314	Glenville State	colorout	0051BA	0051BA	Universal RBC27 option (lookup.csv primary)
+315	West Liberty	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+316	West Virginia State	colorout	CFAB2B	CFAB2B	Universal RBC27 option (lookup.csv primary)
+317	West Virginia Wesleyan	colorout	FF4C00	FF4C00	Universal RBC27 option (lookup.csv primary)
+318	Wheeling	colorout	E71636	E71636	Universal RBC27 option (lookup.csv primary)
+319	American International	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+320	Assumption	colorout	004B87	004B87	Universal RBC27 option (lookup.csv primary)
+321	Bentley	colorout	1B5FAA	1B5FAA	Universal RBC27 option (lookup.csv primary)
+322	Franklin Pierce	colorout	A91938	A91938	Universal RBC27 option (lookup.csv primary)
+323	Pace	colorout	002D72	002D72	Universal RBC27 option (lookup.csv primary)
+324	Post	colorout	632D4F	632D4F	Universal RBC27 option (lookup.csv primary)
+325	Saint Anselm	colorout	002B5C	002B5C	Universal RBC27 option (lookup.csv primary)
+326	Southern Connecticut	colorout	001489	001489	Universal RBC27 option (lookup.csv primary)
+327	Bloomsburg	colorout	860037	860037	Universal RBC27 option (lookup.csv primary)
+328	California (PA)	colorout	DA291C	DA291C	Universal RBC27 option (lookup.csv primary)
+329	Clarion	colorout	003366	003366	Universal RBC27 option (lookup.csv primary)
+330	East Stroudsburg	colorout	DB0436	DB0436	Universal RBC27 option (lookup.csv primary)
+331	Edinboro	colorout	BA1418	BA1418	Universal RBC27 option (lookup.csv primary)
+332	Gannon	colorout	B20838	B20838	Universal RBC27 option (lookup.csv primary)
+333	IUP	colorout	AB2941	AB2941	Universal RBC27 option (lookup.csv primary)
+334	Kutztown	colorout	6F1A31	6F1A31	Universal RBC27 option (lookup.csv primary)
+335	Lock Haven	colorout	8F001E	8F001E	Universal RBC27 option (lookup.csv primary)
+336	Millersville	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+337	Seton Hill	colorout	CF1141	CF1141	Universal RBC27 option (lookup.csv primary)
+338	Shepherd	colorout	081F3F	081F3F	Universal RBC27 option (lookup.csv primary)
+339	Shippensburg	colorout	EE3A43	EE3A43	Universal RBC27 option (lookup.csv primary)
+340	Slippery Rock	colorout	016F54	016F54	Universal RBC27 option (lookup.csv primary)
+340	Slippery Rock	whiteout	FFFFFF	FFFFFF	https://rockathletics.com/news/2023/9/13/football-no-13-rock-welcomes-millersville-for-white-out-saturday.aspx
+341	West Chester	colorout	621B7B	621B7B	Universal RBC27 option (lookup.csv primary)
+342	Barton	colorout	003082	003082	Universal RBC27 option (lookup.csv primary)
+343	Chowan	colorout	002C5F	002C5F	Universal RBC27 option (lookup.csv primary)
+344	Erskine	colorout	782F40	782F40	Universal RBC27 option (lookup.csv primary)
+345	Ferrum	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+346	North Greenville	colorout	D60036	D60036	Universal RBC27 option (lookup.csv primary)
+347	Shorter	colorout	2F63B7	2F63B7	Universal RBC27 option (lookup.csv primary)
+348	UNC Pembroke	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+349	Anderson (SC)	colorout	010101	010101	Universal RBC27 option (lookup.csv primary)
+350	Carson-Newman	colorout	F4731C	F4731C	Universal RBC27 option (lookup.csv primary)
+351	Catawba	colorout	002969	002969	Universal RBC27 option (lookup.csv primary)
+352	Emory & Henry	colorout	002D72	002D72	Universal RBC27 option (lookup.csv primary)
+353	Lenoir-Rhyne	colorout	810027	810027	Universal RBC27 option (lookup.csv primary)
+354	Mars Hill	colorout	222861	222861	Universal RBC27 option (lookup.csv primary)
+355	Newberry	colorout	CE0E2D	CE0E2D	Universal RBC27 option (lookup.csv primary)
+356	Tusculum	colorout	F25424	F25424	Universal RBC27 option (lookup.csv primary)
+357	UVA Wise	colorout	CC0033	CC0033	Universal RBC27 option (lookup.csv primary)
+358	Wingate	colorout	0A0F2D	0A0F2D	Universal RBC27 option (lookup.csv primary)
+359	Albany State	colorout	0039A6	0039A6	Universal RBC27 option (lookup.csv primary)
+360	Allen	colorout	025399	025399	Universal RBC27 option (lookup.csv primary)
+361	Benedict	colorout	800080	800080	Universal RBC27 option (lookup.csv primary)
+362	Central State	colorout	46132D	46132D	Universal RBC27 option (lookup.csv primary)
+363	Clark Atlanta	colorout	E91D25	E91D25	Universal RBC27 option (lookup.csv primary)
+364	Edward Waters	colorout	782A81	782A81	Universal RBC27 option (lookup.csv primary)
+365	Fort Valley State	colorout	205097	205097	Universal RBC27 option (lookup.csv primary)
+366	Kentucky State	colorout	056839	056839	Universal RBC27 option (lookup.csv primary)
+367	Lane	colorout	C51F33	C51F33	Universal RBC27 option (lookup.csv primary)
+368	Miles	colorout	4D2165	4D2165	Universal RBC27 option (lookup.csv primary)
+369	Morehouse	colorout	8B2433	8B2433	Universal RBC27 option (lookup.csv primary)
+370	Savannah State	colorout	002395	002395	Universal RBC27 option (lookup.csv primary)
+371	Tuskegee	colorout	A32035	A32035	Universal RBC27 option (lookup.csv primary)
+372	Delta State	colorout	00753E	00753E	Universal RBC27 option (lookup.csv primary)
+373	Valdosta State	colorout	DA1A32	DA1A32	Universal RBC27 option (lookup.csv primary)
+374	West Alabama	colorout	A6192E	A6192E	Universal RBC27 option (lookup.csv primary)
+375	Davenport	colorout	D5160C	D5160C	Universal RBC27 option (lookup.csv primary)
+376	Ferris State	colorout	BA0C2F	BA0C2F	Universal RBC27 option (lookup.csv primary)
+377	Grand Valley State	colorout	0033A0	0033A0	Universal RBC27 option (lookup.csv primary)
+377	Grand Valley State	blackout	000000	000000	https://gvsulakers.com/news/2018/8/28/gvsu-football-opens-48th-season-of-football-thursday-aug-30-at-7-pm-with-a-blackout.aspx
+378	Michigan Tech	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+379	Northern Michigan	colorout	095339	095339	Universal RBC27 option (lookup.csv primary)
+380	Roosevelt	colorout	008852	008852	Universal RBC27 option (lookup.csv primary)
+381	Saginaw Valley State	colorout	AC162A	AC162A	Universal RBC27 option (lookup.csv primary)
+382	Wayne State (MI)	colorout	008168	008168	Universal RBC27 option (lookup.csv primary)
+383	Indianapolis	colorout	AB0033	AB0033	Universal RBC27 option (lookup.csv primary)
+383	Indianapolis	blackout	000000	000000	https://reflector.uindy.edu/2014/10/29/uindy-prepares-for-television-spotlight/
+384	Lincoln (MO)	colorout	182744	182744	Universal RBC27 option (lookup.csv primary)
+385	McKendree	colorout	592C82	592C82	Universal RBC27 option (lookup.csv primary)
+386	Missouri S&T	colorout	124734	124734	Universal RBC27 option (lookup.csv primary)
+387	Quincy	colorout	512C1E	512C1E	Universal RBC27 option (lookup.csv primary)
+388	Southwest Baptist	colorout	4A217E	4A217E	Universal RBC27 option (lookup.csv primary)
+389	Truman State	colorout	510C76	510C76	Universal RBC27 option (lookup.csv primary)
+390	Upper Iowa	colorout	90C7E7	90C7E7	Universal RBC27 option (lookup.csv primary)
+391	William Jewell	colorout	E4002B	E4002B	Universal RBC27 option (lookup.csv primary)
+392	Ashland	colorout	5C0F8C	5C0F8C	Universal RBC27 option (lookup.csv primary)
+393	Findlay	colorout	101820	101820	Universal RBC27 option (lookup.csv primary)
+394	Hillsdale	colorout	003A70	003A70	Universal RBC27 option (lookup.csv primary)
+395	Kentucky Wesleyan	colorout	392082	392082	Universal RBC27 option (lookup.csv primary)
+396	Lake Erie	colorout	124734	124734	Universal RBC27 option (lookup.csv primary)
+397	Northwood	colorout	041E42	041E42	Universal RBC27 option (lookup.csv primary)
+398	Ohio Dominican	colorout	101820	101820	Universal RBC27 option (lookup.csv primary)
+399	Thomas More	colorout	003594	003594	Universal RBC27 option (lookup.csv primary)
+400	Tiffin	colorout	154734	154734	Universal RBC27 option (lookup.csv primary)
+401	Walsh	colorout	6D0020	6D0020	Universal RBC27 option (lookup.csv primary)
+402	Augustana (SD)	colorout	0E1B3B	0E1B3B	Universal RBC27 option (lookup.csv primary)
+403	Bemidji State	colorout	004D43	004D43	Universal RBC27 option (lookup.csv primary)
+404	Concordia-St. Paul	colorout	0A3154	0A3154	Universal RBC27 option (lookup.csv primary)
+405	Jamestown	colorout	E86725	E86725	Universal RBC27 option (lookup.csv primary)
+406	Mary	colorout	082E6D	082E6D	Universal RBC27 option (lookup.csv primary)
+407	Minnesota Duluth	colorout	8E0A26	8E0A26	Universal RBC27 option (lookup.csv primary)
+408	Minnesota State	colorout	480059	480059	Universal RBC27 option (lookup.csv primary)
+409	Minnesota State Moorhead	colorout	CE142C	CE142C	Universal RBC27 option (lookup.csv primary)
+410	Minot State	colorout	2A684B	2A684B	Universal RBC27 option (lookup.csv primary)
+411	Northern State	colorout	990033	990033	Universal RBC27 option (lookup.csv primary)
+412	Sioux Falls	colorout	492F91	492F91	Universal RBC27 option (lookup.csv primary)
+413	Southwest Minnesota State	colorout	381507	381507	Universal RBC27 option (lookup.csv primary)
+414	Wayne State (NE)	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+415	Winona State	colorout	4B08A1	4B08A1	Universal RBC27 option (lookup.csv primary)
+416	Arkansas Tech	colorout	115740	115740	Universal RBC27 option (lookup.csv primary)
+417	Arkansas-Monticello	colorout	2B7051	2B7051	Universal RBC27 option (lookup.csv primary)
+418	East Central	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+419	Harding	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+420	Henderson State	colorout	A32136	A32136	Universal RBC27 option (lookup.csv primary)
+421	Northwestern Oklahoma State	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+422	Oklahoma Baptist	colorout	007A33	007A33	Universal RBC27 option (lookup.csv primary)
+423	Ouachita Baptist	colorout	4D008C	4D008C	Universal RBC27 option (lookup.csv primary)
+424	Southeastern Oklahoma State	colorout	1A428A	1A428A	Universal RBC27 option (lookup.csv primary)
+425	Southern Arkansas	colorout	0047BB	0047BB	Universal RBC27 option (lookup.csv primary)
+426	Southern Nazarene	colorout	802629	802629	Universal RBC27 option (lookup.csv primary)
+427	Southwestern Oklahoma State	colorout	003A70	003A70	Universal RBC27 option (lookup.csv primary)
+428	Angelo State	colorout	245397	245397	Universal RBC27 option (lookup.csv primary)
+429	Central Washington	colorout	A30F32	A30F32	Universal RBC27 option (lookup.csv primary)
+430	Eastern New Mexico	colorout	166936	166936	Universal RBC27 option (lookup.csv primary)
+431	Midwestern State	colorout	872434	872434	Universal RBC27 option (lookup.csv primary)
+432	Sul Ross State	colorout	E4002B	E4002B	Universal RBC27 option (lookup.csv primary)
+433	Texas A&M-Kingsville	colorout	005DAA	005DAA	Universal RBC27 option (lookup.csv primary)
+434	UT Permian Basin	colorout	E35205	E35205	Universal RBC27 option (lookup.csv primary)
+435	West Texas A&M	colorout	581818	581818	Universal RBC27 option (lookup.csv primary)
+436	Western New Mexico	colorout	42196F	42196F	Universal RBC27 option (lookup.csv primary)
+437	Western Oregon	colorout	E31837	E31837	Universal RBC27 option (lookup.csv primary)
+438	Central Missouri	colorout	CF202E	CF202E	Universal RBC27 option (lookup.csv primary)
+439	Central Oklahoma	colorout	002D62	002D62	Universal RBC27 option (lookup.csv primary)
+440	Emporia State	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+441	Fort Hays State	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+442	Missouri Southern	colorout	00693E	00693E	Universal RBC27 option (lookup.csv primary)
+443	Missouri Western	colorout	000000	000000	Universal RBC27 option (lookup.csv primary)
+444	Nebraska-Kearney	colorout	002F6C	002F6C	Universal RBC27 option (lookup.csv primary)
+445	Northwest Missouri State	colorout	006A4E	006A4E	Universal RBC27 option (lookup.csv primary)
+445	Northwest Missouri State	blackout	000000	000000	https://bearcatsports.com/news/2019/9/24/football-family-weekend-clash-set-between-northwest-uco.aspx
+446	Pittsburg State	colorout	CC0C2F	CC0C2F	Universal RBC27 option (lookup.csv primary)
+447	Washburn	colorout	003A70	003A70	Universal RBC27 option (lookup.csv primary)
+448	Adams State	colorout	00452A	00452A	Universal RBC27 option (lookup.csv primary)
+449	Black Hills State	colorout	006233	006233	Universal RBC27 option (lookup.csv primary)
+450	Chadron State	colorout	660033	660033	Universal RBC27 option (lookup.csv primary)
+451	Colorado Mesa	colorout	5D0022	5D0022	Universal RBC27 option (lookup.csv primary)
+452	Colorado Mines	colorout	243F65	243F65	Universal RBC27 option (lookup.csv primary)
+453	CSU Pueblo	colorout	00205B	00205B	Universal RBC27 option (lookup.csv primary)
+454	Fort Lewis	colorout	004B8D	004B8D	Universal RBC27 option (lookup.csv primary)
+455	New Mexico Highlands	colorout	502D7F	502D7F	Universal RBC27 option (lookup.csv primary)
+456	South Dakota Mines	colorout	071D49	071D49	Universal RBC27 option (lookup.csv primary)
+457	Western Colorado	colorout	A71930	A71930	Universal RBC27 option (lookup.csv primary)
+458	Northeastern State	colorout	276444	276444	Universal RBC27 option (lookup.csv primary)

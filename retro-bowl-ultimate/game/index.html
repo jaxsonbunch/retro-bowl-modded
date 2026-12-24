@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Custom PreHead code is injected here -->
+
+<!-- Ad Blocker - Load early to prevent Poki SDK initialization -->
+<script src="js/p825e4e721613deee14c51a8621d16df13a16adf6454629368514703fe9cf4de0.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+<!-- Perf Mode setting and render resolution (before crash-report.js, which turns it on after a crash). -->
+<script src="js/p6350b5bcbcef06b262bb0bf7140607d2129611b2191381ccd56e22012061df95.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+<!-- Anonymous crash heartbeat: load before the game so boot crashes are caught too. -->
+<script src="js/p17b5f8e2804b84a77ee34324d6421610e6d2088d14fb9a8fbf70e0926c6b9d2e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+
+
+<head>
+    <!-- Shared HTML button look (the game's own squircle buttons). Before every HTML screen. -->
+    <script src="js/p6a00f5a457e7850fe83187b01caccc26f7b09b008211f94d63a4e4e3c810194d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Shared school picker (Exhibition-style grid) for HTML screens. -->
+    <script src="js/p721654b89c7acfd2a5a756fce789ef9ae7c14a26f26226d14ad57fa145166880.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Vercel beta only: session verification, per-tester watermark, Android compositor tick. -->
+    <!-- Mobile fullscreen button, with iPhone Home Screen installation fallback. -->
+    
+    <!-- Test-build-only online H2H lobby and WebRTC feasibility prototype -->
+    
+    <!-- Optional username/password account panel, invoked from Online. -->
+    
+    <!-- Home screen: Coach Mode / Exhibition / Head 2 Head, shown at launch. -->
+    <script src="js/p9f66610cae812eb58c6a2ffda78a0a3134ddf1d4b8b92fdb29a7f13b21829457.js" defer onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+<script src="js/menu.js"></script>
+<script src="host.js"></script>
+    <meta name="apple-mobile-web-app-title" content="RB ULTIMATE" />
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta charset="utf-8" />
+    <!-- Warm all eight crowd image variants before gameplay can draw them. -->
+    <script>
+      (function () {
+        var images = [];
+        window.RBC27CrowdPreloadImages = images;
+        window.RBC27CrowdPreload = Promise.allSettled(
+          Array.from({length:8}, function (_, index) {
+            return new Promise(function (resolve) {
+              var img = new Image();
+              images.push(img);
+              img.onload = function () {
+                if (typeof img.decode === 'function')
+                  img.decode().catch(function () {}).then(resolve);
+                else resolve();
+              };
+              img.onerror = resolve;
+              img.src = 'html5game/crowd/' + (index + 1) + '.png';
+            });
+          })
+        );
+      })();
+    </script>
+    <!-- RBC27 artwork for browser tabs, iPhone home screens and web apps -->
+    <link rel="icon" href="icons/favicon-32.png?v=d15f625f4b" type="image/png" sizes="32x32" />
+    <link rel="icon" href="icons/icon-512.png?v=d15f625f4b" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=d15f625f4b" sizes="180x180" />
+    
+    
+    <meta name="theme-color" content="#392751" />
+
+
+    <!-- Builtin injector for disabling cache -->
+    <meta http-equiv="pragma" content="no-cache" />
+
+    <!-- Set the title bar of the page -->
+    <title>Retro Bowl Ultimate</title>
+<meta name="description" content="NFL, college, and high school football all in one mod. Play with your favorite teams and experience football at every level.">
+<link rel="canonical" href="https://rbcollege27.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Retro Bowl Ultimate">
+<meta property="og:title" content="Retro Bowl Ultimate">
+<meta property="og:description" content="NFL, college, and high school football all in one mod. Play with your favorite teams and experience football at every level.">
+<meta property="og:url" content="https://rbcollege27.com/">
+<meta name="twitter:card" content="summary">
+
+
+    <!-- Custom PreStyle code is injected here -->
+
+
+    <!-- Set the background colour of the document -->
+    <style>
+        body {
+            background: #000;
+            color: #cccccc;
+            margin: 0px;
+            padding: 0px;
+            border: 0px;
+        }
+
+        /* iOS Safari: a long press or double tap on the game selected the
+           page (blue highlight), opened the copy/look-up callout or flashed
+           the tap highlight. The game is drawn on a canvas, so nothing on
+           the page needs selecting. Text fields stay selectable. */
+        html, body, canvas, div, span, p, h1, h2, h3, button, label, img {
+            -webkit-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        input, textarea, [contenteditable="true"] {
+            -webkit-user-select: text;
+            user-select: text;
+            -webkit-touch-callout: default;
+        }
+
+        canvas {
+            image-rendering: pixelated;
+            -webkit-interpolation-mode: nearest-neighbor;
+            -ms-touch-action: none;
+            touch-action: none;
+            margin: 0px;
+            padding: 0px;
+            border: 0px;
+        }
+
+        :-webkit-full-screen #canvas {
+            width: 100%;
+            height: 100%;
+        }
+
+        :-webkit-full-screen {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Custom Runner Styles */
+        div.gm4html5_div_class {
+            margin: 0px;
+            padding: 0px;
+            border: 0px;
+        }
+
+        div.gm4html5_login {
+            padding: 20px;
+            position: absolute;
+            border: solid 2px #000000;
+            background-color: #404040;
+            color: #00ff00;
+            border-radius: 15px;
+            box-shadow: #101010 20px 20px 40px;
+        }
+
+        div.gm4html5_cancel_button {
+            float: right;
+        }
+
+        div.gm4html5_login_button {
+            float: left;
+        }
+
+        div.gm4html5_login_header {
+            text-align: center;
+        }
+
+        /* END - Custom Runner Styles */
+        :-webkit-full-screen {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+
+    <!-- Custom PostStyle code is injected here -->
+
+
+    <!-- Builtin injector for injecting flurry analytics code -->
+
+</head>
+
+<!-- Custom PostHead code is injected here -->
+
+
+<!-- Custom PreBody code is injected here -->
+
+
+<body>
+    <div id="rbu-boot" role="img" aria-label="Taz Network presents Retro Bowl Ultimate by Jaxson Bunch. Original mod by TFM">
+        <div class="rbu-card">
+            <img src="taz-network.png" alt="" width="132" height="132">
+            <h2>TAZ NETWORK</h2>
+            <p class="rbu-sub">PRESENTS</p>
+            <h1>RETRO BOWL ULTIMATE</h1>
+            <p class="rbu-by">BY JAXSON BUNCH</p>
+            <p class="rbu-by">ORIGINAL MOD BY TFM</p>
+        </div>
+        <div class="rbu-bar"><i></i></div>
+        <p class="rbu-msg" id="rbu-msg">LOADING</p>
+    </div>
+    <style>
+        @font-face{font-family:RBUBoot;src:url(beta/PixelOperator8-Bold.woff2) format("woff2");font-display:block}
+        #rbu-boot{position:fixed;inset:0;z-index:2147483646;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4vmin;background:#3b2850;color:#fff;font-family:RBUBoot,monospace;text-align:center;transition:opacity .45s ease}
+        #rbu-boot.rbu-out{opacity:0;pointer-events:none}
+        #rbu-boot .rbu-card{display:flex;flex-direction:column;align-items:center;gap:1.6vmin;animation:rbu-in .6s ease both}
+        #rbu-boot img{width:22vmin;height:22vmin;object-fit:cover;border-radius:3.2vmin;border:.5vmin solid #fff;box-shadow:-.8vmin .8vmin #5c5c5c;margin-bottom:1.4vmin}
+        #rbu-boot h2{margin:0;font-size:5vmin;letter-spacing:.12em;font-weight:400}
+        #rbu-boot h1{margin:1vmin 0 0;font-size:7.4vmin;letter-spacing:.08em;font-weight:400}
+        #rbu-boot p{margin:0;letter-spacing:.14em}
+        #rbu-boot .rbu-sub{font-size:2.6vmin;color:#b59b5f}
+        #rbu-boot .rbu-by{font-size:2.8vmin;color:#b59b5f}
+        #rbu-boot .rbu-bar{width:34vmin;height:2.2vmin;border:.4vmin solid #fff;border-radius:1vmin;padding:.4vmin;box-sizing:border-box}
+        #rbu-boot .rbu-bar i{display:block;height:100%;width:8%;background:#b59b5f;border-radius:.5vmin;animation:rbu-load 3s ease-out forwards}
+        #rbu-boot .rbu-msg{font-size:2.2vmin;opacity:.8}
+        @keyframes rbu-in{from{opacity:0;transform:translateY(1.5vmin)}to{opacity:1;transform:none}}
+        @keyframes rbu-load{to{width:92%}}
+    </style>
+    <script>
+    (function () {
+        var boot = document.getElementById("rbu-boot"), t0 = Date.now(), seen = false, done = false;
+        try { seen = sessionStorage.getItem("rbu-boot-seen") === "1"; sessionStorage.setItem("rbu-boot-seen", "1"); } catch (e) {}
+        if (seen) {
+            boot.querySelector(".rbu-card").style.display = "none";
+            boot.querySelector(".rbu-msg").textContent = "LOADING SAVE";
+        }
+        var min = seen ? 300 : 2200;
+        function finish() {
+            if (done) return; done = true;
+            boot.classList.add("rbu-out");
+            setTimeout(function () { boot.remove(); }, 500);
+        }
+        window.RBUBootMessage = function (m) { var e = document.getElementById("rbu-msg"); if (e) e.textContent = m; };
+        (function poll() {
+            var st = window.RBC27Home && window.RBC27Home.state;
+            var left = Date.now() - t0;
+            if ((st && st.ready && left > min) || left > 25000) return finish();
+            setTimeout(poll, 150);
+        })();
+    })();
+    </script>
+    <div class="gm4html5_div_class" id="gm4html5_div_id">
+
+        <!-- Builtin injector for splash screen -->
+        <img src="html5game/splash.png" id="GM4HTML5_loadingscreen" alt="GameMaker:HTML5 loading screen"
+            style="display:none;" />
+
+        <!-- Create the canvas element the game draws to -->
+        <canvas id="canvas" width="480" height="270"
+            style="position: absolute; top: 50%; left: 50%; bottom: -50%; right: -50%; transform: translate(-50%, -50%);">
+            <p>Your browser doesn't support HTML5 canvas.</p>
+        </canvas>
+    </div>
+
+    <script>
+        // Cancel WebKit's long-press magnifier on the canvas. The runner still
+        // receives the pointer events it uses to aim and throw.
+        document.getElementById("canvas").addEventListener("touchstart", function (event) {
+            if (event.cancelable) event.preventDefault();
+        }, { passive: false });
+    </script>
+
+    <!-- Run the game code --><script>window.RBC27PackedEngineURLs=Object.freeze({"uph_poki.js":"js/p9e382e30cb9c8f88394f58bc30a53d385aefe6f085ccc81780b0494af671e188.js","sound/worklets/audio-worklet.js":"js/p0f075d2ce8baea741f9c98c00540db3dce4199e1f9ca5734c175dd6e877fc76d.js"});</script>
+    <script type="text/javascript" src="js/p797e7dd6b3258113143cb5c05b855c3a5586fbffad568d4c4b0789d99ab3fc98.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- RBC27 core: shared helpers, feature registry and hook owners (load before any mod script). -->
+    <script type="text/javascript" src="js/pe59f1ad4f93b4b99a76ebb0cf5e00a7b2e3a866b07a34d0b0c09c2ecb3184738.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Native-resolution framebuffer, nearest sampling, native camera tracking and aspect-preserving menus. -->
+    <script>
+(function(){
+"use strict";
+var W=480,H=270,oldCamera=gml_Script_s_create_camera,oldBackdrop=rb_fullframe_backdrop_color,lastLayout="";
+var mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent||"")||(/Macintosh/i.test(navigator.userAgent||"")&&navigator.maxTouchPoints>1);
+var ipad=/iPad/i.test(navigator.userAgent||"")||(/Macintosh/i.test(navigator.userAgent||"")&&navigator.maxTouchPoints>1);
+// Render resolution and the PERFORMANCE setting: html5game/mod/platform/perf-mode.js.
+var perf=window.RBC27PerfMode;
+if(perf){perf.declareKnobs();perf.beforeInit(window.JSON_game);}
+// iPad Safari and installed web apps can resize the visual viewport without
+// updating the layout viewport at the same moment. Use the same geometry
+// for the canvas, GUI and camera; keep the full device-resolution backing.
+function viewportBox(gameplay){
+  var box={width:Math.max(1,window.innerWidth),height:Math.max(1,window.innerHeight),left:0,top:0};
+  var vv=gameplay&&window.visualViewport;
+  if(vv&&Math.abs((vv.scale||1)-1)<.01&&vv.width>0&&vv.height>0){
+    box.width=vv.width;box.height=vv.height;
+    box.left=Number(vv.offsetLeft)||0;box.top=Number(vv.offsetTop)||0;
+  }
+  return box;
+}
+function viewportFit(gameplay){
+  var v=viewportBox(gameplay),dpr=window.devicePixelRatio||1;
+  if(perf){var g=fit(v.width,v.height,1,gameplay);dpr=perf.renderDpr(dpr,g.height,g.guiHeight,gameplay);}
+  var f=fit(v.width,v.height,dpr,gameplay);
+  f.left+=v.left;f.top+=v.top;return f;
+}
+function matchRoom(){try{return yyfequal(g_pBuiltIn.get_current_room(),YYASSET_REF(0x03000011));}catch(_){return false;}}
+function fit(vw,vh,dpr,gameplay){
+  vw=Math.max(1,vw);vh=Math.max(1,vh);dpr=Math.max(.25,dpr||1);
+  var k=Math.min(vw/W,vh/H),w=gameplay?vw:W*k,h=gameplay?vh:H*k;
+  var pw=Math.max(1,Math.round(w*dpr)),ph=Math.max(1,Math.round(h*dpr));
+  // Keep the menu exactly 16:9 even in the physical framebuffer.
+  if(!gameplay&&Math.min(pw/16,ph/9)>=1){
+    var n=Math.floor(Math.min(pw/16,ph/9));pw=16*n;ph=9*n;
+    w=pw/dpr;h=ph/dpr;
+  }
+  var aspect=pw/ph,gw=gameplay&&aspect>W/H?Math.round(H*aspect):W,
+    gh=gameplay&&aspect<W/H?Math.round(W/aspect):H;
+  return {width:w,height:h,left:(vw-w)/2,top:(vh-h)/2,physicalScale:ph/gh,
+    renderWidth:pw,renderHeight:ph,guiWidth:gw,guiHeight:gh,aspect:aspect};
+}
+function backdrop(){
+  if(typeof global!=="undefined"&&global){
+    var c=Number(global.gmlc_background);
+    if(Number.isFinite(c)&&c>=0&&c<=0xffffff)return "rgb("+(c&255)+","+((c>>>8)&255)+","+((c>>>16)&255)+")";
+  }
+  var fallback=oldBackdrop();
+  return !fallback||fallback==="#000"||fallback==="#000000"?"#2c68ff":fallback;
+}
+function set(node,key,value){
+  if(node&&(node.style.getPropertyValue(key)!==value||node.style.getPropertyPriority(key)!=="important"))
+    node.style.setProperty(key,value,"important");
+}
+function applyFrame(){
+  if(window.RBC27NativeNameEditor&&window.RBC27NativeNameEditor.active)return;
+  var el=document.getElementById("canvas");
+  if(!el)return;
+  var gameplay=matchRoom(),f=viewportFit(gameplay),bg=backdrop();
+  var rw=f.renderWidth,rh=f.renderHeight,gw=f.guiWidth,gh=f.guiHeight,layout=[gameplay,rw,rh,gw,gh,f.width,f.height,f.left,f.top,bg].join(":");
+  set(document.documentElement,"background-color",bg);set(document.body,"background-color",bg);
+  set(document.getElementById("gm4html5_div_id"),"background-color",bg);
+  set(document.documentElement,"overflow","hidden");set(document.body,"overflow","hidden");
+  set(el,"position","fixed");set(el,"left",f.left+"px");set(el,"top",f.top+"px");
+  set(el,"right","auto");set(el,"bottom","auto");set(el,"margin","0px");set(el,"transform","none");
+  set(el,"max-width","none");set(el,"max-height","none");set(el,"width",f.width+"px");set(el,"height",f.height+"px");
+  set(el,"image-rendering","pixelated");
+  if(typeof canvas==="undefined"||!canvas||typeof g_pBuiltIn==="undefined"||!g_pBuiltIn)return;
+  var resized=canvas.width!==rw||canvas.height!==rh;
+  if(resized)window_set_size(rw,rh);
+  if(g_pBuiltIn.view_wport&&g_pBuiltIn.view_hport){
+    if(gameplay)g_pBuiltIn.view_visible[0]=true;
+    g_pBuiltIn.view_xport[0]=0;g_pBuiltIn.view_yport[0]=0;
+    g_pBuiltIn.view_wport[0]=rw;g_pBuiltIn.view_hport[0]=rh;
+  }
+  if(display_get_gui_width()!==gw||display_get_gui_height()!==gh)display_set_gui_size(gw,gh);
+  var s=g_pBuiltIn.application_surface;
+  var surfaceChanged=surface_exists(s)&&(surface_get_width(s)!==rw||surface_get_height(s)!==rh);
+  if(surfaceChanged)surface_resize(s,rw,rh);
+  // Canvas resize resets 2D context state; explicitly restore nearest filtering.
+  if(resized||surfaceChanged||layout!==lastLayout)nearestTextures();
+  if(gameplay&&(resized||surfaceChanged||layout!==lastLayout)){
+    var cameras=GetWithArray(YYASSET_REF(0x00000063));
+    for(var i in cameras){
+      if(!Object.prototype.hasOwnProperty.call(cameras,i)||!cameras[i])continue;
+      cameras[i].gmlaspect_ratio=f.aspect;cameras[i].gmlview_width=gw;cameras[i].gmlview_height=gh;
+      cameras[i].gmlmax_window_scale=f.physicalScale;
+      cameras[i].alarm=__yy_gml_array_check(cameras[i].alarm,2334367499);cameras[i].alarm[__yy_gml_array_check_index_set(0)]=1;
+    }
+    var cam=g_pBuiltIn.view_camera&&g_pBuiltIn.view_camera[0];
+    if(cam!=null&&cam>=0){
+      var cw=camera_get_view_width(cam),ch=camera_get_view_height(cam);
+      if(cw>0&&ch>0&&Math.abs(cw/ch-f.aspect)>1e-6)camera_set_view_size(cam,cw,ch);
+    }
+  }
+  // Refresh the same bounds and scale used by native mouse/touch projection.
+  if((resized||layout!==lastLayout)&&typeof _ag==="function"&&typeof _bg!=="undefined"&&_bg){
+    _ag(canvas,_bg);_In1=_bg.top;_Jn1=_bg.left;_Kn1=_bg.right;_Ln1=_bg.bottom;
+  }
+  lastLayout=layout;
+}
+// GameMaker's GUI input helpers historically assumed CSS and backing
+// pixels were identical. The centered pixel canvas deliberately separates them.
+function project(clientX,clientY,rect,width,height){
+  return {x:(clientX-rect.left)*width/rect.width,y:(clientY-rect.top)*height/rect.height};
+}
+function guiPoint(device){
+  device=yyGetInt32(device);
+  var rect=canvas.getBoundingClientRect();
+  var raw=device===0?{x:_vg,y:_wg}:(_yg[device]||{x:0,y:0});
+  return project(raw.x,raw.y,rect,display_get_gui_width(),display_get_gui_height());
+}
+device_mouse_x_to_gui=function(device){return Math.floor(guiPoint(device).x);};
+device_mouse_y_to_gui=function(device){return Math.floor(guiPoint(device).y);};
+// Keep the engine's render-space window dimensions intact, but record the
+// exact fractional CSS scale for world/camera input (not rounded clientWidth).
+var originalBounds=_ag;
+_ag=function(el,bounds){
+  originalBounds(el,bounds);
+  var rect=el.getBoundingClientRect();
+  bounds.scaleX=rect.width/el.width||1;
+  bounds.scaleY=rect.height/el.height||1;
+};
+// Secondary touch devices also need backing coordinates for view hit tests.
+// Keep raw browser coordinates for the native camera unprojection itself.
+_2g.prototype._4g=function(x,y){
+  if(_t3&&canvas){
+    var views=_t3._6g?_t3._8g:_7g;
+    _ag(canvas,_bg);
+    var bx=(x-_bg.left)/_bg.scaleX,by=(y-_bg.top)/_bg.scaleY;
+    for(var i=0;i<views.length;i++){
+      var v=views[i];
+      if(v&&v.visible&&bx>=v._cg&&bx<v._dg&&by>=v._eg&&by<v._fg){
+        this.x=v._gg(x,y);this.y=v._hg(x,y);return;
+      }
+    }
+    this.x=bx;this.y=by;return;
+  }
+  this.x=x;this.y=y;
+};
+// Virtual controls also used the backing width for CSS-space touches.
+// Retain their original key/button handling, using the visible dimensions
+// only during that specific input routine, before the IO manager is created.
+var originalVirtualKeys=_0e3;
+_0e3=function(){
+  if(!canvas)return originalVirtualKeys.apply(this,arguments);
+  var rect=canvas.getBoundingClientRect(),width=window_get_width,height=window_get_height;
+  if(!(rect.width>0&&rect.height>0))return originalVirtualKeys.apply(this,arguments);
+  window_get_width=function(){return rect.width;};
+  window_get_height=function(){return rect.height;};
+  try{return originalVirtualKeys.apply(this,arguments);}
+  finally{window_get_width=width;window_get_height=height;}
+};
+// Make the engine itself use nearest-neighbor sampling. CSS cannot undo
+// interpolation or loss of detail that has already happened in the framebuffer.
+function nearestTextures(){
+  if(typeof _e8!=="undefined"&&_e8&&typeof gpu_set_texfilter==="function"){
+    gpu_set_texfilter(false);
+  }else if(typeof _1a!=="undefined"&&_1a&&typeof _H63==="function"){
+    _x63=false;_H63(_1a,false);
+  }
+}
+// The engine rebinds GPU APIs during initialization; use its actual per-context
+// 2D smoothing helper as well (including newly allocated surfaces).
+if(typeof _H63==="function"){
+  var nativeSmoothing=_H63;
+  _H63=function(ctx,enabled){return nativeSmoothing(ctx,false);};
+}
+// Preserve the native continuous ball tracking, camera translation and zoom.
+// Only adapt the world-view aspect to the framebuffer, never its height.
+var nativeCameraSize=camera_set_view_size;
+camera_set_view_size=function(cam,w,h){
+  if(matchRoom()&&g_pBuiltIn.view_camera&&cam===g_pBuiltIn.view_camera[0]&&w>0&&h>0){
+    var f=viewportFit(true);
+    // Keep the view inside the 2600x540 match room even at tall or ultrawide aspect ratios.
+    var roomW=Number(g_pBuiltIn.room_width)||2600,roomH=Number(g_pBuiltIn.room_height)||540;
+    h=Math.min(h,roomH,roomW/f.aspect);
+    w=h*f.aspect;
+  }
+  return nativeCameraSize.call(this,cam,w,h);
+};
+rb_fullframe_styles=applyFrame;
+gml_Script_scale_canvas=function(){applyFrame();};
+gml_Script_s_update_poki_scaling=function(){if(typeof global!=="undefined"&&global&&yyGetBool(global.gmlbrowser))applyFrame();};
+gml_Script_s_create_camera=function(_inst,_other){
+  if(!yyGetBool(global.gmlbrowser))return oldCamera.apply(this,arguments);
+  var f=viewportFit(matchRoom());
+  var cameras=GetWithArray(YYASSET_REF(0x00000063));
+  for(var i in cameras){
+    if(!Object.prototype.hasOwnProperty.call(cameras,i)||!cameras[i])continue;
+    var cam=cameras[i];
+    surface_depth_disable(true);
+    // Keep native zoom/tracking and HUD reposition alarms; normalize camera aspect.
+    cam.gmldisplay_width=display_get_width();cam.gmldisplay_height=display_get_height();
+    if(!(cam.gmlzoom>0))cam.gmlzoom=2;cam.gmlaspect_ratio=f.aspect;cam.gmlview_width=f.guiWidth;cam.gmlview_height=f.guiHeight;cam.gmlmax_window_scale=f.physicalScale;
+    cam.alarm=__yy_gml_array_check(cam.alarm,2334367499);cam.alarm[__yy_gml_array_check_index_set(0)]=1;
+  }
+  applyFrame();
+};
+// Coalesce Safari toolbar, fullscreen and rotation notifications. Do not
+// resize on a timer, or alter the normal continuous gameplay camera.
+{
+  var pendingViewport=false;
+  function refreshViewport(){
+    if(pendingViewport)return;
+    pendingViewport=true;
+    window.requestAnimationFrame(function(){
+      pendingViewport=false;
+      if(typeof canvas!=="undefined"&&canvas&&typeof g_pBuiltIn!=="undefined"&&g_pBuiltIn&&!(window.RBC27NativeNameEditor&&window.RBC27NativeNameEditor.active))applyFrame();
+    });
+  }
+  window.addEventListener("resize",refreshViewport);
+  window.addEventListener("orientationchange",refreshViewport);
+  window.addEventListener("pageshow",refreshViewport);
+  document.addEventListener("fullscreenchange",refreshViewport);
+  document.addEventListener("webkitfullscreenchange",refreshViewport);
+  if(window.visualViewport){
+    window.visualViewport.addEventListener("resize",refreshViewport);
+    window.visualViewport.addEventListener("scroll",refreshViewport);
+  }
+}
+if(perf)perf.onChange(function(){window.requestAnimationFrame(applyFrame);});
+window.RBC27Display={fit:fit,project:project,
+  status:function(){
+  var el=document.getElementById("canvas"),r=el.getBoundingClientRect();
+  return {mode:matchRoom()?"gameplay":"menu",backing:[el.width,el.height],css:[r.width,r.height],offset:[r.left,r.top],viewport:viewportBox(matchRoom()),dpr:window.devicePixelRatio||1,aspect:r.width/r.height,gui:[display_get_gui_width(),display_get_gui_height()],camera:matchRoom()?{width:camera_get_view_width(g_pBuiltIn.view_camera[0]),height:camera_get_view_height(g_pBuiltIn.view_camera[0])}:null};
+}};
+if(mobile){
+  var style=document.createElement("style");
+  style.textContent="#rbc27-landscape-only{display:none;position:fixed;inset:0;z-index:2147483644;background:var(--rbu-fill,#392751);color:white;place-items:center;text-align:center;padding:24px;font:700 18px system-ui,sans-serif;touch-action:none}@media(orientation:portrait){#rbc27-landscape-only{display:grid}#canvas{visibility:hidden!important}}";
+  document.head.appendChild(style);
+  var cover=document.createElement("div");
+  cover.id="rbc27-landscape-only";cover.textContent="Rotate your phone to landscape to play Retro Bowl Ultimate.";
+  document.body.appendChild(cover);
+  ["pointerdown","pointerup","pointermove","touchstart","touchend","touchmove","mousedown","mouseup","click"].forEach(function(type){
+    document.addEventListener(type,function(e){if(e.target===cover)e.stopImmediatePropagation();},true);
+  });
+  function lock(){
+    var o=screen.orientation;if(!o||typeof o.lock!=="function")return;
+    try{Promise.resolve(o.lock("landscape-primary")).catch(function(){});}catch(_){}
+  }
+  function installed(){return navigator.standalone===true||window.matchMedia("(display-mode: standalone)").matches||window.matchMedia("(display-mode: fullscreen)").matches;}
+  function fullscreenLock(){if(document.fullscreenElement||document.webkitFullscreenElement||installed())lock();}
+  document.addEventListener("fullscreenchange",fullscreenLock);
+  document.addEventListener("webkitfullscreenchange",fullscreenLock);
+  document.addEventListener("click",function(){if(installed())lock();},{once:true});
+  if(installed())lock();
+}
+})();
+    </script>
+    <!-- Mod scripts. No ?v= cache tags here: scripts/build-trial.mjs and
+         scripts/build-beta.mjs give every script a content hash when they
+         build the site, so a changed file always reaches players. Order
+         matters: later files wrap the game functions earlier files hooked
+         (node tools/fingerprint.cjs --hooks lists the stacking). -->
+    <!-- Share one mobile game clock across browsers, PWAs and the installed apps. -->
+    <script type="text/javascript" src="js/pb67c3e1bbc5592c793845de0fc9e140fd45837a7f4c5906c06fdebac74ec33f5.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pabdbb480614df8cc7a122f83bf7e4f57108e75e3ea8d2f65831b0adeb769a5b4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- College shootout possessions and timed pro overtime rules. -->
+    <script type="text/javascript" src="js/pf83b70775fee40bd85b537af607c16b9ea764f64f63a446486e445b4fb3180c6.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Restore selected-team Year 1 roster/NIL and use the 2026 calendar -->
+    <script type="text/javascript" src="js/p07af9e07400ad52ea81b5c0255052cfc7fc3543e63ecc153c5e2d85898be5d15.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Third GameMaker subdivision: D2 custom data and rankings -->
+    <script type="text/javascript" src="js/pa54b95ae886c7baeab3bc8638c233d6f9e9660e894e8c8752e07622af2a80dc5.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Native FBS/FCS/D2 team selection and league navigation -->
+    <script type="text/javascript" src="js/pf92036020bbad5f046188f0b8abf5a1a04ad0e2acf4637f4f764686bde78848e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Division II regional automatic bids, at-large seeds and final four -->
+    <script type="text/javascript" src="js/p4c5e7675ec91db5460ff122d3f949ee082728f96ba3dbb334125a8e361d731bb.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p168603378eeed2b8cc9c289f22cd3d70f6fa351cec63b611b365d6923cf81c61.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Team selection: native clickable buttons with lookup.csv artwork overlay -->
+    <script type="text/javascript" src="js/pd9054f9523ed4a4ae06b66e27527f4e0cc981e58a0ade84ee19a1d89735d0332.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Division-specific schedule rankings and native prematch team-logo backdrops -->
+    <script type="text/javascript" src="js/pb19eec7bc1911f5aabff016f552da4a2e4a83f1920227e315c096ac56923f426.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- League screen logos, Top 25 ranks + records (on) -->
+    <script type="text/javascript" src="js/p40781f63c594aeceafc8ffa97a6c10228d8b5ab8f02c912968bc741e8d074b42.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Procedural 22/28-person rosters, defensive roles and ratings -->
+    <script type="text/javascript" src="js/p4697bd22435b65b51012f39982547e978ad33f7d093a2535f1dbc245eea89331.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Real roster portraits: public face scan database and native jersey shader -->
+    <script type="text/javascript" src="js/pbd1cf27f623bed656246a639bb73b19b48136b5698a1e05e69232bfe7d92d2f3.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pe0e54eff250a5d42da8022798f1ddd9adffde582fcc2f844d3fb23cce2d2032d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Paginate the native college draft/departing player cards without changing draft processing. -->
+    <script type="text/javascript" src="js/p575ea7618c79b6fdd7654dedbaed820bf5012fe4d3abf0ae9ea5532d27659703.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p96749ca52fcf5bc0bacc3dad4ce3fd5ce62961f2b49ed68871e4102705829349.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Shared CPU/user defensive presets and coverage behavior -->
+    <script type="text/javascript" src="js/p88ded8c1d4cc4b125e307eb8ea839bc47e3c89728784adfd35d5be0e5229aa05.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Fixed 11-player offense, hash-aware formations, and pass AI -->
+    <script type="text/javascript" src="js/p62e4dfed611113d59c712400cd3511cadb549b48b0ad0228bf39ee8303b9ba54.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Faster CPU pass trajectory queries on live defense, same game physics -->
+    <script type="text/javascript" src="js/pd017eceaf0ae91520ae04ae572219c67339442c83fe3b751583b4473eff6f44f.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Targeted stock kickoff pursuit and PAT/FG rush AI fixes -->
+    <script type="text/javascript" src="js/p7d07d66fedb236135bc987364cab8df1c3a81c687e442e07ecfee64706afba08.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Launch: owner of s_startup / s_load_options; others use its lists -->
+    <script type="text/javascript" src="js/p2e66a10d3f79598fb56496be86cee55e69eb04c7dbcb7dd722fa2605af699842.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- iOS screen wake lock (debug: screenWakeLock, off by default). -->
+    <script type="text/javascript" src="js/pccd1855ae89ce8e35648554333798d8894e7b2879212c58c2dbe37771304caab.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- When instant replays play (honours the REPLAYS option); before the other s_start_replay wrappers -->
+    <script type="text/javascript" src="js/pd3179e03f77098d43ea63e7030f29df7dd10e5c21e32725f00c0845aa3a3fc63.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Live play stats: who is credited yards after a play (sacks stay off the QB passing line) -->
+    <script type="text/javascript" src="js/p80361be86d4e60fb22a38921c61a614a380d323aa0be63824cb43c4ad09beff8.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Kneel-downs: a QB taking a knee is a ball down, not a sack (owner of s_set_ball_down) -->
+    <script type="text/javascript" src="js/pe298cda294167399682860bb31fd8f487707d927105e43e3a6d67407bdd7389a.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Timeouts: clock runoff after a kneel that your timeout stops; CPU timeouts in its two-minute drill -->
+    <script type="text/javascript" src="js/pdc0db395267f13abe7091bfdbebbeb7022b8aa7d799bd85697653d01ff145fb7.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p506fdb843a6599f0ac55b881f155bf25102065ab0ea61919fb99367b165fc48f.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p5db43cb599862baefc23c14f5ba7bc8545bb50c9791e17f59071330acc49a23e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd45ea7930cdc9cef9ac908f7eea0e422edebd2f85460103c6ae95e823b630e2e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2ba9bb2b79f5a9cf869002925bc28dcec2a00f396a56a2d976570ba55e360240.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pffb252c7292492e8a76be858110e4e785490e333134df4597b5fe769aa505bf1.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Pause panel SIM REST button in dynasty games (on) -->
+    <script type="text/javascript" src="js/pa8677f3b548eb8158655c393cec139971a06af45e6952233b8e03a2fab29e5c0.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Exhibition sides: who is human or CPU (two-player games: the offense) -->
+    <script type="text/javascript" src="js/p1aa668cc3d840bf2d1563da67be14583dc7c2788dfa3cb51a388c99c79c5a09e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p20cf4a56f77704d5dc57c4c62dc1f5d37898c521559ee0e67837d25ad146a42a.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Start kicking-team coverage on kick release, before the catch -->
+    <script type="text/javascript" src="js/p205c33c4927449a00d99826254c9e2c9f7c319bdd4db3a3cdd8b46601965eaa5.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p79826e4976193cdb458b072629f302be32c58747ec62dab47f7182a884c9a3be.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Equal-footing difficulty rules and per-attribute live-play balancing -->
+    <script type="text/javascript" src="js/paff4bdec8878f7ddc43c332043c249c96bfa8ce4772af407b8630bf6c649bc15.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2237e5119b2afe26dd344ec8fa24a744014cf51acb6d894fdea15e86935169d6.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pb31ea3d22946939b90d9184ed8007ebfcb6f19011a31edf9d587791d34c8faa1.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p4cb33e51cdc912fe29c0f99323ded7ba93eb1d1754cabf1c5a79df75d0e432dd.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Register corrected Y-depth ordering before GameMaker_Init() -->
+    <script type="text/javascript" src="js/p313f99969ee7ad7252791b7d2f1c82f317f52d0b4a210da57e050ca6dbdf1199.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Helmet overlays: register renderer hooks before GameMaker_Init() -->
+    <script type="text/javascript" src="js/pe6c2523c42ba06c9fe1a23a21bdc9c3da9e30045b3d9c15d072765ee3d48b4a4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Conference ids: the one owner of "is this a Power conference" -->
+    <script type="text/javascript" src="js/pd9093cb6ff7752432e9d670a54b0e50b61d6c4382276b336b4e72f7a0f2d8f11.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- FBS conference windows and rivalries, loaded before the scheduler -->
+    <script type="text/javascript" src="js/pdd1eaff46c84d51a4f9cd2f41a8943d429fd6b32a374c837362b87d44707164d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Dynamic season scheduler hooks into GameMaker before initialization -->
+    <script type="text/javascript" src="js/p9732f2b6299cc88aa0e777f706e4c8594c8ce147569f83a1f69d249e432bba39.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- D2 football schedules and the annual FCS showcase series -->
+    <script type="text/javascript" src="js/p1e863af2a1c6b9e7f6d5997dd8a9d907946d1762eb053186272558f531211867.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Compact host snapshots for online H2H (on) -->
+    
+    <!-- Install online hooks after every native gameplay/scoreboard patch. -->
+    
+    <!-- Defense tuning (ships on) + opt-in debug overlay (?debug=1); wraps the final gameplay hooks. -->
+    <!-- Dynasty balance toggles: prestige seed fix, prospect board, dev traits, moving prestige -->
+    <!-- Pop-up messages: owner of s_create_message; others reword via message.text -->
+    <script type="text/javascript" src="js/p11826defcf2dcb48e08151ceb9678932643af0abb06bbbdfa4fb57a6d62b9d0f.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Shared game sim: one win and score model for college Quick Sim and the NFL in a dynasty -->
+    <script type="text/javascript" src="js/p971dbab1bcca7ccb6d7554ac4a43d84765c7c45a2e604ac997e873398c9650a6.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pa27b0dacd43980a49b7f385b1b9489dd0f3fd4b27a22b3025952e2936210c219.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Real 2026 head coaches and coordinators (data, built by tools/real-coaches.cjs) for named coaches -->
+    <script type="text/javascript" src="js/paeabe146b9954c804983b86ade2723aaedf9229b274388b37a8a0dadeba1e3fd.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pdea454ded8768bb43e7a697bcef69fdee1b80d2e70300e039e4af4ec891533ec.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd9480740262181a94531ebee80f81a41d30fee8f2e2403654207a1e2929fada1.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach jobs screen: apply to real openings at season end -->
+    <script type="text/javascript" src="js/pf893fa174c1f05885c53c08f7e19089aa31cff7b0547166d14f790941f50ae28.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2b34cae4066695ab1742f27a1c27f02d58d9e5d87269f8d5b94a67585c178587.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pf1b8e8ba7f4326c5607534d10e8f1b578b4e1fefe1011ea5386dbfb2dcbb2e0c.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coordinator start (toggle, off): before coach-development.js so its start pick comes first -->
+    <script type="text/javascript" src="js/p057d3f7d24adca97a874d0d07ad60ed5c121729accaf0089368235fe051b6531.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Bowl and title rewards for a Quick-Simmed game (played games pay in s_end_match) -->
+    <script type="text/javascript" src="js/p46bc23b7569ad65c620d26be041e5c897dad70c8c4617ad657bc1b0cf08aca55.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pbd5f120b252a7fab362b5f7f59ef9f3170e987ea92205b2004db89ca7eeed26d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p4880bb6ee2ea5e50e4038ac27a70e64522a98b8de5fd02daee3395529a642c0a.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pc29b5af3c46522429bb0aaab42edb406895c54961b76309f06328619ef74803c.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Schools that played no games (inactive, or the one an NFL coach is parked on) get no postseason spot. -->
+    <script type="text/javascript" src="js/pc2d3c5796a9f7e631788a5048bf993733228d08a23713c99af50e3eabd563329.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p8d64164c259859ba0ca1f0105f9b031d2ddabd57148559690da2c7f45b17c349.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p46cabe57967aa3725c2262df66c1dee8210b11474a09cd65df568ea0731a2c66.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p941d861c5dc5c0e6b28cf9eaf065d9879b0e6d1eedc67b064cdd1b5d7cb387aa.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p9214522e840647d7f87539c21d3e41134b5e75095a31305d46b8883a7eda7952.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/paef521be99900f514bd2aee93b7d4ee2f4e6f97add8172797126c73721850ebd.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p278f78519ab52be3740506b590a537c6d13bbac3fb414f9e47f4c44a3e6582a1.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p313477154a8bd4b747acea04c857de98406e17471885f26bc917628c898b4d6e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p6a02bbf0e87495d73b7bf950db562c1043f0bdf3b0529e54307a28d41bbafddf.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p7f70bbc06ff33e68047d659b8c98f73afd908d678cae2f251a5703b7752aee22.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p1a60c9221928813562fb4360deeebb94ec25670d55fe95dff38f449435586ab8.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd12eebba77014649d8876d25c0d54db586f2b87635d0d6c0f12d77939b0ded22.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd39fa795735d77fae59886e9ce3f1baa69fef7fa57b0f810f0f8333276a80b90.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2db26dad5136c8400f1711c74b581e1bbb39394570ead74012d037ee050adf90.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p660fce5fe3d384120b3eddd78872ebbe0ebbff24c055fb28b1b2dccdbc39f7e7.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pf9942c62a6f919dbaf18a2fce1eb185626190853857ce84d61552ad387a9a7f4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pad04aa755e23442bde0dc8a75120871ac8e7993f91ff07927ff147b22d758e85.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Real champions before the dynasty, data only (built by tools/real-history.cjs; read by past-champions.js) -->
+    <script type="text/javascript" src="js/pe5b1d06ec7b3e3928fad943b2522c3ef0915c0494a75e534cc72ea13856a6333.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- League > CHAMPS: past conference + national champions, kept per save (on); real history (realHistory, off) -->
+    <script type="text/javascript" src="js/pb2cc4e274f9e776ffcb8be2fd1e409bd614cd81b8aab280b273b1916262e5008.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Trophy hoist when you win a national or conference title (on) -->
+    <script type="text/javascript" src="js/pa61c08f4879fae322b3d20399b3c56ea329543b20cf0046ae513dba92bf0e769.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Player mode (debug only, careerCoach): html5game/mod/career/career-core.js lists the files -->
+    <script type="text/javascript" src="js/pf4d75a5502f959512cf51c6d268a4db2e235a766ab9a342f448db1e088e79c72.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pcc23eb88b8b55920ff334e73e0f98eda73c1671aced38d37e238e1d143c1c47f.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p85991118e3592ce7a48bd5181236e870775693f57151a7f87458797266f73cea.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p6458d1f15fff683924262c705a5c7e4af8ccaef8ee8f034cf928af7aaaa97ff1.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p287d49c27d95468176c59e5f7cbfa19a00363b3b555ba6a046e6cd9e632d4eb4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p8226999ccf808917e272b750f71aa6756b25a05d2f7229e2d68bd5a59211eb7b.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p37fdc8b9281bed427b32d097e7269a887654be7a2a78da3a8d97481a54990768.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p6454e6ba883cce40340976e44fcd551b533cf05b4869823c3f8fde29637aeff2.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p1258a36d98942105fb6e96e08380269733a8bcb3ac74c51338a9788e6af792dc.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p64fc5dd02e3276136c8640fb910f773e523a8b04bd4ae4e7c8c26867c9d663ad.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2ffe936935ad30e2d6b8adb2ed2bd9eb095e5707ec512ec9bcd3de6d98aa203c.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pff59df4ef74242df3d2ea4413c0f72d3ff258bcfe6f081774df6526af7d0cb0b.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p80a9ccceb71d0a908606dcb38d51ba19590c78db3cce93bf952b54273a47b700.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pc0b8a30f0729e6410bf4a8a1c924ae697cbf0da5c5a396452e891346ea08104e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p6a43e3911f8509d1fd90433c1816063df6e14acbfa738ae958f5acc4163b00b7.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pb572446f7c5bb19f6971f23c7c973f6dea11c9b1b3b21e056a77ad9fe69e7d61.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pb7120f25c3a3aaf3bf0032f73d87791638df303b0c9d753e3213caa1a38af377.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+<script type="text/javascript" src="js/pf85c5424b04feff71bb5b2be5cf8481c758312f1813587d61c7cad6302fb7663.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+<script type="text/javascript" src="js/p8dc3ae2756087bcd235945904dbe5654e11066c2dcdcb1ba413983dda739fa34.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p547b2b73c2b63bca55347cfeb4c209d4744dfc34ecfe768a6937f9c69193c49c.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p7338f7638a80cfe44766292616a248ba52202178b2a7d93495ed4a94d34c9fc4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pdb4618c3b1f3d59d58da4c061f126a0b3aed09b09e64741572a4bc32b16e2e34.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p1f41623f851c0dbf21f1eca03cf2e4167c25dd6f00ea347e50448f46a14b909e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p82b4a2fc46db02679b94ec29b1f7e638d7967787958d3be87f2027ca2aeb51a4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pf5c48a701878b1e30b38a5aa1ff62f41d47efa00cc9dae09721722aa8049af71.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/paecbf6967876d6608cc9617bad16e9c388fb6f18e93af3615a45d41c4d8ecd0b.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pc640f446dd2e05921fc9ef41edea06a0ea1b7fd68dbff76b0159a95ac8e06295.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p9eb7ae33f8e508be8cc6e73496541628fbba82455626b8376d519333eb668495.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd104c02109f446cda28d59242049812936014af5c12c5b3e188d5097ed937b81.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pced3dce13ffd191b45059e8a3a570930a4000414b6481b4b03fdc94664521c48.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pf3506f3ea447b692e0744cc88e78ea584a070efd941bab6d793fe16ade63a9d7.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2eb5430a3ffcf3567e90697fde0b30007bc2b61fc5f110e5eea865a9d85031dd.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pb68f01aa4b5e67976faa40f5cbb8009567ab6cbbcc1c7b303af8f78aca3539ae.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p6ebeda21c852f1f6b663b164cabcfac5557c4faff4d6311d713a43a6d30b985d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Menu buttons: which button a tap lands on (popups block the buttons behind them). -->
+    <script type="text/javascript" src="js/pf061592b9e75b2bec9b0494e083113654593e4e28c5ebdb53f8dc1ae1181d22b.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pc66222fe59b3bbee4f2a63508aa407fd2551a561c18e76be6eee37d7cb68d5ba.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Scoreboard box (post-match, hub, exhibition): whole-number stars, long abbreviations fit -->
+    <script type="text/javascript" src="js/pc86c4628d4f01bcd2ecdf1d88eb44420f97ecfd064076f1dcca04e971f129ba2.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- College broadcasts and the H2H host selector. -->
+    <script type="text/javascript" src="js/pf46797042fa6ed5df82b7790ceabac3d03106edc213dc4d5bf1853936f305b23.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p86bbe84ba8e6e3b115f1d6e4e5388afa1a84bf0e3841d6c4cf788d606b61387c.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p6b1e7687623eb52f021e9eadfc3e36d9cda40c0dc90f9da5dd287b3119f33519.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p94f76099bc62f89e974814dbc858aaad55b4423765ae77e253e9867a4baa588d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p706aa744f9305c936348d1ed1b4ddc7c6d5e99c6dd975d50a665b16d86af53e6.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p0ba09c1ed927646bb785e6d668e3793f25590a53262b54b555ee1e3ee0d89a0b.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p8f0e78ad0d896cba8cfb442d841a8a80b3f4d8ea10daf9895d3824c9d55f3eb0.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Shipped dynamic spectators with weather-dependent clothing, static crowd fallback; offline only. -->
+    <script type="text/javascript" src="js/p5b891c2292889605f15842ea5dd27ab2b5706330ca3bed87879a3582094b8ebe.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd2047718d080910eedc5014376a1b46fbaa8fbf3adda14efc096a432be9bc9ff.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Shared home stadium roofs for weather and lighting. -->
+    <script type="text/javascript" src="js/p95b01aff6ca6b08b79e9672cea07cc22bcaf2dc59971d5211ed925e78079e761.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pee6c9cc28019a8efebca8d06084100390fca8f99e1901d4b5c3134176e02e8f5.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Kickoff time box on the prematch screen (scheduled games, LIGHTING on) -->
+    <script type="text/javascript" src="js/pd871465eef0e23ebb172a5c81780994a77e5295db5787079425c85d6359893ee.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pe1ce6fefa127e8e982e68f7348e2e79ca4f26fec669c05874a496ec6ce814e57.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Shipped offline high school exhibition and school picker -->
+    <script type="text/javascript" src="js/p28b146f828aff5bc7fb6fd9a49491f451bb77e839768452da7b57d550ba393c3.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Generate pixel-art high school fields on demand from the packed generic atlas. -->
+    <!-- Shipped offline HS saves use the native dynasty tables, players and fixtures. -->
+    <script type="text/javascript" src="js/pcd1bf133dee46133c78c1f628c675274b5c6e6418b967a1c832eaf83506c76ff.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p7f24e9a8b347e31dc422f3e3d9c8d883d84f41bd8c424d791f1a2a2d010366db.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Offline Pro Franchise and Pro Exhibition. -->
+    <script type="text/javascript" src="js/p87aa619f4222a14f23d0f84a843aac48b8e4745ba7ae37556b230f63ee8ad315.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pb7bd4e3a3472db13b75d214aa17f53f420e711eb70e6bb3d8d9df99cff424289.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2155fe67800f4efef76dfe8cffc3e0fef8fa26653034171126ad3221e03e9eff.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd168e1a06837b0331a87e3a1fa1546c5cecdbcc956bb07e7b386f81a2af45176.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p105a639f97a425034bdc03b91e38e7e7fa20947554100241dfbda0c6e4c462fc.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- NFL league inside a college dynasty: college classes drafted into a simulated NFL -->
+    <script type="text/javascript" src="js/p03f082539ae2f424759efc7d78858deed57dc7a0fd8737d7e4845337ad6b1b9f.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p088dcf87f5b8f31262dd8197f7224831b8e0e96b1cad24526c8011b5f3d4159c.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Shared people: one record per player and coach across college and the NFL (people-core.js = plain rules) -->
+    <script type="text/javascript" src="js/pb305cb12649e6b5fa0e3761ff2d0059111a7963734dc69489cf9636cafa97117.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Plays the college calendar with no college screens while you coach in the NFL. -->
+    <script type="text/javascript" src="js/p64fa16e5135bd73a2a57532c4962374c1b23573a4855ffa1cd02b857e8a61a28.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p832948bb49b860bad2df2547dda42c88f6702c0d5739977782b68e41fda5b86c.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Shared people register: after pro-league.js, whose draft it follows -->
+    <script type="text/javascript" src="js/p35bf6fd467932298279d98f414ea1dfe357020cfae0b4adcfe0d1a9fb55c581f.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: pick college or NFL, then HC/OC/DC, for a new dynasty -->
+    <script type="text/javascript" src="js/p9a0289798ef882515d346a1879af006db8bb28842b11994b0e8d2028eeef5aef.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: real NFL OCs/DCs and their carousel, NFL OC/DC starts (pro-staff-core.js = plain rules) -->
+    <script type="text/javascript" src="js/p435bacdf21856da173eaf480ffeed00ad8c4eac242bccd7830f9a49bbbefe1c4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p795733cb24d26c7e1593ce9a5c621357129fbc36ffd6d48c1b1496a112a2d8f2.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd4acc828bc98dd701ddb9a2a8662b2697df5c18e460ec22a137c8d052ce25df9.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: AROUND THE LEAGUE news and NFL awards (pro-news-core.js = plain rules) -->
+    <script type="text/javascript" src="js/pf95623223d136254f4036f4206e9c7f5f89bf67229849eed8f1bf61321188015.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p172ee50be492a3d2e75e4ebe0957db987e5d8ddced35bfcc58858e7f90ba9647.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pf8cf27d1c31ca9aba360509d94bae3e0354c294badce9ccac98e88297e3c2c67.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: the NFL DRAFT RECAP page (class grade, first ten picks, steal and reach) -->
+    <script type="text/javascript" src="js/p565275c370ae4facc942b29eb6d2a387cbd0c9ad3e7f8eb4ce30063b2eb3ef6e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: NFL owner goals on the JOB SECURITY page (pro-owner-core.js = plain rules) -->
+    <script type="text/javascript" src="js/pc6bf2a94ef82c616b36ba735f2e1c5323fd707d750598da714009c1290fa7d92.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p0d2c94527b6145aeb4806fc7a855cfcaf36629fa33356835f6f23b766142233d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: the NFL SEASON WRAP-UP page (your season, the awards and the held news on one page) -->
+    <script type="text/javascript" src="js/p0725bfdb5ecb8b593f83612249090bb8e45e3fb8604fed8832c91dcb1b8d5485.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: archetype ranks on the NFL side, NFL Coaching Credits (pro-development-core.js = plain rules) -->
+    <script type="text/javascript" src="js/pdda2921b4c2718fab323ddfa4dfc808dcde062ab70c70d2b738b40fb2d7f8609.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p41ea0efd1231adb06319ce8a77925b46688b9ecbe288bfd1c8a738e7834dd451.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: NFL coach decisions (pro-dilemmas-core.js = deck and rules) -->
+    <script type="text/javascript" src="js/pfb69b2ca264ede17e9b1b2063a8e5411d5152073c262ef31887b8a6091628cd8.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p0bf08a59d26451efb5c0128ebf27d3e676800b732641021dadcf0066d914b861.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: NFL trades (pro-trades-core.js = plain rules: worth, CPU yes/no, picks, offers, draft day) -->
+    <script type="text/javascript" src="js/p0fd2cb8e15ee465154e7a79df1a069cca836cb91134ae1918eee9c16dfeba608.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p8f782835f78f3ee18dc19b316b5be31c4da57d2f250d9b0a275344484fa9785a.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach mode: the NFL draft tracker (CPU picks play out, SKIP TO MY PICK) -->
+    <script type="text/javascript" src="js/p61b8296cbff74c50286525d945168b03d94caeea29a86370ddae45d2545832be.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p542173a03ee7667da242f3b0593848c4c4a624236d051ac43c0ab94a0d61ddfd.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pf8057d6414daf39fe5f59cf602ce824ce708bfa117942a71089acd8dec440bee.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- League > Schedule: TEAMS button, any school's schedule -->
+    <script type="text/javascript" src="js/p7d0a1c44741b725077684c4c9c383406a5443c4840ba8554c4a712dd0d2d8bbf.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Pick next season's non-conference opponents from your schedule -->
+    <script type="text/javascript" src="js/pe70b241dc7ab77c298ea4e4c254d3b2ff30a4e433c9a8efd4c4706bd2fdacaff.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Recruiting revamp: shared pool engine, game bridge, screen -->
+    <script type="text/javascript" src="js/pe529406e939919fb5fcc1a3733fac6e203a367b3f4904a29f1aef6afb86041f7.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pa765a981e5f2c1e2c8a0f1f06b9b1897ecf3d9c4ad76bd6e51c7eead9d2a82a4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Portal wants: why players enter the transfer portal -->
+    <script type="text/javascript" src="js/pb987b9f835fbc9b61068ba82a82611b4ee121afe0385fdccea4c349b334d1e36.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pa00a11edc8f016021fbbe925dd67479f9931642dd8829c202836df66f57c6ff5.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p4efef4b33ee263bc4ae9425c3210369ca48b60bbf612c9cad42e1c6c77e0153e.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach Decisions (debug): use the native pregame dilemma screen. -->
+    <script type="text/javascript" src="js/p5f917d3aa54311667299a01b068be203361981fa29d7def5c2b12cfb93cb6f86.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach Decisions, mixed rotation (on): the modern management deck (portal, NIL, AD, jobs, press, energy). -->
+    <script type="text/javascript" src="js/pc3373e2e9ab9cc7cf952ea68bab67c22b2a979f9b9493361559e57ae503e14cc.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Coach Decisions deck: a guarantee game at a big school next season, paid after the game (smaller schools). -->
+    <script type="text/javascript" src="js/p871bf9a67d63022ff0f9d712da8b3559c468ac7c7338e3ba732976b92f8690dd.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Conference moves (toggle conferenceMoves, off): an invite up a level after strong seasons, one year ahead. -->
+    <script type="text/javascript" src="js/pf83a67895775e2969c9311538092c57525524df66c362871c87194b98a74e7b1.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pbef32d7570f64f7b0d6f441099545fdefdd500ec97b57611ee03af2e22d97f47.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Catching: the one owner of catches, picks and tips (weather and Pulse add modifiers). -->
+    <script type="text/javascript" src="js/pcee0795df8cf1176932a0ba95873dda5ece52b21591fe73a30b004a0d48332ff.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pd2ef1852cbef8c3f94da5a55925ceb9f55089baa86c3deced079e67cfb2bd446.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pc4f4af60e2bb66c33c6cc0130f634325e8d3f431fcbce06a2e37e135a3ad5b1f.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2a63b670ff72504153b10b95a4a9b76a7373b29cd959b577b7a355d37d3886f9.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Offline touchdown celebrations, crowd reactions and college commentary. -->
+    <script type="text/javascript" src="js/p91350b81f32c6a3b65aa6e3496ee9af74000c4aee4bb7f97e24ec7678db25a95.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pddaa3b8e32154e9f7cddce16a83a8c7bdd4b5a2c8ac9e0b6bc24b454d1eb8cc5.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pfd69079bcb2d2c3786f6e3a29bbc87304c555b8dc24744deab8c37df447fb7f9.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p2e429fe951a68f98353a3fe1fcd5506a6f3a6571e37b9bf500ba63076f8d1483.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p444d3b1ea2be0d795b1795edd759d68331e1d87b08a0d254236463bff5b4ffd4.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p01d69d39bae944ffce645686c8ecfe63639dabb56f984aaac1d19fbaa86e80a7.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pab485057b8615934280c824adc1d7f1d343ae3d066e1a477041ce64296318a76.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pe1eb78ff3cc891ce37f337f0fb85b2e29fdba23ef6c0692feda8ade680583990.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Initialize Ultimate before save initialization and menu creation. -->
+    <script type="text/javascript" src="js/pc66f8e715fdfd1751edd375cd7ff425320684beb346ef1736a1c20c62aa53ee2.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p4622396ff9230b4b23233f3e4f5104ea65f77f23ca03d889f38ff48874af46d1.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p5777a6f12d52469525f46d34744a47e527c8f5367f425a1b10cc3b400c07af6a.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p773c7cb9b8dd1b35eb9dc53b27632587f95d75ad9a5743f065470c694f08bbad.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p334e3cf10fcdf2385af9d4054ca54ff27498bedd4046d45b8e36e01c303869de.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/peb1e43517bf461a65bfdd47d23f0a7e7ef9996f2788558fdbaf73c477b413d47.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p1c35e76e75e1a6501f53bb1cdbedd288270bf24065bf42d2a0fd00f274053cd8.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p26ac5edab335b90f0ce77eb1561a59871daf0f81f6e395732df7f71033261081.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pbb268ab53046ab94bfeb22fe80ad6b943734a14129dc0fd3c02334cbb73a673d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/p726159338082ee46fa5deecc4e25271d25614468a197924d5beb59a914b56a36.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- CPU defense reads and runs down your runs. -->
+    <script type="text/javascript" src="js/p90cd10cc044fab1d4bed0f9844d49e5aeb0c6b19ebf414119575f490d878ae79.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Realism CPU brain: plays to its roster, learns your habits, 4th downs (clock and 4th-down debug toggles). -->
+    <script type="text/javascript" src="js/pb09cad483d418e8f77a7ef7ad2b0a0d0d1fe795515ae04dc2252b59792343f56.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Options > CREDITS button and credits page. -->
+    <script type="text/javascript" src="js/p329993fb1ce421f00434744ed2381676a36778cd404391f3b210a54ed88d538b.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- HOW TO PLAY page (RBC27HowTo.open), button on the home screen. -->
+    <script type="text/javascript" src="js/p26f4b727a94edbfbdb29ad6c8e658c4d8eb5d566c56e5239700b143d1aab10a2.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <script type="text/javascript" src="js/pdc8d152e984f876c2244089c26c62ee91ab90c091928a7b68ec3bf76bda0e9ae.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- A run stopped at the goal line without a TD is spotted at the 1, not reset to the own 25. -->
+    <script type="text/javascript" src="js/p5c319a6d21760cac24eb091f2e363f14c624a00c5e2d058f4ce43dbd0532cb0b.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Trucking: forward swipe into a head-on defender. -->
+    <script type="text/javascript" src="js/p06c84e6430ace7f0f99d793131aecb0bb0106aa358b1d41009bf45cacf7c0481.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+    <!-- Touch steering for your ball carrier: hold to steer, flick for moves (debug toggle touchSteer). -->
+    <script type="text/javascript" src="js/p3edf7d46103734d89da3bcc252d8e93d824d88d3d76d9bfac50a149e5d360258.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
+	
+
+
+    <!-- Builtin injector for injecting runner path -->
+
+
+    <!-- NO POKI -->
+    <!-- <script>window.onload = GameMaker_Init;</script> -->
+
+    <!-- YES POKI -->
+    <!-- Poki start -->
+<!-- Local build: initialize the game without Poki -->
+
+<!-- Local build: bypass Poki advertising while preserving startup APIs -->
+	<script>
+	(function () {
+		const sdk = window.PokiSDK || {};
+
+		// The game calls this during startup, so it must remain available.
+		sdk.getURLParam = sdk.getURLParam || function () {
+			return "";
+		};
+
+		sdk.getLanguage = sdk.getLanguage || function () {
+			return "en";
+		};
+
+		sdk.init = sdk.init || function () {
+			return Promise.resolve();
+		};
+
+		sdk.commercialBreak = function () {
+			return Promise.resolve(false);
+		};
+
+		sdk.rewardedBreak = function () {
+			return Promise.resolve(false);
+		};
+
+		sdk.gameplayStart = sdk.gameplayStart || function () {};
+		sdk.gameplayStop = sdk.gameplayStop || function () {};
+		sdk.gameLoadingStart = sdk.gameLoadingStart || function () {};
+		sdk.gameLoadingProgress = sdk.gameLoadingProgress || function () {};
+		sdk.gameLoadingFinished = sdk.gameLoadingFinished || function () {};
+		sdk.happyTime = sdk.happyTime || function () {};
+		sdk.captureError = sdk.captureError || function () {};
+		sdk.customEvent = sdk.customEvent || function () {};
+
+		window.PokiSDK = sdk;
+		window.PokiSDK_OK = false;
+
+		window.addEventListener("load", function () {
+			let gameStarted = false;
+            const startGame = () => {
+                if (gameStarted) return;
+                gameStarted = true;
+                // Warm the crowd before GameMaker creates match sprites.
+                // Fall back after two seconds if a mobile request hangs.
+                const warmup = Promise.allSettled([
+                    window.RBC27CrowdPreload || Promise.resolve(),
+                    window.RBC27LogoPreload || Promise.resolve(),
+                    window.RBC27CommunityRosterPreload || Promise.resolve()
+                ]);
+                const safeWarmup = Promise.race([warmup,
+                    new Promise(resolve => setTimeout(resolve, 25000))]);
+                const initialize = () => {
+                    GameMaker_Init();
+                    const scorebugMod = document.createElement("script");
+                    scorebugMod.src = "js/p04302ef5d95a888b621d74b3e7b4ca7bb11a07923de24ea434700fcf38e5310a.js";
+                    scorebugMod.onload = () => { URL.revokeObjectURL(scorebugMod.src); console.log("[Scorebug] Loaded."); };
+                    scorebugMod.onerror = () => { URL.revokeObjectURL(scorebugMod.src); console.error("[Scorebug] Failed."); };
+                    document.body.appendChild(scorebugMod);
+                };
+                Promise.all([safeWarmup, window.RBC27SupportReady]).then(initialize);
+            };
+
+			// Install the field matchup listener before GameMaker can log the
+			// opening matchup; its script buffers messages while assets initialize.
+			const fieldMod = document.createElement("script");
+			fieldMod.src = "js/pa2d6b0df1d17e728942616b09ca168eda9c90770c9ad0380af3a611786163e27.js";
+			fieldMod.onload = () => { URL.revokeObjectURL(fieldMod.src);
+				console.log("[Field] Mod script loaded.");
+				startGame();
+			};
+			fieldMod.onerror = () => { URL.revokeObjectURL(fieldMod.src);
+				console.error("[Field] Could not load field-switcher.js");
+				startGame();
+			};
+			document.body.appendChild(fieldMod);
+		});
+	})();
+	</script>
+
+    <!-- Poki end -->
+
+    <!-- Builtin injector for injecting google analytics code -->
+
+
+<script>window.RBC27SupportReady = Promise.resolve();</script>
+</body>
+
+<!-- Custom PostBody code is injected here -->
+
+</html>

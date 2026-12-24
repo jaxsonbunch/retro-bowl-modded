@@ -1,0 +1,202 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+5237,6,1,925,Brighton,Brighton,Bulldogs,5A,CHSAA 4A Big 8 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+5238,6,1,925,Denver East,Denver,Angels,5A,CHSAA 4A Big 8 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+5239,6,1,925,Denver South,Denver,Ravens,5A,CHSAA 4A Big 8 (5A),Purple,White,#582C83,#FFFFFF,TRUE
+5240,6,1,925,Prairie View,Henderson,Thunderhawks,5A,CHSAA 4A Big 8 (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5241,6,1,925,Rangeview,Aurora,Raiders,5A,CHSAA 4A Big 8 (5A),Red,Black,#C8102E,#000000,TRUE
+5242,6,1,926,Boulder,Boulder,Panthers,5A,CHSAA 4A Front Range (5A),Purple,Yellow,#582C83,#FFCD00,TRUE
+5243,6,1,926,Mountain Range,Westminster,Mustangs,5A,CHSAA 4A Front Range (5A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+5244,6,1,926,Westminster,Westminster,Wolves,5A,CHSAA 4A Front Range (5A),Teal,Black,#008C95,#000000,TRUE
+5245,6,1,927,Northglenn,Northglenn,Norse,5A,CHSAA 4A Metro 7 (5A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+5246,6,1,928,Grand Junction,Grand Junction,Tigers,5A,CHSAA 4A Northern (5A),Orange,Black,#F56600,#000000,TRUE
+5247,6,1,929,Chaparral,Parker,Wolverines,5A,CHSAA 4A South Metro (5A),Red,White,#C8102E,#FFFFFF,TRUE
+5248,6,1,929,Horizon,Thornton,Hawks,5A,CHSAA 4A South Metro (5A),Maroon,Silver,#800000,#C0C0C0,TRUE
+5249,6,1,929,Overland,Aurora,Blazers,5A,CHSAA 4A South Metro (5A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+5250,6,1,929,Smoky Hill,Aurora,Buffalo,5A,CHSAA 4A South Metro (5A),Forest Green,Scarlet,#006341,#CC0022,TRUE
+5251,6,1,929,Vista PEAK Prep,Aurora,Bison,5A,CHSAA 4A South Metro (5A),Powder Blue,Navy Blue,#B0E0E6,#002D62,TRUE
+5252,6,1,930,Arapahoe,Centennial,Warriors,5A,CHSAA 5A Centennial (5A),Old Gold,Black,#CFB53B,#000000,TRUE
+5253,6,1,930,Cherokee Trail,Aurora,Cougars,5A,CHSAA 5A Centennial (5A),Burgundy,Navy Blue,#800020,#002D62,TRUE
+5254,6,1,930,Cherry Creek,Greenwood Village,Bruins,5A,CHSAA 5A Centennial (5A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+5255,6,1,930,Eaglecrest,Centennial,Raptors,5A,CHSAA 5A Centennial (5A),Scarlet,Black,#CC0022,#000000,TRUE
+5256,6,1,930,Grandview,Aurora,Wolves,5A,CHSAA 5A Centennial (5A),Royal Blue,Black,#0033A0,#000000,TRUE
+5257,6,1,930,Mullen,Denver,Mustangs,5A,CHSAA 5A Centennial (5A),Midnight Blue,Vegas Gold,#191970,#C5B358,TRUE
+5258,6,1,930,Northfield,Denver,Nighthawks,5A,CHSAA 5A Centennial (5A),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+5259,6,1,931,Erie,Erie,Tigers,5A,CHSAA 5A Front Range (5A),Orange,Black,#F56600,#000000,TRUE
+5260,6,1,931,Fairview,Boulder,Knights,5A,CHSAA 5A Front Range (5A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+5261,6,1,931,Fort Collins,Fort Collins,Lambkins,5A,CHSAA 5A Front Range (5A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+5262,6,1,931,Fossil Ridge,Fort Collins,SaberCats,5A,CHSAA 5A Front Range (5A),Forest Green,Black,#006341,#000000,TRUE
+5263,6,1,931,Legacy,Broomfield,Lightning Bolt,5A,CHSAA 5A Front Range (5A),Vegas Gold,Navy Blue,#C5B358,#002D62,TRUE
+5264,6,1,931,Riverdale Ridge,Thornton,Ravens,5A,CHSAA 5A Front Range (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5265,6,1,931,Rocky Mountain,Fort Collins,Lobos,5A,CHSAA 5A Front Range (5A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+5266,6,1,932,Castle View,Castle Rock,Sabercats,5A,CHSAA 5A Southern (5A),Red,Black,#C8102E,#000000,TRUE
+5267,6,1,932,Fountain-Fort Carson,Fountain,Trojans,5A,CHSAA 5A Southern (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+5268,6,1,932,Heritage,Littleton,Eagles,5A,CHSAA 5A Southern (5A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+5269,6,1,932,Legend,Parker,Titans,5A,CHSAA 5A Southern (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5270,6,1,932,Pine Creek,Colorado Springs,Eagles,5A,CHSAA 5A Southern (5A),Navy Blue,Dark Green,#002D62,#006341,TRUE
+5271,6,1,932,Regis Jesuit,Aurora,Raiders,5A,CHSAA 5A Southern (5A),Red,White,#C8102E,#FFFFFF,TRUE
+5272,6,1,932,Valor Christian,Highlands Ranch,Eagles,5A,CHSAA 5A Southern (5A),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+5273,6,1,933,Arvada West,Arvada,Wildcats,5A,CHSAA 5A Southwest Metro (5A),Purple,White,#582C83,#FFFFFF,TRUE
+5274,6,1,933,Chatfield,Littleton,Chargers,5A,CHSAA 5A Southwest Metro (5A),Burgundy,Silver,#800020,#C0C0C0,TRUE
+5275,6,1,933,Mountain Vista,Highlands Ranch,Golden Eagles,5A,CHSAA 5A Southwest Metro (5A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+5276,6,1,933,Ralston Valley,Arvada,Mustangs,5A,CHSAA 5A Southwest Metro (5A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+5277,6,1,933,Rock Canyon,Highlands Ranch,Jaguars,5A,CHSAA 5A Southwest Metro (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5278,6,1,933,ThunderRidge,Highlands Ranch,Grizzlies,5A,CHSAA 5A Southwest Metro (5A),Navy Blue,Green,#002D62,#00843D,TRUE
+5279,6,2,934,Grand Junction Central,Grand Junction,Warriors,4A,CHSAA 3A Western Slope (4A),Red,Silver,#C8102E,#C0C0C0,TRUE
+5280,6,2,935,Broomfield,Broomfield,Eagles,4A,CHSAA 4A Big 8 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+5281,6,2,935,Fruita Monument,Fruita,Wildcats,4A,CHSAA 4A Big 8 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+5282,6,2,935,Montbello,Denver,Warriors,4A,CHSAA 4A Big 8 (4A),Black,Silver,#000000,#C0C0C0,TRUE
+5283,6,2,936,Bear Creek,Lakewood,Bears,4A,CHSAA 4A Front Range (4A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+5284,6,2,936,Centaurus,Lafayette,Warriors,4A,CHSAA 4A Front Range (4A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+5285,6,2,936,Dakota Ridge,Littleton,Eagles,4A,CHSAA 4A Front Range (4A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+5286,6,2,936,Golden,Golden,Demons,4A,CHSAA 4A Front Range (4A),Maroon,White,#800000,#FFFFFF,TRUE
+5287,6,2,936,Monarch,Louisville,Coyotes,4A,CHSAA 4A Front Range (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5288,6,2,937,Aurora Central,Aurora,Trojans,4A,CHSAA 4A Metro 7 (4A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+5289,6,2,937,Denver North,Denver,Vikings,4A,CHSAA 4A Metro 7 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+5290,6,2,937,Gateway,Aurora,Olympians,4A,CHSAA 4A Metro 7 (4A),Orange,Black,#F56600,#000000,TRUE
+5291,6,2,937,George Washington,Denver,Patriots,4A,CHSAA 4A Metro 7 (4A),Hunter Green,White,#154734,#FFFFFF,TRUE
+5292,6,2,937,Lakewood,Lakewood,Tigers,4A,CHSAA 4A Metro 7 (4A),Orange,Black,#F56600,#000000,TRUE
+5293,6,2,937,Thomas Jefferson,Denver,Spartans,4A,CHSAA 4A Metro 7 (4A),Brown,Gold,#5C4033,#FFD700,TRUE
+5294,6,2,938,Cheyenne Mountain,Colorado Springs,Hawks,4A,CHSAA 4A Mountain Plains (4A),Maroon,White,#800000,#FFFFFF,TRUE
+5295,6,2,938,Coronado,Colorado Springs,Cougars,4A,CHSAA 4A Mountain Plains (4A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+5296,6,2,938,Doherty,Colorado Springs,Spartans,4A,CHSAA 4A Mountain Plains (4A),Blue,Green,#003DA5,#00843D,TRUE
+5297,6,2,938,Durango,Durango,Demons,4A,CHSAA 4A Mountain Plains (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5298,6,2,938,Mesa Ridge,Colorado Springs,Grizzlies,4A,CHSAA 4A Mountain Plains (4A),Purple,Black,#582C83,#000000,TRUE
+5299,6,2,938,Pueblo West,Pueblo West,Cyclones,4A,CHSAA 4A Mountain Plains (4A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+5300,6,2,938,Widefield,Colorado Springs,Gladiators,4A,CHSAA 4A Mountain Plains (4A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+5301,6,2,939,Frederick,Frederick,Golden Eagles,4A,CHSAA 4A Northern (4A),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+5302,6,2,939,Greeley West,Greeley,Spartans,4A,CHSAA 4A Northern (4A),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+5303,6,2,939,Longmont,Longmont,Trojans,4A,CHSAA 4A Northern (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5304,6,2,939,Loveland,Loveland,Red Wolves,4A,CHSAA 4A Northern (4A),Red,Black,#C8102E,#000000,TRUE
+5305,6,2,939,Northridge,Greeley,Grizzlies,4A,CHSAA 4A Northern (4A),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+5306,6,2,939,Poudre,Fort Collins,Impalas,4A,CHSAA 4A Northern (4A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+5307,6,2,939,Roosevelt,Johnstown,Roughriders,4A,CHSAA 4A Northern (4A),Black,White,#000000,#FFFFFF,TRUE
+5308,6,2,940,Air Academy,US Air Force Academy,Kadets,4A,CHSAA 4A PPWC (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5309,6,2,940,Lutheran,Parker,Lions,4A,CHSAA 4A PPWC (4A),Purple,Black,#582C83,#000000,TRUE
+5310,6,2,940,Montrose,Montrose,Red Hawks,4A,CHSAA 4A PPWC (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5311,6,2,940,Rampart,Colorado Springs,Rams,4A,CHSAA 4A PPWC (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+5312,6,2,940,Sand Creek,Colorado Springs,Scorpions,4A,CHSAA 4A PPWC (4A),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+5313,6,2,940,Vista Ridge,Colorado Springs,Wolves,4A,CHSAA 4A PPWC (4A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+5314,6,2,941,Douglas County,Castle Rock,Huskies,4A,CHSAA 4A South Metro (4A),Purple,White,#582C83,#FFFFFF,TRUE
+5315,6,2,941,Highlands Ranch,Highlands Ranch,Falcons,4A,CHSAA 4A South Metro (4A),Blue,Black,#003DA5,#000000,TRUE
+5316,6,2,941,Ponderosa,Parker,Mustangs,4A,CHSAA 4A South Metro (4A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+5317,6,2,942,Columbine,Littleton,Rebels,4A,CHSAA 5A Southwest Metro (4A),Navy Blue,Gray,#002D62,#808080,TRUE
+5318,6,3,943,Berthoud,Berthoud,Spartans,3A,CHSAA 3A Cache la Poudre (3A),Maroon,White,#800000,#FFFFFF,TRUE
+5319,6,3,943,Greeley Central,Greeley,Wildcats,3A,CHSAA 3A Cache la Poudre (3A),Orange,Black,#F56600,#000000,TRUE
+5320,6,3,943,Mountain View,Loveland,Mountain Lions,3A,CHSAA 3A Cache la Poudre (3A),Purple,Silver,#582C83,#C0C0C0,TRUE
+5321,6,3,943,Severance,Severance,Silver Knights,3A,CHSAA 3A Cache la Poudre (3A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5322,6,3,943,Skyline,Longmont,Falcons,3A,CHSAA 3A Cache la Poudre (3A),Red,Gold,#C8102E,#FFD700,TRUE
+5323,6,3,943,Thompson Valley,Loveland,Eagles,3A,CHSAA 3A Cache la Poudre (3A),Gold,Black,#FFD700,#000000,TRUE
+5324,6,3,943,Windsor,Windsor,Wizards,3A,CHSAA 3A Cache la Poudre (3A),Maroon,Gold,#800000,#FFD700,TRUE
+5325,6,3,944,Conifer,Conifer,Lobos,3A,CHSAA 3A Foothills (3A),Green,Silver,#00843D,#C0C0C0,TRUE
+5326,6,3,944,Evergreen,Evergreen,Cougars,3A,CHSAA 3A Foothills (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5327,6,3,944,Green Mountain,Lakewood,Rams,3A,CHSAA 3A Foothills (3A),Gold,Black,#FFD700,#000000,TRUE
+5328,6,3,944,Kent Denver,Englewood,Sun Devils,3A,CHSAA 3A Foothills (3A),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+5329,6,3,944,Pomona,Arvada,Panthers,3A,CHSAA 3A Foothills (3A),Scarlet,Black,#CC0022,#000000,TRUE
+5330,6,3,944,Standley Lake,Westminster,Gators,3A,CHSAA 3A Foothills (3A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+5331,6,3,944,Wheat Ridge,Wheat Ridge,Farmers,3A,CHSAA 3A Foothills (3A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+5332,6,3,945,Adams City,Commerce City,Eagles,3A,CHSAA 3A Front Range (3A),Orange,Green,#F56600,#00843D,TRUE
+5333,6,3,945,Arvada,Arvada,Bulldogs,3A,CHSAA 3A Front Range (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5334,6,3,945,Harrison,Colorado Springs,Panthers,3A,CHSAA 3A Front Range (3A),Black,White,#000000,#FFFFFF,TRUE
+5335,6,3,945,Littleton,Littleton,Lions,3A,CHSAA 3A Front Range (3A),Purple,Gold,#582C83,#FFD700,TRUE
+5336,6,3,945,Palmer,Colorado Springs,Terrors,3A,CHSAA 3A Front Range (3A),Brown,White,#5C4033,#FFFFFF,TRUE
+5337,6,3,945,Pueblo Centennial,Pueblo,Bulldogs,3A,CHSAA 3A Front Range (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5338,6,3,945,Sierra,Colorado Springs,Stallions,3A,CHSAA 3A Front Range (3A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+5339,6,3,945,Thornton,Thornton,Trojans,3A,CHSAA 3A Front Range (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5340,6,3,946,Fort Morgan,Fort Morgan,Mustangs,3A,CHSAA 3A Granite Peaks (3A),Maroon,Black,#800000,#000000,TRUE
+5341,6,3,946,Holy Family,Broomfield,Tigers,3A,CHSAA 3A Granite Peaks (3A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+5342,6,3,946,Mead,Longmont,Mavericks,3A,CHSAA 3A Granite Peaks (3A),Texas Orange,Black,#BF5700,#000000,TRUE
+5343,6,3,946,Niwot,Niwot,Cougars,3A,CHSAA 3A Granite Peaks (3A),Kelly Green,Silver,#00843D,#C0C0C0,TRUE
+5344,6,3,946,Silver Creek,Longmont,Raptors,3A,CHSAA 3A Granite Peaks (3A),Maroon,Silver,#800000,#C0C0C0,TRUE
+5345,6,3,946,Skyview,Thornton,Wolverines,3A,CHSAA 3A Granite Peaks (3A),Purple,Black,#582C83,#000000,TRUE
+5346,6,3,946,Timnath,Timnath,Cubs,3A,CHSAA 3A Granite Peaks (3A),Powder Blue,Navy Blue,#B0E0E6,#002D62,TRUE
+5347,6,3,947,Canon City,Canon City,Tigers,3A,CHSAA 3A South Central (3A),Gold,Black,#FFD700,#000000,TRUE
+5348,6,3,947,Discovery Canyon,Colorado Springs,Thunder,3A,CHSAA 3A South Central (3A),Purple,Silver,#582C83,#C0C0C0,TRUE
+5349,6,3,947,Falcon,Falcon,Falcons,3A,CHSAA 3A South Central (3A),Green,Gold,#00843D,#FFD700,TRUE
+5350,6,3,947,Lewis-Palmer,Monument,Rangers,3A,CHSAA 3A South Central (3A),Orange,Black,#F56600,#000000,TRUE
+5351,6,3,947,Liberty,Colorado Springs,Lancers,3A,CHSAA 3A South Central (3A),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+5352,6,3,947,Pueblo Central,Pueblo,Wildcats,3A,CHSAA 3A South Central (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+5353,6,3,947,Pueblo County,Pueblo,Hornets,3A,CHSAA 3A South Central (3A),Green,Gold,#00843D,#FFD700,TRUE
+5354,6,3,947,Pueblo East,Pueblo,Eagles,3A,CHSAA 3A South Central (3A),Gold,White,#FFD700,#FFFFFF,TRUE
+5355,6,3,947,Pueblo South,Pueblo,Colts,3A,CHSAA 3A South Central (3A),Black,White,#000000,#FFFFFF,TRUE
+5356,6,3,948,Eagle Valley,Gypsum,Devils,3A,CHSAA 3A Western Slope (3A),Black,White,#000000,#FFFFFF,TRUE
+5357,6,3,948,Glenwood Springs,Glenwood Springs,Demons,3A,CHSAA 3A Western Slope (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5358,6,3,948,Palisade,Palisade,Bulldogs,3A,CHSAA 3A Western Slope (3A),Maroon,White,#800000,#FFFFFF,TRUE
+5359,6,3,948,Rifle,Rifle,Bears,3A,CHSAA 3A Western Slope (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+5360,6,3,948,Steamboat Springs,Steamboat Springs,Sailors,3A,CHSAA 3A Western Slope (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5361,6,3,948,Summit,Frisco,Tigers,3A,CHSAA 3A Western Slope (3A),Forest Green,White,#006341,#FFFFFF,TRUE
+5362,6,3,949,Palmer Ridge,Monument,Bears,3A,CHSAA 4A PPWC (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5363,6,3,950,Battle Mountain,Edwards,Husky,3A,CHSAA Independent (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5364,6,3,950,Hinkley,Aurora,Thunder,3A,CHSAA Independent (3A),Silver,Blue,#C0C0C0,#003DA5,TRUE
+5365,6,3,950,Mitchell,Colorado Springs,Marauders,3A,CHSAA Independent (3A),Navy Blue,Orange,#002D62,#F56600,TRUE
+5366,6,4,951,Alameda,Lakewood,Pirates,2A,CHSAA 1A Front Range (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+5367,6,4,951,Middle Park,Granby,Panthers,2A,CHSAA 1A Front Range (2A),Purple,White,#582C83,#FFFFFF,TRUE
+5368,6,4,952,Salida,Salida,Spartans,2A,CHSAA 1A South Central (2A),Purple,White,#582C83,#FFFFFF,TRUE
+5369,6,4,953,Bayfield,Bayfield,Wolverines,2A,CHSAA 1A Southern (2A),Purple,Gold,#582C83,#FFD700,TRUE
+5370,6,4,954,Englewood,Englewood,Pirates,2A,CHSAA 2A Crossroads (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+5371,6,4,954,Fort Lupton,Fort Lupton,Bluedevils,2A,CHSAA 2A Crossroads (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5372,6,4,954,Kennedy,Denver,Commanders,2A,CHSAA 2A Crossroads (2A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+5373,6,4,954,Manual,Denver,Thunderbolts,2A,CHSAA 2A Crossroads (2A),Carolina Blue,Red,#7BAFD4,#C8102E,TRUE
+5374,6,4,954,Prospect Ridge Academy,Broomfield,Miners,2A,CHSAA 2A Crossroads (2A),Yellow,Black,#FFCD00,#000000,TRUE
+5375,6,4,954,The Academy,Westminster,Wildcats,2A,CHSAA 2A Crossroads (2A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+5376,6,4,954,Weld Central,Keenesburg,Rebels,2A,CHSAA 2A Crossroads (2A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+5377,6,4,955,D'Evelyn,Denver,Jaguars,2A,CHSAA 2A Metro (2A),Green,Silver,#00843D,#C0C0C0,TRUE
+5378,6,4,955,Denver West,Denver,Cowboys,2A,CHSAA 2A Metro (2A),Orange,Black,#F56600,#000000,TRUE
+5379,6,4,955,Elizabeth,Elizabeth,Cardinals,2A,CHSAA 2A Metro (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5380,6,4,955,Forge Christian,Arvada,Fury,2A,CHSAA 2A Metro (2A),Blue,Red,#003DA5,#C8102E,TRUE
+5381,6,4,955,Strasburg,Strasburg,Indians,2A,CHSAA 2A Metro (2A),Red,Black,#C8102E,#000000,TRUE
+5382,6,4,955,The Classical Academy,Colorado Springs,Titans,2A,CHSAA 2A Metro (2A),Navy Blue,Crimson,#002D62,#9E1B32,TRUE
+5383,6,4,956,Brush,Brush,Beetdiggers,2A,CHSAA 2A Patriot (2A),Maroon,Gold,#800000,#FFD700,TRUE
+5384,6,4,956,Eaton,Eaton,Reds,2A,CHSAA 2A Patriot (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5385,6,4,956,Resurrection Christian,Loveland,Cougars,2A,CHSAA 2A Patriot (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+5386,6,4,956,Sterling,Sterling,Tigers,2A,CHSAA 2A Patriot (2A),Orange,Black,#F56600,#000000,TRUE
+5387,6,4,956,University,Greeley,Bulldogs,2A,CHSAA 2A Patriot (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5388,6,4,956,Wellington,Wellington,Eagles,2A,CHSAA 2A Patriot (2A),Maroon,White,#800000,#FFFFFF,TRUE
+5389,6,4,957,Alamosa,Alamosa,Mean Moose,2A,CHSAA 2A Tri-Peaks (2A),Maroon,White,#800000,#FFFFFF,TRUE
+5390,6,4,957,Banning Lewis Academy,Colorado Springs,Stallions,2A,CHSAA 2A Tri-Peaks (2A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+5391,6,4,957,Florence,Florence,Huskies,2A,CHSAA 2A Tri-Peaks (2A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5392,6,4,957,La Junta,La Junta,Tigers,2A,CHSAA 2A Tri-Peaks (2A),Orange,Black,#F56600,#000000,TRUE
+5393,6,4,957,Lamar,Lamar,Thunder,2A,CHSAA 2A Tri-Peaks (2A),Orange,Black,#F56600,#000000,TRUE
+5394,6,4,957,Manitou Springs,Manitou Springs,Mustangs,2A,CHSAA 2A Tri-Peaks (2A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+5395,6,4,957,Woodland Park,Woodland Park,Panthers,2A,CHSAA 2A Tri-Peaks (2A),Dark Green,Silver,#006341,#C0C0C0,TRUE
+5396,6,4,958,Aspen,Aspen,Skiers,2A,CHSAA 2A Western Slope (2A),Red,Black,#C8102E,#000000,TRUE
+5397,6,4,958,Basalt,Basalt,Longhorns,2A,CHSAA 2A Western Slope (2A),Purple,Gold,#582C83,#FFD700,TRUE
+5398,6,4,958,Coal Ridge,New Castle,Titans,2A,CHSAA 2A Western Slope (2A),Blue,Black,#003DA5,#000000,TRUE
+5399,6,4,958,Delta,Delta,Panthers,2A,CHSAA 2A Western Slope (2A),Green,White,#00843D,#FFFFFF,TRUE
+5400,6,4,958,Gunnison,Gunnison,Cowboys,2A,CHSAA 2A Western Slope (2A),Red,Black,#C8102E,#000000,TRUE
+5401,6,4,958,Montezuma-Cortez,Cortez,Panthers,2A,CHSAA 2A Western Slope (2A),Orange,Black,#F56600,#000000,TRUE
+5402,6,4,958,Pagosa Springs,Pagosa Springs,Pirates,2A,CHSAA 2A Western Slope (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5403,6,4,959,Lincoln,Denver,Lancers,2A,CHSAA Independents (2A),Blue,Midnight Blue,#003DA5,#191970,TRUE
+5404,6,5,960,Dayspring Christian Academy,Greeley,Eagles,1A,CHSAA 1A Big Northern (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5405,6,5,960,Highland,Ault,Huskies,1A,CHSAA 1A Big Northern (1A),Green,White,#00843D,#FFFFFF,TRUE
+5406,6,5,960,Holyoke,Holyoke,Dragons,1A,CHSAA 1A Big Northern (1A),Forest Green,Gold,#006341,#FFD700,TRUE
+5407,6,5,960,Platte Valley,Kersey,Broncos,1A,CHSAA 1A Big Northern (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+5408,6,5,960,Wiggins,Wiggins,Tigers,1A,CHSAA 1A Big Northern (1A),Orange,Black,#F56600,#000000,TRUE
+5409,6,5,960,Wray,Wray,Eagles,1A,CHSAA 1A Big Northern (1A),Purple,White,#582C83,#FFFFFF,TRUE
+5410,6,5,960,Yuma,Yuma,Outlaws,1A,CHSAA 1A Big Northern (1A),Red,White,#C8102E,#FFFFFF,TRUE
+5411,6,5,961,Denver Christian,Denver,Thunder,1A,CHSAA 1A Front Range (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+5412,6,5,961,Flatirons Academy,Westminster,Bison,1A,CHSAA 1A Front Range (1A),Gray,White,#808080,#FFFFFF,TRUE
+5413,6,5,961,Platte Canyon,Bailey,Huskies,1A,CHSAA 1A Front Range (1A),Midnight Blue,White,#191970,#FFFFFF,TRUE
+5414,6,5,961,The Pinnacle,Federal Heights,Timberwolves,1A,CHSAA 1A Front Range (1A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5415,6,5,961,Valley,Gilcrest,Vikings,1A,CHSAA 1A Front Range (1A),Gold,Black,#FFD700,#000000,TRUE
+5416,6,5,962,Bennett,Bennett,Tigers,1A,CHSAA 1A South Central (1A),Orange,Black,#F56600,#000000,TRUE
+5417,6,5,962,Burlington,Burlington,Cougars,1A,CHSAA 1A South Central (1A),Red,Black,#C8102E,#000000,TRUE
+5418,6,5,962,Byers,Byers,Bulldogs,1A,CHSAA 1A South Central (1A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5419,6,5,962,Colorado Springs Christian,Colorado Springs,Lions,1A,CHSAA 1A South Central (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5420,6,5,962,Ellicott,Calhan,Thunderhawks,1A,CHSAA 1A South Central (1A),Purple,Gold,#582C83,#FFD700,TRUE
+5421,6,5,962,Limon,Limon,Badgers,1A,CHSAA 1A South Central (1A),Black,White,#000000,#FFFFFF,TRUE
+5422,6,5,963,Buena Vista,Buena Vista,Demons,1A,CHSAA 1A Southern (1A),Red,White,#C8102E,#FFFFFF,TRUE
+5423,6,5,963,Centauri,La Jara,Falcons,1A,CHSAA 1A Southern (1A),Red,White,#C8102E,#FFFFFF,TRUE
+5424,6,5,963,Ignacio,Ignacio,Bobcats,1A,CHSAA 1A Southern (1A),Red,White,#C8102E,#FFFFFF,TRUE
+5425,6,5,963,Monte Vista,Monte Vista,Pirates,1A,CHSAA 1A Southern (1A),Green,Vegas Gold,#00843D,#C5B358,TRUE
+5426,6,5,963,Rye,Rye,Thunderbolts,1A,CHSAA 1A Southern (1A),Purple,White,#582C83,#FFFFFF,TRUE
+5427,6,5,963,Trinidad,Trinidad,Miners,1A,CHSAA 1A Southern (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5428,6,5,964,Cedaredge,Cedaredge,Bruins,1A,CHSAA 1A Western Slope (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+5429,6,5,964,Grand Valley,Parachute,Cardinals,1A,CHSAA 1A Western Slope (1A),Red,White,#C8102E,#FFFFFF,TRUE
+5430,6,5,964,Meeker,Meeker,Cowboys,1A,CHSAA 1A Western Slope (1A),Gold,Black,#FFD700,#000000,TRUE
+5431,6,5,964,Moffat County,Craig,Bulldogs,1A,CHSAA 1A Western Slope (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+5432,6,5,964,North Fork,Hotchkiss,Miners,1A,CHSAA 1A Western Slope (1A),Red,Black,#C8102E,#000000,TRUE
+5433,6,5,964,Olathe,Olathe,Pirates,1A,CHSAA 1A Western Slope (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+5434,6,5,964,Roaring Fork,Carbondale,Rams,1A,CHSAA 1A Western Slope (1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5435,6,5,965,Jefferson,Edgewater,Jeff the Saint,1A,CHSAA Independent (1A),Red,Black,#C8102E,#000000,TRUE
+5436,6,5,965,Peyton,Peyton,Panthers,1A,CHSAA Independent (1A),Red,Black,#C8102E,#000000,TRUE
+5437,6,5,965,Sheridan,Denver,Rams,1A,CHSAA Independent (1A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE

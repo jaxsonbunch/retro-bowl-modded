@@ -1,0 +1,562 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+7864,38,1,1691,Academy of the New Church,Bryn Athyn,Lions,Independent,Independent Prep Freelance (Independent),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7865,38,1,1691,Wyoming Seminary College Prep,Kingston,Blue Knights,Independent,Independent Prep Freelance (Independent),Blue,White,#003DA5,#FFFFFF,TRUE
+7866,38,1,1692,Episcopal Academy,Newtown Square,Churchmen,Independent,Independent Prep Inter-Academic (Independent),Blue,White,#003DA5,#FFFFFF,TRUE
+7867,38,1,1692,Germantown Academy,Fort Washington,Patriots,Independent,Independent Prep Inter-Academic (Independent),Red,Black,#C8102E,#000000,TRUE
+7868,38,1,1692,Malvern Prep,Malvern,Friars,Independent,Independent Prep Inter-Academic (Independent),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7869,38,1,1692,Springside Chestnut Hill Academy,Philadelphia,Blue Devils,Independent,Independent Prep Inter-Academic (Independent),Royal Blue,Gold,#000080,#FFD700,TRUE
+7870,38,1,1692,William Penn Charter,Philadelphia,Quakers,Independent,Independent Prep Inter-Academic (Independent),Blue,Yellow,#003DA5,#FFCD00,TRUE
+7871,38,2,1693,Hill School,Pottstown,Rams,Independent Prep,Independent Prep Mid-Atlantic Prep (Independent Prep),Blue,Gray,#003DA5,#808080,TRUE
+7872,38,2,1694,Kiski School,Saltsburg,Cougars,Independent Prep,Independent Prep NEPSAC Freelance (Independent Prep),Black,White,#000000,#FFFFFF,TRUE
+7873,38,3,1695,Delaware County Christian,Newtown Square,Knights,1A,PIAA Bicentennial (1A),Forest Green,White,#006341,#FFFFFF,TRUE
+7874,38,3,1695,Jenkintown,Jenkintown,Drakes,1A,PIAA Bicentennial (1A),Red,Navy Blue,#C8102E,#002D62,TRUE
+7875,38,3,1695,Morrisville,Morrisville,Bulldogs,1A,PIAA Bicentennial (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7876,38,3,1696,Lakeview,Stoneboro,Sailors,1A,PIAA District 10 Region 1 (1A),Red,Black,#C8102E,#000000,TRUE
+7877,38,3,1696,Reynolds,Greenville,Raiders,1A,PIAA District 10 Region 1 (1A),Blue,Gray,#003DA5,#808080,TRUE
+7878,38,3,1696,Wilmington,New Wilmington,Greyhounds,1A,PIAA District 10 Region 1 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7879,38,3,1697,Cambridge Springs,Cambridge Springs,Devils,1A,PIAA District 10 Region 2 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7880,38,3,1697,Cochranton,Cochranton,Cardinals,1A,PIAA District 10 Region 2 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+7881,38,3,1697,Maplewood,Guys Mills,Tigers,1A,PIAA District 10 Region 2 (1A),Gold,Black,#FFD700,#000000,TRUE
+7882,38,3,1697,Mercyhurst Prep,Erie,Lakers,1A,PIAA District 10 Region 2 (1A),Green,White,#00843D,#FFFFFF,TRUE
+7883,38,3,1697,Saegertown,Saegertown,Panthers,1A,PIAA District 10 Region 2 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7884,38,3,1698,Brockway,Brockway,Rovers,1A,PIAA District 9 Region 2 (1A),Red,Black,#C8102E,#000000,TRUE
+7885,38,3,1698,Port Allegany,Port Allegany,Gators,1A,PIAA District 9 Region 2 (1A),Orange,Black,#F56600,#000000,TRUE
+7886,38,3,1698,Redbank Valley,New Bethlehem,Bulldogs,1A,PIAA District 9 Region 2 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+7887,38,3,1699,Cameron County,Emporium,Raiders,1A,PIAA District 9 Region 3 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+7888,38,3,1699,Keystone,Knox,Panthers,1A,PIAA District 9 Region 3 (1A),Gold,Black,#FFD700,#000000,TRUE
+7889,38,3,1699,Ridgway/Johnsonburg,Ridgway,Elkers,1A,PIAA District 9 Region 3 (1A),Burgundy,White,#800020,#FFFFFF,TRUE
+7890,38,3,1699,Union/Allegheny-Clarion Valley,Rimersburg,Falcon Knights,1A,PIAA District 9 Region 3 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7891,38,3,1700,Bucktail,Farwell,Bucks,1A,PIAA District 9 Region 4 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+7892,38,3,1700,Coudersport,Coudersport,Falcons,1A,PIAA District 9 Region 4 (1A),Purple,White,#582C83,#FFFFFF,TRUE
+7893,38,3,1700,Otto-Eldred,Duke Center,Terrors,1A,PIAA District 9 Region 4 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7894,38,3,1700,Smethport,Smethport,Hubbers,1A,PIAA District 9 Region 4 (1A),Orange,Black,#F56600,#000000,TRUE
+7895,38,3,1701,Conemaugh Township,Davidsville,Indians,1A,PIAA Heritage (1A),Red,Black,#C8102E,#000000,TRUE
+7896,38,3,1701,Conemaugh Valley,Johnstown,Blue Jays,1A,PIAA Heritage (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7897,38,3,1701,Homer-Center,Homer City,Wildcats,1A,PIAA Heritage (1A),Black,White,#000000,#FFFFFF,TRUE
+7898,38,3,1701,Northern Cambria,Northern Cambria,Colts,1A,PIAA Heritage (1A),Gold,Black,#FFD700,#000000,TRUE
+7899,38,3,1701,Penns Manor,Clymer,Comets,1A,PIAA Heritage (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7900,38,3,1701,Portage,Portage,Mustangs,1A,PIAA Heritage (1A),Green,White,#00843D,#FFFFFF,TRUE
+7901,38,3,1701,Purchase Line,Commodore,Red Dragons,1A,PIAA Heritage (1A),Red,Gray,#C8102E,#808080,TRUE
+7902,38,3,1702,Northwest Area,Shickshinny,Rangers,1A,PIAA Independent (1A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+7903,38,3,1703,Curwensville,Curwensville,Golden Tide,1A,PIAA Inter-County - North (1A),Gold,Black,#FFD700,#000000,TRUE
+7904,38,3,1703,Glendale,Flinton,Vikings,1A,PIAA Inter-County - North (1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+7905,38,3,1703,Juniata Valley,Alexandria,Hornets,1A,PIAA Inter-County - North (1A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+7906,38,3,1703,Moshannon Valley,Houtzdale,Black Knights/Damsels,1A,PIAA Inter-County - North (1A),Gold,Black,#FFD700,#000000,TRUE
+7907,38,3,1703,West Branch,Morrisdale,Warriors,1A,PIAA Inter-County - North (1A),Blue,Red,#003DA5,#C8102E,TRUE
+7908,38,3,1704,Meyersdale,Meyersdale,Red Raiders,1A,PIAA Inter-County - South (1A),Red,Black,#C8102E,#000000,TRUE
+7909,38,3,1704,Northern Bedford County,Loysburg,Panthers,1A,PIAA Inter-County - South (1A),Black,White,#000000,#FFFFFF,TRUE
+7910,38,3,1704,Tussey Mountain,Saxton,Titans,1A,PIAA Inter-County - South (1A),Red,Black,#C8102E,#000000,TRUE
+7911,38,3,1704,Windber,Windber,Ramblers,1A,PIAA Inter-County - South (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7912,38,3,1705,Holy Cross,Dunmore,Crusaders,1A,PIAA Lackawanna 3 (1A),Green,Silver,#00843D,#C0C0C0,TRUE
+7913,38,3,1705,Lackawanna Trail,Factoryville,Lions,1A,PIAA Lackawanna 3 (1A),Red,Black,#C8102E,#000000,TRUE
+7914,38,3,1705,Old Forge,Old Forge,Blue Devils,1A,PIAA Lackawanna 3 (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+7915,38,3,1706,Bishop Guilfoyle,Altoona,Marauders,1A,PIAA Laurel Highlands - East 1 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+7916,38,3,1707,Bishop McCort,Johnstown,Crushers,1A,PIAA Laurel Highlands - West 1 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+7917,38,3,1708,Halifax,Halifax,Wildcats,1A,PIAA Mid-Penn - Capital (1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+7918,38,3,1708,Line Mountain,Herndon,Eagles,1A,PIAA Mid-Penn - Capital (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7919,38,3,1708,Steelton-Highspire,Steelton,Steamrollers,1A,PIAA Mid-Penn - Capital (1A),Royal Blue,Gray,#0033A0,#808080,TRUE
+7920,38,3,1709,Canton,Canton,Warriors,1A,PIAA Northern Tier - Small (1A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7921,38,3,1709,Montgomery,Montgomery,Red Raiders,1A,PIAA Northern Tier - Small (1A),Red,White,#C8102E,#FFFFFF,TRUE
+7922,38,3,1709,Muncy,Muncy,Indians,1A,PIAA Northern Tier - Small (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7923,38,3,1709,Sayre,Sayre,Redskins,1A,PIAA Northern Tier - Small (1A),Red,Blue,#C8102E,#003DA5,TRUE
+7924,38,3,1710,Belmont Charter,Philadelphia,Tigers,1A,PIAA Philadelphia Public - Independence (1A),Royal Blue,Crimson,#0033A0,#9E1B32,TRUE
+7925,38,3,1711,Marian Catholic,Tamaqua,Colts,1A,PIAA Schuylkill - Division 2 (1A),Gold,Blue,#FFD700,#003DA5,TRUE
+7926,38,3,1711,Nativity BVM,Pottsville,Green Wave,1A,PIAA Schuylkill - Division 2 (1A),Green,Old Gold,#00843D,#CFB53B,TRUE
+7927,38,3,1711,Tri-Valley,Hegins,Bulldogs,1A,PIAA Schuylkill - Division 2 (1A),Red,Black,#C8102E,#000000,TRUE
+7928,38,3,1711,Williams Valley,Tower City,Vikings,1A,PIAA Schuylkill - Division 2 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7929,38,3,1712,Avella,Avella,Eagles,1A,PIAA WPIAL 1A Section 1 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7930,38,3,1712,Bethlehem Center,Fredericktown,Bulldogs,1A,PIAA WPIAL 1A Section 1 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7931,38,3,1712,California,Coal Center,Trojans,1A,PIAA WPIAL 1A Section 1 (1A),Burgundy,Gold,#800020,#FFD700,TRUE
+7932,38,3,1712,Carmichaels,Carmichaels,Mighty Mikes,1A,PIAA WPIAL 1A Section 1 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7933,38,3,1712,Frazier,Perryopolis,Commodores,1A,PIAA WPIAL 1A Section 1 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+7934,38,3,1712,Jefferson-Morgan,Jefferson,Rockets,1A,PIAA WPIAL 1A Section 1 (1A),Orange,Black,#F56600,#000000,TRUE
+7935,38,3,1712,Mapletown,Greensboro,Maples,1A,PIAA WPIAL 1A Section 1 (1A),Gold,Black,#FFD700,#000000,TRUE
+7936,38,3,1712,West Greene,Waynesburg,Pioneers,1A,PIAA WPIAL 1A Section 1 (1A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+7937,38,3,1713,Bentworth,Bentleyville,Bearcats,1A,PIAA WPIAL 1A Section 2 (1A),Gold,Black,#FFD700,#000000,TRUE
+7938,38,3,1713,Brentwood,Pittsburgh,Spartans,1A,PIAA WPIAL 1A Section 2 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7939,38,3,1713,Burgettstown,Burgettstown,Blue Devils,1A,PIAA WPIAL 1A Section 2 (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7940,38,3,1713,Fort Cherry,McDonald,Rangers,1A,PIAA WPIAL 1A Section 2 (1A),Red,Gray,#C8102E,#808080,TRUE
+7941,38,3,1713,Monessen,Monessen,Greyhounds,1A,PIAA WPIAL 1A Section 2 (1A),Black,White,#000000,#FFFFFF,TRUE
+7942,38,3,1713,Sto-Rox,McKees Rocks,Vikings,1A,PIAA WPIAL 1A Section 2 (1A),Green,White,#00843D,#FFFFFF,TRUE
+7943,38,3,1713,Washington,Washington,Prexies,1A,PIAA WPIAL 1A Section 2 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7944,38,3,1714,Cornell,Coraopolis,Raiders,1A,PIAA WPIAL 1A Section 3 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7945,38,3,1714,Laurel,New Castle,Spartans,1A,PIAA WPIAL 1A Section 3 (1A),Green,White,#00843D,#FFFFFF,TRUE
+7946,38,3,1714,Northgate,Pittsburgh,Flames,1A,PIAA WPIAL 1A Section 3 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+7947,38,3,1714,Rochester,Rochester,Rams,1A,PIAA WPIAL 1A Section 3 (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7948,38,3,1714,Shenango,New Castle,Wildcats,1A,PIAA WPIAL 1A Section 3 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7949,38,3,1714,South Side,Hookstown,Rams,1A,PIAA WPIAL 1A Section 3 (1A),Black,White,#000000,#FFFFFF,TRUE
+7950,38,3,1714,Summit Academy,Herman,Knights,1A,PIAA WPIAL 1A Section 3 (1A),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+7951,38,3,1714,Union Area,New Castle,Scotties,1A,PIAA WPIAL 1A Section 3 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7952,38,3,1715,Clairton,Clairton,Bears,1A,PIAA WPIAL 1A Section 4 (1A),Orange,Black,#F56600,#000000,TRUE
+7953,38,3,1715,Greensburg Central Catholic,Greensburg,Centurions,1A,PIAA WPIAL 1A Section 4 (1A),Maroon,Gray,#800000,#808080,TRUE
+7954,38,3,1715,Jeannette,Jeannette,Jayhawks,1A,PIAA WPIAL 1A Section 4 (1A),Blue,Red,#003DA5,#C8102E,TRUE
+7955,38,3,1715,Leechburg,Leechburg,Blue Devils,1A,PIAA WPIAL 1A Section 4 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7956,38,3,1715,Riverview,Oakmont,Raiders,1A,PIAA WPIAL 1A Section 4 (1A),Gold,Black,#FFD700,#000000,TRUE
+7957,38,3,1715,Serra Catholic,McKeesport,Eagles,1A,PIAA WPIAL 1A Section 4 (1A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+7958,38,3,1715,Springdale,Springdale,Dynamos,1A,PIAA WPIAL 1A Section 4 (1A),Orange,Black,#F56600,#000000,TRUE
+7959,38,3,1716,Delone Catholic,McSherrystown,Squires,1A,PIAA York-Adams 3 (1A),Gold,Black,#FFD700,#000000,TRUE
+7960,38,4,1717,Bristol,Bristol,Warriors,2A,PIAA Bicentennial (2A),Scarlet,Gray,#FF0000,#808080,TRUE
+7961,38,4,1717,Renaissance Academy,Phoenixville,Knights,2A,PIAA Bicentennial (2A),Black,Silver,#000000,#C0C0C0,TRUE
+7962,38,4,1718,Farrell,Farrell,Steelers,2A,PIAA District 10 Region 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+7963,38,4,1718,Greenville,Greenville,Trojans,2A,PIAA District 10 Region 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+7964,38,4,1718,Mercer,Mercer,Mustangs,2A,PIAA District 10 Region 1 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+7965,38,4,1718,Sharpsville,Sharpsville,Blue Devils,2A,PIAA District 10 Region 1 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+7966,38,4,1719,Iroquois,Erie,Braves,2A,PIAA District 10 Region 2 (2A),Gold,Black,#FFD700,#000000,TRUE
+7967,38,4,1719,Union City,Union City,Bears,2A,PIAA District 10 Region 2 (2A),Green,White,#00843D,#FFFFFF,TRUE
+7968,38,4,1720,Eisenhower,Russell,Knights,2A,PIAA District 10 Region 3 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+7969,38,4,1720,Girard,Girard,Yellowjackets,2A,PIAA District 10 Region 3 (2A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+7970,38,4,1720,Northwestern,Albion,Wildcats,2A,PIAA District 10 Region 3 (2A),Red,Black,#C8102E,#000000,TRUE
+7971,38,4,1720,Seneca,Erie,Bobcats,2A,PIAA District 10 Region 3 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+7972,38,4,1721,Central Clarion [Clarion/Clarion-Limestone/North Clarion],Clarion,Wildcats,2A,PIAA District 9 Region 1 (2A),Burnt Orange,Navy Blue,#ED7041,#040133,TRUE
+7973,38,4,1721,Karns City,Karns City,Gremlins,2A,PIAA District 9 Region 1 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+7974,38,4,1722,Kane,Kane,Wolves,2A,PIAA District 9 Region 3 (2A),Blue,Red,#003DA5,#C8102E,TRUE
+7975,38,4,1723,Moniteau,West Sunbury,Warriors,2A,PIAA District 9 Region 4 (2A),Red,Black,#C8102E,#000000,TRUE
+7976,38,4,1724,Holy Redeemer,Wilkes-Barre,Royals,2A,PIAA Freelance (2A),Red,White,#C8102E,#FFFFFF,TRUE
+7977,38,4,1724,New Hope-Solebury,New Hope,Lions,2A,PIAA Freelance (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+7978,38,4,1725,Southern Columbia Area,Catawissa,Tigers,2A,PIAA Heartland II (2A),Gold,Black,#FFD700,#000000,TRUE
+7979,38,4,1726,Bloomsburg,Bloomsburg,Panthers,2A,PIAA Heartland III (2A),Red,White,#C8102E,#FFFFFF,TRUE
+7980,38,4,1726,Hughesville,Hughesville,Spartans,2A,PIAA Heartland III (2A),Forest Green,White,#006341,#FFFFFF,TRUE
+7981,38,4,1726,Warrior Run,Turbotville,Defenders,2A,PIAA Heartland III (2A),Blue,Gray,#003DA5,#808080,TRUE
+7982,38,4,1727,Marion Center,Marion Center,Stingers,2A,PIAA Heritage (2A),Green,Gold,#00843D,#FFD700,TRUE
+7983,38,4,1727,River Valley,Blairsville,Panthers,2A,PIAA Heritage (2A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+7984,38,4,1727,United Valley co-op [Blacklick Valley/United],Nanty Glo,Lions,2A,PIAA Heritage (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7985,38,4,1727,West Shamokin,Rural Valley,Wolves,2A,PIAA Heritage (2A),Black,Silver,#000000,#C0C0C0,TRUE
+7986,38,4,1728,Catasauqua,Catasauqua,Rough Riders,2A,PIAA Independent (2A),Brown,White,#5C4033,#FFFFFF,TRUE
+7987,38,4,1728,Northern Lehigh,Slatington,Bulldogs,2A,PIAA Independent (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7988,38,4,1728,Palisades,Kintnersville,Pirates,2A,PIAA Independent (2A),Purple,Gold,#582C83,#FFD700,TRUE
+7989,38,4,1729,Mount Union,Mount Union,Trojans,2A,PIAA Inter-County - North (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+7990,38,4,1729,Southern Huntingdon County,Three Springs,Rockets,2A,PIAA Inter-County - North (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+7991,38,4,1730,Berlin Brothersvalley,Berlin,Mountaineers,2A,PIAA Inter-County - South (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+7992,38,4,1730,Everett,Everett,Warriors,2A,PIAA Inter-County - South (2A),Red,White,#C8102E,#FFFFFF,TRUE
+7993,38,4,1730,North Star,Boswell,Cougars,2A,PIAA Inter-County - South (2A),Green,White,#00843D,#FFFFFF,TRUE
+7994,38,4,1731,Dunmore,Dunmore,Bucks,2A,PIAA Lackawanna 2 (2A),Crimson,Blue,#9E1B32,#003DA5,TRUE
+7995,38,4,1731,Lakeland,Jermyn,Chiefs,2A,PIAA Lackawanna 2 (2A),Blue,Red,#003DA5,#C8102E,TRUE
+7996,38,4,1731,Riverside,Taylor,Vikings,2A,PIAA Lackawanna 2 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+7997,38,4,1732,Susquehanna,Susquehanna,Sabers,2A,PIAA Lackawanna 3 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+7998,38,4,1733,Columbia,Columbia,Crimson Tide,2A,PIAA Lancaster-Lebanon 5 (2A),Red,Gold,#C8102E,#FFD700,TRUE
+7999,38,4,1733,Lancaster Catholic,Lancaster,Crusaders,2A,PIAA Lancaster-Lebanon 5 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+8000,38,4,1734,Bellwood-Antis,Bellwood,Blue Devils,2A,PIAA Laurel Highlands - East 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8001,38,4,1735,Bald Eagle Area,Wingate,Eagles,2A,PIAA Laurel Highlands - East 2 (2A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+8002,38,4,1735,Penns Valley Area,Spring Mills,Rams,2A,PIAA Laurel Highlands - East 2 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8003,38,4,1736,Richland,Johnstown,Rams,2A,PIAA Laurel Highlands - West 1 (2A),Blue,Red,#003DA5,#C8102E,TRUE
+8004,38,4,1736,Westmont Hilltop,Johnstown,Hilltoppers,2A,PIAA Laurel Highlands - West 1 (2A),Scarlet,Gray,#CC0022,#808080,TRUE
+8005,38,4,1737,Chestnut Ridge,New Paris,Lions,2A,PIAA Laurel Highlands - West 2 (2A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+8006,38,4,1738,Camp Hill,Camp Hill,Lions,2A,PIAA Mid-Penn - Capital (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8007,38,4,1738,Newport,Newport,Buffaloes,2A,PIAA Mid-Penn - Capital (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8008,38,4,1738,Upper Dauphin Area,Elizabethville,Trojans,2A,PIAA Mid-Penn - Capital (2A),Orange,Black,#F56600,#000000,TRUE
+8009,38,4,1739,North Penn-Mansfield,Mansfield,Tigers,2A,PIAA Northern Tier - Large (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8010,38,4,1739,Towanda,Towanda,Knights,2A,PIAA Northern Tier - Large (2A),Orange,Black,#F56600,#000000,TRUE
+8011,38,4,1739,Troy,Troy,Trojans,2A,PIAA Northern Tier - Large (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8012,38,4,1740,South Williamsport,South Williamsport,Mounties,2A,PIAA Northern Tier - Small (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8013,38,4,1740,Wyalusing Valley,Wyalusing,Rams,2A,PIAA Northern Tier - Small (2A),Kelly Green,Gold,#00843D,#FFD700,TRUE
+8014,38,4,1741,Neumann-Goretti,Philadelphia,Saints,2A,PIAA Philadelphia Catholic - Blue (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+8015,38,4,1741,West Catholic,Philadelphia,Burrs,2A,PIAA Philadelphia Catholic - Blue (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8016,38,4,1742,KIPP DuBois Collegiate Academy,Philadelphia,Lions,2A,PIAA Philadelphia Public - American (2A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+8017,38,4,1742,Murrell Dobbins Vo-Tech,Philadelphia,MUSTANGS,2A,PIAA Philadelphia Public - American (2A),Red,Gray,#C8102E,#808080,TRUE
+8018,38,4,1742,Overbrook,Philadelphia,Panthers,2A,PIAA Philadelphia Public - American (2A),Orange,Black,#F56600,#000000,TRUE
+8019,38,4,1743,Perry Traditional Academy,Pittsburgh,Commodores,2A,PIAA Pittsburgh City (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8020,38,4,1743,Westinghouse,Pittsburgh,Bulldogs,2A,PIAA Pittsburgh City (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8021,38,4,1744,Mahanoy Area,Mahanoy City,Golden Bears,2A,PIAA Schuylkill - Division 2 (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+8022,38,4,1744,Minersville,Minersville,Miners,2A,PIAA Schuylkill - Division 2 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8023,38,4,1744,Schuylkill Haven,Schuylkill Haven,Hurricanes,2A,PIAA Schuylkill - Division 2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8024,38,4,1744,Shenandoah Valley,Shenandoah,Blue Devils,2A,PIAA Schuylkill - Division 2 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+8025,38,4,1745,Bishop Canevin,Pittsburgh,Crusaders,2A,PIAA WPIAL 2A Section 1 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8026,38,4,1745,Carlynton,Carnegie,Cougars,2A,PIAA WPIAL 2A Section 1 (2A),Green,Yellow,#00843D,#FFCD00,TRUE
+8027,38,4,1745,Chartiers-Houston,Houston,Buccaneers,2A,PIAA WPIAL 2A Section 1 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+8028,38,4,1745,Keystone Oaks,Pittsburgh,Golden Eagles,2A,PIAA WPIAL 2A Section 1 (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+8029,38,4,1745,McGuffey,Claysville,Highlanders,2A,PIAA WPIAL 2A Section 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8030,38,4,1745,Quaker Valley,Leetsdale,Quakers,2A,PIAA WPIAL 2A Section 1 (2A),Gold,Black,#FFD700,#000000,TRUE
+8031,38,4,1745,Seton LaSalle,Pittsburgh,Rebels,2A,PIAA WPIAL 2A Section 1 (2A),Green,Gold,#00843D,#FFD700,TRUE
+8032,38,4,1746,Apollo Ridge,Spring Church,Vikings,2A,PIAA WPIAL 2A Section 2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8033,38,4,1746,Brownsville,Brownsville,Falcons,2A,PIAA WPIAL 2A Section 2 (2A),Gold,Black,#FFD700,#000000,TRUE
+8034,38,4,1746,Charleroi,Charleroi,Cougars,2A,PIAA WPIAL 2A Section 2 (2A),Red,Black,#C8102E,#000000,TRUE
+8035,38,4,1746,East Allegheny,North Versailles,Wild Cats,2A,PIAA WPIAL 2A Section 2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8036,38,4,1746,Ligonier Valley,Ligonier,Rams,2A,PIAA WPIAL 2A Section 2 (2A),Red,Black,#C8102E,#000000,TRUE
+8037,38,4,1746,South Allegheny,McKeesport,Gladiators,2A,PIAA WPIAL 2A Section 2 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+8038,38,4,1746,Steel Valley,Munhall,Ironmen,2A,PIAA WPIAL 2A Section 2 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+8039,38,4,1747,Beaver Falls,Beaver Falls,Tigers,2A,PIAA WPIAL 2A Section 3 (2A),Orange,Black,#F56600,#000000,TRUE
+8040,38,4,1747,Freedom Area,Freedom,Bulldogs,2A,PIAA WPIAL 2A Section 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8041,38,4,1747,Mohawk Area,Bessemer,Warriors,2A,PIAA WPIAL 2A Section 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8042,38,4,1747,Neshannock,New Castle,Lancers,2A,PIAA WPIAL 2A Section 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+8043,38,4,1747,New Brighton,New Brighton,Lions,2A,PIAA WPIAL 2A Section 3 (2A),Red,Gold,#C8102E,#FFD700,TRUE
+8044,38,4,1747,Riverside,Ellwood City,Panthers,2A,PIAA WPIAL 2A Section 3 (2A),Green,White,#00843D,#FFFFFF,TRUE
+8045,38,4,1747,Western Beaver,Industry,Golden Beavers,2A,PIAA WPIAL 2A Section 3 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+8046,38,4,1748,York Catholic,York,Fighting Irish,2A,PIAA York-Adams 3 (2A),Green,Gold,#00843D,#FFD700,TRUE
+8047,38,5,1749,Corry,Corry,Beavers,3A,PIAA District 10 Region 3 (3A),Orange,Black,#F56600,#000000,TRUE
+8048,38,5,1749,Fairview,Fairview,Tigers,3A,PIAA District 10 Region 3 (3A),Red,Black,#C8102E,#000000,TRUE
+8049,38,5,1749,North East,North East,Grape Pickers,3A,PIAA District 10 Region 3 (3A),Maroon,Gold,#800000,#FFD700,TRUE
+8050,38,5,1750,Conneaut Area,Linesville,Eagles,3A,PIAA District 10 Region 4 (3A),Blue,Black,#003DA5,#000000,TRUE
+8051,38,5,1750,Fort LeBoeuf,Waterford,Bison,3A,PIAA District 10 Region 4 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8052,38,5,1750,Grove City,Grove City,Eagles,3A,PIAA District 10 Region 4 (3A),Gold,White,#FFD700,#FFFFFF,TRUE
+8053,38,5,1750,Hickory,Hermitage,Hornets,3A,PIAA District 10 Region 4 (3A),Red,Black,#C8102E,#000000,TRUE
+8054,38,5,1750,Sharon,Sharon,Tigers,3A,PIAA District 10 Region 4 (3A),Orange,Black,#F56600,#000000,TRUE
+8055,38,5,1750,Slippery Rock,Slippery Rock,Rockets,3A,PIAA District 10 Region 4 (3A),Red,Gray,#C8102E,#808080,TRUE
+8056,38,5,1750,Titusville,Titusville,Rockets,3A,PIAA District 10 Region 4 (3A),Brown,Gold,#5C4033,#FFD700,TRUE
+8057,38,5,1751,Punxsutawney,Punxsutawney,Chucks,3A,PIAA District 9 Region 1 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8058,38,5,1751,St. Marys,St. Marys,Flying Dutch,3A,PIAA District 9 Region 1 (3A),Red,Blue,#C8102E,#003DA5,TRUE
+8059,38,5,1752,Brookville,Brookville,Raiders,3A,PIAA District 9 Region 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8060,38,5,1753,Executive Education Academy Charter School,Allentown,-,3A,PIAA Freelance (3A),Dark Blue,Yellow,#002D62,#FFCD00,TRUE
+8061,38,5,1754,Central Columbia,Bloomsburg,Bluejays,3A,PIAA Heartland II (3A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+8062,38,5,1754,Danville,Danville,Ironmen,3A,PIAA Heartland II (3A),Purple,Orange,#582C83,#F56600,TRUE
+8063,38,5,1754,Montoursville,Montoursville,Warriors,3A,PIAA Heartland II (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8064,38,5,1754,Mount Carmel,Mount Carmel,Tornadoes,3A,PIAA Heartland II (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8065,38,5,1755,Lewisburg,Lewisburg,Green Dragons,3A,PIAA Heartland III (3A),Green,White,#00843D,#FFFFFF,TRUE
+8066,38,5,1755,Loyalsock Township,Williamsport,Lancers,3A,PIAA Heartland III (3A),Maroon,White,#800000,#FFFFFF,TRUE
+8067,38,5,1755,Mifflinburg,Mifflinburg,Wildcats,3A,PIAA Heartland III (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8068,38,5,1756,Cambria Heights,Patton,Highlanders,3A,PIAA Heritage (3A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+8069,38,5,1757,Jim Thorpe,Jim Thorpe,Olympians,3A,PIAA Independent (3A),Red,Blue,#C8102E,#003DA5,TRUE
+8070,38,5,1757,Northwestern Lehigh,New Tripoli,Tigers,3A,PIAA Independent (3A),Gold,Black,#FFD700,#000000,TRUE
+8071,38,5,1757,Notre Dame-Green Pond,Easton,Crusaders,3A,PIAA Independent (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+8072,38,5,1757,Palmerton,Palmerton,Blue Bombers,3A,PIAA Independent (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8073,38,5,1757,Pen Argyl,Pen Argyl,Green Knights,3A,PIAA Independent (3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+8074,38,5,1757,Salisbury Township,Allentown,Falcons,3A,PIAA Independent (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8075,38,5,1757,Wilson Area,Easton,Warriors,3A,PIAA Independent (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8076,38,5,1758,Scranton Prep,Scranton,Cavaliers,3A,PIAA Lackawanna 1 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+8077,38,5,1759,Mid Valley,Throop,Spartans,3A,PIAA Lackawanna 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8078,38,5,1759,Western Wayne,Lake Ariel,Wildcats,3A,PIAA Lackawanna 2 (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+8079,38,5,1760,Montrose,Montrose,Meteors,3A,PIAA Lackawanna 3 (3A),Maroon,White,#800000,#FFFFFF,TRUE
+8080,38,5,1761,Wyomissing,Wyomissing,Spartans,3A,PIAA Lancaster-Lebanon 4 (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8081,38,5,1762,Annville-Cleona,Annville,Dutchmen,3A,PIAA Lancaster-Lebanon 5 (3A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+8082,38,5,1762,Berks Catholic,Reading,Saints,3A,PIAA Lancaster-Lebanon 5 (3A),Gold,Black,#FFD700,#000000,TRUE
+8083,38,5,1762,Hamburg,Hamburg,Hawks,3A,PIAA Lancaster-Lebanon 5 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8084,38,5,1762,Pequea Valley,Kinzers,Braves,3A,PIAA Lancaster-Lebanon 5 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8085,38,5,1762,Schuylkill Valley,Leesport,Panthers,3A,PIAA Lancaster-Lebanon 5 (3A),Red,Black,#C8102E,#000000,TRUE
+8086,38,5,1763,Central,Martinsburg,Dragons,3A,PIAA Laurel Highlands - East 1 (3A),Scarlet,Gray,#CC0022,#808080,TRUE
+8087,38,5,1763,Huntingdon,Huntingdon,Bearcats,3A,PIAA Laurel Highlands - East 1 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+8088,38,5,1763,Tyrone,Tyrone,Golden Eagles,3A,PIAA Laurel Highlands - East 1 (3A),Orange,Black,#F56600,#000000,TRUE
+8089,38,5,1764,Philipsburg-Osceola,Philipsburg,Mounties,3A,PIAA Laurel Highlands - East 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8090,38,5,1765,Somerset,Somerset,Golden Eagles,3A,PIAA Laurel Highlands - West 1 (3A),Texas Orange,Black,#BF5700,#000000,TRUE
+8091,38,5,1766,Bedford,Bedford,Bisons,3A,PIAA Laurel Highlands - West 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8092,38,5,1766,Central Cambria,Ebensburg,Red Devils,3A,PIAA Laurel Highlands - West 2 (3A),Red,Black,#C8102E,#000000,TRUE
+8093,38,5,1766,Penn Cambria,Cresson,Panthers,3A,PIAA Laurel Highlands - West 2 (3A),Blue,Black,#003DA5,#000000,TRUE
+8094,38,5,1767,Juniata,Mifflintown,Indians,3A,PIAA Mid-Penn - Capital (3A),Dark Blue,Scarlet,#002D62,#CC0022,TRUE
+8095,38,5,1767,Susquenita,Duncannon,Blackhawks,3A,PIAA Mid-Penn - Capital (3A),Orange,Black,#F56600,#000000,TRUE
+8096,38,5,1768,Trinity,Camp Hill,Shamrocks,3A,PIAA Mid-Penn - Colonial (3A),Green,White,#00843D,#FFFFFF,TRUE
+8097,38,5,1769,Athens,Athens,Wildcats,3A,PIAA Northern Tier - Large (3A),Black,Silver,#000000,#C0C0C0,TRUE
+8098,38,5,1769,Cowanesque Valley,Westfield,Indians,3A,PIAA Northern Tier - Large (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8099,38,5,1769,Wellsboro,Wellsboro,Hornets,3A,PIAA Northern Tier - Large (3A),Green,White,#00843D,#FFFFFF,TRUE
+8100,38,5,1770,Archbishop Carroll,Radnor,Patriots,3A,PIAA Philadelphia Catholic - Blue (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8101,38,5,1770,Archbishop Ryan,Philadelphia,Raiders,3A,PIAA Philadelphia Catholic - Blue (3A),Red,Black,#C8102E,#000000,TRUE
+8102,38,5,1770,Archbishop Wood,Warminster,Vikings,3A,PIAA Philadelphia Catholic - Blue (3A),Hunter Green,Black,#154734,#000000,TRUE
+8103,38,5,1770,Lansdale Catholic,Lansdale,Crusaders,3A,PIAA Philadelphia Catholic - Blue (3A),Green,Gold,#00843D,#FFD700,TRUE
+8104,38,5,1771,Vaux Big Picture,Philadelphia,Cougars,3A,PIAA Philadelphia Public - American (3A),Gray,Red,#546376,#D42741,TRUE
+8105,38,5,1772,John Bartram,Philadelphia,Braves,3A,PIAA Philadelphia Public - Liberty (3A),Maroon,Gray,#800000,#808080,TRUE
+8106,38,5,1773,Audenried,Philadelphia,Rockets,3A,PIAA Philadelphia Public - National (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+8107,38,5,1774,Carrick,Pittsburgh,Raiders,3A,PIAA Pittsburgh City (3A),Gold,Blue,#FFD700,#003DA5,TRUE
+8108,38,5,1775,Panther Valley,Lansford,Panthers,3A,PIAA Schuylkill - Division 1 (3A),Gold,Black,#FFD700,#000000,TRUE
+8109,38,5,1775,Tamaqua,Tamaqua,Raiders,3A,PIAA Schuylkill - Division 1 (3A),Navy Blue,Black,#002D62,#000000,TRUE
+8110,38,5,1776,Belle Vernon,Belle Vernon,Leopards,3A,PIAA WPIAL 3A Section 1 (3A),Gold,White,#FFD700,#FFFFFF,TRUE
+8111,38,5,1776,Derry,Derry,Trojans,3A,PIAA WPIAL 3A Section 1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8112,38,5,1776,Elizabeth Forward,Elizabeth,Warriors,3A,PIAA WPIAL 3A Section 1 (3A),Red,Black,#C8102E,#000000,TRUE
+8113,38,5,1776,Greensburg Salem,Greensburg,Golden Lions,3A,PIAA WPIAL 3A Section 1 (3A),Crimson,Gold,#A52A2A,#FFD700,TRUE
+8114,38,5,1776,Mt. Pleasant,Mt. Pleasant,Vikings,3A,PIAA WPIAL 3A Section 1 (3A),Blue,Red,#003DA5,#C8102E,TRUE
+8115,38,5,1776,Southmoreland,Alverton,Scotties,3A,PIAA WPIAL 3A Section 1 (3A),Red,Black,#C8102E,#000000,TRUE
+8116,38,5,1776,Waynesburg Central,Waynesburg,Raiders,3A,PIAA WPIAL 3A Section 1 (3A),Red,Black,#C8102E,#000000,TRUE
+8117,38,5,1777,Avonworth,Pittsburgh,Antelopes,3A,PIAA WPIAL 3A Section 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+8118,38,5,1777,Propel Braddock Hills,Pittsburgh,Panthers,3A,PIAA WPIAL 3A Section 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8119,38,5,1777,Shady Side Academy,Pittsburgh,Bulldogs,3A,PIAA WPIAL 3A Section 2 (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+8120,38,5,1777,South Park,South Park,Eagles,3A,PIAA WPIAL 3A Section 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8121,38,5,1777,West Mifflin,West Mifflin,Titans,3A,PIAA WPIAL 3A Section 2 (3A),Yellow,Blue,#FFCD00,#003DA5,TRUE
+8122,38,5,1777,Yough,Herminie,Cougars,3A,PIAA WPIAL 3A Section 2 (3A),Green,Orange,#00843D,#F56600,TRUE
+8123,38,5,1778,Burrell,Lower Burrell,Bucs,3A,PIAA WPIAL 3A Section 3 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8124,38,5,1778,Deer Lakes,Russellton,Lancers,3A,PIAA WPIAL 3A Section 3 (3A),Green,Gold,#00843D,#FFD700,TRUE
+8125,38,5,1778,Freeport,Freeport,Yellowjackets,3A,PIAA WPIAL 3A Section 3 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8126,38,5,1778,Highlands,Natrona Heights,Golden Rams,3A,PIAA WPIAL 3A Section 3 (3A),Vegas Gold,Crimson,#C5B358,#A52A2A,TRUE
+8127,38,5,1778,Knoch,Saxonburg,Knights,3A,PIAA WPIAL 3A Section 3 (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+8128,38,5,1778,North Catholic,Cranberry Township,Trojans,3A,PIAA WPIAL 3A Section 3 (3A),Red,Gold,#C8102E,#FFD700,TRUE
+8129,38,5,1778,Valley,New Kensington,Vikings,3A,PIAA WPIAL 3A Section 3 (3A),Gold,Black,#FFD700,#000000,TRUE
+8130,38,5,1779,Aliquippa,Aliquippa,Quips,3A,PIAA WPIAL 3A Section 4 (3A),Red,Black,#C8102E,#000000,TRUE
+8131,38,5,1779,Ambridge,Ambridge,Bridgers,3A,PIAA WPIAL 3A Section 4 (3A),Garnet,Gray,#73000A,#808080,TRUE
+8132,38,5,1779,Beaver,Beaver,Bobcats,3A,PIAA WPIAL 3A Section 4 (3A),Maroon,Gray,#800000,#808080,TRUE
+8133,38,5,1779,Ellwood City,Ellwood City,Wolverine,3A,PIAA WPIAL 3A Section 4 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+8134,38,5,1779,Hopewell,Aliquippa,Vikings,3A,PIAA WPIAL 3A Section 4 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+8135,38,5,1779,Our Lady of the Sacred Heart,Coraopolis,Chargers,3A,PIAA WPIAL 3A Section 4 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+8136,38,5,1780,Lake-Lehman,Lehman,Knights,3A,PIAA Wyoming Valley 3 (3A),Gold,Black,#FFD700,#000000,TRUE
+8137,38,5,1780,Tunkhannock,Tunkhannock,Tigers,3A,PIAA Wyoming Valley 3 (3A),Orange,Black,#F56600,#000000,TRUE
+8138,38,5,1780,Wyoming Area,Exeter,Warriors,3A,PIAA Wyoming Valley 3 (3A),Green,Gold,#00843D,#FFD700,TRUE
+8139,38,5,1781,Bermudian Springs,York Springs,Eagles,3A,PIAA York-Adams 2 (3A),Red,Silver,#C8102E,#C0C0C0,TRUE
+8140,38,5,1782,Biglerville,Biglerville,Canners,3A,PIAA York-Adams 3 (3A),Gold,Black,#FFD700,#000000,TRUE
+8141,38,6,1783,Bishop Shanahan,Downingtown,Eagles,4A,PIAA Ches-Mont - North (4A),Green,White,#00843D,#FFFFFF,TRUE
+8142,38,6,1784,Sun Valley,Aston,Vanguards,4A,PIAA Ches-Mont - South (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8143,38,6,1785,Chichester,Boothwyn,Eagles,4A,PIAA Delaware Valley (4A),Maroon,Gray,#800000,#808080,TRUE
+8144,38,6,1786,Cathedral Prep,Erie,Ramblers,4A,PIAA District 10 Region 5 (4A),Orange,Black,#F56600,#000000,TRUE
+8145,38,6,1786,Franklin,Franklin,Knights,4A,PIAA District 10 Region 5 (4A),Red,Black,#C8102E,#000000,TRUE
+8146,38,6,1786,General McLane,Edinboro,Lancers,4A,PIAA District 10 Region 5 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8147,38,6,1786,Harbor Creek,Harborcreek,Huskies,4A,PIAA District 10 Region 5 (4A),Orange,Black,#F56600,#000000,TRUE
+8148,38,6,1786,Meadville,Meadville,Bulldogs,4A,PIAA District 10 Region 5 (4A),Red,Black,#C8102E,#000000,TRUE
+8149,38,6,1786,Oil City,Oil City,Oilers,4A,PIAA District 10 Region 5 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8150,38,6,1786,Warren,Warren,Dragons,4A,PIAA District 10 Region 5 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8151,38,6,1787,Bradford,Bradford,Owls,4A,PIAA District 9 Region 2 (4A),Red,Black,#C8102E,#000000,TRUE
+8152,38,6,1788,Allentown Central Catholic,Allentown,Vikings,4A,PIAA Eastern Pennsylvania - Lehigh (4A),Green,Gold,#00843D,#FFD700,TRUE
+8153,38,6,1789,East Stroudsburg North,Dingmans Ferry,Timberwolves,4A,PIAA Eastern Pennsylvania - Monroe (4A),Carolina Blue,Silver,#7BAFD4,#C0C0C0,TRUE
+8154,38,6,1790,Bethlehem Catholic,Bethlehem,Golden Hawks,4A,PIAA Eastern Pennsylvania - Northampton (4A),Brown,Vegas Gold,#5C4033,#C5B358,TRUE
+8155,38,6,1791,Central Mountain,Mill Hall,Wildcats,4A,PIAA Heartland I (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8156,38,6,1792,Milton,Milton,Black Panthers,4A,PIAA Heartland II (4A),Orange,Black,#F56600,#000000,TRUE
+8157,38,6,1793,Midd-West,Middleburg,Mustangs,4A,PIAA Heartland III (4A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+8158,38,6,1794,Bangor,Bangor,Slaters,4A,PIAA Independent (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8159,38,6,1794,Lehighton,Lehighton,Indians,4A,PIAA Independent (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8160,38,6,1794,Lower Moreland,Huntingdon Valley,Lions,4A,PIAA Independent (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8161,38,6,1794,Saucon Valley,Hellertown,Panthers,4A,PIAA Independent (4A),Red,Black,#C8102E,#000000,TRUE
+8162,38,6,1795,Claysburg-Kimmel,Claysburg,Bulldogs,4A,PIAA Inter-County - North (4A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+8163,38,6,1796,North Pocono,Covington Township,Trojans,4A,PIAA Lackawanna 1 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8164,38,6,1796,Valley View,Archbald,Cougars,4A,PIAA Lackawanna 1 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8165,38,6,1796,Wallenpaupack Area,Hawley,Buckhorns,4A,PIAA Lackawanna 1 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+8166,38,6,1797,Honesdale,Honesdale,Hornets,4A,PIAA Lackawanna 2 (4A),Red,Black,#C8102E,#000000,TRUE
+8167,38,6,1798,Carbondale Area,Carbondale,Chargers,4A,PIAA Lackawanna 3 (4A),Red,Blue,#C8102E,#003DA5,TRUE
+8168,38,6,1799,Fleetwood,Fleetwood,Tigers,4A,PIAA Lancaster-Lebanon 3 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8169,38,6,1800,Conrad Weiser,Robesonia,Scouts,4A,PIAA Lancaster-Lebanon 4 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8170,38,6,1800,Daniel Boone,Birdsboro,Blazers,4A,PIAA Lancaster-Lebanon 4 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8171,38,6,1800,Donegal,Mt. Joy,Indians,4A,PIAA Lancaster-Lebanon 4 (4A),Green,White,#00843D,#FFFFFF,TRUE
+8172,38,6,1800,Eastern Lebanon County,Myerstown,Raiders,4A,PIAA Lancaster-Lebanon 4 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+8173,38,6,1800,Lampeter-Strasburg,Lampeter,Pioneers,4A,PIAA Lancaster-Lebanon 4 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8174,38,6,1800,Northern Lebanon,Fredericksburg,Vikings,4A,PIAA Lancaster-Lebanon 4 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8175,38,6,1800,Octorara Area,Atglen,Braves,4A,PIAA Lancaster-Lebanon 4 (4A),Orange,Navy Blue,#FF1A00,#002366,TRUE
+8176,38,6,1801,Kutztown,Kutztown,Cougars,4A,PIAA Lancaster-Lebanon 5 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8177,38,6,1802,Bellefonte,Bellefonte,Red Raiders,4A,PIAA Laurel Highlands - East 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8178,38,6,1802,Clearfield,Clearfield,Bison,4A,PIAA Laurel Highlands - East 2 (4A),Red,Black,#C8102E,#000000,TRUE
+8179,38,6,1803,Greater Johnstown,Johnstown,Trojans,4A,PIAA Laurel Highlands - West 1 (4A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+8180,38,6,1804,Forest Hills,Sidman,Rangers,4A,PIAA Laurel Highlands - West 2 (4A),Forest Green,Gold,#006341,#FFD700,TRUE
+8181,38,6,1805,Boiling Springs,Boiling Springs,Bubblers,4A,PIAA Mid-Penn - Colonial (4A),Purple,Gold,#582C83,#FFD700,TRUE
+8182,38,6,1805,East Pennsboro,Enola,Panthers,4A,PIAA Mid-Penn - Colonial (4A),Orange,Black,#F56600,#000000,TRUE
+8183,38,6,1805,Greencastle-Antrim,Greencastle,Blue Devils,4A,PIAA Mid-Penn - Colonial (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8184,38,6,1805,Middletown,Middletown,Blue Raiders,4A,PIAA Mid-Penn - Colonial (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8185,38,6,1805,Susquehanna Township,Harrisburg,Indians,4A,PIAA Mid-Penn - Colonial (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8186,38,6,1805,West Perry,Elliottsburg,Mustangs,4A,PIAA Mid-Penn - Colonial (4A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+8187,38,6,1806,Columbia Montour Vo-Tech,Bloomsburg,Rams,4A,PIAA PIAA District IV (4A),Green,Gold,#00843D,#FFD700,TRUE
+8188,38,6,1806,Jersey Shore,Jersey Shore,Bulldogs,4A,PIAA PIAA District IV (4A),Orange,Black,#F56600,#000000,TRUE
+8189,38,6,1806,Selinsgrove,Selinsgrove,Seals,4A,PIAA PIAA District IV (4A),Blue,Red,#003DA5,#C8102E,TRUE
+8190,38,6,1806,Shamokin Area,Coal Township,Indians,4A,PIAA PIAA District IV (4A),Purple,White,#582C83,#FFFFFF,TRUE
+8191,38,6,1806,Shikellamy,Sunbury,Braves,4A,PIAA PIAA District IV (4A),Navy Blue,Maroon,#002D62,#800000,TRUE
+8192,38,6,1807,Conwell-Egan Catholic,Fairless Hills,Eagles,4A,PIAA Philadelphia Catholic - Blue (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8193,38,6,1808,Cardinal O'Hara,Springfield,Lions,4A,PIAA Philadelphia Catholic - Red (4A),Blue,Red,#003DA5,#C8102E,TRUE
+8194,38,6,1808,Monsignor Bonner/Archbishop Prendergast Catholic,Drexel Hill,Friars,4A,PIAA Philadelphia Catholic - Red (4A),Burgundy,Dark Green,#800020,#006341,TRUE
+8195,38,6,1809,Boys' Latin Charter,Philadelphia,Warriors,4A,PIAA Philadelphia Public - Liberty (4A),Navy Blue,Maroon,#002D62,#800000,TRUE
+8196,38,6,1809,High School of the Future,Philadelphia,Firebirds,4A,PIAA Philadelphia Public - Liberty (4A),Red,Black,#C8102E,#000000,TRUE
+8197,38,6,1809,Simon Gratz,Philadelphia,Bulldogs,4A,PIAA Philadelphia Public - Liberty (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8198,38,6,1810,Benjamin Franklin,Philadelphia,Electrons,4A,PIAA Philadelphia Public - National (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8199,38,6,1810,Olney,Philadelphia,Trojans,4A,PIAA Philadelphia Public - National (4A),Dark Blue,White,#002D62,#FFFFFF,TRUE
+8200,38,6,1810,Roxborough,Philadelphia,Wolves,4A,PIAA Philadelphia Public - National (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8201,38,6,1811,Pottsgrove,Pottsgrove,Falcons,4A,PIAA Pioneer - Frontier (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8202,38,6,1812,Pope John Paul II,Royersford,Golden Panthers,4A,PIAA Pioneer - Liberty (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8203,38,6,1813,Brashear,Pittsburgh,Bulls,4A,PIAA Pittsburgh City (4A),Gold,Black,#FFD700,#000000,TRUE
+8204,38,6,1813,USO [University Prep/Sci-Tech/Obama Academy],Pittsburgh,Wildcats,4A,PIAA Pittsburgh City (4A),Purple,Blue,#582C83,#003DA5,TRUE
+8205,38,6,1814,Blue Mountain,Schuylkill Haven,Eagles,4A,PIAA Schuylkill - Division 1 (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8206,38,6,1814,North Schuylkill,Ashland,Spartans,4A,PIAA Schuylkill - Division 1 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+8207,38,6,1814,Pine Grove,Pine Grove,Cardinals,4A,PIAA Schuylkill - Division 1 (4A),Red,Gray,#C8102E,#808080,TRUE
+8208,38,6,1814,Pottsville,Pottsville,Crimson Tide,4A,PIAA Schuylkill - Division 1 (4A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+8209,38,6,1815,Springfield Township,Erdenheim,Spartans,4A,PIAA Suburban One - American (4A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+8210,38,6,1816,Hampton,Allison Park,Talbots,4A,PIAA WPIAL 4A Section 1 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8211,38,6,1816,Indiana,Indiana,Indians,4A,PIAA WPIAL 4A Section 1 (4A),Red,Black,#C8102E,#000000,TRUE
+8212,38,6,1816,Kiski Area,Vandergrift,Cavaliers,4A,PIAA WPIAL 4A Section 1 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8213,38,6,1816,McKeesport,McKeesport,Tigers,4A,PIAA WPIAL 4A Section 1 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+8214,38,6,1816,Shaler Area,Pittsburgh,Titans,4A,PIAA WPIAL 4A Section 1 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+8215,38,6,1817,Blackhawk,Beaver Falls,Cougars,4A,PIAA WPIAL 4A Section 2 (4A),Green,Gold,#00843D,#FFD700,TRUE
+8216,38,6,1817,Central Valley,Monaca,Warriors,4A,PIAA WPIAL 4A Section 2 (4A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+8217,38,6,1817,Mars,Mars,Fightin' Planets,4A,PIAA WPIAL 4A Section 2 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+8218,38,6,1817,Montour,McKees Rocks,Spartans,4A,PIAA WPIAL 4A Section 2 (4A),Gold,Black,#FFD700,#000000,TRUE
+8219,38,6,1817,New Castle,New Castle,Hurricanes,4A,PIAA WPIAL 4A Section 2 (4A),Red,Black,#C8102E,#000000,TRUE
+8220,38,6,1818,Albert Gallatin,Uniontown,Colonials,4A,PIAA WPIAL 4A Section 3 (4A),Black,Silver,#000000,#C0C0C0,TRUE
+8221,38,6,1818,Chartiers Valley,Bridgeville,Colts,4A,PIAA WPIAL 4A Section 3 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+8222,38,6,1818,Laurel Highlands,Uniontown,Mustangs,4A,PIAA WPIAL 4A Section 3 (4A),Red,Blue,#C8102E,#003DA5,TRUE
+8223,38,6,1818,Ringgold,Monongahela,Rams,4A,PIAA WPIAL 4A Section 3 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8224,38,6,1818,South Fayette,McDonald,Lions,4A,PIAA WPIAL 4A Section 3 (4A),Green,White,#00843D,#FFFFFF,TRUE
+8225,38,6,1818,Uniontown,Uniontown,Red Raiders,4A,PIAA WPIAL 4A Section 3 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+8226,38,6,1819,Berwick,Berwick,Bulldogs,4A,PIAA Wyoming Valley 2 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8227,38,6,1819,Crestwood,Mountain Top,Comets,4A,PIAA Wyoming Valley 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8228,38,6,1819,Dallas,Dallas,Mountaineers,4A,PIAA Wyoming Valley 2 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8229,38,6,1819,Hanover Area,Hanover Township,Hawkeyes,4A,PIAA Wyoming Valley 2 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+8230,38,6,1820,Greater Nanticoke Area,Nanticoke,Trojans,4A,PIAA Wyoming Valley 3 (4A),Blue,Red,#003DA5,#C8102E,TRUE
+8231,38,6,1821,Eastern York,Wrightsville,Golden Knights,4A,PIAA York-Adams 2 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+8232,38,6,1821,Kennard-Dale,Fawn Grove,Rams,4A,PIAA York-Adams 2 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8233,38,6,1821,Susquehannock,Glen Rock,Warriors,4A,PIAA York-Adams 2 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+8234,38,6,1821,West York Area,York,Bulldogs,4A,PIAA York-Adams 2 (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8235,38,6,1822,Big Spring,Newville,Bulldogs,4A,PIAA York-Adams 3 (4A),Maroon,Gold,#800000,#FFD700,TRUE
+8236,38,6,1822,Hanover,Hanover,Nighthawks,4A,PIAA York-Adams 3 (4A),Orange,Black,#F56600,#000000,TRUE
+8237,38,6,1822,James Buchanan,Mercersburg,Rockets,4A,PIAA York-Adams 3 (4A),Green,White,#00843D,#FFFFFF,TRUE
+8238,38,6,1822,Littlestown,Littlestown,Thunderbolts,4A,PIAA York-Adams 3 (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+8239,38,7,1823,Garnet Valley,Glen Mills,Jaguars,5A,PIAA Central (5A),Garnet,White,#73000A,#FFFFFF,TRUE
+8240,38,7,1823,Harriton,Rosemont,Rams,5A,PIAA Central (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8241,38,7,1823,Lower Merion,Ardmore,Aces,5A,PIAA Central (5A),Maroon,White,#800000,#FFFFFF,TRUE
+8242,38,7,1823,Marple Newtown,Newtown Square,Fightin Tigers,5A,PIAA Central (5A),Orange,Black,#F56600,#000000,TRUE
+8243,38,7,1823,Penncrest,Media,Lions,5A,PIAA Central (5A),Red,Gold,#C8102E,#FFD700,TRUE
+8244,38,7,1823,Radnor,Radnor,Raptors,5A,PIAA Central (5A),Maroon,White,#800000,#FFFFFF,TRUE
+8245,38,7,1823,Springfield,Springfield,Cougars,5A,PIAA Central (5A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+8246,38,7,1823,Strath Haven,Wallingford,Panthers,5A,PIAA Central (5A),Black,Silver,#000000,#C0C0C0,TRUE
+8247,38,7,1824,Bayard Rustin,West Chester,Golden Knights,5A,PIAA Ches-Mont - Central (5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+8248,38,7,1824,Kennett,Kennett Square,Blue Demons,5A,PIAA Ches-Mont - Central (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8249,38,7,1824,Oxford,Oxford,Hornets,5A,PIAA Ches-Mont - Central (5A),Maroon,White,#800000,#FFFFFF,TRUE
+8250,38,7,1824,Unionville,Kennett Square,Longhorns,5A,PIAA Ches-Mont - Central (5A),Midnight Blue,Gold,#191970,#FFD700,TRUE
+8251,38,7,1825,East,West Chester,Vikings,5A,PIAA Ches-Mont - South (5A),Scarlet,Gold,#CC0022,#FFD700,TRUE
+8252,38,7,1825,Great Valley,Malvern,Patriots,5A,PIAA Ches-Mont - South (5A),Blue,Gray,#003DA5,#808080,TRUE
+8253,38,7,1825,Henderson,West Chester,Warriors,5A,PIAA Ches-Mont - South (5A),Garnet,White,#73000A,#FFFFFF,TRUE
+8254,38,7,1826,Academy Park,Sharon Hill,Knights,5A,PIAA Delaware Valley (5A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+8255,38,7,1826,Chester,Chester,Clippers,5A,PIAA Delaware Valley (5A),Orange,Black,#F56600,#000000,TRUE
+8256,38,7,1826,Interboro,Prospect Park,Buccaneers,5A,PIAA Delaware Valley (5A),Gold,Black,#FFD700,#000000,TRUE
+8257,38,7,1827,DuBois,DuBois,Beavers,5A,PIAA District 9 Region 1 (5A),Red,Black,#C8102E,#000000,TRUE
+8258,38,7,1828,East Stroudsburg South,East Stroudsburg,Cavaliers,5A,PIAA Eastern Pennsylvania - Monroe (5A),Purple,White,#582C83,#FFFFFF,TRUE
+8259,38,7,1828,Pleasant Valley,Brodheadsville,Bears,5A,PIAA Eastern Pennsylvania - Monroe (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8260,38,7,1828,Pocono Mountain East,Swiftwater,Cardinals,5A,PIAA Eastern Pennsylvania - Monroe (5A),Red,Black,#C8102E,#000000,TRUE
+8261,38,7,1829,Hollidaysburg,Hollidaysburg,Golden Tigers,5A,PIAA Freelance (5A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+8262,38,7,1830,Baldwin,Pittsburgh,Fighting Highlanders,5A,PIAA Independent (5A),Purple,White,#582C83,#FFFFFF,TRUE
+8263,38,7,1830,Southern Lehigh,Center Valley,Spartans,5A,PIAA Independent (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8264,38,7,1831,Abington Heights,Clarks Summit,Comets,5A,PIAA Lackawanna 1 (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8265,38,7,1831,Delaware Valley,Milford,Warriors,5A,PIAA Lackawanna 1 (5A),Black,White,#000000,#FFFFFF,TRUE
+8266,38,7,1832,Conestoga Valley,Lancaster,Buckskins,5A,PIAA Lancaster-Lebanon 2 (5A),Navy Blue,Red,#002D62,#C8102E,TRUE
+8267,38,7,1832,Elizabethtown,Elizabethtown,Bears,5A,PIAA Lancaster-Lebanon 2 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8268,38,7,1832,Ephrata,Ephrata,Mountaineers,5A,PIAA Lancaster-Lebanon 2 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+8269,38,7,1832,Exeter Township,Reading,Eagles,5A,PIAA Lancaster-Lebanon 2 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8270,38,7,1832,Governor Mifflin,Shillington,Mustangs,5A,PIAA Lancaster-Lebanon 2 (5A),Gold,Maroon,#FFD700,#800000,TRUE
+8271,38,7,1833,Cocalico,Denver,Eagles,5A,PIAA Lancaster-Lebanon 3 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8272,38,7,1833,Garden Spot,New Holland,Spartans,5A,PIAA Lancaster-Lebanon 3 (5A),Blue,Gray,#003DA5,#808080,TRUE
+8273,38,7,1833,Manheim Central,Manheim,Barons,5A,PIAA Lancaster-Lebanon 3 (5A),Maroon,Gray,#800000,#808080,TRUE
+8274,38,7,1833,Solanco,Quarryville,Golden Mules,5A,PIAA Lancaster-Lebanon 3 (5A),Gold,Black,#FFD700,#000000,TRUE
+8275,38,7,1833,Twin Valley,Elverson,Raiders,5A,PIAA Lancaster-Lebanon 3 (5A),Green,White,#00843D,#FFFFFF,TRUE
+8276,38,7,1833,Warwick,Lititz,Warriors,5A,PIAA Lancaster-Lebanon 3 (5A),Red,Black,#C8102E,#000000,TRUE
+8277,38,7,1834,Milton Hershey,Hershey,Spartans,5A,PIAA Mid-Penn - Colonial (5A),Brown,Gold,#5C4033,#FFD700,TRUE
+8278,38,7,1835,Gettysburg,Gettysburg,Warriors,5A,PIAA Mid-Penn - Keystone (5A),Maroon,White,#800000,#FFFFFF,TRUE
+8279,38,7,1835,Hershey,Hershey,Trojans,5A,PIAA Mid-Penn - Keystone (5A),Blue,Orange,#003DA5,#F56600,TRUE
+8280,38,7,1835,Lower Dauphin,Hummelstown,Falcons,5A,PIAA Mid-Penn - Keystone (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8281,38,7,1835,Mifflin County,Lewistown,Huskies,5A,PIAA Mid-Penn - Keystone (5A),Purple,Silver,#582C83,#C0C0C0,TRUE
+8282,38,7,1835,Northern York,Dillsburg,Polar Bears,5A,PIAA Mid-Penn - Keystone (5A),Purple,White,#582C83,#FFFFFF,TRUE
+8283,38,7,1835,Palmyra,Palmyra,Cougars,5A,PIAA Mid-Penn - Keystone (5A),Orange,Black,#F56600,#000000,TRUE
+8284,38,7,1835,Red Land,Lewisberry,Patriots,5A,PIAA Mid-Penn - Keystone (5A),Blue,Red,#003DA5,#C8102E,TRUE
+8285,38,7,1835,Shippensburg,Shippensburg,Greyhounds,5A,PIAA Mid-Penn - Keystone (5A),Gray,Maroon,#808080,#800000,TRUE
+8286,38,7,1836,Samuel Fels,Philadelphia,Panthers,5A,PIAA Philadelphia Public - American (5A),Black,Silver,#000000,#C0C0C0,TRUE
+8287,38,7,1837,Imhotep Charter,Philadelphia,Panthers,5A,PIAA Philadelphia Public - Independence (5A),Red,Black,#C8102E,#000000,TRUE
+8288,38,7,1837,West Philadelphia,Philadelphia,Speedboys,5A,PIAA Philadelphia Public - Independence (5A),Orange,Blue,#F56600,#003DA5,TRUE
+8289,38,7,1838,Frankford,Philadelphia,Pioneers,5A,PIAA Philadelphia Public - Liberty (5A),Blue,Red,#003DA5,#C8102E,TRUE
+8290,38,7,1838,Mastery Charter North - Pickett,Philadelphia,Pumas,5A,PIAA Philadelphia Public - Liberty (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8291,38,7,1839,Academy at Palumbo,Philadelphia,Griffin,5A,PIAA Philadelphia Public - National (5A),Teal,Black,#008C95,#000000,TRUE
+8292,38,7,1839,Martin Luther King,Philadelphia,Cougars,5A,PIAA Philadelphia Public - National (5A),Purple,Gold,#582C83,#FFD700,TRUE
+8293,38,7,1839,Thomas A. Edison,Philadelphia,Owls,5A,PIAA Philadelphia Public - National (5A),Green,Yellow,#00843D,#FFCD00,TRUE
+8294,38,7,1840,Phoenixville,Phoenixville,Phantoms,5A,PIAA Pioneer - Frontier (5A),Purple,White,#582C83,#FFFFFF,TRUE
+8295,38,7,1840,Pottstown,Pottstown,Trojans,5A,PIAA Pioneer - Frontier (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8296,38,7,1840,Upper Merion Area,King of Prussia,Vikings,5A,PIAA Pioneer - Frontier (5A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+8297,38,7,1840,Upper Perkiomen,Pennsburg,Indians,5A,PIAA Pioneer - Frontier (5A),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+8298,38,7,1841,Methacton,Norristown,Warriors,5A,PIAA Pioneer - Liberty (5A),Dark Green,White,#006341,#FFFFFF,TRUE
+8299,38,7,1842,Hatboro-Horsham,Horsham,Hatters,5A,PIAA Suburban One - American (5A),Red,Black,#C8102E,#000000,TRUE
+8300,38,7,1842,Upper Moreland,Willow Grove,Golden Bears,5A,PIAA Suburban One - American (5A),Gold,Purple,#FFD700,#582C83,TRUE
+8301,38,7,1842,Wissahickon,Ambler,Trojans,5A,PIAA Suburban One - American (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+8302,38,7,1843,Upper Dublin,Fort Washington,Flying Cardinals,5A,PIAA Suburban One - Continental (5A),Scarlet,Gray,#CC0022,#808080,TRUE
+8303,38,7,1844,Connellsville,Connellsville,Falcons,5A,PIAA WPIAL 5A Section 1 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8304,38,7,1844,Fox Chapel,Pittsburgh,Foxes,5A,PIAA WPIAL 5A Section 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8305,38,7,1844,Franklin Regional,Murrysville,Panthers,5A,PIAA WPIAL 5A Section 1 (5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+8306,38,7,1844,Gateway,Monroeville,Gators,5A,PIAA WPIAL 5A Section 1 (5A),Gold,Black,#FFD700,#000000,TRUE
+8307,38,7,1844,Greater Latrobe,Latrobe,Wildcats,5A,PIAA WPIAL 5A Section 1 (5A),Orange,Black,#F56600,#000000,TRUE
+8308,38,7,1844,Penn-Trafford,Harrison City,Warriors,5A,PIAA WPIAL 5A Section 1 (5A),Green,Gold,#00843D,#FFD700,TRUE
+8309,38,7,1844,Woodland Hills,Pittsburgh,Wolverines,5A,PIAA WPIAL 5A Section 1 (5A),Turquoise,Black,#30D5C8,#000000,TRUE
+8310,38,7,1845,Armstrong,Kittanning,River Hawks,5A,PIAA WPIAL 5A Section 2 (5A),Blue,Orange,#003DA5,#F56600,TRUE
+8311,38,7,1845,Moon Area,Moon Township,Tigers,5A,PIAA WPIAL 5A Section 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8312,38,7,1845,North Hills,Pittsburgh,Indians,5A,PIAA WPIAL 5A Section 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8313,38,7,1845,Penn Hills,Pittsburgh,Indians,5A,PIAA WPIAL 5A Section 2 (5A),Gold,Red,#FFD700,#C8102E,TRUE
+8314,38,7,1845,Pine-Richland,Gibsonia,Rams,5A,PIAA WPIAL 5A Section 2 (5A),Green,White,#00843D,#FFFFFF,TRUE
+8315,38,7,1845,Plum,Pittsburgh,Mustangs,5A,PIAA WPIAL 5A Section 2 (5A),Gold,Purple,#FFD700,#582C83,TRUE
+8316,38,7,1846,Bethel Park,Bethel Park,Black Hawks,5A,PIAA WPIAL 5A Section 3 (5A),Orange,Black,#F56600,#000000,TRUE
+8317,38,7,1846,Peters Township,McMurray,Indians,5A,PIAA WPIAL 5A Section 3 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8318,38,7,1846,Thomas Jefferson,Jefferson Hills,Jaguars,5A,PIAA WPIAL 5A Section 3 (5A),Gold,Black,#FFD700,#000000,TRUE
+8319,38,7,1846,Trinity,Washington,Hillers,5A,PIAA WPIAL 5A Section 3 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+8320,38,7,1846,Upper St. Clair,Upper St. Clair,Panthers,5A,PIAA WPIAL 5A Section 3 (5A),Red,Black,#C8102E,#000000,TRUE
+8321,38,7,1846,West Allegheny,Imperial,Indians,5A,PIAA WPIAL 5A Section 3 (5A),Scarlet,Gray,#CC0022,#808080,TRUE
+8322,38,7,1847,Pittston Area,Pittston,Patriots,5A,PIAA Wyoming Valley 1 (5A),Red,Blue,#C8102E,#003DA5,TRUE
+8323,38,7,1848,New Oxford,New Oxford,Colonials,5A,PIAA York-Adams 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8324,38,7,1848,South Western,Hanover,Mustangs,5A,PIAA York-Adams 1 (5A),Black,White,#000000,#FFFFFF,TRUE
+8325,38,7,1848,Spring Grove,Spring Grove,Rockets,5A,PIAA York-Adams 1 (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8326,38,7,1849,Dover,Dover,Eagles,5A,PIAA York-Adams 2 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+8327,38,7,1849,Northeastern,Manchester,Bobcats,5A,PIAA York-Adams 2 (5A),Orange,Black,#F56600,#000000,TRUE
+8328,38,7,1849,York Suburban,York,Trojans,5A,PIAA York-Adams 2 (5A),Orange,Black,#F56600,#000000,TRUE
+8329,38,8,1850,Conestoga,Berwyn,Pioneers,6A,PIAA Central (6A),Gray,Red,#808080,#C8102E,TRUE
+8330,38,8,1850,Haverford,Havertown,Fords,6A,PIAA Central (6A),Maroon,Gold,#990000,#FFD700,TRUE
+8331,38,8,1850,Ridley,Folsom,Raiders,6A,PIAA Central (6A),Green,White,#00843D,#FFFFFF,TRUE
+8332,38,8,1850,Upper Darby,Drexel Hill,Royals,6A,PIAA Central (6A),Purple,Gold,#582C83,#FFD700,TRUE
+8333,38,8,1851,Avon Grove,West Grove,Red Devils,6A,PIAA Ches-Mont - North (6A),Maroon,Gold,#800000,#FFD700,TRUE
+8334,38,8,1851,Coatesville,Coatesville,Red Raiders,6A,PIAA Ches-Mont - North (6A),Red,Black,#C8102E,#000000,TRUE
+8335,38,8,1851,Downingtown East,Exton,Cougars,6A,PIAA Ches-Mont - North (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8336,38,8,1851,Downingtown West,Downingtown,Whippets,6A,PIAA Ches-Mont - North (6A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+8337,38,8,1852,Penn Wood,Lansdowne,Patriots,6A,PIAA Delaware Valley (6A),Blue,Red,#003DA5,#C8102E,TRUE
+8338,38,8,1853,Erie,Erie,Royals,6A,PIAA District 10 Region 6 (6A),Purple,Gold,#582C83,#FFD700,TRUE
+8339,38,8,1853,McDowell,Erie,Trojans,6A,PIAA District 10 Region 6 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8340,38,8,1854,Emmaus,Emmaus,Hornets,6A,PIAA Eastern Pennsylvania - Lehigh (6A),Green,Gold,#00843D,#FFD700,TRUE
+8341,38,8,1854,Louis E. Dieruff,Allentown,Huskies,6A,PIAA Eastern Pennsylvania - Lehigh (6A),Blue,Gray,#003DA5,#808080,TRUE
+8342,38,8,1854,Parkland,Allentown,Trojans,6A,PIAA Eastern Pennsylvania - Lehigh (6A),Red,Gray,#C8102E,#808080,TRUE
+8343,38,8,1854,Whitehall,Whitehall,Zephyrs,6A,PIAA Eastern Pennsylvania - Lehigh (6A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+8344,38,8,1854,William Allen,Allentown,Canaries,6A,PIAA Eastern Pennsylvania - Lehigh (6A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+8345,38,8,1855,Pocono Mountain West,Pocono Summit,Panthers,6A,PIAA Eastern Pennsylvania - Monroe (6A),Navy Blue,Gray,#002D62,#808080,TRUE
+8346,38,8,1855,Stroudsburg,Stroudsburg,Mountaineers,6A,PIAA Eastern Pennsylvania - Monroe (6A),Maroon,White,#800000,#FFFFFF,TRUE
+8347,38,8,1856,Easton Area,Easton,Red Rovers,6A,PIAA Eastern Pennsylvania - Northampton (6A),Red,White,#C8102E,#FFFFFF,TRUE
+8348,38,8,1856,Freedom,Bethlehem,Patriots,6A,PIAA Eastern Pennsylvania - Northampton (6A),Gold,Black,#FFD700,#000000,TRUE
+8349,38,8,1856,Liberty,Bethlehem,Hurricanes,6A,PIAA Eastern Pennsylvania - Northampton (6A),Blue,Red,#003DA5,#C8102E,TRUE
+8350,38,8,1856,Nazareth Area,Nazareth,Blue Eagles,6A,PIAA Eastern Pennsylvania - Northampton (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8351,38,8,1856,Northampton,Northampton,Konkrete Kids,6A,PIAA Eastern Pennsylvania - Northampton (6A),Orange,Black,#F56600,#000000,TRUE
+8352,38,8,1857,Butler,Butler,Golden Tornado,6A,PIAA Freelance (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8353,38,8,1858,Williamsport,Williamsport,Millionaires,6A,PIAA Heartland I (6A),Cherry,White,#B01B2E,#FFFFFF,TRUE
+8354,38,8,1859,Haverford School,Haverford,Fords,6A,PIAA Inter-Academic (6A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+8355,38,8,1860,Scranton,Scranton,Knights,6A,PIAA Lackawanna 1 (6A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+8356,38,8,1860,West Scranton,Scranton,Invaders,6A,PIAA Lackawanna 1 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8357,38,8,1861,Cedar Crest,Lebanon,Falcons,6A,PIAA Lancaster-Lebanon 1 (6A),Royal Blue,Gray,#0033A0,#808080,TRUE
+8358,38,8,1861,Hempfield,Landisville,Black Knights,6A,PIAA Lancaster-Lebanon 1 (6A),Red,Black,#C8102E,#000000,TRUE
+8359,38,8,1861,J.P. McCaskey,Lancaster,Tornados,6A,PIAA Lancaster-Lebanon 1 (6A),Red,Black,#C8102E,#000000,TRUE
+8360,38,8,1861,Manheim Township,Lancaster,Blue Streaks,6A,PIAA Lancaster-Lebanon 1 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8361,38,8,1861,Penn Manor,Millersville,Comets,6A,PIAA Lancaster-Lebanon 1 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8362,38,8,1861,Reading,Reading,Red KNights,6A,PIAA Lancaster-Lebanon 1 (6A),Red,Black,#C8102E,#000000,TRUE
+8363,38,8,1861,Wilson,West Lawn,Bulldogs,6A,PIAA Lancaster-Lebanon 1 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+8364,38,8,1862,Lebanon,Lebanon,Cedars,6A,PIAA Lancaster-Lebanon 2 (6A),Blue,Red,#003DA5,#C8102E,TRUE
+8365,38,8,1862,Muhlenberg,Laureldale,Muhls,6A,PIAA Lancaster-Lebanon 2 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8366,38,8,1863,Altoona,Altoona,Mountain Lions,6A,PIAA Mid-Penn - Commonwealth (6A),Maroon,White,#800000,#FFFFFF,TRUE
+8367,38,8,1863,Bishop McDevitt,Harrisburg,Crusaders,6A,PIAA Mid-Penn - Commonwealth (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8368,38,8,1863,Carlisle,Carlisle,Thundering Herd,6A,PIAA Mid-Penn - Commonwealth (6A),Green,White,#00843D,#FFFFFF,TRUE
+8369,38,8,1863,Cedar Cliff,Camp Hill,Colts,6A,PIAA Mid-Penn - Commonwealth (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8370,38,8,1863,Central Dauphin,Harrisburg,Rams,6A,PIAA Mid-Penn - Commonwealth (6A),Green,White,#00843D,#FFFFFF,TRUE
+8371,38,8,1863,Central Dauphin East,Harrisburg,Panthers,6A,PIAA Mid-Penn - Commonwealth (6A),Black,White,#000000,#FFFFFF,TRUE
+8372,38,8,1863,Chambersburg,Chambersburg,Trojans,6A,PIAA Mid-Penn - Commonwealth (6A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+8373,38,8,1863,Cumberland Valley,Mechanicsburg,Eagles,6A,PIAA Mid-Penn - Commonwealth (6A),Red,White,#C8102E,#FFFFFF,TRUE
+8374,38,8,1863,Harrisburg,Harrisburg,Cougars,6A,PIAA Mid-Penn - Commonwealth (6A),Black,Silver,#000000,#C0C0C0,TRUE
+8375,38,8,1863,State College,State College,Little Lions,6A,PIAA Mid-Penn - Commonwealth (6A),Gray,Maroon,#808080,#800000,TRUE
+8376,38,8,1864,Mechanicsburg,Mechanicsburg,Wildcats,6A,PIAA Mid-Penn - Keystone (6A),Maroon,Silver,#800000,#C0C0C0,TRUE
+8377,38,8,1864,Waynesboro,Waynesboro,Indians,6A,PIAA Mid-Penn - Keystone (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8378,38,8,1865,Father Judge,Philadelphia,Crusaders,6A,PIAA Philadelphia Catholic - Red (6A),Red,Carolina Blue,#C8102E,#7BAFD4,TRUE
+8379,38,8,1865,La Salle College,Wyndmoor,Explorers,6A,PIAA Philadelphia Catholic - Red (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8380,38,8,1865,Roman Catholic,Philadelphia,Cahillite,6A,PIAA Philadelphia Catholic - Red (6A),Gold,Purple,#FFD700,#582C83,TRUE
+8381,38,8,1865,St. Joseph's Prep,Philadelphia,Hawks,6A,PIAA Philadelphia Catholic - Red (6A),Crimson,Gray,#9E1B32,#808080,TRUE
+8382,38,8,1866,Kensington,Philadelphia,Tigers,6A,PIAA Philadelphia Public - American (6A),Gold,Black,#FFD700,#000000,TRUE
+8383,38,8,1866,South Philadelphia,Philadelphia,Rams,6A,PIAA Philadelphia Public - American (6A),Red,Black,#C8102E,#000000,TRUE
+8384,38,8,1867,Abraham Lincoln,Philadelphia,Railsplitters,6A,PIAA Philadelphia Public - Independence (6A),Gold,Black,#FFD700,#000000,TRUE
+8385,38,8,1867,George Washington,Philadelphia,Eagles,6A,PIAA Philadelphia Public - Independence (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8386,38,8,1867,Northeast,Philadelphia,Vikings,6A,PIAA Philadelphia Public - Independence (6A),Red,Black,#C8102E,#000000,TRUE
+8387,38,8,1868,Central,Philadelphia,Lancers,6A,PIAA Philadelphia Public - Liberty (6A),Maroon,Gold,#800000,#FFD700,TRUE
+8388,38,8,1869,Norristown,Norristown,Eagles,6A,PIAA Pioneer - Frontier (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8389,38,8,1870,Boyertown,Boyertown,Bears,6A,PIAA Pioneer - Liberty (6A),Red,Black,#C8102E,#000000,TRUE
+8390,38,8,1870,Owen J. Roberts,Pottstown,Wildcats,6A,PIAA Pioneer - Liberty (6A),Red,White,#C8102E,#FFFFFF,TRUE
+8391,38,8,1870,Perkiomen Valley,Collegeville,Vikings,6A,PIAA Pioneer - Liberty (6A),Orange,Brown,#F56600,#5C4033,TRUE
+8392,38,8,1870,Spring-Ford,Royersford,Rams,6A,PIAA Pioneer - Liberty (6A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+8393,38,8,1871,Taylor Allderdice,Pittsburgh,Dragons,6A,PIAA Pittsburgh City (6A),Green,White,#00843D,#FFFFFF,TRUE
+8394,38,8,1872,Harry S. Truman,Levittown,Tigers,6A,PIAA Suburban One - American (6A),Vegas Gold,Black,#C5B358,#000000,TRUE
+8395,38,8,1872,William Tennent,Warminster,Panthers,6A,PIAA Suburban One - American (6A),Red,Black,#C8102E,#000000,TRUE
+8396,38,8,1873,Bensalem,Bensalem,Fighting Owls,6A,PIAA Suburban One - Continental (6A),Blue,Gray,#003DA5,#808080,TRUE
+8397,38,8,1873,Council Rock North,Newtown,Indians,6A,PIAA Suburban One - Continental (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8398,38,8,1873,Council Rock South,Holland,Golden Hawks,6A,PIAA Suburban One - Continental (6A),Gold,Blue,#FFD700,#003DA5,TRUE
+8399,38,8,1873,Plymouth Whitemarsh,Plymouth Meeting,Colonials,6A,PIAA Suburban One - Continental (6A),Blue,Red,#003DA5,#C8102E,TRUE
+8400,38,8,1873,Quakertown,Quakertown,Panthers,6A,PIAA Suburban One - Continental (6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8401,38,8,1873,Souderton,Souderton,Indians,6A,PIAA Suburban One - Continental (6A),Red,White,#C8102E,#FFFFFF,TRUE
+8402,38,8,1874,Abington,Abington,Galloping Ghosts,6A,PIAA Suburban One - National (6A),Maroon,White,#800000,#FFFFFF,TRUE
+8403,38,8,1874,Central Bucks East,Doylestown,Patriots,6A,PIAA Suburban One - National (6A),Blue,Red,#003DA5,#C8102E,TRUE
+8404,38,8,1874,Central Bucks South,Warrington,Titans,6A,PIAA Suburban One - National (6A),Blue,Black,#003DA5,#000000,TRUE
+8405,38,8,1874,Central Bucks West,Doylestown,Bucks,6A,PIAA Suburban One - National (6A),Gold,Black,#FFD700,#000000,TRUE
+8406,38,8,1874,Neshaminy,Langhorne,Skins,6A,PIAA Suburban One - National (6A),Blue,Scarlet,#003DA5,#CC0022,TRUE
+8407,38,8,1874,North Penn,Lansdale,Knights,6A,PIAA Suburban One - National (6A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+8408,38,8,1874,Pennridge,Perkasie,Rams,6A,PIAA Suburban One - National (6A),Black,White,#000000,#FFFFFF,TRUE
+8409,38,8,1874,Pennsbury,Fairless Hills,Falcons,6A,PIAA Suburban One - National (6A),Orange,Black,#F56600,#000000,TRUE
+8410,38,8,1875,Canon-McMillan,Canonsburg,Big Macs,6A,PIAA WPIAL 6A Section 1 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8411,38,8,1875,Central Catholic,Pittsburgh,Vikings,6A,PIAA WPIAL 6A Section 1 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8412,38,8,1875,Hempfield Area,Greensburg,Spartans,6A,PIAA WPIAL 6A Section 1 (6A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+8413,38,8,1875,Mt. Lebanon,Pittsburgh,Blue Devils,6A,PIAA WPIAL 6A Section 1 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+8414,38,8,1875,North Allegheny,Wexford,Tigers,6A,PIAA WPIAL 6A Section 1 (6A),Gold,Black,#FFD700,#000000,TRUE
+8415,38,8,1875,Norwin,North Huntingdon,Knights,6A,PIAA WPIAL 6A Section 1 (6A),Gold,Blue,#FFD700,#003DA5,TRUE
+8416,38,8,1875,Seneca Valley,Harmony,Raiders,6A,PIAA WPIAL 6A Section 1 (6A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+8417,38,8,1876,Hazleton Area,Hazleton,Cougars,6A,PIAA Wyoming Valley 1 (6A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+8418,38,8,1876,Wilkes-Barre,Wilkes-Barre,Wolfpack,6A,PIAA Wyoming Valley 1 (6A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+8419,38,8,1876,Wyoming Valley West,Plymouth,Spartans,6A,PIAA Wyoming Valley 1 (6A),Burgundy,Gold,#800020,#FFD700,TRUE
+8420,38,8,1877,Central York,York,Panthers,6A,PIAA York-Adams 1 (6A),Orange,Black,#F56600,#000000,TRUE
+8421,38,8,1877,Dallastown,Dallastown,Wildcats,6A,PIAA York-Adams 1 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+8422,38,8,1877,Red Lion,Red Lion,Lions,6A,PIAA York-Adams 1 (6A),Gold,Black,#FFD700,#000000,TRUE
+8423,38,8,1877,William Penn,York,Bearcats,6A,PIAA York-Adams 1 (6A),Blue,Orange,#003DA5,#F56600,TRUE
+8424,38,8,1878,York County School of Technology,York,Spartans,6A,PIAA York-Adams 3 (6A),Green,White,#00843D,#FFFFFF,TRUE

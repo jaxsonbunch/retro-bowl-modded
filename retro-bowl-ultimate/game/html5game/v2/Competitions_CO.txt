@@ -1,0 +1,169 @@
+uid	name	conference	division	active	type	time	seed_time	cycle	scheme	cat	city	state	src1	src2	show	pool_cfg	pool	notify	reputation	history_rec	victory_show	reward	editor_group	editor_mode
+100	Atlantic Coast Conference Atlantic Division	2	0	0	tb	1	0								std			none		none	none	none		
+101	Atlantic Coast Conference Coastal Division	2	1	0	tb	1	0								std			none		none	none	none		
+102	American Athletic Conference	3	0	1	tb	1	0								std			none		none	none	none		
+103	Big 12 Conference	4	0	1	tb	1	0								std			none		none	none	none		
+104	Big Ten Conference West Division	5	0	0	tb	1	0								std			none		none	none	none		
+105	Big Ten Conference East Division	5	1	0	tb	1	0								std			none		none	none	none		
+106	Conference USA East Division	6	0	1	tb	1	0								std			none		none	none	none		
+107	Conference USA West Division	6	1	1	tb	1	0								std			none		none	none	none		
+108	FBS Independents	7	0	1	tb	1	0								std			none		none	none	none		
+109	Mid-American Conference East Division	8	0	0	tb	1	0								std			none		none	none	none		
+110	Mid-American Conference West Division	8	1	0	tb	1	0								std			none		none	none	none		
+111	Mountain West Conference Mountain Division	9	0	0	tb	1	0								std			none		none	none	none		
+112	Mountain West Conference West Division	9	1	0	tb	1	0								std			none		none	none	none		
+113	Pac-12 Conference	10	0	0	tb	1	0								std			none		none	none	none		
+// 114	Pac-12 Conference South Division	10	1	0	tb	1	0								std			none		none	none	none		
+115	Southeastern Conference East Division	11	0	0	tb	1	0								std			none		none	none	none		
+116	Southeastern Conference West Division	11	1	0	tb	1	0								std			none		none	none	none		
+117	Sun Belt Conference East Division	12	0	1	tb	1	0								std			none		none	none	none		
+118	Sun Belt Conference West Division	12	1	1	tb	1	0								std			none		none	none	none		
+119	ASUN Conference	20	0	0	tb	1	0								std			none		none	none	none		
+120	Big Sky Conference	21	0	1	tb	1	0								std			none		none	none	none		
+121	Big South Conference	22	0	0	tb	1	0								std			none		none	none	none		
+122	Colonial Athletic Association	23	0	0	tb	1	0								std			none		none	none	none		
+123	Ivy League	24	0	1	tb	1	0								std			none		none	none	none		
+124	Mid-Eastern Athletic Conference	25	0	1	tb	1	0								std			none		none	none	none		
+125	Missouri Valley Football Conference	26	0	1	tb	1	0								std			none		none	none	none		
+126	Northeast Conference	27	0	1	tb	1	0								std			none		none	none	none		
+127	Ohio Valley Conference	28	0	0	tb	1	0								std			none		none	none	none		
+128	Patriot League	29	0	1	tb	1	0								std			none		none	none	none		
+129	Pioneer Football League	30	0	1	tb	1	0								std			none		none	none	none		
+130	Southern Conference	31	0	1	tb	1	0								std			none		none	none	none		
+131	Southland Conference	32	0	1	tb	1	0								std			none		none	none	none		
+132	Southwestern Athletic Conference East Division	33	0	1	tb	1	0								std			none		none	none	none		
+133	Southwestern Athletic Conference West Division	33	1	1	tb	1	0								std			none		none	none	none		
+134	Western Athletic Conference	34	0	0	tb	1	0								std			none		none	none	none		
+135	Mountain West Conference	13	0	1	tb	1	0								std			none		none	none	none		
+136	Coastal Athletic Association	35	0	1	tb	1	0								std			none		none	none	none		
+137	Big South-OVC Football Association	36	0	1	tb	1	0								std			none		none	none	none		
+138	United Athletic Conference	37	0	1	tb	1	0								std			none		none	none	none		
+139	FCS Independents	38	0	1	tb	1	0								std			none		none	none	none		
+140	Atlantic Coast Conference	14	0	1	tb	1	0								std			none		none	none	none		
+141	Mid-American Conference	15	0	1	tb	1	0								std			none		none	none	none		
+142	Big Ten Conference	16	0	1	tb	1	0								std			none		none	none	none		
+143	Southeastern Conference	17	0	1	tb	1	0								std			none		none	none	none		
+1000	College Football Playoff National Championship			1	gm	21	20	1,3		f	Miami Gardens	FL	tm:c_win:1003	tm:c_win:1005	std			cv_wl		h_champ	v_gold	cc35	misc	ed:finals:1
+1001	Rose Bowl Game			1	gm	19	17	1,3		qf	Pasadena	CA	tm:c_win:3103	tm:majpool_c:1	std			cv_wl	wl	h_bowl	v_bronze	cc5	new_year_bowls	ed:bowls
+1002	Sugar Bowl			1	gm	19	17	1,3		qf	New Orleans	LA	tm:c_win:3102	tm:majpool_c:2	std			cv_wl	wl	h_bowl	v_bronze	cc5	new_year_bowls	ed:bowls
+1003	Peach Bowl			1	gm	20	19	1,3		sf	Atlanta	GA	tm:c_win:1004	tm:c_win:1001	std			cv_wl		h_bowl	v_silver	cc5	new_year_bowls	ed:bowls
+1004	Orange Bowl			1	gm	19	17	1,3		qf	Miami Gardens	FL	tm:c_win:3101	tm:majpool_c:3	std			cv_wl	wl	h_bowl	v_bronze	cc5	new_year_bowls	ed:bowls
+1005	Fiesta Bowl			1	gm	20	19	1,3		sf	Glendale	AZ	tm:c_win:1006	tm:c_win:1002	std			cv_wl		h_bowl	v_silver	cc5	new_year_bowls	ed:bowls
+1006	Cotton Bowl Classic			1	gm	19	17	1,3		qf	Arlington	TX	tm:c_win:3100	tm:majpool_c:4	std			cv_wl	wl	h_bowl	v_bronze	cc5	new_year_bowls	ed:bowls
+2000	College Football Playoff National Championship			1	gm	21	20	2,3		f	Las Vegas	NV	tm:c_win:2004	tm:c_win:2002	std			cv_wl		h_champ	v_gold	cc35		cpy:1000:no_loc
+2001	Rose Bowl Game			1	gm	19	17	2,3		qf	Pasadena	CA	tm:c_win:3102	tm:majpool_c:2	std			cv_wl	wl	h_bowl	v_bronze	cc5		cpy:1001
+2002	Sugar Bowl			1	gm	20	19	2,3		sf	New Orleans	LA	tm:c_win:2005	tm:c_win:2001	std			cv_wl		h_bowl	v_silver	cc5		cpy:1002
+2003	Peach Bowl			1	gm	19	17	2,3		qf	Atlanta	GA	tm:c_win:3103	tm:majpool_c:1	std			cv_wl	wl	h_bowl	v_bronze	cc5		cpy:1003
+2004	Orange Bowl			1	gm	20	19	2,3		sf	Miami Gardens	FL	tm:c_win:2006	tm:c_win:2003	std			cv_wl		h_bowl	v_silver	cc5		cpy:1004
+2005	Fiesta Bowl			1	gm	19	17	2,3		qf	Glendale	AZ	tm:c_win:3101	tm:majpool_c:3	std			cv_wl	wl	h_bowl	v_bronze	cc5		cpy:1005
+2006	Cotton Bowl Classic			1	gm	19	17	2,3		qf	Arlington	TX	tm:c_win:3100	tm:majpool_c:4	std			cv_wl	wl	h_bowl	v_bronze	cc5		cpy:1006
+3000	College Football Playoff National Championship			1	gm	21	20	3,3		f	New Orleans	LA	tm:c_win:3004	tm:c_win:3006	std			cv_wl		h_champ	v_gold	cc35		cpy:1000:no_loc
+3001	Rose Bowl Game			1	gm	19	17	3,3		qf	Pasadena	CA	tm:c_win:3101	tm:majpool_c:3	std			cv_wl	wl	h_bowl	v_bronze	cc5		cpy:1001
+3002	Sugar Bowl			1	gm	19	17	3,3		qf	New Orleans	LA	tm:c_win:3100	tm:majpool_c:4	std			cv_wl	wl	h_bowl	v_bronze	cc5		cpy:1002
+3003	Peach Bowl			1	gm	19	17	3,3		qf	Atlanta	GA	tm:c_win:3102	tm:majpool_c:2	std			cv_wl	wl	h_bowl	v_bronze	cc5		cpy:1003
+3004	Orange Bowl			1	gm	20	19	3,3		sf	Miami Gardens	FL	tm:c_win:3002	tm:c_win:3005	std			cv_wl		h_bowl	v_silver	cc5		cpy:1004
+3005	Fiesta Bowl			1	gm	19	17	3,3		qf	Glendale	AZ	tm:c_win:3103	tm:majpool_c:1	std			cv_wl	wl	h_bowl	v_bronze	cc5		cpy:1005
+3006	Cotton Bowl Classic			1	gm	20	19	3,3		sf	Arlington	TX	tm:c_win:3001	tm:c_win:3003	std			cv_wl		h_bowl	v_silver	cc5		cpy:1006
+3100	CFP First Round			1	gm	17	17			r1			tm:majpool_c:12	tm:majpool_c:5	std			cv_r		h_round	none	none	misc	ed:finals:1
+3101	CFP First Round			1	gm	17	17			r1			tm:majpool_c:11	tm:majpool_c:6	std			cv_r		h_round	none	none		cpy:3100
+3102	CFP First Round			1	gm	17	17			r1			tm:majpool_c:10	tm:majpool_c:7	std			cv_r		h_round	none	none		cpy:3100
+3103	CFP First Round			1	gm	17	17			r1			tm:majpool_c:9	tm:majpool_c:8	std			cv_r		h_round	none	none		cpy:3100
+3104	CFP First Round			0	gm	17	17			r1			tm:majpool_c:20	tm:majpool_c:13	std			cv_r		h_round	none	none		cpy:3100
+3105	CFP First Round			0	gm	17	17			r1			tm:majpool_c:19	tm:majpool_c:14	std			cv_r		h_round	none	none		cpy:3100
+3106	CFP First Round			0	gm	17	17			r1			tm:majpool_c:18	tm:majpool_c:15	std			cv_r		h_round	none	none		cpy:3100
+3107	CFP First Round			0	gm	17	17			r1			tm:majpool_c:17	tm:majpool_c:16	std			cv_r		h_round	none	none		cpy:3100
+3110	CFP Second Round			0	gm	18	17			r1			tm:c_win:3107	tm:majpool_c:1	std			cv_r		h_round	none	none		
+3111	CFP Second Round			0	gm	18	17			r1			tm:c_win:3106	tm:majpool_c:2	std			cv_r		h_round	none	none		
+3112	CFP Second Round			0	gm	18	17			r1			tm:c_win:3105	tm:majpool_c:3	std			cv_r		h_round	none	none		
+3113	CFP Second Round			0	gm	18	17			r1			tm:c_win:3104	tm:majpool_c:4	std			cv_r		h_round	none	none		
+3114	CFP Second Round			0	gm	18	17			r1			tm:c_win:3103	tm:majpool_c:5	std			cv_r		h_round	none	none		
+3115	CFP Second Round			0	gm	18	17			r1			tm:c_win:3102	tm:majpool_c:6	std			cv_r		h_round	none	none		
+3116	CFP Second Round			0	gm	18	17			r1			tm:c_win:3101	tm:majpool_c:7	std			cv_r		h_round	none	none		
+3117	CFP Second Round			0	gm	18	17			r1			tm:c_win:3100	tm:majpool_c:8	std			cv_r		h_round	none	none		
+4000	NCAA FCS Championship			1	ch	17	15		min_po		Frisco	TX			std	tier:2; num:24; tm:win:120,123,125,126,128,129,130,131,136,137,138; tm:excl_any:124,132,133; tm:rank_fill; sort:rank; rnd:9-16; rnd:17-24;		none		none	none	none	misc	ed:finals:2
+// 4000	NCAA FCS Championship			1	gm	21				b	Frisco	TX	tm:best_1:24	tm:best_2:24	std			cv_wl		none	none			
+4001	Celebration Bowl			1	gm	16	16			b	Atlanta	GA	tm:cnf_win:25	tm:c_win:7000	std			cv_wl		h_bowl	v_silver	cc20	misc	ed:bowls
+5000	Citrus Bowl			1	gm	19	17			b	Orlando	FL	tm:bowl:16	tm:bowl:17	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5001	Alamo Bowl			1	gm	19	17			b	San Antonio	TX	tm:bowl:4	tm:bowl:-1	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5002	Gasparilla Bowl			1	gm	17	17			b	Tampa	FL	tm:bowl:16	tm:bowl:17	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5003	ReliaQuest Bowl			1	gm	19	17			b	Tampa	FL	tm:bowl:17	tm:bowl:16	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5004	Holiday Bowl			1	gm	19	17			b	San Diego	CA	tm:bowl:18	tm:bowl:14	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5005	Texas Bowl			1	gm	19	17			b	Houston	TX	tm:bowl:4	tm:bowl:17	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5006	Las Vegas Bowl			1	gm	19	17			b	Paradise	NV	tm:bowl:-1	tm:bowl:16	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5007	Gator Bowl			1	gm	19	17			b	Jacksonville	FL	tm:bowl:17	tm:bowl:14	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5008	Duke's Mayo Bowl			1	gm	18	17			b	Charlotte	NC	tm:bowl:17	tm:bowl:14	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5009	Sun Bowl			1	gm	19	17			b	El Paso	TX	tm:bowl:18	tm:bowl:14	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5010	Music City Bowl			1	gm	19	17			b	Nashville	TN	tm:bowl:16	tm:bowl:17	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5011	Pinstripe Bowl			1	gm	18	17			b	The Bronx	NY	tm:bowl:16	tm:bowl:14	std			cv_wl		h_bowl	v_bronze	cc10	bowls_1	ed:bowls
+5012	Liberty Bowl			1	gm	19	17			b	Memphis	TN	tm:bowl:4	tm:bowl:17	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5013	Independence Bowl			1	gm	18	17			b	Shreveport	LA	tm:bowl:18	tm:bowl:4	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5014	Cure Bowl			1	gm	18	17			b	Orlando	FL	tm:bowl:16	tm:bowl:4	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5015	Guaranteed Rate Bowl			0	gm	18	17			b	Phoenix	AZ	tm:bowl:4	tm:bowl:16	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5016	Military Bowl			1	gm	18	17			b	Annapolis	MD	tm:bowl:14	tm:bowl:3	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+// 5017	CANCELLED			1	gm		17			b	CANCELLED	CANCELLED	tm:bowl:16	tm:bowl:18	std			cv_wl		h_bowl	v_bronze	none		
+5018	Quick Lane Bowl			0	gm	18	17			b	Detroit	MI	tm:bowl:16	tm:bowl:15	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5019	Armed Forces Bowl			1	gm	18	17			b	Fort Worth	TX	tm:bowl:4	tm:bowl:-1	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5020	Fenway Bowl			1	gm	18	17			b	Boston	MA	tm:bowl:3	tm:bowl:14	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5021	Hawaii Bowl			1	gm	18	17			b	Honolulu	HI	tm:bowl:3	tm:bowl:13	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5022	Birmingham Bowl			1	gm	19	17			b	Birmingham	AL	tm:bowl:3	tm:bowl:17	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5023	First Responder Bowl			1	gm	19	17			b	University Park	TX	tm:bowl:3	tm:bowl:6	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5024	LA Bowl			0	gm	17	17			b	Inglewood	CA	tm:bowl:13	tm:bowl:-1	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5025	New Mexico Bowl			1	gm	18	17			b	Albuquerque	NM	tm:bowl:6	tm:bowl:13	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5026	Camellia Bowl			0	gm	17	17			b	Montgomery	AL	tm:bowl:15	tm:bowl:12	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5027	LendingTree Bowl			0	gm	17	17			b	Mobile	AL	tm:bowl:15	tm:bowl:12	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5028	Bahamas Bowl			0	gm	20	17			b	Nassau	BS	tm:bowl:15	tm:bowl:6	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5029	Famous Idaho Potato Bowl			1	gm	17	17			b	Boise	ID	tm:bowl:15	tm:bowl:13	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5030	Arizona Bowl			1	gm	18	17			b	Tucson	AZ	tm:bowl:15	tm:bowl:13	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5031	Myrtle Beach Bowl			1	gm	17	17			b	Conway	SC	tm:bowl:3	tm:bowl:12	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5032	New Orleans Bowl			1	gm	18	17			b	New Orleans	LA	tm:bowl:12	tm:bowl:6	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5033	Boca Raton Bowl			1	gm	17	17			b	Boca Raton	FL	tm:bowl:15	tm:bowl:-1	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5034	Cheez-It Bowl			0	gm	18	17			b	Orlando	FL	tm:bowl:14	tm:bowl:4	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5035	Frisco Bowl			1	gm	18	17			b	Frisco	TX	tm:bowl:-1	tm:bowl:-1	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5036	68 Ventures Bowl			1	gm	18	17			b	Mobile	AL	tm:bowl:15	tm:bowl:12	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5037	Pop-Tarts Bowl			1	gm	19	17			b	Orlando	FL	tm:bowl:14	tm:bowl:4	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5038	LA Bowl			0	gm	17	17			b	Inglewood	CA	tm:bowl:13	tm:bowl:-1	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5039	Quick Lane Bowl			0	gm	18	17			b	Detroit	MI	tm:bowl:16	tm:bowl:15	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5040	Camellia Bowl			1	gm	17	17			b	Montgomery	AL	tm:bowl:15	tm:bowl:12	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5041	Puerto Rico Bowl			1	gm	18	17			b	Bayamón	Puerto Rico	tm:bowl:15	tm:bowl:-1	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5042	Frisco Football Classic			0	gm	17	17			b	Frisco	TX	tm:bowl:15	tm:bowl:6	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5043	Cactus Bowl			1	gm	18	17			b	Tempe	AZ	tm:bowl:4	tm:bowl:16	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+5044	Frisco Bowl			1	gm	17	17			b	Frisco	TX	tm:bowl:-1	tm:bowl:-1	std			cv_wl		h_bowl	v_bronze	cc10	bowls_3	ed:bowls
+5045	Poinsettia Bowl			1	gm	17	17			b	San Diego	CA	tm:bowl:-1	tm:bowl:10	std			cv_wl		h_bowl	v_bronze	cc10	bowls_2	ed:bowls
+6000	American Athletic Conference Championship Game			1	gm	15	15			cc			tm:best_2:3	tm:best_1:3	std	majpool_c:inc:w2		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:3
+6001	Atlantic Coast Conference Championship Game			1	gm	15	15			cc	Charlotte	NC	tm:best_1:14	tm:best_2:14	std	majpool_c:inc:w1		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:14
+6002	Big Ten Conference Championship Game			1	gm	15	15			cc	Indianapolis	IN	tm:best_1:16	tm:best_2:16	std	majpool_c:inc:w1		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:16
+6003	Big 12 Conference Championship Game			1	gm	15	15			cc	Arlington	TX	tm:best_1:4	tm:best_2:4	std	majpool_c:inc:w1		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:4
+6004	Conference USA Championship Game			1	gm	15	15			cc			tm:best_1:6	tm:best_2:6	std	majpool_c:inc:w2		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:6
+6005	Mid-American Conference Championship Game			1	gm	15	15			cc	Detroit	MI	tm:best_2:15	tm:best_1:15	std	majpool_c:inc:w2		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:15
+6006	Mountain West Conference Championship Game			1	gm	15	15			cc			tm:best_1:13	tm:best_2:13	std	majpool_c:inc:w2		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:9
+6007	Pac-12 Conference Championship Game			1	gm	15	13			cc	Las Vegas	NV	tm:best_2:10	tm:best_1:10	std	majpool_c:inc:w2		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:10
+6008	Southeastern Conference Championship Game			1	gm	15	15			cc	Atlanta	GA	tm:best_2:17	tm:best_1:17	std	majpool_c:inc:w1		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:17
+6009	Sun Belt Conference Championship Game			1	gm	15	15			cc			tm:best_1:12	tm:best_2:12	std	majpool_c:inc:w2		cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:12
+7000	Southwestern Athletic Conference Championship Game			1	gm	15	15			cc			tm:div_win:33.0	tm:div_win:33.1	std			cv_w		h_confCh	v_bronze	rc5	misc	ed:conf_champ:33
+8000	Army-Navy Game			1	gm	16	15			an	Baltimore	MD	tm:teams:96	tm:teams:50	std			cv_w		h_confCh	v_bronze	rc2	misc	ed:bowls
+240	Central Intercollegiate Athletic Association	40	0	1	tb	1	0								std			none		none	none	none		
+241	Mountain East Conference	41	0	1	tb	1	0								std			none		none	none	none		
+242	Northeast-10 Conference	42	0	1	tb	1	0								std			none		none	none	none		
+243	Pennsylvania State Athletic Conference	43	0	1	tb	1	0								std			none		none	none	none		
+244	Conference Carolinas	44	0	1	tb	1	0								std			none		none	none	none		
+245	South Atlantic Conference	45	0	1	tb	1	0								std			none		none	none	none		
+246	Southern Intercollegiate Athletic Conference	46	0	1	tb	1	0								std			none		none	none	none		
+247	Gulf South Conference	47	0	1	tb	1	0								std			none		none	none	none		
+248	Great Lakes Intercollegiate Athletic Conference	48	0	1	tb	1	0								std			none		none	none	none		
+249	Great Lakes Valley Conference	49	0	1	tb	1	0								std			none		none	none	none		
+250	Great Midwest Athletic Conference	50	0	1	tb	1	0								std			none		none	none	none		
+251	Northern Sun Intercollegiate Conference	51	0	1	tb	1	0								std			none		none	none	none		
+252	Great American Conference	52	0	1	tb	1	0								std			none		none	none	none		
+253	Lone Star Conference	53	0	1	tb	1	0								std			none		none	none	none		
+254	Mid-America Intercollegiate Athletics Association	54	0	1	tb	1	0								std			none		none	none	none		
+255	Rocky Mountain Athletic Conference	55	0	1	tb	1	0								std			none		none	none	none		
+256	D2 Independents	56	0	1	tb	1	0								std			none		none	none	none		
+4101	NCAA Division II Super Region 1 Playoff			1	ch	17	16		d2_sr1						std	tier:3; num:8; tm:win:240,241,242,243; tm:excl_any:244,245,246,247,248,249,250,251,252,253,254,255,256; tm:rank_fill; sort:rank; rnd:5-8;		none		none	none	none	misc	ed:finals:3
+4102	NCAA Division II Super Region 2 Playoff			1	ch	17	16		d2_sr2						std	tier:3; num:8; tm:win:244,245,246; tm:excl_any:240,241,242,243,248,249,250,251,252,253,254,255,256; tm:rank_fill; sort:rank; rnd:5-8;		none		none	none	none	misc	ed:finals:3
+4103	NCAA Division II Super Region 3 Playoff			1	ch	17	16		d2_sr3						std	tier:3; num:8; tm:win:248,249,250,251; tm:excl_any:240,241,242,243,244,245,246,247,252,253,254,255,256; tm:rank_fill; sort:rank; rnd:5-8;		none		none	none	none	misc	ed:finals:3
+4104	NCAA Division II Super Region 4 Playoff			1	ch	17	16		d2_sr4						std	tier:3; num:8; tm:win:252,253,254,255; tm:excl_any:240,241,242,243,244,245,246,247,248,249,250,251; tm:rank_fill; sort:rank; rnd:5-8;		none		none	none	none	misc	ed:finals:3
+4100	NCAA Division II Football National Championship			1	ch	20	20		d2_final	f	McKinney	TX			std	tier:3; num:4; tm:c_win:4101,4102,4103,4104; sort:rank;		cv_wl		h_champ	v_gold	cc30	misc	ed:finals:3
+7100	CIAA Championship Game			1	gm	15	15			cc			tm:best_2:40	tm:best_1:40	std			cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:40
+7101	PSAC Championship Game			1	gm	15	15			cc			tm:best_2:43	tm:best_1:43	std			cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:43
+7102	SIAC Championship Game			1	gm	15	15			cc			tm:best_2:46	tm:best_1:46	std			cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:46
+7103	Conference Carolinas Championship Game			1	gm	15	15			cc			tm:best_2:44	tm:best_1:44	std			cv_w		h_confCh	v_silver	rc5	champ_games	ed:conf_champ:44

@@ -1,0 +1,53 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12437,41,1,2893,Belle Fourche,Belle Fourche,Broncs,11A,SDHSAA Black Hills (11A),Purple,White,#582C83,#FFFFFF,TRUE
+12438,41,1,2893,Custer,Custer,Wildcats,11A,SDHSAA Black Hills (11A),Purple,Gold,#582C83,#FFD700,TRUE
+12439,41,1,2894,Canton,Canton,C-Hawks,11A,SDHSAA Dakota 12 (11A),Blue,Gold,#003DA5,#FFD700,TRUE
+12440,41,1,2894,Dakota Valley,North Sioux City,Panthers,11A,SDHSAA Dakota 12 (11A),Purple,Black,#582C83,#000000,TRUE
+12441,41,1,2894,Dell Rapids,Dell Rapids,Quarriers,11A,SDHSAA Dakota 12 (11A),Orange,Black,#F56600,#000000,TRUE
+12442,41,1,2894,Lennox,Lennox,Orioles,11A,SDHSAA Dakota 12 (11A),Orange,Black,#F56600,#000000,TRUE
+12443,41,1,2894,Madison,Madison,Bulldogs,11A,SDHSAA Dakota 12 (11A),Maroon,White,#800000,#FFFFFF,TRUE
+12444,41,1,2894,Milbank,Milbank,Bulldogs,11A,SDHSAA Dakota 12 (11A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+12445,41,1,2894,Tri-Valley,Colton,Mustangs,11A,SDHSAA Dakota 12 (11A),Maroon,White,#800000,#FFFFFF,TRUE
+12446,41,1,2894,Vermillion,Vermillion,Tanagers,11A,SDHSAA Dakota 12 (11A),Red,White,#C8102E,#FFFFFF,TRUE
+12447,41,1,2894,West Central,Hartford,Trojans,11A,SDHSAA Dakota 12 (11A),Blue,White,#003DA5,#FFFFFF,TRUE
+12448,41,1,2895,Sioux Falls Christian,Sioux Falls,Chargers,11A,SDHSAA Eastern South Dakota (11A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+12449,41,2,2896,Aberdeen Central,Aberdeen,Golden Eagles,11AA,SDHSAA Eastern South Dakota (11AA),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12450,41,2,2896,Brookings,Brookings,Bobcats,11AA,SDHSAA Eastern South Dakota (11AA),Red,Black,#C8102E,#000000,TRUE
+12451,41,2,2896,Douglas,Box Elder,Patriots,11AA,SDHSAA Eastern South Dakota (11AA),Red,White,#C8102E,#FFFFFF,TRUE
+12452,41,2,2896,Huron,Huron,Tigers,11AA,SDHSAA Eastern South Dakota (11AA),Orange,Black,#F56600,#000000,TRUE
+12453,41,2,2896,Mitchell,Mitchell,Kernels,11AA,SDHSAA Eastern South Dakota (11AA),Gold,Black,#FFD700,#000000,TRUE
+12454,41,2,2896,Pierre T.F. Riggs,Pierre,Governors,11AA,SDHSAA Eastern South Dakota (11AA),Kelly Green,White,#00843D,#FFFFFF,TRUE
+12455,41,2,2896,Spearfish,Spearfish,Spartans,11AA,SDHSAA Eastern South Dakota (11AA),Maroon,White,#800000,#FFFFFF,TRUE
+12456,41,2,2896,Sturgis Brown,Sturgis,Scoopers,11AA,SDHSAA Eastern South Dakota (11AA),Red,Black,#C8102E,#000000,TRUE
+12457,41,2,2896,Tea,Tea,Titans,11AA,SDHSAA Eastern South Dakota (11AA),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12458,41,2,2896,Watertown,Watertown,Arrows,11AA,SDHSAA Eastern South Dakota (11AA),Purple,Gold,#582C83,#FFD700,TRUE
+12459,41,2,2896,Yankton,Yankton,Bucks/Gazelles,11AA,SDHSAA Eastern South Dakota (11AA),Red,Black,#C8102E,#000000,TRUE
+12460,41,3,2897,Brandon Valley,Brandon,Lynx,11AAA,SDHSAA Metro (11AAA),Red,Black,#C8102E,#000000,TRUE
+12461,41,3,2897,Harrisburg,Harrisburg,Tigers,11AAA,SDHSAA Metro (11AAA),Maroon,Gold,#800000,#FFD700,TRUE
+12462,41,3,2897,Jefferson,Sioux Falls,Cavaliers,11AAA,SDHSAA Metro (11AAA),Green,Gold,#00843D,#FFD700,TRUE
+12463,41,3,2897,Lincoln,Sioux Falls,Patriots,11AAA,SDHSAA Metro (11AAA),Scarlet,Columbia Blue,#CC0022,#9BCBEB,TRUE
+12464,41,3,2897,O'Gorman,Sioux Falls,Knights,11AAA,SDHSAA Metro (11AAA),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12465,41,3,2897,Rapid City Central,Rapid City,Cobblers,11AAA,SDHSAA Metro (11AAA),Red,White,#C8102E,#FFFFFF,TRUE
+12466,41,3,2897,Roosevelt,Sioux Falls,Rough Riders,11AAA,SDHSAA Metro (11AAA),Cardinal,Gold,#9D2235,#FFD700,TRUE
+12467,41,3,2897,Stevens,Rapid City,Raiders,11AAA,SDHSAA Metro (11AAA),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+12468,41,3,2897,Washington,Sioux Falls,Warriors,11AAA,SDHSAA Metro (11AAA),Orange,Black,#F56600,#000000,TRUE
+12469,41,4,2898,Beresford,Beresford,Watchdogs,11B,SDHSAA Big East (11B),Purple,White,#582C83,#FFFFFF,TRUE
+12470,41,4,2898,Elk Point-Jefferson,Elk Point,Huskies,11B,SDHSAA Big East (11B),Royal Blue,Black,#0033A0,#000000,TRUE
+12471,41,4,2898,Flandreau,Flandreau,Fliers,11B,SDHSAA Big East (11B),Purple,Gold,#582C83,#FFD700,TRUE
+12472,41,4,2898,McCook Central/Montrose,Salem,Cougars,11B,SDHSAA Big East (11B),Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+12473,41,4,2898,Parker/Marion,Parker,Pheasants,11B,SDHSAA Big East (11B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12474,41,4,2898,Sioux Valley,Volga,the Cossack,11B,SDHSAA Big East (11B),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12475,41,4,2899,Hot Springs,Hot Springs,Bison,11B,SDHSAA Black Hills (11B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12476,41,4,2899,Rapid City Christian,Rapid City,Comets,11B,SDHSAA Black Hills (11B),Midnight Blue,Vegas Gold,#191970,#C5B358,TRUE
+12477,41,4,2899,St. Thomas More,Rapid City,Cavaliers,11B,SDHSAA Black Hills (11B),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12478,41,4,2900,Clark/Willow Lake,Clark,Cyclones,11B,SDHSAA Northeast (11B),Green,Black,#00843D,#000000,TRUE
+12479,41,4,2900,Deuel,Clear Lake,Cardinals,11B,SDHSAA Northeast (11B),Red,Black,#C8102E,#000000,TRUE
+12480,41,4,2900,Groton,Groton,Tigers,11B,SDHSAA Northeast (11B),Gold,Black,#FFD700,#000000,TRUE
+12481,41,4,2900,Mobridge-Pollock,Mobridge,Tigers,11B,SDHSAA Northeast (11B),Orange,Black,#F56600,#000000,TRUE
+12482,41,4,2900,Roncalli,Aberdeen,Cavaliers,11B,SDHSAA Northeast (11B),Green,Gold,#00843D,#FFD700,TRUE
+12483,41,4,2901,Chamberlain,Chamberlain,Cubs,11B,SDHSAA Southeastern South Dakota (11B),Red,White,#C8102E,#FFFFFF,TRUE
+12484,41,4,2901,Miller/Highmore/Harrold,Miller,Rustlers,11B,SDHSAA Southeastern South Dakota (11B),Green,White,#00843D,#FFFFFF,TRUE
+12485,41,4,2901,Mt. Vernon/Plankinton,Mt. Vernon,Mustangs,11B,SDHSAA Southeastern South Dakota (11B),Royal Blue,Black,#0033A0,#000000,TRUE
+12486,41,4,2901,Wagner,Wagner,Red Raiders,11B,SDHSAA Southeastern South Dakota (11B),Red,White,#C8102E,#FFFFFF,TRUE
+12487,41,4,2901,Winner,Winner,Warriors,11B,SDHSAA Southeastern South Dakota (11B),Purple,Gold,#582C83,#FFD700,TRUE
+12488,41,4,2901,Woonsocket/Wessington Springs/Sanborn Central,Woonsocket,Blackhawks,11B,SDHSAA Southeastern South Dakota (11B),Red,White,#C8102E,#FFFFFF,TRUE

@@ -1,0 +1,1042 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+4022,5,1,710,Branham,San Jose,Bruins,Central Coast Section,CIF Blossom Valley - Mount Hamilton - North (Central Coast Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4023,5,1,710,Leigh,San Jose,Longhorns,Central Coast Section,CIF Blossom Valley - Mount Hamilton - North (Central Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4024,5,1,710,Leland,San Jose,Chargers,Central Coast Section,CIF Blossom Valley - Mount Hamilton - North (Central Coast Section),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+4025,5,1,710,Piedmont Hills,San Jose,Pirates,Central Coast Section,CIF Blossom Valley - Mount Hamilton - North (Central Coast Section),Maroon,White,#800000,#FFFFFF,TRUE
+4026,5,1,710,Pioneer,San Jose,Mustangs,Central Coast Section,CIF Blossom Valley - Mount Hamilton - North (Central Coast Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4027,5,1,710,Santa Teresa,San Jose,Saints,Central Coast Section,CIF Blossom Valley - Mount Hamilton - North (Central Coast Section),Blue,Orange,#003DA5,#F56600,TRUE
+4028,5,1,711,Ann Sobrato,Morgan Hill,Bulldogs,Central Coast Section,CIF Blossom Valley - Mount Hamilton - South (Central Coast Section),Maroon,Black,#800000,#000000,TRUE
+4029,5,1,711,Christopher,Gilroy,Cougars,Central Coast Section,CIF Blossom Valley - Mount Hamilton - South (Central Coast Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4030,5,1,711,Lincoln,San Jose,Lions,Central Coast Section,CIF Blossom Valley - Mount Hamilton - South (Central Coast Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4031,5,1,711,Live Oak,Morgan Hill,Acorns,Central Coast Section,CIF Blossom Valley - Mount Hamilton - South (Central Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4032,5,1,711,Silver Creek,San Jose,Raiders,Central Coast Section,CIF Blossom Valley - Mount Hamilton - South (Central Coast Section),Orange,Black,#F56600,#000000,TRUE
+4033,5,1,711,Willow Glen,San Jose,Rams,Central Coast Section,CIF Blossom Valley - Mount Hamilton - South (Central Coast Section),Red,Gold,#C8102E,#FFD700,TRUE
+4034,5,1,712,Del Mar,San Jose,Dons,Central Coast Section,CIF Blossom Valley - Santa Teresa (Central Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4035,5,1,712,Gilroy,Gilroy,Mustangs,Central Coast Section,CIF Blossom Valley - Santa Teresa (Central Coast Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4036,5,1,712,Gunderson,San Jose,Grizzlies,Central Coast Section,CIF Blossom Valley - Santa Teresa (Central Coast Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4037,5,1,712,Oak Grove,San Jose,Eagles,Central Coast Section,CIF Blossom Valley - Santa Teresa (Central Coast Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4038,5,1,712,Overfelt,San Jose,Overfelt Royals,Central Coast Section,CIF Blossom Valley - Santa Teresa (Central Coast Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4039,5,1,712,San Jose,San Jose,Bulldogs,Central Coast Section,CIF Blossom Valley - Santa Teresa (Central Coast Section),Crimson,Silver,#9E1B32,#C0C0C0,TRUE
+4040,5,1,712,Westmont,Campbell,Warriors,Central Coast Section,CIF Blossom Valley - Santa Teresa (Central Coast Section),Red,Black,#C8102E,#000000,TRUE
+4041,5,1,713,Evergreen Valley,San Jose,Cougars,Central Coast Section,CIF Blossom Valley - West Valley (Central Coast Section),Teal,Black,#008C95,#000000,TRUE
+4042,5,1,713,Hill,San Jose,Falcons,Central Coast Section,CIF Blossom Valley - West Valley (Central Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4043,5,1,713,Independence,San Jose,76ers,Central Coast Section,CIF Blossom Valley - West Valley (Central Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4044,5,1,713,James Lick,San Jose,Comets,Central Coast Section,CIF Blossom Valley - West Valley (Central Coast Section),Green,White,#00843D,#FFFFFF,TRUE
+4045,5,1,713,Mt. Pleasant,San Jose,Cardinals,Central Coast Section,CIF Blossom Valley - West Valley (Central Coast Section),Red,Black,#C8102E,#000000,TRUE
+4046,5,1,713,Prospect,Saratoga,Panthers,Central Coast Section,CIF Blossom Valley - West Valley (Central Coast Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4047,5,1,713,Yerba Buena,San Jose,Warriors,Central Coast Section,CIF Blossom Valley - West Valley (Central Coast Section),Green,Black,#00843D,#000000,TRUE
+4048,5,1,714,Lynbrook,San Jose,Vikings,Central Coast Section,CIF Freelance (Central Coast Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4049,5,1,715,Alisal,Salinas,Trojans,Central Coast Section,CIF Pacific Coast - Gabilan (Central Coast Section),Forest Green,White,#006341,#FFFFFF,TRUE
+4050,5,1,715,Carmel,Carmel,Padres,Central Coast Section,CIF Pacific Coast - Gabilan (Central Coast Section),Red,Gray,#C8102E,#808080,TRUE
+4051,5,1,715,Hollister,Hollister,Haybalers,Central Coast Section,CIF Pacific Coast - Gabilan (Central Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4052,5,1,715,Monterey,Monterey,Toreadors,Central Coast Section,CIF Pacific Coast - Gabilan (Central Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4053,5,1,715,North Salinas,Salinas,Vikings,Central Coast Section,CIF Pacific Coast - Gabilan (Central Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4054,5,1,715,Palma,Salinas,Chieftains,Central Coast Section,CIF Pacific Coast - Gabilan (Central Coast Section),Crimson,Old Gold,#9E1B32,#CFB53B,TRUE
+4055,5,1,715,Salinas,Salinas,Cowboys,Central Coast Section,CIF Pacific Coast - Gabilan (Central Coast Section),Purple,Yellow,#582C83,#FFCD00,TRUE
+4056,5,1,715,Soquel,Soquel,Knights,Central Coast Section,CIF Pacific Coast - Gabilan (Central Coast Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4057,5,1,716,Aptos,Aptos,Mariners,Central Coast Section,CIF Pacific Coast - Mission North (Central Coast Section),Midnight Blue,White,#191970,#FFFFFF,TRUE
+4058,5,1,716,Monte Vista Christian,Watsonville,Mustangs,Central Coast Section,CIF Pacific Coast - Mission North (Central Coast Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4059,5,1,716,San Lorenzo Valley,Felton,Cougars,Central Coast Section,CIF Pacific Coast - Mission North (Central Coast Section),Red,Black,#C8102E,#000000,TRUE
+4060,5,1,716,Scotts Valley,Scotts Valley,Falcons,Central Coast Section,CIF Pacific Coast - Mission North (Central Coast Section),Maroon,Gold,#800000,#FFD700,TRUE
+4061,5,1,716,St. Francis,Watsonville,Sharks,Central Coast Section,CIF Pacific Coast - Mission North (Central Coast Section),Maroon,Gray,#800000,#808080,TRUE
+4062,5,1,716,Watsonville,Watsonville,Wildcatz,Central Coast Section,CIF Pacific Coast - Mission North (Central Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4063,5,1,717,Everett Alvarez,Salinas,Eagles,Central Coast Section,CIF Pacific Coast - Mission South (Central Coast Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4064,5,1,717,King City,King City,Mustangs,Central Coast Section,CIF Pacific Coast - Mission South (Central Coast Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4065,5,1,717,North Monterey County,Castroville,Condors,Central Coast Section,CIF Pacific Coast - Mission South (Central Coast Section),Black,Silver,#000000,#C0C0C0,TRUE
+4066,5,1,717,Pacific Grove,Pacific Grove,Breakers,Central Coast Section,CIF Pacific Coast - Mission South (Central Coast Section),Red,Vegas Gold,#C8102E,#C5B358,TRUE
+4067,5,1,717,Soledad,Soledad,Aztecs,Central Coast Section,CIF Pacific Coast - Mission South (Central Coast Section),Purple,Gold,#582C83,#FFD700,TRUE
+4068,5,1,717,Stevenson,Pebble Beach,Pirates,Central Coast Section,CIF Pacific Coast - Mission South (Central Coast Section),Dark Green,White,#006341,#FFFFFF,TRUE
+4069,5,1,718,Gonzales,Gonzales,Spartans,Central Coast Section,CIF Pacific Coast - Santa Lucia (Central Coast Section),Orange,Black,#F56600,#000000,TRUE
+4070,5,1,718,Greenfield,Greenfield,Bruins,Central Coast Section,CIF Pacific Coast - Santa Lucia (Central Coast Section),Green,Black,#00843D,#000000,TRUE
+4071,5,1,718,Harbor,Santa Cruz,Pirates,Central Coast Section,CIF Pacific Coast - Santa Lucia (Central Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4072,5,1,718,Marina,Marina,Mariners,Central Coast Section,CIF Pacific Coast - Santa Lucia (Central Coast Section),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+4073,5,1,718,Pajaro Valley,Watsonville,Grizzlies,Central Coast Section,CIF Pacific Coast - Santa Lucia (Central Coast Section),Green,Black,#00843D,#000000,TRUE
+4074,5,1,718,Rancho San Juan,Salinas,Trailblazers,Central Coast Section,CIF Pacific Coast - Santa Lucia (Central Coast Section),Maroon,Orange,#800000,#F56600,TRUE
+4075,5,1,718,Santa Cruz,Santa Cruz,Cardinals,Central Coast Section,CIF Pacific Coast - Santa Lucia (Central Coast Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4076,5,1,718,Seaside,Seaside,Spartans,Central Coast Section,CIF Pacific Coast - Santa Lucia (Central Coast Section),Red,Black,#C8102E,#000000,TRUE
+4077,5,1,719,King's Academy,Sunnyvale,Knights,Central Coast Section,CIF Peninsula - Bay (Central Coast Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4078,5,1,719,Los Gatos,Los Gatos,Wildcats,Central Coast Section,CIF Peninsula - Bay (Central Coast Section),Orange,Black,#F56600,#000000,TRUE
+4079,5,1,719,Menlo School,Atherton,Knights,Central Coast Section,CIF Peninsula - Bay (Central Coast Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4080,5,1,719,Menlo-Atherton,Atherton,M-A BEARS,Central Coast Section,CIF Peninsula - Bay (Central Coast Section),Maroon,Gold,#800000,#FFD700,TRUE
+4081,5,1,719,Sacred Heart Prep,Atherton,Gators,Central Coast Section,CIF Peninsula - Bay (Central Coast Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4082,5,1,719,Wilcox,Santa Clara,Chargers,Central Coast Section,CIF Peninsula - Bay (Central Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4083,5,1,720,Burlingame,Burlingame,Panthers,Central Coast Section,CIF Peninsula - De Anza (Central Coast Section),Scarlet,White,#CC0022,#FFFFFF,TRUE
+4084,5,1,720,Half Moon Bay,Half Moon Bay,Cougars,Central Coast Section,CIF Peninsula - De Anza (Central Coast Section),Orange,White,#F56600,#FFFFFF,TRUE
+4085,5,1,720,Mountain View,Mountain View,Spartans,Central Coast Section,CIF Peninsula - De Anza (Central Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4086,5,1,720,Palo Alto,Palo Alto,Vikings,Central Coast Section,CIF Peninsula - De Anza (Central Coast Section),Dark Green,White,#006341,#FFFFFF,TRUE
+4087,5,1,720,San Mateo,San Mateo,Bearcats,Central Coast Section,CIF Peninsula - De Anza (Central Coast Section),Orange,Black,#F56600,#000000,TRUE
+4088,5,1,720,Woodside,Woodside,Wildcats,Central Coast Section,CIF Peninsula - De Anza (Central Coast Section),Orange,Black,#F56600,#000000,TRUE
+4089,5,1,721,Fremont,Sunnyvale,Firebirds,Central Coast Section,CIF Peninsula - El Camino (Central Coast Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4090,5,1,721,Jefferson,Daly City,Grizzlies,Central Coast Section,CIF Peninsula - El Camino (Central Coast Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4091,5,1,721,Los Altos,Los Altos,Eagles,Central Coast Section,CIF Peninsula - El Camino (Central Coast Section),Royal Blue,Gray,#0033A0,#808080,TRUE
+4092,5,1,721,Santa Clara,Santa Clara,Bruins,Central Coast Section,CIF Peninsula - El Camino (Central Coast Section),Blue,Yellow,#003DA5,#FFCD00,TRUE
+4093,5,1,721,South San Francisco,South San Francisco,Warriors,Central Coast Section,CIF Peninsula - El Camino (Central Coast Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4094,5,1,721,Terra Nova,Pacifica,Tigers,Central Coast Section,CIF Peninsula - El Camino (Central Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4095,5,1,722,Cupertino,Cupertino,Pioneers,Central Coast Section,CIF Peninsula - Lake (Central Coast Section),Cardinal,Gray,#9D2235,#808080,TRUE
+4096,5,1,722,El Camino,South San Francisco,Colts,Central Coast Section,CIF Peninsula - Lake (Central Coast Section),Red,Gray,#C8102E,#808080,TRUE
+4097,5,1,722,Gunn,Palo Alto,Titans,Central Coast Section,CIF Peninsula - Lake (Central Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4098,5,1,722,Homestead,Cupertino,Mustangs,Central Coast Section,CIF Peninsula - Lake (Central Coast Section),Green,White,#00843D,#FFFFFF,TRUE
+4099,5,1,722,MacDonald,San Jose,Condor,Central Coast Section,CIF Peninsula - Lake (Central Coast Section),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+4100,5,1,722,Mills,Millbrae,Vikings,Central Coast Section,CIF Peninsula - Lake (Central Coast Section),Red,Yellow,#C8102E,#FFCD00,TRUE
+4101,5,1,722,Saratoga,Saratoga,Falcons,Central Coast Section,CIF Peninsula - Lake (Central Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4102,5,1,723,Aragon,San Mateo,Dons,Central Coast Section,CIF Peninsula - Ocean (Central Coast Section),Scarlet,Black,#CC0022,#000000,TRUE
+4103,5,1,723,Capuchino,San Bruno,Mustangs,Central Coast Section,CIF Peninsula - Ocean (Central Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4104,5,1,723,Carlmont,Belmont,Scots,Central Coast Section,CIF Peninsula - Ocean (Central Coast Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4105,5,1,723,Hillsdale,San Mateo,Knights,Central Coast Section,CIF Peninsula - Ocean (Central Coast Section),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+4106,5,1,723,Milpitas,Milpitas,Trojans,Central Coast Section,CIF Peninsula - Ocean (Central Coast Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4107,5,1,723,Sequoia,Redwood City,Ravens,Central Coast Section,CIF Peninsula - Ocean (Central Coast Section),Purple,White,#582C83,#FFFFFF,TRUE
+4108,5,1,724,Archbishop Mitty,San Jose,Monarchs,Central Coast Section,CIF West Catholic (Central Coast Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4109,5,1,724,Archbishop Riordan,San Francisco,Crusaders,Central Coast Section,CIF West Catholic (Central Coast Section),Purple,Gold,#582C83,#FFD700,TRUE
+4110,5,1,724,Bellarmine College Prep,San Jose,Bells,Central Coast Section,CIF West Catholic (Central Coast Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4111,5,1,724,Junipero Serra,San Mateo,Padres,Central Coast Section,CIF West Catholic (Central Coast Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4112,5,1,724,Sacred Heart Cathedral Preparatory,San Francisco,Fighting Irish,Central Coast Section,CIF West Catholic (Central Coast Section),Dark Green,White,#006341,#FFFFFF,TRUE
+4113,5,1,724,Saint Francis,Mountain View,Lancers,Central Coast Section,CIF West Catholic (Central Coast Section),Brown,White,#5C4033,#FFFFFF,TRUE
+4114,5,1,724,St. Ignatius College Preparatory,San Francisco,Wildcats,Central Coast Section,CIF West Catholic (Central Coast Section),Red,Blue,#C8102E,#003DA5,TRUE
+4115,5,1,724,Valley Christian,San Jose,Warriors,Central Coast Section,CIF West Catholic (Central Coast Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4116,5,2,725,Bullard,Fresno,Knights,Central Section,CIF County/Metro (Central Section),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+4117,5,2,725,Edison,Fresno,Tigers,Central Section,CIF County/Metro (Central Section),Gold,Black,#FFD700,#000000,TRUE
+4118,5,2,725,Madera,Madera,Coyotes,Central Section,CIF County/Metro (Central Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4119,5,2,725,San Joaquin Memorial,Fresno,Panthers,Central Section,CIF County/Metro (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4120,5,2,725,Sanger,Sanger,Apaches,Central Section,CIF County/Metro (Central Section),Navy Blue,Sapphire,#002D62,#0F52BA,TRUE
+4121,5,2,725,Sunnyside,Fresno,Wildcats,Central Section,CIF County/Metro (Central Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4122,5,2,726,Farmersville,Farmersville,Aztecs,Central Section,CIF East Sequoia - Redwood (Central Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4123,5,2,726,Orange Cove,Orange Cove,Titans,Central Section,CIF East Sequoia - Redwood (Central Section),Teal,Black,#008C95,#000000,TRUE
+4124,5,2,726,Orosi,Orosi,Cardinals,Central Section,CIF East Sequoia - Redwood (Central Section),Cardinal,Black,#9D2235,#000000,TRUE
+4125,5,2,726,Parlier,Parlier,Panthers,Central Section,CIF East Sequoia - Redwood (Central Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4126,5,2,726,Riverdale,Riverdale,Cowboys,Central Section,CIF East Sequoia - Redwood (Central Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4127,5,2,727,Corcoran,Corcoran,Panthers,Central Section,CIF East Sequoia - Sequoia (Central Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4128,5,2,727,Granite Hills,Porterville,Grizzlies,Central Section,CIF East Sequoia - Sequoia (Central Section),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+4129,5,2,727,Lindsay,Lindsay,Cardinals,Central Section,CIF East Sequoia - Sequoia (Central Section),Red,Forest Green,#C8102E,#006341,TRUE
+4130,5,2,727,Strathmore,Strathmore,Spartans,Central Section,CIF East Sequoia - Sequoia (Central Section),Red,Blue,#C8102E,#003DA5,TRUE
+4131,5,2,727,Woodlake,Woodlake,Tigers,Central Section,CIF East Sequoia - Sequoia (Central Section),Orange,Black,#F56600,#000000,TRUE
+4132,5,2,728,Central Valley Christian,Visalia,Cavaliers,Central Section,CIF East Yosemite (Central Section),Dark Blue,Light Blue,#002D62,#ADD8E6,TRUE
+4133,5,2,728,Golden West,Visalia,Trailblazers,Central Section,CIF East Yosemite (Central Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4134,5,2,728,Hanford,Hanford,Bullpups,Central Section,CIF East Yosemite (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4135,5,2,728,Redwood,Visalia,Rangers,Central Section,CIF East Yosemite (Central Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4136,5,2,728,Tulare Union,Tulare,Tribe,Central Section,CIF East Yosemite (Central Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4137,5,2,728,Tulare Western,Tulare,Mustangs,Central Section,CIF East Yosemite (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4138,5,2,729,Bishop Union,Bishop,Broncos,Central Section,CIF High Desert (Central Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4139,5,2,729,Boron,Boron,Bobcats,Central Section,CIF High Desert (Central Section),Gold,Black,#FFD700,#000000,TRUE
+4140,5,2,729,California City,California City,Ravens,Central Section,CIF High Desert (Central Section),Blue,Black,#003DA5,#000000,TRUE
+4141,5,2,729,Rosamond,Rosamond,Roadrunners,Central Section,CIF High Desert (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4142,5,2,730,Arroyo Grande,Arroyo Grande,Eagles,Central Section,CIF Mountain (Central Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4143,5,2,730,Mission College Prep,San Luis Obispo,Royals,Central Section,CIF Mountain (Central Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4144,5,2,730,Righetti,Santa Maria,Warriors,Central Section,CIF Mountain (Central Section),Purple,Gold,#582C83,#FFD700,TRUE
+4145,5,2,730,San Luis Obispo,San Luis Obispo,Tigers,Central Section,CIF Mountain (Central Section),Gold,Black,#FFD700,#000000,TRUE
+4146,5,2,730,St. Joseph,Santa Maria,Knights,Central Section,CIF Mountain (Central Section),Green,Black,#00843D,#000000,TRUE
+4147,5,2,731,Hoover,Fresno,Patriots,Central Section,CIF North Yosemite (Central Section),Green,White,#00843D,#FFFFFF,TRUE
+4148,5,2,731,Justin Garza,Fresno,Guardians,Central Section,CIF North Yosemite (Central Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4149,5,2,731,McLane,Fresno,Highlanders,Central Section,CIF North Yosemite (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4150,5,2,731,Roosevelt,Fresno,Rough Riders,Central Section,CIF North Yosemite (Central Section),Kelly Green,Gold,#00843D,#FFD700,TRUE
+4151,5,2,731,Torres,Madera,Toros,Central Section,CIF North Yosemite (Central Section),Red,Black,#C8102E,#000000,TRUE
+4152,5,2,732,Chowchilla,Chowchilla,Tribe,Central Section,CIF Northwest Sequoia (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4153,5,2,732,Liberty,Madera,Hawks,Central Section,CIF Northwest Sequoia (Central Section),Green,Vegas Gold,#00843D,#C5B358,TRUE
+4154,5,2,733,Cabrillo,Lompoc,Conquistadores,Central Section,CIF Ocean (Central Section),Gold,Black,#FFD700,#000000,TRUE
+4155,5,2,733,Morro Bay,Morro Bay,Pirates,Central Section,CIF Ocean (Central Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4156,5,2,733,Pioneer Valley,Santa Maria,Panthers,Central Section,CIF Ocean (Central Section),Teal,Black,#008C95,#000000,TRUE
+4157,5,2,733,Santa Maria,Santa Maria,Saints,Central Section,CIF Ocean (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4158,5,2,733,Santa Ynez,Santa Ynez,Pirates,Central Section,CIF Ocean (Central Section),Orange,Black,#F56600,#000000,TRUE
+4159,5,2,734,Chavez,Delano,Titans,Central Section,CIF South Sequoia (Central Section),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+4160,5,2,734,Delano,Delano,Tigers,Central Section,CIF South Sequoia (Central Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4161,5,2,734,Kennedy,Delano,Thunderbirds,Central Section,CIF South Sequoia (Central Section),Teal,Black,#008C95,#000000,TRUE
+4162,5,2,734,Shafter,Shafter,Generals,Central Section,CIF South Sequoia (Central Section),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+4163,5,2,734,Taft,Taft,Wildcats,Central Section,CIF South Sequoia (Central Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4164,5,2,734,Wasco,Wasco,Tigers,Central Section,CIF South Sequoia (Central Section),Orange,Black,#F56600,#000000,TRUE
+4165,5,2,735,Arvin,Arvin,Bears,Central Section,CIF South Yosemite - Horizon (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4166,5,2,735,Del Oro,Bakersfield,Suns,Central Section,CIF South Yosemite - Horizon (Central Section),Brown,Vegas Gold,#5C4033,#C5B358,TRUE
+4167,5,2,735,Kern Valley,Lake Isabella,Broncs,Central Section,CIF South Yosemite - Horizon (Central Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4168,5,2,735,McFarland,McFarland,Cougars,Central Section,CIF South Yosemite - Horizon (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4169,5,2,735,Mira Monte,Bakersfield,Lions,Central Section,CIF South Yosemite - Horizon (Central Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4170,5,2,735,West,Bakersfield,Vikings,Central Section,CIF South Yosemite - Horizon (Central Section),Green,Gold,#00843D,#FFD700,TRUE
+4171,5,2,736,East Bakersfield,Bakersfield,Blades,Central Section,CIF South Yosemite - Mountain (Central Section),Scarlet,Blue,#CC0022,#003DA5,TRUE
+4172,5,2,736,Foothill,Bakersfield,Trojans,Central Section,CIF South Yosemite - Mountain (Central Section),Gold,Black,#FFD700,#000000,TRUE
+4173,5,2,736,Golden Valley,Bakersfield,Bulldogs,Central Section,CIF South Yosemite - Mountain (Central Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4174,5,2,736,North,Bakersfield,Stars,Central Section,CIF South Yosemite - Mountain (Central Section),Red,Gray,#C8102E,#808080,TRUE
+4175,5,2,736,South,Bakersfield,Spartans,Central Section,CIF South Yosemite - Mountain (Central Section),Carolina Blue,Gray,#7BAFD4,#808080,TRUE
+4176,5,2,737,Bakersfield,Bakersfield,Drillers,Central Section,CIF Southwest Yosemite - River (Central Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4177,5,2,737,Centennial,Bakersfield,Golden Hawks,Central Section,CIF Southwest Yosemite - River (Central Section),Red,Gold,#C8102E,#FFD700,TRUE
+4178,5,2,737,Frontier,Bakersfield,Titans,Central Section,CIF Southwest Yosemite - River (Central Section),Blue,Black,#003DA5,#000000,TRUE
+4179,5,2,737,Garces Memorial,Bakersfield,Rams,Central Section,CIF Southwest Yosemite - River (Central Section),Hunter Green,White,#154734,#FFFFFF,TRUE
+4180,5,2,737,Liberty,Bakersfield,Patriots,Central Section,CIF Southwest Yosemite - River (Central Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4181,5,2,737,Stockdale,Bakersfield,Mustangs,Central Section,CIF Southwest Yosemite - River (Central Section),Black,Silver,#000000,#C0C0C0,TRUE
+4182,5,2,738,Bakersfield Christian,Bakersfield,Eagles,Central Section,CIF Southwest Yosemite - Valley (Central Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4183,5,2,738,Highland,Bakersfield,Scots,Central Section,CIF Southwest Yosemite - Valley (Central Section),Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+4184,5,2,738,Independence,Bakersfield,Falcons,Central Section,CIF Southwest Yosemite - Valley (Central Section),Maroon,Silver,#800000,#C0C0C0,TRUE
+4185,5,2,738,Ridgeview,Bakersfield,Wolf Pack,Central Section,CIF Southwest Yosemite - Valley (Central Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4186,5,2,738,Tehachapi,Tehachapi,Warriors,Central Section,CIF Southwest Yosemite - Valley (Central Section),Green,Black,#00843D,#000000,TRUE
+4187,5,2,739,Atascadero,Atascadero,Greyhounds,Central Section,CIF Sunset (Central Section),Orange,Gray,#F56600,#808080,TRUE
+4188,5,2,739,Lompoc,Lompoc,Braves,Central Section,CIF Sunset (Central Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4189,5,2,739,Nipomo,Nipomo,Titans,Central Section,CIF Sunset (Central Section),Cardinal,Black,#9D2235,#000000,TRUE
+4190,5,2,739,Paso Robles,Paso Robles,Bearcats,Central Section,CIF Sunset (Central Section),Crimson,White,#9E1B32,#FFFFFF,TRUE
+4191,5,2,739,Templeton,Templeton,Eagles,Central Section,CIF Sunset (Central Section),Green,Silver,#00843D,#C0C0C0,TRUE
+4192,5,2,740,Dinuba,Dinuba,Emperors,Central Section,CIF Tri-County - Kings Canyon (Central Section),Green,White,#00843D,#FFFFFF,TRUE
+4193,5,2,740,Exeter,Exeter,Monarchs,Central Section,CIF Tri-County - Kings Canyon (Central Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4194,5,2,740,Immanuel,Reedley,Eagles,Central Section,CIF Tri-County - Kings Canyon (Central Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4195,5,2,740,Kerman,Kerman,Lions,Central Section,CIF Tri-County - Kings Canyon (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4196,5,2,740,Kingsburg,Kingsburg,Vikings,Central Section,CIF Tri-County - Kings Canyon (Central Section),Green,Gold,#00843D,#FFD700,TRUE
+4197,5,2,740,Washington Union,Fresno,Panthers,Central Section,CIF Tri-County - Kings Canyon (Central Section),Purple,White,#582C83,#FFFFFF,TRUE
+4198,5,2,741,Caruthers,Caruthers,Blue Raiders,Central Section,CIF Tri-County - Sequoia (Central Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4199,5,2,741,Fowler,Fowler,Redcats,Central Section,CIF Tri-County - Sequoia (Central Section),Red,White,#C8102E,#FFFFFF,TRUE
+4200,5,2,741,Hanford West,Hanford,Huskies,Central Section,CIF Tri-County - Sequoia (Central Section),Blue,Black,#003DA5,#000000,TRUE
+4201,5,2,741,Reedley,Reedley,Pirates,Central Section,CIF Tri-County - Sequoia (Central Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4202,5,2,741,Selma,Selma,Bears,Central Section,CIF Tri-County - Sequoia (Central Section),Orange,Black,#F56600,#000000,TRUE
+4203,5,2,741,Sierra Pacific,Hanford,Golden Bears,Central Section,CIF Tri-County - Sequoia (Central Section),Green,Gold,#00843D,#FFD700,TRUE
+4204,5,2,742,Buchanan,Clovis,Bears,Central Section,CIF Tri-River (Central Section),Red,Blue,#C8102E,#003DA5,TRUE
+4205,5,2,742,Central East,Fresno,Bengals,Central Section,CIF Tri-River (Central Section),Orange,Black,#F56600,#000000,TRUE
+4206,5,2,742,Clovis,Clovis,Cougars,Central Section,CIF Tri-River (Central Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4207,5,2,742,Clovis East,Clovis,Timberwolves,Central Section,CIF Tri-River (Central Section),Blue,Green,#003DA5,#00843D,TRUE
+4208,5,2,742,Clovis North,Fresno,Broncos,Central Section,CIF Tri-River (Central Section),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+4209,5,2,742,Clovis West,Fresno,Golden Eagles,Central Section,CIF Tri-River (Central Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4210,5,2,743,Central,Fresno,Grizzlies,Central Section,CIF Valley Athletic (Central Section),Orange,Gray,#F56600,#808080,TRUE
+4211,5,2,743,Fresno,Fresno,Warriors,Central Section,CIF Valley Athletic (Central Section),Purple,Gold,#582C83,#FFD700,TRUE
+4212,5,2,743,Madera South,Madera,Stallions,Central Section,CIF Valley Athletic (Central Section),Purple,Black,#582C83,#000000,TRUE
+4213,5,2,743,Sanger West,Fresno,Hornets,Central Section,CIF Valley Athletic (Central Section),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+4214,5,2,744,Avenal,Avenal,Buccaneers,Central Section,CIF West Sierra (Central Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4215,5,2,744,Coalinga,Coalinga,Horned Toads,Central Section,CIF West Sierra (Central Section),Orange,Black,#F56600,#000000,TRUE
+4216,5,2,744,Dos Palos,Dos Palos,Broncos,Central Section,CIF West Sierra (Central Section),Gold,Royal Blue,#FFD700,#0033A0,TRUE
+4217,5,2,744,Firebaugh,Firebaugh,Eagles,Central Section,CIF West Sierra (Central Section),Red,Blue,#C8102E,#003DA5,TRUE
+4218,5,2,744,Fresno Christian,Fresno,Eagles,Central Section,CIF West Sierra (Central Section),Maroon,White,#800000,#FFFFFF,TRUE
+4219,5,2,744,Mendota,Mendota,Aztecs,Central Section,CIF West Sierra (Central Section),Turquoise,Black,#30D5C8,#000000,TRUE
+4220,5,2,744,Minarets,O'Neals,Mustangs,Central Section,CIF West Sierra (Central Section),Purple,Gold,#582C83,#FFD700,TRUE
+4221,5,2,744,Sierra,Tollhouse,Chieftains,Central Section,CIF West Sierra (Central Section),Maroon,Gold,#800000,#FFD700,TRUE
+4222,5,2,744,Tranquillity,Tranquillity,Tigers,Central Section,CIF West Sierra (Central Section),Blue,Yellow,#003DA5,#FFCD00,TRUE
+4223,5,2,744,Yosemite,Oakhurst,Badgers,Central Section,CIF West Sierra (Central Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4224,5,2,745,El Diamante,Visalia,Miners,Central Section,CIF West Yosemite (Central Section),Green,Blue,#00843D,#003DA5,TRUE
+4225,5,2,745,Lemoore,Lemoore,Tigers,Central Section,CIF West Yosemite (Central Section),Purple,Yellow,#582C83,#FFCD00,TRUE
+4226,5,2,745,Mission Oak,Tulare,Hawks,Central Section,CIF West Yosemite (Central Section),Purple,Black,#582C83,#000000,TRUE
+4227,5,2,745,Monache,Porterville,Marauders,Central Section,CIF West Yosemite (Central Section),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+4228,5,2,745,Mt. Whitney,Visalia,Pioneers,Central Section,CIF West Yosemite (Central Section),Maroon,White,#800000,#FFFFFF,TRUE
+4229,5,2,745,Porterville,Porterville,Panthers,Central Section,CIF West Yosemite (Central Section),Orange,Green,#F56600,#00843D,TRUE
+4230,5,3,746,Bernstein,Hollywood,Dragons,Los Angeles City Section,CIF Central (Los Angeles City Section),Royal Blue,Black,#0033A0,#000000,TRUE
+4231,5,3,746,Contreras,Los Angeles,Cobras,Los Angeles City Section,CIF Central (Los Angeles City Section),Teal,Black,#008C95,#000000,TRUE
+4232,5,3,746,Hollywood,Los Angeles,Sheiks,Los Angeles City Section,CIF Central (Los Angeles City Section),Red,White,#C8102E,#FFFFFF,TRUE
+4233,5,3,746,Maywood CES,Maywood,Wolfpack,Los Angeles City Section,CIF Central (Los Angeles City Section),Midnight Blue,Green,#191970,#00843D,TRUE
+4234,5,3,746,Mendez,Los Angeles,Jaguars,Los Angeles City Section,CIF Central (Los Angeles City Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4235,5,3,746,Roybal,Los Angeles,Titans,Los Angeles City Section,CIF Central (Los Angeles City Section),Cranberry,Black,#9E1B34,#000000,TRUE
+4236,5,3,747,Crenshaw,Los Angeles,Cougars,Los Angeles City Section,CIF Coliseum (Los Angeles City Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4237,5,3,747,Dorsey,Los Angeles,Dons,Los Angeles City Section,CIF Coliseum (Los Angeles City Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4238,5,3,747,George Washington Prep,Los Angeles,Generals,Los Angeles City Section,CIF Coliseum (Los Angeles City Section),Red,Blue,#C8102E,#003DA5,TRUE
+4239,5,3,747,King/Drew,Los Angeles,Golden Eagles,Los Angeles City Section,CIF Coliseum (Los Angeles City Section),Gold,Black,#FFD700,#000000,TRUE
+4240,5,3,747,Marquez,Huntington Park,Gladiators,Los Angeles City Section,CIF Coliseum (Los Angeles City Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4241,5,3,748,Arleta,Arleta,Mustangs,Los Angeles City Section,CIF East Valley (Los Angeles City Section),Red,Black,#C8102E,#000000,TRUE
+4242,5,3,748,Arroyo,San Fernando,Eagles,Los Angeles City Section,CIF East Valley (Los Angeles City Section),Purple,Black,#582C83,#000000,TRUE
+4243,5,3,748,Grant,Van Nuys,Lancers,Los Angeles City Section,CIF East Valley (Los Angeles City Section),Orange,Brown,#F56600,#5C4033,TRUE
+4244,5,3,748,Monroe,North Hills,Vikings,Los Angeles City Section,CIF East Valley (Los Angeles City Section),Red,Blue,#C8102E,#003DA5,TRUE
+4245,5,3,748,North Hollywood,North Hollywood,Huskies,Los Angeles City Section,CIF East Valley (Los Angeles City Section),Blue,Gray,#003DA5,#808080,TRUE
+4246,5,3,748,Poly,Sun Valley,Parrots,Los Angeles City Section,CIF East Valley (Los Angeles City Section),Blue,Yellow,#003DA5,#FFCD00,TRUE
+4247,5,3,748,Verdugo Hills,Tujunga,Dons,Los Angeles City Section,CIF East Valley (Los Angeles City Section),Red,Black,#C8102E,#000000,TRUE
+4248,5,3,749,Bell,Bell,Eagles,Los Angeles City Section,CIF Eastern (Los Angeles City Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4249,5,3,749,Garfield,Los Angeles,Bulldogs,Los Angeles City Section,CIF Eastern (Los Angeles City Section),Midnight Blue,Crimson,#191970,#9E1B32,TRUE
+4250,5,3,749,Huntington Park,Huntington Park,Spartans,Los Angeles City Section,CIF Eastern (Los Angeles City Section),Orange,Gray,#F56600,#808080,TRUE
+4251,5,3,749,Legacy,South Gate,Tigers,Los Angeles City Section,CIF Eastern (Los Angeles City Section),Navy Blue,Orange,#002D62,#F56600,TRUE
+4252,5,3,749,Roosevelt,Los Angeles,Rough Riders,Los Angeles City Section,CIF Eastern (Los Angeles City Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4253,5,3,749,South East,South Gate,Jaguars,Los Angeles City Section,CIF Eastern (Los Angeles City Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4254,5,3,749,South Gate,South Gate,Rams,Los Angeles City Section,CIF Eastern (Los Angeles City Section),Red,Black,#C8102E,#000000,TRUE
+4255,5,3,750,Fremont,Los Angeles,Pathfinders,Los Angeles City Section,CIF Exposition (Los Angeles City Section),Cardinal,Gray,#9D2235,#808080,TRUE
+4256,5,3,750,Jefferson,Los Angeles,Democrats,Los Angeles City Section,CIF Exposition (Los Angeles City Section),Green,Vegas Gold,#00843D,#C5B358,TRUE
+4257,5,3,750,Manual Arts,Los Angeles,Toilers,Los Angeles City Section,CIF Exposition (Los Angeles City Section),Purple,Gray,#582C83,#808080,TRUE
+4258,5,3,750,Santee,Los Angeles,Falcons,Los Angeles City Section,CIF Exposition (Los Angeles City Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4259,5,3,751,Banning,Wilmington,Pilots,Los Angeles City Section,CIF Marine (Los Angeles City Section),Red,Black,#C8102E,#000000,TRUE
+4260,5,3,751,Carson,Carson,Colts,Los Angeles City Section,CIF Marine (Los Angeles City Section),Powder Blue,Black,#B0E0E6,#000000,TRUE
+4261,5,3,751,Gardena,Gardena,Panthers,Los Angeles City Section,CIF Marine (Los Angeles City Section),Green,White,#00843D,#FFFFFF,TRUE
+4262,5,3,751,Narbonne,Harbor City,Gauchos,Los Angeles City Section,CIF Marine (Los Angeles City Section),Green,Yellow,#00843D,#FFCD00,TRUE
+4263,5,3,751,San Pedro,San Pedro,Pirates,Los Angeles City Section,CIF Marine (Los Angeles City Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4264,5,3,752,Dymally,Los Angeles,Challengers,Los Angeles City Section,CIF Metro (Los Angeles City Section),Crimson,Black,#9E1B32,#000000,TRUE
+4265,5,3,752,Hawkins,Los Angeles,Hawks,Los Angeles City Section,CIF Metro (Los Angeles City Section),Green,Black,#00843D,#000000,TRUE
+4266,5,3,752,Jordan,Los Angeles,Bulldogs,Los Angeles City Section,CIF Metro (Los Angeles City Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4267,5,3,752,Locke,Los Angeles,Saints,Los Angeles City Section,CIF Metro (Los Angeles City Section),Sky Blue,Vegas Gold,#87CEEB,#C5B358,TRUE
+4268,5,3,752,Rancho Dominguez,Long Beach,Lobos,Los Angeles City Section,CIF Metro (Los Angeles City Section),Purple,Silver,#582C83,#C0C0C0,TRUE
+4269,5,3,753,Eagle Rock,Los Angeles,Eagles,Los Angeles City Section,CIF Northern (Los Angeles City Section),Green,Gray,#00843D,#808080,TRUE
+4270,5,3,753,Franklin,Los Angeles,Panthers,Los Angeles City Section,CIF Northern (Los Angeles City Section),Blue,Buff,#003DA5,#F0DC82,TRUE
+4271,5,3,753,Lincoln,Los Angeles,Tigers,Los Angeles City Section,CIF Northern (Los Angeles City Section),Orange,Black,#F56600,#000000,TRUE
+4272,5,3,753,Marshall,Los Angeles,Barristers,Los Angeles City Section,CIF Northern (Los Angeles City Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4273,5,3,753,Wilson,Los Angeles,Mules,Los Angeles City Section,CIF Northern (Los Angeles City Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4274,5,3,754,Belmont,Los Angeles,Sentinels,Los Angeles City Section,CIF Southern (Los Angeles City Section),Green,Black,#00843D,#000000,TRUE
+4275,5,3,754,Diego Rivera,Los Angeles,Huskies,Los Angeles City Section,CIF Southern (Los Angeles City Section),Green,Silver,#00843D,#C0C0C0,TRUE
+4276,5,3,754,Dr. Maya Angelou Community,Los Angeles,Phoenix,Los Angeles City Section,CIF Southern (Los Angeles City Section),Cardinal,Black,#9D2235,#000000,TRUE
+4277,5,3,754,Torres,Los Angeles,Toros,Los Angeles City Section,CIF Southern (Los Angeles City Section),Red,Black,#C8102E,#000000,TRUE
+4278,5,3,754,West Adams,Los Angeles,Panthers,Los Angeles City Section,CIF Southern (Los Angeles City Section),Sky Blue,Platinum,#87CEEB,#E5E4E2,TRUE
+4279,5,3,755,Canoga Park,Canoga Park,Hunters,Los Angeles City Section,CIF Valley Mission (Los Angeles City Section),Green,White,#00843D,#FFFFFF,TRUE
+4280,5,3,755,Kennedy,Granada Hills,Golden Cougars,Los Angeles City Section,CIF Valley Mission (Los Angeles City Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4281,5,3,755,Panorama,Panorama City,Pythons,Los Angeles City Section,CIF Valley Mission (Los Angeles City Section),Gold,Black,#FFD700,#000000,TRUE
+4282,5,3,755,Reseda,Reseda,Regents,Los Angeles City Section,CIF Valley Mission (Los Angeles City Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4283,5,3,755,San Fernando,San Fernando,Tigers,Los Angeles City Section,CIF Valley Mission (Los Angeles City Section),Gold,Black,#FFD700,#000000,TRUE
+4284,5,3,755,Sylmar,Sylmar,Spartans,Los Angeles City Section,CIF Valley Mission (Los Angeles City Section),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+4285,5,3,755,Van Nuys,Van Nuys,Wolves,Los Angeles City Section,CIF Valley Mission (Los Angeles City Section),Crimson,Gray,#9E1B32,#808080,TRUE
+4286,5,3,756,Birmingham,Lake Balboa,Patriots,Los Angeles City Section,CIF West Valley (Los Angeles City Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4287,5,3,756,Chatsworth,Chatsworth,Chancellors,Los Angeles City Section,CIF West Valley (Los Angeles City Section),Burnt Orange,Navy Blue,#BF5700,#002D62,TRUE
+4288,5,3,756,Cleveland,Reseda,Cavaliers,Los Angeles City Section,CIF West Valley (Los Angeles City Section),Red,Black,#C8102E,#000000,TRUE
+4289,5,3,756,El Camino Real,Woodland Hills,Royals,Los Angeles City Section,CIF West Valley (Los Angeles City Section),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+4290,5,3,756,Granada Hills Charter,Granada Hills,Highlanders,Los Angeles City Section,CIF West Valley (Los Angeles City Section),Green,Black,#00843D,#000000,TRUE
+4291,5,3,756,Taft,Woodland Hills,Toreadors,Los Angeles City Section,CIF West Valley (Los Angeles City Section),Red,Gold,#C8102E,#FFD700,TRUE
+4292,5,3,757,Fairfax,Los Angeles,Lions,Los Angeles City Section,CIF Western (Los Angeles City Section),Crimson,Black,#9E1B32,#000000,TRUE
+4293,5,3,757,Hamilton,Los Angeles,Yankees,Los Angeles City Section,CIF Western (Los Angeles City Section),Green,White,#00843D,#FFFFFF,TRUE
+4294,5,3,757,Palisades,Pacific Palisades,Dolphins,Los Angeles City Section,CIF Western (Los Angeles City Section),Royal Blue,Columbia Blue,#0033A0,#9BCBEB,TRUE
+4295,5,3,757,University,Los Angeles,Wildcats,Los Angeles City Section,CIF Western (Los Angeles City Section),Royal Blue,Orange,#0033A0,#F56600,TRUE
+4296,5,3,757,Venice,Los Angeles,Gondoliers,Los Angeles City Section,CIF Western (Los Angeles City Section),Dark Blue,White,#002D62,#FFFFFF,TRUE
+4297,5,3,757,Westchester,Los Angeles,Comets,Los Angeles City Section,CIF Western (Los Angeles City Section),Red,Black,#C8102E,#000000,TRUE
+4298,5,4,758,Antioch,Antioch,Panthers,North Coast Section,CIF Bay Valley (North Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4299,5,4,758,Deer Valley,Antioch,Wolverines,North Coast Section,CIF Bay Valley (North Coast Section),Teal,Black,#008C95,#000000,TRUE
+4300,5,4,758,Emerald,Dublin,Aerouants,North Coast Section,CIF Bay Valley (North Coast Section),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+4301,5,4,758,Freedom,Oakley,Falcons,North Coast Section,CIF Bay Valley (North Coast Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4302,5,4,758,Heritage,Brentwood,Patriots,North Coast Section,CIF Bay Valley (North Coast Section),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+4303,5,4,758,Liberty,Brentwood,Lions,North Coast Section,CIF Bay Valley (North Coast Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4304,5,4,758,Pittsburg,Pittsburg,Pirates,North Coast Section,CIF Bay Valley (North Coast Section),Orange,Black,#F56600,#000000,TRUE
+4305,5,4,759,Acalanes,Lafayette,Dons,North Coast Section,CIF Diablo - Foothill (North Coast Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4306,5,4,759,Benicia,Benicia,Panthers,North Coast Section,CIF Diablo - Foothill (North Coast Section),Gold,Blue,#FFD700,#003DA5,TRUE
+4307,5,4,759,Campolindo,Moraga,Cougars,North Coast Section,CIF Diablo - Foothill (North Coast Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4308,5,4,759,Clayton Valley Charter,Concord,Eagles,North Coast Section,CIF Diablo - Foothill (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4309,5,4,760,Alhambra,Martinez,Bulldogs,North Coast Section,CIF Diablo - Mountain (North Coast Section),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+4310,5,4,760,Berean Christian,Walnut Creek,Eagles,North Coast Section,CIF Diablo - Mountain (North Coast Section),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+4311,5,4,760,Concord,Concord,Bears,North Coast Section,CIF Diablo - Mountain (North Coast Section),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+4312,5,4,760,Ygnacio Valley,Concord,Wolves,North Coast Section,CIF Diablo - Mountain (North Coast Section),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+4313,5,4,761,College Park,Pleasant Hill,Falcons,North Coast Section,CIF Diablo - Valley (North Coast Section),Purple,White,#582C83,#FFFFFF,TRUE
+4314,5,4,761,Las Lomas,Walnut Creek,Knights,North Coast Section,CIF Diablo - Valley (North Coast Section),Maroon,Gold,#800000,#FFD700,TRUE
+4315,5,4,761,Miramonte,Orinda,Matadors,North Coast Section,CIF Diablo - Valley (North Coast Section),Forest Green,White,#006341,#FFFFFF,TRUE
+4316,5,4,761,Mt. Diablo,Concord,Red Devils,North Coast Section,CIF Diablo - Valley (North Coast Section),Cardinal,Forest Green,#9D2235,#006341,TRUE
+4317,5,4,761,Northgate,Walnut Creek,Broncos,North Coast Section,CIF Diablo - Valley (North Coast Section),Crimson,Gold,#9E1B32,#FFD700,TRUE
+4318,5,4,762,Amador Valley,Pleasanton,Dons,North Coast Section,CIF East Bay - Mountain (North Coast Section),Purple,Gold,#582C83,#FFD700,TRUE
+4319,5,4,762,California,San Ramon,Grizzlies,North Coast Section,CIF East Bay - Mountain (North Coast Section),Orange,Black,#F56600,#000000,TRUE
+4320,5,4,762,De La Salle,Concord,Spartans,North Coast Section,CIF East Bay - Mountain (North Coast Section),Green,White,#00843D,#FFFFFF,TRUE
+4321,5,4,762,Monte Vista,Danville,Mustangs,North Coast Section,CIF East Bay - Mountain (North Coast Section),Red,Black,#C8102E,#000000,TRUE
+4322,5,4,762,San Ramon Valley,Danville,Wolves,North Coast Section,CIF East Bay - Mountain (North Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4323,5,4,763,Dougherty Valley,San Ramon,Wildcats,North Coast Section,CIF East Bay - Valley (North Coast Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4324,5,4,763,Dublin,Dublin,Gaels,North Coast Section,CIF East Bay - Valley (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4325,5,4,763,Foothill,Pleasanton,Falcons,North Coast Section,CIF East Bay - Valley (North Coast Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4326,5,4,763,Granada,Livermore,Matadors,North Coast Section,CIF East Bay - Valley (North Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4327,5,4,763,Livermore,Livermore,Cowboys,North Coast Section,CIF East Bay - Valley (North Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4328,5,4,764,Del Norte,Crescent City,Warriors,North Coast Section,CIF Humboldt-Del Norte - Pacific (North Coast Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4329,5,4,764,Eureka,Eureka,Loggers,North Coast Section,CIF Humboldt-Del Norte - Pacific (North Coast Section),Red,Kelly Green,#C8102E,#00843D,TRUE
+4330,5,4,764,Fortuna,Fortuna,Huskies,North Coast Section,CIF Humboldt-Del Norte - Pacific (North Coast Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4331,5,4,764,St. Bernard's,Eureka,Crusaders,North Coast Section,CIF Humboldt-Del Norte - Pacific (North Coast Section),Green,White,#00843D,#FFFFFF,TRUE
+4332,5,4,765,Arcata,Arcata,Tigers,North Coast Section,CIF Humboldt-Del Norte - Redwood (North Coast Section),Orange,Black,#F56600,#000000,TRUE
+4333,5,4,765,Ferndale,Ferndale,Wildcats,North Coast Section,CIF Humboldt-Del Norte - Redwood (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4334,5,4,765,Hoopa Valley,Hoopa,Warriors,North Coast Section,CIF Humboldt-Del Norte - Redwood (North Coast Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4335,5,4,765,McKinleyville,McKinleyville,Panthers,North Coast Section,CIF Humboldt-Del Norte - Redwood (North Coast Section),Red,Black,#C8102E,#000000,TRUE
+4336,5,4,766,Clear Lake,Lakeport,Cardinals,North Coast Section,CIF North Central I - North (North Coast Section),Cardinal,Black,#9D2235,#000000,TRUE
+4337,5,4,766,Fort Bragg,Fort Bragg,Timberwolves,North Coast Section,CIF North Central I - North (North Coast Section),Purple,White,#582C83,#FFFFFF,TRUE
+4338,5,4,766,Kelseyville,Kelseyville,Knights,North Coast Section,CIF North Central I - North (North Coast Section),Orange,Black,#F56600,#000000,TRUE
+4339,5,4,766,Upper Lake,Upper Lake,Cougars,North Coast Section,CIF North Central I - North (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4340,5,4,766,Willits,Willits,Wolverines,North Coast Section,CIF North Central I - North (North Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4341,5,4,767,Cloverdale,Cloverdale,Eagles,North Coast Section,CIF North Central I - South (North Coast Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4342,5,4,767,Lower Lake,Lower Lake,Trojans,North Coast Section,CIF North Central I - South (North Coast Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4343,5,4,767,Middletown,Middletown,Mustangs,North Coast Section,CIF North Central I - South (North Coast Section),Purple,White,#582C83,#FFFFFF,TRUE
+4344,5,4,767,St. Helena,St. Helena,Saints,North Coast Section,CIF North Central I - South (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4345,5,4,767,Stuart Hall,San Francisco,Knights,North Coast Section,CIF North Central I - South (North Coast Section),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+4346,5,4,768,American Canyon,American Canyon,Wolves,North Coast Section,CIF Redwood Empire - Adobe (North Coast Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4347,5,4,768,Cardinal Newman,Santa Rosa,Cardinals,North Coast Section,CIF Redwood Empire - Adobe (North Coast Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4348,5,4,768,Marin Catholic,Kentfield,Wildcats,North Coast Section,CIF Redwood Empire - Adobe (North Coast Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4349,5,4,768,San Marin,Novato,Mustangs,North Coast Section,CIF Redwood Empire - Adobe (North Coast Section),Forest Green,Gold,#006341,#FFD700,TRUE
+4350,5,4,768,St. Vincent de Paul,Petaluma,Mustangs,North Coast Section,CIF Redwood Empire - Adobe (North Coast Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4351,5,4,768,Windsor,Windsor,Jaguars,North Coast Section,CIF Redwood Empire - Adobe (North Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4352,5,4,769,Analy,Sebastopol,Tigers,North Coast Section,CIF Redwood Empire - Bay (North Coast Section),Royal Blue,Red,#0033A0,#C8102E,TRUE
+4353,5,4,769,Napa,Napa,Grizzlies,North Coast Section,CIF Redwood Empire - Bay (North Coast Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4354,5,4,769,San Rafael,San Rafael,Bulldogs,North Coast Section,CIF Redwood Empire - Bay (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4355,5,4,769,Santa Rosa,Santa Rosa,Panthers,North Coast Section,CIF Redwood Empire - Bay (North Coast Section),Orange,Black,#F56600,#000000,TRUE
+4356,5,4,769,Sonoma Valley,Sonoma,Dragons,North Coast Section,CIF Redwood Empire - Bay (North Coast Section),Dark Green,Black,#006341,#000000,TRUE
+4357,5,4,769,Tamalpais,Mill Valley,Red-Tailed Hawks,North Coast Section,CIF Redwood Empire - Bay (North Coast Section),Royal Blue,Red,#0033A0,#C8102E,TRUE
+4358,5,4,770,Archie Williams,San Anselmo,Peregrine Falcons,North Coast Section,CIF Redwood Empire - Mountain (North Coast Section),Green,White,#00843D,#FFFFFF,TRUE
+4359,5,4,770,Healdsburg,Healdsburg,Greyhounds,North Coast Section,CIF Redwood Empire - Mountain (North Coast Section),Cardinal,Black,#9D2235,#000000,TRUE
+4360,5,4,770,Justin-Siena,Napa,Braves,North Coast Section,CIF Redwood Empire - Mountain (North Coast Section),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+4361,5,4,770,Montgomery,Santa Rosa,Vikings,North Coast Section,CIF Redwood Empire - Mountain (North Coast Section),Red,Gray,#C8102E,#808080,TRUE
+4362,5,4,770,Novato,Novato,Hornets,North Coast Section,CIF Redwood Empire - Mountain (North Coast Section),Yellow,Black,#FFCD00,#000000,TRUE
+4363,5,4,770,Piner,Santa Rosa,Prospectors,North Coast Section,CIF Redwood Empire - Mountain (North Coast Section),Maroon,Gold,#800000,#FFD700,TRUE
+4364,5,4,770,Terra Linda,San Rafael,Trojans,North Coast Section,CIF Redwood Empire - Mountain (North Coast Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4365,5,4,771,Casa Grande,Petaluma,Gauchos,North Coast Section,CIF Redwood Empire - Valley (North Coast Section),Forest Green,Gold,#006341,#FFD700,TRUE
+4366,5,4,771,Maria Carrillo,Santa Rosa,Pumas,North Coast Section,CIF Redwood Empire - Valley (North Coast Section),Green,Black,#00843D,#000000,TRUE
+4367,5,4,771,Petaluma,Petaluma,Trojans,North Coast Section,CIF Redwood Empire - Valley (North Coast Section),Purple,White,#582C83,#FFFFFF,TRUE
+4368,5,4,771,Rancho Cotate,Rohnert Park,Cougars,North Coast Section,CIF Redwood Empire - Valley (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4369,5,4,771,Redwood,Larkspur,Giants,North Coast Section,CIF Redwood Empire - Valley (North Coast Section),Red,Gray,#C8102E,#808080,TRUE
+4370,5,4,771,Ukiah,Ukiah,Wildcats,North Coast Section,CIF Redwood Empire - Valley (North Coast Section),Purple,Gold,#582C83,#FFD700,TRUE
+4371,5,4,771,Vintage,Napa,Crushers,North Coast Section,CIF Redwood Empire - Valley (North Coast Section),Burgundy,Gold,#800020,#FFD700,TRUE
+4372,5,4,772,De Anza,El Sobrante,Dons,North Coast Section,CIF Tri-County - Rock (North Coast Section),Red,Gold,#C8102E,#FFD700,TRUE
+4373,5,4,772,El Cerrito,El Cerrito,Gauchos,North Coast Section,CIF Tri-County - Rock (North Coast Section),Green,White,#00843D,#FFFFFF,TRUE
+4374,5,4,772,Jesse M. Bethel,Vallejo,Jaguars,North Coast Section,CIF Tri-County - Rock (North Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4375,5,4,772,Saint Mary's,Albany,Panthers,North Coast Section,CIF Tri-County - Rock (North Coast Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4376,5,4,772,Salesian College Preparatory,Richmond,Pride,North Coast Section,CIF Tri-County - Rock (North Coast Section),Scarlet,Vegas Gold,#CC0022,#C5B358,TRUE
+4377,5,4,772,Vallejo,Vallejo,Redhawks,North Coast Section,CIF Tri-County - Rock (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4378,5,4,773,Albany,Albany,Cougars,North Coast Section,CIF Tri-County - Stone (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4379,5,4,773,Hercules,Hercules,Titans,North Coast Section,CIF Tri-County - Stone (North Coast Section),Blue,Platinum,#003DA5,#E5E4E2,TRUE
+4380,5,4,773,Kennedy,Richmond,Eagles,North Coast Section,CIF Tri-County - Stone (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4381,5,4,773,Pinole Valley,Pinole,Spartans,North Coast Section,CIF Tri-County - Stone (North Coast Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4382,5,4,773,Richmond,Richmond,Oilers,North Coast Section,CIF Tri-County - Stone (North Coast Section),Red,Navy Blue,#C8102E,#002D62,TRUE
+4383,5,4,773,St. Patrick-St. Vincent,Vallejo,Bruins,North Coast Section,CIF Tri-County - Stone (North Coast Section),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+4384,5,4,774,Berkeley,Berkeley,Yellowjackets,North Coast Section,CIF West Alameda County - Foothill (North Coast Section),Red,Gold,#C8102E,#FFD700,TRUE
+4385,5,4,774,Bishop O'Dowd,Oakland,Dragons,North Coast Section,CIF West Alameda County - Foothill (North Coast Section),Gold,Black,#FFD700,#000000,TRUE
+4386,5,4,774,Hayward,Hayward,Farmers,North Coast Section,CIF West Alameda County - Foothill (North Coast Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4387,5,4,774,James Logan,Union City,Colts,North Coast Section,CIF West Alameda County - Foothill (North Coast Section),Red,Black,#C8102E,#000000,TRUE
+4388,5,4,774,Moreau Catholic,Hayward,Mariners,North Coast Section,CIF West Alameda County - Foothill (North Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4389,5,4,774,San Leandro,San Leandro,Pirates,North Coast Section,CIF West Alameda County - Foothill (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4390,5,4,775,Alameda,Alameda,Hornets,North Coast Section,CIF West Alameda County - Mission (North Coast Section),Gold,White,#FFD700,#FFFFFF,TRUE
+4391,5,4,775,Arroyo,San Lorenzo,Dons,North Coast Section,CIF West Alameda County - Mission (North Coast Section),Red,Black,#C8102E,#000000,TRUE
+4392,5,4,775,Castro Valley,Castro Valley,Trojans,North Coast Section,CIF West Alameda County - Mission (North Coast Section),Green,Gold,#00843D,#FFD700,TRUE
+4393,5,4,775,Piedmont,Piedmont,Highlanders,North Coast Section,CIF West Alameda County - Mission (North Coast Section),Purple,White,#582C83,#FFFFFF,TRUE
+4394,5,4,775,Tennyson,Hayward,Lancers,North Coast Section,CIF West Alameda County - Mission (North Coast Section),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+4395,5,4,776,American,Fremont,Eagles,North Coast Section,CIF West Alameda County - Shoreline (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4396,5,4,776,Encinal,Alameda,Jets,North Coast Section,CIF West Alameda County - Shoreline (North Coast Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4397,5,4,776,Kennedy,Fremont,Titans,North Coast Section,CIF West Alameda County - Shoreline (North Coast Section),Purple,Yellow,#582C83,#FFCD00,TRUE
+4398,5,4,776,Mt. Eden,Hayward,Monarchs,North Coast Section,CIF West Alameda County - Shoreline (North Coast Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4399,5,4,776,Newark Memorial,Newark,Cougars,North Coast Section,CIF West Alameda County - Shoreline (North Coast Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4400,5,4,776,Redwood Christian,San Lorenzo,Eagles,North Coast Section,CIF West Alameda County - Shoreline (North Coast Section),Red,White,#C8102E,#FFFFFF,TRUE
+4401,5,4,776,San Lorenzo,San Lorenzo,Grizzlies,North Coast Section,CIF West Alameda County - Shoreline (North Coast Section),Maroon,White,#800000,#FFFFFF,TRUE
+4402,5,4,776,Washington,Fremont,Huskies,North Coast Section,CIF West Alameda County - Shoreline (North Coast Section),Orange,Black,#F56600,#000000,TRUE
+4403,5,5,777,Chico,Chico,Panthers,Northern Section,CIF Eastern (Northern Section),Red,Gold,#C8102E,#FFD700,TRUE
+4404,5,5,777,Enterprise,Redding,Hornets,Northern Section,CIF Eastern (Northern Section),Gold,Black,#FFD700,#000000,TRUE
+4405,5,5,777,Foothill,Palo Cedro,Cougars,Northern Section,CIF Eastern (Northern Section),Red,Silver,#C8102E,#C0C0C0,TRUE
+4406,5,5,777,Pleasant Valley,Chico,Vikings,Northern Section,CIF Eastern (Northern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4407,5,5,777,Red Bluff,Red Bluff,Spartans,Northern Section,CIF Eastern (Northern Section),Green,Vegas Gold,#00843D,#C5B358,TRUE
+4408,5,5,777,Shasta,Redding,Wolves,Northern Section,CIF Eastern (Northern Section),Purple,White,#582C83,#FFFFFF,TRUE
+4409,5,5,778,Biggs,Biggs,Wolverines,Northern Section,CIF Mid-Valley (Northern Section),Green,White,#00843D,#FFFFFF,TRUE
+4410,5,5,778,Hamilton,Hamilton City,Braves,Northern Section,CIF Mid-Valley (Northern Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4411,5,5,778,Los Molinos,Los Molinos,Bulldogs,Northern Section,CIF Mid-Valley (Northern Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4412,5,5,778,Maxwell,Maxwell,Panthers,Northern Section,CIF Mid-Valley (Northern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4413,5,5,778,Portola,Portola,Tigers,Northern Section,CIF Mid-Valley (Northern Section),Purple,White,#582C83,#FFFFFF,TRUE
+4414,5,5,778,Quincy,Quincy,Trojans,Northern Section,CIF Mid-Valley (Northern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4415,5,5,778,Williams,Williams,Yellowjackets,Northern Section,CIF Mid-Valley (Northern Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4416,5,5,779,Anderson,Anderson,Cubs,Northern Section,CIF Northern (Northern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4417,5,5,779,Central Valley,Shasta Lake,Falcons,Northern Section,CIF Northern (Northern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4418,5,5,779,Lassen,Susanville,Grizzlies,Northern Section,CIF Northern (Northern Section),Purple,Gold,#582C83,#FFD700,TRUE
+4419,5,5,779,University Prep,Redding,Panthers,Northern Section,CIF Northern (Northern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4420,5,5,779,West Valley,Cottonwood,Eagles,Northern Section,CIF Northern (Northern Section),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+4421,5,5,779,Yreka,Yreka,Miners,Northern Section,CIF Northern (Northern Section),Red,Gold,#C8102E,#FFD700,TRUE
+4422,5,5,780,Colusa,Colusa,RedHawks,Northern Section,CIF Sacramento Valley (Northern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4423,5,5,780,Durham,Durham,Trojans,Northern Section,CIF Sacramento Valley (Northern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4424,5,5,780,East Nicolaus,Nicolaus,Spartans,Northern Section,CIF Sacramento Valley (Northern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4425,5,5,780,Paradise,Paradise,Bobcats,Northern Section,CIF Sacramento Valley (Northern Section),Green,Gold,#00843D,#FFD700,TRUE
+4426,5,5,780,Pierce,Arbuckle,Bears,Northern Section,CIF Sacramento Valley (Northern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4427,5,5,780,Willows,Willows,Honkers,Northern Section,CIF Sacramento Valley (Northern Section),Purple,Gold,#582C83,#FFD700,TRUE
+4428,5,5,780,Winters,Winters,Warriors,Northern Section,CIF Sacramento Valley (Northern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4429,5,5,781,Etna,Etna,Lions,Northern Section,CIF Shasta Cascade (Northern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4430,5,5,781,Fall River,McArthur,Bulldogs,Northern Section,CIF Shasta Cascade (Northern Section),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+4431,5,5,781,Modoc,Alturas,Braves,Northern Section,CIF Shasta Cascade (Northern Section),Purple,White,#582C83,#FFFFFF,TRUE
+4432,5,5,781,Mt. Shasta,Mt. Shasta,Bears,Northern Section,CIF Shasta Cascade (Northern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4433,5,5,781,Redding Christian,Palo Cedro,Lions,Northern Section,CIF Shasta Cascade (Northern Section),Purple,Black,#582C83,#000000,TRUE
+4434,5,5,781,Trinity,Weaverville,Wolves,Northern Section,CIF Shasta Cascade (Northern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4435,5,5,781,Weed,Weed,Cougars,Northern Section,CIF Shasta Cascade (Northern Section),Green,White,#00843D,#FFFFFF,TRUE
+4436,5,5,782,Corning,Corning,Cardinals,Northern Section,CIF Westside League (Northern Section),Red,Black,#C8102E,#000000,TRUE
+4437,5,5,782,Gridley,Gridley,Bulldogs,Northern Section,CIF Westside League (Northern Section),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+4438,5,5,782,Las Plumas,Oroville,Thunderbirds,Northern Section,CIF Westside League (Northern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4439,5,5,782,Live Oak,Live Oak,Lions,Northern Section,CIF Westside League (Northern Section),Purple,Gold,#582C83,#FFD700,TRUE
+4440,5,5,782,Orland,Orland,Trojans,Northern Section,CIF Westside League (Northern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4441,5,5,782,Oroville,Oroville,Tigers,Northern Section,CIF Westside League (Northern Section),Purple,White,#582C83,#FFFFFF,TRUE
+4442,5,6,783,Castlemont,Oakland,Knights,Oakland Section,CIF Oakland (Oakland Section),Purple,White,#582C83,#FFFFFF,TRUE
+4443,5,6,783,Fremont,Oakland,Tigers,Oakland Section,CIF Oakland (Oakland Section),Green,Gold,#00843D,#FFD700,TRUE
+4444,5,6,783,McClymonds,Oakland,Warriors,Oakland Section,CIF Oakland (Oakland Section),Orange,Black,#F56600,#000000,TRUE
+4445,5,6,783,Oakland,Oakland,Wildcats,Oakland Section,CIF Oakland (Oakland Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4446,5,6,783,Oakland Tech,Oakland,Bulldogs,Oakland Section,CIF Oakland (Oakland Section),Purple,Old Gold,#582C83,#CFB53B,TRUE
+4447,5,6,783,Skyline,Oakland,Titans,Oakland Section,CIF Oakland (Oakland Section),Red,White,#C8102E,#FFFFFF,TRUE
+4448,5,7,784,Bella Vista,Fair Oaks,Broncos,Sac-Joaquin Section,CIF Capital Valley Conference (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4449,5,7,784,Christian Brothers,Sacramento,Falcons,Sac-Joaquin Section,CIF Capital Valley Conference (Sac-Joaquin Section),Blue,Red,#003DA5,#C8102E,TRUE
+4450,5,7,784,Inderkum,Sacramento,Tigers,Sac-Joaquin Section,CIF Capital Valley Conference (Sac-Joaquin Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4451,5,7,784,Ponderosa,Shingle Springs,Bruins,Sac-Joaquin Section,CIF Capital Valley Conference (Sac-Joaquin Section),Forest Green,Gray,#006341,#808080,TRUE
+4452,5,7,784,Rio Americano,Sacramento,Raiders,Sac-Joaquin Section,CIF Capital Valley Conference (Sac-Joaquin Section),Green,Gold,#00843D,#FFD700,TRUE
+4453,5,7,784,Vista del Lago,Folsom,Eagles,Sac-Joaquin Section,CIF Capital Valley Conference (Sac-Joaquin Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4454,5,7,784,Woodcreek,Roseville,Timberwolves,Sac-Joaquin Section,CIF Capital Valley Conference (Sac-Joaquin Section),Maroon,Black,#800000,#000000,TRUE
+4455,5,7,785,Downey,Modesto,Knights,Sac-Joaquin Section,CIF Central California - CCAL (Sac-Joaquin Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4456,5,7,785,Enochs,Modesto,Eagles,Sac-Joaquin Section,CIF Central California - CCAL (Sac-Joaquin Section),Gold,Black,#FFD700,#000000,TRUE
+4457,5,7,785,Gregori,Modesto,Jaguars,Sac-Joaquin Section,CIF Central California - CCAL (Sac-Joaquin Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4458,5,7,785,Modesto,Modesto,Panthers,Sac-Joaquin Section,CIF Central California - CCAL (Sac-Joaquin Section),Red,Black,#C8102E,#000000,TRUE
+4459,5,7,785,Pitman,Turlock,Pride,Sac-Joaquin Section,CIF Central California - CCAL (Sac-Joaquin Section),Dark Green,Silver,#006341,#C0C0C0,TRUE
+4460,5,7,785,Turlock,Turlock,Bulldogs,Sac-Joaquin Section,CIF Central California - CCAL (Sac-Joaquin Section),Dark Blue,Old Gold,#002D62,#CFB53B,TRUE
+4461,5,7,786,Atwater,Atwater,Falcons,Sac-Joaquin Section,CIF Central California - CCC (Sac-Joaquin Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4462,5,7,786,Buhach Colony,Atwater,Thunder,Sac-Joaquin Section,CIF Central California - CCC (Sac-Joaquin Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4463,5,7,786,El Capitan,Merced,Gauchos,Sac-Joaquin Section,CIF Central California - CCC (Sac-Joaquin Section),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+4464,5,7,786,Golden Valley,Merced,Cougars,Sac-Joaquin Section,CIF Central California - CCC (Sac-Joaquin Section),Vegas Gold,Cardinal,#C5B358,#9D2235,TRUE
+4465,5,7,786,Los Banos,Los Banos,Tigers,Sac-Joaquin Section,CIF Central California - CCC (Sac-Joaquin Section),Gold,Cardinal,#FFD700,#9D2235,TRUE
+4466,5,7,786,Merced,Merced,Bears,Sac-Joaquin Section,CIF Central California - CCC (Sac-Joaquin Section),Orange,Black,#F56600,#000000,TRUE
+4467,5,7,787,Cosumnes Oaks,Elk Grove,Wolfpack,Sac-Joaquin Section,CIF Delta League (Sac-Joaquin Section),Navy Blue,Orange,#002D62,#F56600,TRUE
+4468,5,7,787,Elk Grove,Elk Grove,Thundering Herd,Sac-Joaquin Section,CIF Delta League (Sac-Joaquin Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4469,5,7,787,Franklin,Elk Grove,Wildcats,Sac-Joaquin Section,CIF Delta League (Sac-Joaquin Section),Purple,White,#582C83,#FFFFFF,TRUE
+4470,5,7,787,Laguna Creek,Elk Grove,Cardinals,Sac-Joaquin Section,CIF Delta League (Sac-Joaquin Section),Cardinal,Black,#9D2235,#000000,TRUE
+4471,5,7,787,Monterey Trail,Elk Grove,Mustangs,Sac-Joaquin Section,CIF Delta League (Sac-Joaquin Section),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+4472,5,7,787,Pleasant Grove,Elk Grove,Eagles,Sac-Joaquin Section,CIF Delta League (Sac-Joaquin Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4473,5,7,787,Sheldon,Sacramento,Huskies,Sac-Joaquin Section,CIF Delta League (Sac-Joaquin Section),Teal,Black,#008C95,#000000,TRUE
+4474,5,7,788,Del Campo,Fair Oaks,Cougars,Sac-Joaquin Section,CIF Foothill Valley (Sac-Joaquin Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4475,5,7,788,Nevada Union,Grass Valley,Miners,Sac-Joaquin Section,CIF Foothill Valley (Sac-Joaquin Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4476,5,7,788,Placer,Auburn,Hillmen,Sac-Joaquin Section,CIF Foothill Valley (Sac-Joaquin Section),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+4477,5,7,788,Roseville,Roseville,Tigers,Sac-Joaquin Section,CIF Foothill Valley (Sac-Joaquin Section),Orange,Black,#F56600,#000000,TRUE
+4478,5,7,788,Twelve Bridges,Lincoln,Rhinos,Sac-Joaquin Section,CIF Foothill Valley (Sac-Joaquin Section),Dark Green,Silver,#006341,#C0C0C0,TRUE
+4479,5,7,788,Yuba City,Yuba City,Honkers,Sac-Joaquin Section,CIF Foothill Valley (Sac-Joaquin Section),Brown,Old Gold,#5C4033,#CFB53B,TRUE
+4480,5,7,789,Casa Roble,Orangevale,Rams,Sac-Joaquin Section,CIF Golden Empire League (Sac-Joaquin Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4481,5,7,789,Dixon,Dixon,Rams,Sac-Joaquin Section,CIF Golden Empire League (Sac-Joaquin Section),Green,White,#00843D,#FFFFFF,TRUE
+4482,5,7,789,El Camino,Sacramento,Eagles,Sac-Joaquin Section,CIF Golden Empire League (Sac-Joaquin Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4483,5,7,789,Natomas,Sacramento,Nighthawks,Sac-Joaquin Section,CIF Golden Empire League (Sac-Joaquin Section),Burgundy,Silver,#800020,#C0C0C0,TRUE
+4484,5,7,789,Rio Linda,Rio Linda,Knights,Sac-Joaquin Section,CIF Golden Empire League (Sac-Joaquin Section),Gold,Black,#FFD700,#000000,TRUE
+4485,5,7,789,Sutter,Sutter,Huskies,Sac-Joaquin Section,CIF Golden Empire League (Sac-Joaquin Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4486,5,7,789,Woodland,Woodland,Wolves,Sac-Joaquin Section,CIF Golden Empire League (Sac-Joaquin Section),Orange,White,#F56600,#FFFFFF,TRUE
+4487,5,7,790,Armijo,Fairfield,Royals,Sac-Joaquin Section,CIF Greater Sacramento (Sac-Joaquin Section),Purple,Gold,#582C83,#FFD700,TRUE
+4488,5,7,790,Burbank,Sacramento,Titans,Sac-Joaquin Section,CIF Greater Sacramento (Sac-Joaquin Section),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+4489,5,7,790,Davis Sr.,Davis,Blue Devils,Sac-Joaquin Section,CIF Greater Sacramento (Sac-Joaquin Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4490,5,7,790,Fairfield,Fairfield,Falcons,Sac-Joaquin Section,CIF Greater Sacramento (Sac-Joaquin Section),Red,Black,#C8102E,#000000,TRUE
+4491,5,7,790,Foothill,Sacramento,Mustangs,Sac-Joaquin Section,CIF Greater Sacramento (Sac-Joaquin Section),Orange,Black,#F56600,#000000,TRUE
+4492,5,7,790,Johnson,Sacramento,Warriors,Sac-Joaquin Section,CIF Greater Sacramento (Sac-Joaquin Section),Gray,Maroon,#808080,#800000,TRUE
+4493,5,7,790,Kennedy,Sacramento,Cougars,Sac-Joaquin Section,CIF Greater Sacramento (Sac-Joaquin Section),Dark Green,Gold,#006341,#FFD700,TRUE
+4494,5,7,790,River Valley,Yuba City,Falcons,Sac-Joaquin Section,CIF Greater Sacramento (Sac-Joaquin Section),Dark Green,Gray,#006341,#808080,TRUE
+4495,5,7,791,Antelope,Antelope,Titans,Sac-Joaquin Section,CIF Metropolitan (Sac-Joaquin Section),Scarlet,Gray,#CC0022,#808080,TRUE
+4496,5,7,791,Cordova,Rancho Cordova,Lancers,Sac-Joaquin Section,CIF Metropolitan (Sac-Joaquin Section),Red,Black,#C8102E,#000000,TRUE
+4497,5,7,791,Destiny Christian Academy,Sacramento,Lions,Sac-Joaquin Section,CIF Metropolitan (Sac-Joaquin Section),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+4498,5,7,791,Grant,Sacramento,Pacers,Sac-Joaquin Section,CIF Metropolitan (Sac-Joaquin Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4499,5,7,791,McClatchy,Sacramento,Lions,Sac-Joaquin Section,CIF Metropolitan (Sac-Joaquin Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4500,5,7,791,West Park,Roseville,Panthers,Sac-Joaquin Section,CIF Metropolitan (Sac-Joaquin Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4501,5,7,792,Pioneer,Woodland,Patriots,Sac-Joaquin Section,CIF Monticello Empire League (Sac-Joaquin Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4502,5,7,792,River City,West Sacramento,Raiders,Sac-Joaquin Section,CIF Monticello Empire League (Sac-Joaquin Section),Dark Blue,Gold,#002D62,#FFD700,TRUE
+4503,5,7,792,Rodriguez,Fairfield,Mustangs,Sac-Joaquin Section,CIF Monticello Empire League (Sac-Joaquin Section),Green,Black,#00843D,#000000,TRUE
+4504,5,7,792,Sacramento,Sacramento,Dragons,Sac-Joaquin Section,CIF Monticello Empire League (Sac-Joaquin Section),Purple,White,#582C83,#FFFFFF,TRUE
+4505,5,7,792,Vacaville,Vacaville,Bulldogs,Sac-Joaquin Section,CIF Monticello Empire League (Sac-Joaquin Section),Orange,Black,#F56600,#000000,TRUE
+4506,5,7,792,Vanden,Fairfield,Vikings,Sac-Joaquin Section,CIF Monticello Empire League (Sac-Joaquin Section),Dark Green,Gold,#006341,#FFD700,TRUE
+4507,5,7,792,Wood,Vacaville,Wildcats,Sac-Joaquin Section,CIF Monticello Empire League (Sac-Joaquin Section),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+4508,5,7,793,Big Valley Christian,Modesto,Lions,Sac-Joaquin Section,CIF Mother Lode League (Sac-Joaquin Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4509,5,7,793,Bret Harte,Angels Camp,Bullfrogs,Sac-Joaquin Section,CIF Mother Lode League (Sac-Joaquin Section),Purple,Gold,#582C83,#FFD700,TRUE
+4510,5,7,793,Calaveras,San Andreas,Red Hawks,Sac-Joaquin Section,CIF Mother Lode League (Sac-Joaquin Section),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+4511,5,7,793,Linden,Linden,Lions,Sac-Joaquin Section,CIF Mother Lode League (Sac-Joaquin Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4512,5,7,793,River Islands,Lathrop,Riptide,Sac-Joaquin Section,CIF Mother Lode League (Sac-Joaquin Section),Teal,Navy Blue,#008C95,#002D62,TRUE
+4513,5,7,793,Riverbank,Riverbank,Bruins,Sac-Joaquin Section,CIF Mother Lode League (Sac-Joaquin Section),Maroon,Silver,#800000,#C0C0C0,TRUE
+4514,5,7,793,Summerville,Tuolumne,Bears,Sac-Joaquin Section,CIF Mother Lode League (Sac-Joaquin Section),Orange,Black,#F56600,#000000,TRUE
+4515,5,7,794,Bear River,Grass Valley,Bruins,Sac-Joaquin Section,CIF Pioneer Valley League (Sac-Joaquin Section),Cardinal,Gray,#9D2235,#808080,TRUE
+4516,5,7,794,Center,Antelope,Cougars,Sac-Joaquin Section,CIF Pioneer Valley League (Sac-Joaquin Section),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+4517,5,7,794,Colfax,Colfax,Falcons,Sac-Joaquin Section,CIF Pioneer Valley League (Sac-Joaquin Section),Forest Green,White,#006341,#FFFFFF,TRUE
+4518,5,7,794,Lincoln,Lincoln,Zebras,Sac-Joaquin Section,CIF Pioneer Valley League (Sac-Joaquin Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4519,5,7,794,Marysville,Marysville,None (retired; replacement pending),Sac-Joaquin Section,CIF Pioneer Valley League (Sac-Joaquin Section),Orange,Black,#F56600,#000000,TRUE
+4520,5,7,794,Oakmont,Roseville,Vikings,Sac-Joaquin Section,CIF Pioneer Valley League (Sac-Joaquin Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4521,5,7,794,Wheatland,Wheatland,Pirates,Sac-Joaquin Section,CIF Pioneer Valley League (Sac-Joaquin Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4522,5,7,795,Bear Creek,Stockton,Bruins,Sac-Joaquin Section,CIF San Joaquin Athletic Association (Sac-Joaquin Section),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+4523,5,7,795,Chavez,Stockton,Titans,Sac-Joaquin Section,CIF San Joaquin Athletic Association (Sac-Joaquin Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4524,5,7,795,Franklin,Stockton,Yellowjackets,Sac-Joaquin Section,CIF San Joaquin Athletic Association (Sac-Joaquin Section),Kelly Green,Gold,#00843D,#FFD700,TRUE
+4525,5,7,795,McNair,Stockton,Eagles,Sac-Joaquin Section,CIF San Joaquin Athletic Association (Sac-Joaquin Section),Dark Green,Black,#006341,#000000,TRUE
+4526,5,7,795,Stagg,Stockton,Delta Kings,Sac-Joaquin Section,CIF San Joaquin Athletic Association (Sac-Joaquin Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4527,5,7,795,Tokay,Lodi,Tigers,Sac-Joaquin Section,CIF San Joaquin Athletic Association (Sac-Joaquin Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4528,5,7,795,West,Tracy,Wolfpack,Sac-Joaquin Section,CIF San Joaquin Athletic Association (Sac-Joaquin Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4529,5,7,795,Weston Ranch,Stockton,Cougars,Sac-Joaquin Section,CIF San Joaquin Athletic Association (Sac-Joaquin Section),Maroon,Gray,#800000,#808080,TRUE
+4530,5,7,796,Elite,Vallejo,Eagles,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Purple,Black,#582C83,#000000,TRUE
+4531,5,7,796,Esparto,Esparto,Spartans,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4532,5,7,796,Golden Sierra,Garden Valley,Grizzlies,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Gold,Black,#FFD700,#000000,TRUE
+4533,5,7,796,Highlands,North Highlands,Scots,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4534,5,7,796,Lindhurst,Olivehurst,Blazers,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4535,5,7,796,Mesa Verde,Citrus Heights,Mavericks,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Forest Green,Burnt Orange,#006341,#BF5700,TRUE
+4536,5,7,796,Rio Vista,Rio Vista,Rams,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4537,5,7,796,San Juan,Citrus Heights,Spartans,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4538,5,7,796,Woodland Christian,Woodland,Cardinals,Sac-Joaquin Section,CIF Sierra Delta League (Sac-Joaquin Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4539,5,7,797,Del Oro,Loomis,Golden Eagles,Sac-Joaquin Section,CIF Sierra Foothill League (Sac-Joaquin Section),Gold,Black,#FFD700,#000000,TRUE
+4540,5,7,797,Folsom,Folsom,Bulldogs,Sac-Joaquin Section,CIF Sierra Foothill League (Sac-Joaquin Section),Blue,Red,#003DA5,#C8102E,TRUE
+4541,5,7,797,Granite Bay,Granite Bay,Grizzlies,Sac-Joaquin Section,CIF Sierra Foothill League (Sac-Joaquin Section),Forest Green,Black,#006341,#000000,TRUE
+4542,5,7,797,Jesuit,Carmichael,Marauders,Sac-Joaquin Section,CIF Sierra Foothill League (Sac-Joaquin Section),Red,Gold,#C8102E,#FFD700,TRUE
+4543,5,7,797,Oak Ridge,El Dorado Hills,Trojans,Sac-Joaquin Section,CIF Sierra Foothill League (Sac-Joaquin Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4544,5,7,797,Rocklin,Rocklin,Thunder,Sac-Joaquin Section,CIF Sierra Foothill League (Sac-Joaquin Section),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+4545,5,7,797,Whitney,Rocklin,Wildcats,Sac-Joaquin Section,CIF Sierra Foothill League (Sac-Joaquin Section),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+4546,5,7,798,Amador,Sutter Creek,Buffaloes,Sac-Joaquin Section,CIF Sierra Valley Conference (Sac-Joaquin Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4547,5,7,798,Argonaut,Jackson,Mustangs,Sac-Joaquin Section,CIF Sierra Valley Conference (Sac-Joaquin Section),Dark Green,White,#006341,#FFFFFF,TRUE
+4548,5,7,798,Bradshaw Christian,Sacramento,Pride,Sac-Joaquin Section,CIF Sierra Valley Conference (Sac-Joaquin Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4549,5,7,798,El Dorado,Placerville,Cougars,Sac-Joaquin Section,CIF Sierra Valley Conference (Sac-Joaquin Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4550,5,7,798,Galt,Galt,Warriors,Sac-Joaquin Section,CIF Sierra Valley Conference (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4551,5,7,798,Liberty Ranch,Galt,Hawks,Sac-Joaquin Section,CIF Sierra Valley Conference (Sac-Joaquin Section),Green,Silver,#00843D,#C0C0C0,TRUE
+4552,5,7,798,Rosemont,Sacramento,Woverines,Sac-Joaquin Section,CIF Sierra Valley Conference (Sac-Joaquin Section),Navy Blue,Maize,#002D62,#FFCB05,TRUE
+4553,5,7,798,Union Mine,El Dorado,Diamondbacks,Sac-Joaquin Section,CIF Sierra Valley Conference (Sac-Joaquin Section),Navy Blue,Burgundy,#002D62,#800020,TRUE
+4554,5,7,799,Delhi,Delhi,Hawks,Sac-Joaquin Section,CIF Southern League (Sac-Joaquin Section),Cardinal,Black,#9D2235,#000000,TRUE
+4555,5,7,799,Denair,Denair,Coyotes,Sac-Joaquin Section,CIF Southern League (Sac-Joaquin Section),Purple,White,#582C83,#FFFFFF,TRUE
+4556,5,7,799,Gustine,Gustine,Reds,Sac-Joaquin Section,CIF Southern League (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4557,5,7,799,Le Grand,Le Grand,Bulldogs,Sac-Joaquin Section,CIF Southern League (Sac-Joaquin Section),Green,Gold,#00843D,#FFD700,TRUE
+4558,5,7,799,Mariposa County,Mariposa,Grizzlies,Sac-Joaquin Section,CIF Southern League (Sac-Joaquin Section),Green,Gold,#00843D,#FFD700,TRUE
+4559,5,7,799,Modesto Christian,Modesto,Crusaders,Sac-Joaquin Section,CIF Southern League (Sac-Joaquin Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4560,5,7,799,Stone Ridge Christian,Merced,Knights,Sac-Joaquin Section,CIF Southern League (Sac-Joaquin Section),Midnight Blue,Gray,#191970,#808080,TRUE
+4561,5,7,799,Waterford,Waterford,Wildcats,Sac-Joaquin Section,CIF Southern League (Sac-Joaquin Section),Royal Blue,Old Gold,#0033A0,#CFB53B,TRUE
+4562,5,7,800,Escalon,Escalon,Cougars,Sac-Joaquin Section,CIF Trans Valley League (Sac-Joaquin Section),Purple,Gold,#582C83,#FFD700,TRUE
+4563,5,7,800,Hilmar,Hilmar,Yellowjackets,Sac-Joaquin Section,CIF Trans Valley League (Sac-Joaquin Section),Green,Gold,#00843D,#FFD700,TRUE
+4564,5,7,800,Hughson,Hughson,Huskies,Sac-Joaquin Section,CIF Trans Valley League (Sac-Joaquin Section),Gold,Black,#FFD700,#000000,TRUE
+4565,5,7,800,Orestimba,Newman,Warriors,Sac-Joaquin Section,CIF Trans Valley League (Sac-Joaquin Section),Purple,Gold,#582C83,#FFD700,TRUE
+4566,5,7,800,Ripon,Ripon,Indians,Sac-Joaquin Section,CIF Trans Valley League (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4567,5,7,800,Ripon Christian,Ripon,Knights,Sac-Joaquin Section,CIF Trans Valley League (Sac-Joaquin Section),Blue,Yellow,#003DA5,#FFCD00,TRUE
+4568,5,7,800,Sonora,Sonora,Wildcats,Sac-Joaquin Section,CIF Trans Valley League (Sac-Joaquin Section),Kelly Green,Gold,#00843D,#FFD700,TRUE
+4569,5,7,801,Edison,Stockton,Vikings,Sac-Joaquin Section,CIF Tri-City Athletic League (Sac-Joaquin Section),Maroon,Gold,#800000,#FFD700,TRUE
+4570,5,7,801,Kimball,Tracy,Jaguars,Sac-Joaquin Section,CIF Tri-City Athletic League (Sac-Joaquin Section),Blue,Orange,#003DA5,#F56600,TRUE
+4571,5,7,801,Lincoln,Stockton,Trojans,Sac-Joaquin Section,CIF Tri-City Athletic League (Sac-Joaquin Section),Red,Gray,#C8102E,#808080,TRUE
+4572,5,7,801,Lodi,Lodi,Flames,Sac-Joaquin Section,CIF Tri-City Athletic League (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4573,5,7,801,St. Mary's,Stockton,Rams,Sac-Joaquin Section,CIF Tri-City Athletic League (Sac-Joaquin Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4574,5,7,801,Tracy,Tracy,Bulldogs,Sac-Joaquin Section,CIF Tri-City Athletic League (Sac-Joaquin Section),Kelly Green,Gold,#00843D,#FFD700,TRUE
+4575,5,7,802,Central Catholic,Modesto,Raiders,Sac-Joaquin Section,CIF Valley Oak League (Sac-Joaquin Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4576,5,7,802,East Union,Manteca,Lancers,Sac-Joaquin Section,CIF Valley Oak League (Sac-Joaquin Section),Royal Blue,Red,#0033A0,#C8102E,TRUE
+4577,5,7,802,Manteca,Manteca,Buffaloes,Sac-Joaquin Section,CIF Valley Oak League (Sac-Joaquin Section),Forest Green,White,#006341,#FFFFFF,TRUE
+4578,5,7,802,Mountain House,Mountain House,Mustangs,Sac-Joaquin Section,CIF Valley Oak League (Sac-Joaquin Section),Blue,Silver,#003DA5,#C0C0C0,TRUE
+4579,5,7,802,Oakdale,Oakdale,Mustangs,Sac-Joaquin Section,CIF Valley Oak League (Sac-Joaquin Section),Scarlet,Gold,#CC0022,#FFD700,TRUE
+4580,5,7,802,Patterson,Patterson,Tigers,Sac-Joaquin Section,CIF Valley Oak League (Sac-Joaquin Section),Crimson,Gray,#9E1B32,#808080,TRUE
+4581,5,7,802,Sierra,Manteca,Timberwolves,Sac-Joaquin Section,CIF Valley Oak League (Sac-Joaquin Section),Blue,Gray,#003DA5,#808080,TRUE
+4582,5,7,803,Beyer,Modesto,Patriots,Sac-Joaquin Section,CIF Western (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4583,5,7,803,Central Valley,Ceres,Hawks,Sac-Joaquin Section,CIF Western (Sac-Joaquin Section),Dark Green,Maroon,#006341,#800000,TRUE
+4584,5,7,803,Ceres,Ceres,Bulldogs,Sac-Joaquin Section,CIF Western (Sac-Joaquin Section),Red,White,#C8102E,#FFFFFF,TRUE
+4585,5,7,803,Grace Davis,Modesto,Spartans,Sac-Joaquin Section,CIF Western (Sac-Joaquin Section),Green,Gold,#00843D,#FFD700,TRUE
+4586,5,7,803,Johansen,Modesto,Vikings,Sac-Joaquin Section,CIF Western (Sac-Joaquin Section),Purple,White,#582C83,#FFFFFF,TRUE
+4587,5,7,803,Lathrop,Lathrop,Spartans,Sac-Joaquin Section,CIF Western (Sac-Joaquin Section),Gold,Black,#FFD700,#000000,TRUE
+4588,5,7,803,Livingston,Livingston,Wolves,Sac-Joaquin Section,CIF Western (Sac-Joaquin Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4589,5,7,803,Pacheco,Los Banos,Panthers,Sac-Joaquin Section,CIF Western (Sac-Joaquin Section),Purple,Black,#582C83,#000000,TRUE
+4590,5,8,804,Del Norte,San Diego,Nighthawks,San Diego Section,CIF Avocado - East (San Diego Section),Navy Blue,Forest Green,#002D62,#006341,TRUE
+4591,5,8,804,El Camino,Oceanside,Wildcats,San Diego Section,CIF Avocado - East (San Diego Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4592,5,8,804,Oceanside,Oceanside,Pirates,San Diego Section,CIF Avocado - East (San Diego Section),Green,White,#00843D,#FFFFFF,TRUE
+4593,5,8,804,Poway,Poway,Titans,San Diego Section,CIF Avocado - East (San Diego Section),Forest Green,Gray,#006341,#808080,TRUE
+4594,5,8,804,Rancho Bernardo,San Diego,Broncos,San Diego Section,CIF Avocado - East (San Diego Section),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+4595,5,8,805,Carlsbad,Carlsbad,Lancers,San Diego Section,CIF Avocado - West (San Diego Section),Purple,White,#582C83,#FFFFFF,TRUE
+4596,5,8,805,La Costa Canyon,Carlsbad,Mavericks,San Diego Section,CIF Avocado - West (San Diego Section),Green,Vegas Gold,#00843D,#C5B358,TRUE
+4597,5,8,805,Mission Hills,San Marcos,Grizzlies,San Diego Section,CIF Avocado - West (San Diego Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4598,5,8,805,San Marcos,San Marcos,Knights,San Diego Section,CIF Avocado - West (San Diego Section),Navy Blue,Gray,#002D62,#808080,TRUE
+4599,5,8,805,Torrey Pines,San Diego,Falcons,San Diego Section,CIF Avocado - West (San Diego Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4600,5,8,806,Canyon Hills,San Diego,Rattlers,San Diego Section,CIF Central (San Diego Section),Sapphire,Black,#0F52BA,#000000,TRUE
+4601,5,8,806,Clairemont,San Diego,Captains,San Diego Section,CIF Central (San Diego Section),Blue,Orange,#003DA5,#F56600,TRUE
+4602,5,8,806,Crawford,San Diego,Colts,San Diego Section,CIF Central (San Diego Section),Red,White,#C8102E,#FFFFFF,TRUE
+4603,5,8,806,Hoover,San Diego,Cardinals,San Diego Section,CIF Central (San Diego Section),Red,White,#C8102E,#FFFFFF,TRUE
+4604,5,8,806,Kearny,San Diego,Komets,San Diego Section,CIF Central (San Diego Section),Maroon,White,#800000,#FFFFFF,TRUE
+4605,5,8,807,Coronado,Coronado,Islanders,San Diego Section,CIF City (San Diego Section),Green,White,#00843D,#FFFFFF,TRUE
+4606,5,8,807,Madison,San Diego,Warhawks,San Diego Section,CIF City (San Diego Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4607,5,8,807,Mira Mesa,San Diego,Marauders,San Diego Section,CIF City (San Diego Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4608,5,8,807,Morse,San Diego,Tigers,San Diego Section,CIF City (San Diego Section),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+4609,5,8,807,Patrick Henry,San Diego,Patriots,San Diego Section,CIF City (San Diego Section),Green,Vegas Gold,#00843D,#C5B358,TRUE
+4610,5,8,808,Army-Navy,Carlsbad,Warriors,San Diego Section,CIF Coastal (San Diego Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4611,5,8,808,Bishop's,La Jolla,Knights,San Diego Section,CIF Coastal (San Diego Section),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+4612,5,8,808,La Jolla Country Day,La Jolla,Torreys,San Diego Section,CIF Coastal (San Diego Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4613,5,8,808,Santa Fe Christian,Solana Beach,Eagles,San Diego Section,CIF Coastal (San Diego Section),Red,Gold,#C8102E,#FFD700,TRUE
+4614,5,8,809,Calipatria,Calipatria,Hornets,San Diego Section,CIF Desert (San Diego Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4615,5,8,809,Mountain Empire,Pine Valley,Redhawks,San Diego Section,CIF Desert (San Diego Section),Red,Gold,#C8102E,#FFD700,TRUE
+4616,5,8,809,Palo Verde Valley,Blythe,Yellow Jackets,San Diego Section,CIF Desert (San Diego Section),Green,Gold,#00843D,#FFD700,TRUE
+4617,5,8,809,Southwest EC,El Centro,Eagles,San Diego Section,CIF Desert (San Diego Section),Purple,Gold,#582C83,#FFD700,TRUE
+4618,5,8,809,Vincent Memorial,Calexico,Scots,San Diego Section,CIF Desert (San Diego Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4619,5,8,810,Christian,El Cajon,Patriots,San Diego Section,CIF Eastern (San Diego Section),Red,White,#C8102E,#FFFFFF,TRUE
+4620,5,8,810,La Jolla,La Jolla,Vikings,San Diego Section,CIF Eastern (San Diego Section),Red,Black,#C8102E,#000000,TRUE
+4621,5,8,810,San Diego,San Diego,Cavers,San Diego Section,CIF Eastern (San Diego Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4622,5,8,810,Scripps Ranch,San Diego,Falcons,San Diego Section,CIF Eastern (San Diego Section),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+4623,5,8,810,St. Augustine,San Diego,Saints,San Diego Section,CIF Eastern (San Diego Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4624,5,8,810,University City,San Diego,Centurions,San Diego Section,CIF Eastern (San Diego Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4625,5,8,811,Granite Hills,El Cajon,Eagles,San Diego Section,CIF Grossmont - Hills (San Diego Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4626,5,8,811,Grossmont,El Cajon,Foothillers,San Diego Section,CIF Grossmont - Hills (San Diego Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4627,5,8,811,Helix,La Mesa,Highlanders,San Diego Section,CIF Grossmont - Hills (San Diego Section),Green,Gray,#00843D,#808080,TRUE
+4628,5,8,811,Mount Miguel,Spring Valley,Matadors,San Diego Section,CIF Grossmont - Hills (San Diego Section),Red,Black,#C8102E,#000000,TRUE
+4629,5,8,811,Steele Canyon,Spring Valley,Cougars,San Diego Section,CIF Grossmont - Hills (San Diego Section),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+4630,5,8,812,El Cajon Valley,El Cajon,Braves,San Diego Section,CIF Grossmont - Valley (San Diego Section),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+4631,5,8,812,El Capitan,Lakeside,Vaqueros,San Diego Section,CIF Grossmont - Valley (San Diego Section),Gold,Black,#FFD700,#000000,TRUE
+4632,5,8,812,Monte Vista,Spring Valley,Monarchs,San Diego Section,CIF Grossmont - Valley (San Diego Section),Crimson,Gold,#9E1B32,#FFD700,TRUE
+4633,5,8,812,Santana,Santee,Sultans,San Diego Section,CIF Grossmont - Valley (San Diego Section),Purple,Gold,#582C83,#FFD700,TRUE
+4634,5,8,812,Valhalla,El Cajon,Norsemen,San Diego Section,CIF Grossmont - Valley (San Diego Section),Orange,White,#F56600,#FFFFFF,TRUE
+4635,5,8,812,West Hills,Santee,Wolf Pack,San Diego Section,CIF Grossmont - Valley (San Diego Section),Blue,Black,#003DA5,#000000,TRUE
+4636,5,8,813,Brawley,Brawley,Wildcats,San Diego Section,CIF Imperial Valley (San Diego Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4637,5,8,813,Calexico,Calexico,Bulldogs,San Diego Section,CIF Imperial Valley (San Diego Section),Garnet,White,#73000A,#FFFFFF,TRUE
+4638,5,8,813,Central,El Centro,Spartans,San Diego Section,CIF Imperial Valley (San Diego Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4639,5,8,813,Holtville,Holtville,Vikings,San Diego Section,CIF Imperial Valley (San Diego Section),Kelly Green,Gold,#00843D,#FFD700,TRUE
+4640,5,8,813,Imperial,Imperial,Tigers,San Diego Section,CIF Imperial Valley (San Diego Section),Red,White,#C8102E,#FFFFFF,TRUE
+4641,5,8,814,Eastlake,Chula Vista,Titans,San Diego Section,CIF Metro - Mesa (San Diego Section),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+4642,5,8,814,Mater Dei Catholic,Chula Vista,Crusaders,San Diego Section,CIF Metro - Mesa (San Diego Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4643,5,8,814,Montgomery,San Diego,Aztecs,San Diego Section,CIF Metro - Mesa (San Diego Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4644,5,8,814,Olympian,Chula Vista,Eagles,San Diego Section,CIF Metro - Mesa (San Diego Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4645,5,8,814,Otay Ranch,Chula Vista,Mustangs,San Diego Section,CIF Metro - Mesa (San Diego Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4646,5,8,815,Castle Park,Chula Vista,Trojans,San Diego Section,CIF Metro - Pacific (San Diego Section),Red,Black,#C8102E,#000000,TRUE
+4647,5,8,815,Mar Vista,Imperial Beach,Mariners,San Diego Section,CIF Metro - Pacific (San Diego Section),Forest Green,Gold,#006341,#FFD700,TRUE
+4648,5,8,815,San Ysidro,San Diego,Cougars,San Diego Section,CIF Metro - Pacific (San Diego Section),Light Blue,Gold,#ADD8E6,#FFD700,TRUE
+4649,5,8,815,Southwest SD,San Diego,Raiders,San Diego Section,CIF Metro - Pacific (San Diego Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4650,5,8,816,Bonita Vista,Chula Vista,Barons,San Diego Section,CIF Metro - South Bay (San Diego Section),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+4651,5,8,816,Chula Vista,Chula Vista,Spartans,San Diego Section,CIF Metro - South Bay (San Diego Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4652,5,8,816,Hilltop,Chula Vista,Lancers,San Diego Section,CIF Metro - South Bay (San Diego Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4653,5,8,816,Sweetwater,National City,Red Devils,San Diego Section,CIF Metro - South Bay (San Diego Section),Red,Gray,#C8102E,#808080,TRUE
+4654,5,8,817,Classical Academy,Escondido,Caimans,San Diego Section,CIF Pacific (San Diego Section),Cardinal,Black,#9D2235,#000000,TRUE
+4655,5,8,817,Coastal Academy,Oceanside,Stingrays,San Diego Section,CIF Pacific (San Diego Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4656,5,8,817,Escondido Charter,Escondido,White Tigers,San Diego Section,CIF Pacific (San Diego Section),Maroon,Black,#800000,#000000,TRUE
+4657,5,8,817,Maranatha Christian,San Diego,Eagles,San Diego Section,CIF Pacific (San Diego Section),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+4658,5,8,818,Escondido,Escondido,Cougars,San Diego Section,CIF Palomar (San Diego Section),Orange,Black,#F56600,#000000,TRUE
+4659,5,8,818,Mt. Carmel,San Diego,Sundevils,San Diego Section,CIF Palomar (San Diego Section),Scarlet,Gold,#CC0022,#FFD700,TRUE
+4660,5,8,818,Ramona,Ramona,Bulldogs,San Diego Section,CIF Palomar (San Diego Section),Blue,Black,#003DA5,#000000,TRUE
+4661,5,8,818,San Pasqual,Escondido,Golden Eagles,San Diego Section,CIF Palomar (San Diego Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4662,5,8,818,Valley Center,Valley Center,Jaguars,San Diego Section,CIF Palomar (San Diego Section),Teal,Black,#008C95,#000000,TRUE
+4663,5,8,819,Foothills Christian,El Cajon,Knights,San Diego Section,CIF Sunset (San Diego Section),Purple,Platinum,#582C83,#E5E4E2,TRUE
+4664,5,8,819,O'Farrell Charter,San Diego,Falcons,San Diego Section,CIF Sunset (San Diego Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4665,5,8,819,Orange Glen,Escondido,Patriots,San Diego Section,CIF Sunset (San Diego Section),Red,White,#C8102E,#FFFFFF,TRUE
+4666,5,8,819,Tri-City Christian,Vista,Eagles,San Diego Section,CIF Sunset (San Diego Section),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+4667,5,8,819,Victory Christian Academy,Chula Vista,Knights,San Diego Section,CIF Sunset (San Diego Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4668,5,8,820,Rancho Buena Vista,Vista,Longhorns,San Diego Section,CIF Valley (San Diego Section),Maroon,Silver,#800000,#C0C0C0,TRUE
+4669,5,8,820,Vista,Vista,Panthers,San Diego Section,CIF Valley (San Diego Section),Red,Black,#C8102E,#000000,TRUE
+4670,5,8,820,Westview,San Diego,Wolverines,San Diego Section,CIF Valley (San Diego Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4671,5,8,821,Cathedral Catholic,San Diego,Dons,San Diego Section,CIF Western (San Diego Section),Red,Vegas Gold,#C8102E,#C5B358,TRUE
+4672,5,8,821,Lincoln,San Diego,Hornets,San Diego Section,CIF Western (San Diego Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4673,5,8,821,Mission Bay,San Diego,Buccaneers,San Diego Section,CIF Western (San Diego Section),Gold,Black,#FFD700,#000000,TRUE
+4674,5,8,821,Point Loma,San Diego,Pointers,San Diego Section,CIF Western (San Diego Section),Maroon,Gold,#800000,#FFD700,TRUE
+4675,5,9,822,Balboa,San Francisco,Buccaneers,San Francisco Section,CIF Academic (San Francisco Section),Dark Blue,Orange,#002D62,#F56600,TRUE
+4676,5,9,822,Burton,San Francisco,Pumas,San Francisco Section,CIF Academic (San Francisco Section),Teal,Black,#008C95,#000000,TRUE
+4677,5,9,822,Galileo,San Francisco,Lions,San Francisco Section,CIF Academic (San Francisco Section),Purple,Orange,#582C83,#F56600,TRUE
+4678,5,9,822,Lincoln,San Francisco,Mustangs,San Francisco Section,CIF Academic (San Francisco Section),Crimson,Gold,#9E1B32,#FFD700,TRUE
+4679,5,9,822,Lowell,San Francisco,Cardinals,San Francisco Section,CIF Academic (San Francisco Section),Red,White,#C8102E,#FFFFFF,TRUE
+4680,5,9,822,Mission,San Francisco,Bears,San Francisco Section,CIF Academic (San Francisco Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4681,5,9,822,Washington,San Francisco,Eagles,San Francisco Section,CIF Academic (San Francisco Section),Scarlet,Gray,#CC0022,#808080,TRUE
+4682,5,10,823,Arroyo,El Monte,Knights,Southern Section,CIF Conference 12 (Southern Section),Blue,Black,#003DA5,#000000,TRUE
+4683,5,10,823,Mark Keppel,Alhambra,Aztecs,Southern Section,CIF Conference 12 (Southern Section),Maroon,White,#800000,#FFFFFF,TRUE
+4684,5,10,823,Mountain View,El Monte,Vikings,Southern Section,CIF Conference 12 (Southern Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4685,5,10,823,Rosemead,Rosemead,Panthers,Southern Section,CIF Conference 12 (Southern Section),Maroon,Gray,#800000,#808080,TRUE
+4686,5,10,824,Agoura,Agoura,Chargers,Southern Section,CIF Coastal 101 (Southern Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4687,5,10,824,Buena,Ventura,Bulldogs,Southern Section,CIF Coastal 101 (Southern Section),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+4688,5,10,824,Calabasas,Calabasas,Coyotes,Southern Section,CIF Coastal 101 (Southern Section),Old Gold,Black,#CFB53B,#000000,TRUE
+4689,5,10,824,Camarillo,Camarillo,Scorpions,Southern Section,CIF Coastal 101 (Southern Section),Columbia Blue,Silver,#9BCBEB,#C0C0C0,TRUE
+4690,5,10,824,Oak Park,Oak Park,Eagles,Southern Section,CIF Coastal 101 (Southern Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4691,5,10,824,Oxnard,Oxnard,Yellowjackets,Southern Section,CIF Coastal 101 (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4692,5,10,825,Alhambra,Alhambra,Moors,Southern Section,CIF Alliance (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4693,5,10,825,Montebello,Montebello,Oilers,Southern Section,CIF Alliance (Southern Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4694,5,10,825,San Gabriel,San Gabriel,Matadors,Southern Section,CIF Alliance (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4695,5,10,825,South El Monte,South El Monte,Eagles,Southern Section,CIF Alliance (Southern Section),Gold,White,#FFD700,#FFFFFF,TRUE
+4696,5,10,826,Edison,Huntington Beach,Chargers,Southern Section,CIF Alpha (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+4697,5,10,826,Los Alamitos,Los Alamitos,Griffins,Southern Section,CIF Alpha (Southern Section),Blue,Red,#003DA5,#C8102E,TRUE
+4698,5,10,826,Mission Viejo,Mission Viejo,Diablos,Southern Section,CIF Alpha (Southern Section),Red,Gold,#C8102E,#FFD700,TRUE
+4699,5,10,826,San Clemente,San Clemente,Tritons,Southern Section,CIF Alpha (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4700,5,10,826,San Juan Hills,San Juan Capistrano,Stallions,Southern Section,CIF Alpha (Southern Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4701,5,10,826,Yorba Linda,Yorba Linda,Mustangs,Southern Section,CIF Alpha (Southern Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4702,5,10,827,Bishop Montgomery,Torrance,Knights,Southern Section,CIF Angelus (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4703,5,10,827,Cathedral,Los Angeles,Phantoms,Southern Section,CIF Angelus (Southern Section),Purple,White,#582C83,#FFFFFF,TRUE
+4704,5,10,827,Paraclete,Lancaster,Spirits,Southern Section,CIF Angelus (Southern Section),Red,Gold,#C8102E,#FFD700,TRUE
+4705,5,10,827,St. Francis,La Canada,Golden Knights,Southern Section,CIF Angelus (Southern Section),Brown,Vegas Gold,#5C4033,#C5B358,TRUE
+4706,5,10,827,St. Paul,Santa Fe Springs,Swordsmen,Southern Section,CIF Angelus (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4707,5,10,827,St. Pius X-St. Matthias Academy,Downey,Warriors,Southern Section,CIF Angelus (Southern Section),Crimson,Gray,#9E1B32,#808080,TRUE
+4708,5,10,828,Burbank,Burbank,Bulldogs,Southern Section,CIF Arroyo (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4709,5,10,828,La Canada,La Canada,Spartans,Southern Section,CIF Arroyo (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4710,5,10,828,Monrovia,Monrovia,Wildcats,Southern Section,CIF Arroyo (Southern Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4711,5,10,828,Muir,Pasadena,Mustangs,Southern Section,CIF Arroyo (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4712,5,10,829,Chino Hills,Chino Hills,Huskies,Southern Section,CIF Baseline (Southern Section),Blue,Green,#003DA5,#00843D,TRUE
+4713,5,10,829,Damien,La Verne,Spartans,Southern Section,CIF Baseline (Southern Section),Dark Green,Gold,#006341,#FFD700,TRUE
+4714,5,10,829,Etiwanda,Etiwanda,Eagles,Southern Section,CIF Baseline (Southern Section),Red,Gold,#C8102E,#FFD700,TRUE
+4715,5,10,829,Rancho Cucamonga,Rancho Cucamonga,Cougars,Southern Section,CIF Baseline (Southern Section),Purple,Silver,#582C83,#C0C0C0,TRUE
+4716,5,10,829,Upland,Upland,Highlanders,Southern Section,CIF Baseline (Southern Section),Green,White,#00843D,#FFFFFF,TRUE
+4717,5,10,830,Inglewood,Inglewood,Sentinels,Southern Section,CIF Bay (Southern Section),Green,White,#00843D,#FFFFFF,TRUE
+4718,5,10,830,Leuzinger,Lawndale,Olympians,Southern Section,CIF Bay (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4719,5,10,830,Mira Costa,Manhattan Beach,Mustangs,Southern Section,CIF Bay (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+4720,5,10,830,Palos Verdes,Palos Verdes Estates,Sea Kings,Southern Section,CIF Bay (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4721,5,10,830,Redondo Union,Redondo Beach,Sea Hawks,Southern Section,CIF Bay (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4722,5,10,831,Centennial,Corona,Huskies,Southern Section,CIF Big West North (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4723,5,10,831,Chaparral,Temecula,Pumas,Southern Section,CIF Big West North (Southern Section),Midnight Blue,Green,#191970,#00843D,TRUE
+4724,5,10,831,Murrieta Mesa,Murrieta,Rams,Southern Section,CIF Big West North (Southern Section),Forest Green,Silver,#006341,#C0C0C0,TRUE
+4725,5,10,831,Murrieta Valley,Murrieta,Nighthawks,Southern Section,CIF Big West North (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4726,5,10,831,Norco,Norco,Cougars,Southern Section,CIF Big West North (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4727,5,10,831,Vista Murrieta,Murrieta,Broncos,Southern Section,CIF Big West North (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4728,5,10,832,Corona,Corona,Panthers,Southern Section,CIF Big West South (Southern Section),Scarlet,Gold,#CC0022,#FFD700,TRUE
+4729,5,10,832,Great Oak,Temecula,Wolfpack,Southern Section,CIF Big West South (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4730,5,10,832,King,Riverside,Wolves,Southern Section,CIF Big West South (Southern Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4731,5,10,832,Roosevelt,Eastvale,Mustangs,Southern Section,CIF Big West South (Southern Section),Navy Blue,Texas Orange,#002D62,#BF5700,TRUE
+4732,5,10,832,Santiago,Corona,Sharks,Southern Section,CIF Big West South (Southern Section),Teal,Black,#008C95,#000000,TRUE
+4733,5,10,832,Temecula Valley,Temecula,Golden Bears,Southern Section,CIF Big West South (Southern Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4734,5,10,833,Burroughs,Burbank,Bears,Southern Section,CIF Boulder (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4735,5,10,833,Crescenta Valley,La Crescenta,Falcons,Southern Section,CIF Boulder (Southern Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4736,5,10,833,Gabrielino,San Gabriel,Eagles,Southern Section,CIF Boulder (Southern Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4737,5,10,833,Pasadena,Pasadena,Bulldogs,Southern Section,CIF Boulder (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4738,5,10,833,San Marino,San Marino,Titans,Southern Section,CIF Boulder (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4739,5,10,833,South Pasadena,South Pasadena,Tigers,Southern Section,CIF Boulder (Southern Section),Orange,Black,#F56600,#000000,TRUE
+4740,5,10,834,Capistrano Valley,Mission Viejo,Cougars,Southern Section,CIF Bravo (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4741,5,10,834,Corona del Mar,Newport Beach,Sea Kings,Southern Section,CIF Bravo (Southern Section),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+4742,5,10,834,Crean Lutheran,Irvine,Saints,Southern Section,CIF Bravo (Southern Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4743,5,10,834,La Habra,La Habra,Highlanders,Southern Section,CIF Bravo (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4744,5,10,834,Tustin,Tustin,Tillers,Southern Section,CIF Bravo (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4745,5,10,834,Villa Park,Villa Park,Spartans,Southern Section,CIF Bravo (Southern Section),Blue,Black,#003DA5,#000000,TRUE
+4746,5,10,835,Bosco Tech,Rosemead,Tigers,Southern Section,CIF Camino Real (Southern Section),Yellow,Black,#FFCD00,#000000,TRUE
+4747,5,10,835,Cantwell-Sacred Heart of Mary,Montebello,Cardinals,Southern Section,CIF Camino Real (Southern Section),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+4748,5,10,835,Mary Star of the Sea,San Pedro,Stars,Southern Section,CIF Camino Real (Southern Section),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+4749,5,10,835,St. Bernard,Playa del Rey,Vikings,Southern Section,CIF Camino Real (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4750,5,10,835,St. Genevieve,Panorama City,Valiants,Southern Section,CIF Camino Real (Southern Section),Blue,Silver,#003DA5,#C0C0C0,TRUE
+4751,5,10,835,St. Monica,Santa Monica,Mariners,Southern Section,CIF Camino Real (Southern Section),Green,Vegas Gold,#00843D,#C5B358,TRUE
+4752,5,10,835,Verbum Dei Jesuit,Los Angeles,Eagles,Southern Section,CIF Camino Real (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4753,5,10,836,Moorpark,Moorpark,Musketeers,Southern Section,CIF Channel (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+4754,5,10,836,Rio Mesa,Oxnard,Spartans,Southern Section,CIF Channel (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4755,5,10,836,Santa Barbara,Santa Barbara,Dons,Southern Section,CIF Channel (Southern Section),Olive,Gold,#556B2F,#FFD700,TRUE
+4756,5,10,836,Thousand Oaks,Thousand Oaks,Lancers,Southern Section,CIF Channel (Southern Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4757,5,10,836,Ventura,Ventura,Cougars,Southern Section,CIF Channel (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4758,5,10,836,Westlake,Westlake Village,Warriors,Southern Section,CIF Channel (Southern Section),Blue,Orange,#003DA5,#F56600,TRUE
+4759,5,10,837,Beaumont,Beaumont,Cougars,Southern Section,CIF Citrus Belt (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4760,5,10,837,Cajon,San Bernardino,Cowboys,Southern Section,CIF Citrus Belt (Southern Section),Forest Green,Gold,#006341,#FFD700,TRUE
+4761,5,10,837,Citrus Valley,Redlands,Blackhawks,Southern Section,CIF Citrus Belt (Southern Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4762,5,10,837,Redlands,Redlands,Terriers,Southern Section,CIF Citrus Belt (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4763,5,10,837,Redlands East Valley,Redlands,Wildcats,Southern Section,CIF Citrus Belt (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4764,5,10,837,Yucaipa,Yucaipa,Thunderbirds,Southern Section,CIF Citrus Belt (Southern Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4765,5,10,838,Carpinteria,Carpinteria,Warriors,Southern Section,CIF Citrus Coast (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4766,5,10,838,Channel Islands,Oxnard,Raiders,Southern Section,CIF Citrus Coast (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4767,5,10,838,Del Sol,Oxnard,Jaguars,Southern Section,CIF Citrus Coast (Southern Section),Orange,Black,#F56600,#000000,TRUE
+4768,5,10,838,Grace,Simi Valley,Lancers,Southern Section,CIF Citrus Coast (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4769,5,10,838,Nordhoff,Ojai,Rangers,Southern Section,CIF Citrus Coast (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4770,5,10,838,Santa Clara,Oxnard,Saints,Southern Section,CIF Citrus Coast (Southern Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4771,5,10,839,Arrowhead Christian,Redlands,Eagles,Southern Section,CIF Cottonwood (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4772,5,10,839,Notre Dame,Riverside,Titans,Southern Section,CIF Cottonwood (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+4773,5,10,839,Riverside Prep,Oro Grande,Silver Knights,Southern Section,CIF Cottonwood (Southern Section),Maroon,Silver,#800000,#C0C0C0,TRUE
+4774,5,10,839,Vasquez,Acton,Mustangs,Southern Section,CIF Cottonwood (Southern Section),Purple,Black,#582C83,#000000,TRUE
+4775,5,10,839,Webb,Claremont,Gauls,Southern Section,CIF Cottonwood (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4776,5,10,839,Whittier Christian,La Habra,Heralds,Southern Section,CIF Cottonwood (Southern Section),Red,Gold,#C8102E,#FFD700,TRUE
+4777,5,10,840,Arcadia,Arcadia,None (retired; replacement pending),Southern Section,CIF Crest (Southern Section),Maroon,Gold,#800000,#FFD700,TRUE
+4778,5,10,840,Glendale,Glendale,Dynamiters,Southern Section,CIF Crest (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4779,5,10,840,Hoover,Glendale,Tornados,Southern Section,CIF Crest (Southern Section),Purple,White,#582C83,#FFFFFF,TRUE
+4780,5,10,840,Temple City,Temple City,Rams,Southern Section,CIF Crest (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+4781,5,10,841,Bishop Alemany,Mission Hills,Warriors,Southern Section,CIF Del Rey (Southern Section),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+4782,5,10,841,Crespi,Encino,Celts,Southern Section,CIF Del Rey (Southern Section),Brown,White,#5C4033,#FFFFFF,TRUE
+4783,5,10,841,Harvard-Westlake,Studio City,Wolverines,Southern Section,CIF Del Rey (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4784,5,10,841,La Salle,Pasadena,Lancers,Southern Section,CIF Del Rey (Southern Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4785,5,10,841,Salesian,Los Angeles,Mustangs,Southern Section,CIF Del Rey (Southern Section),Sky Blue,Black,#87CEEB,#000000,TRUE
+4786,5,10,841,St. Anthony,Long Beach,Saints,Southern Section,CIF Del Rey (Southern Section),Purple,White,#582C83,#FFFFFF,TRUE
+4787,5,10,842,Dana Hills,Dana Point,Dolphins,Southern Section,CIF Delta (Southern Section),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+4788,5,10,842,El Modena,Orange,Vanguards,Southern Section,CIF Delta (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4789,5,10,842,Huntington Beach,Huntington Beach,Oilers,Southern Section,CIF Delta (Southern Section),Orange,Black,#F56600,#000000,TRUE
+4790,5,10,842,Laguna Beach,Laguna Beach,Breakers,Southern Section,CIF Delta (Southern Section),Maroon,White,#800000,#FFFFFF,TRUE
+4791,5,10,842,Troy,Fullerton,Warriors,Southern Section,CIF Delta (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4792,5,10,842,Western,Anaheim,Pioneers,Southern Section,CIF Delta (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4793,5,10,843,La Quinta,La Quinta,Blackhawks,Southern Section,CIF Desert Empire (Southern Section),Burgundy,Navy Blue,#800020,#002D62,TRUE
+4794,5,10,843,Palm Desert,Palm Desert,Aztecs,Southern Section,CIF Desert Empire (Southern Section),Red,Gold,#C8102E,#FFD700,TRUE
+4795,5,10,843,Palm Springs,Palm Springs,Indians,Southern Section,CIF Desert Empire (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4796,5,10,843,Rancho Mirage,Rancho Mirage,Rattlers,Southern Section,CIF Desert Empire (Southern Section),Maroon,Gray,#800000,#808080,TRUE
+4797,5,10,843,Shadow Hills,Indio,Knights,Southern Section,CIF Desert Empire (Southern Section),Purple,Silver,#582C83,#C0C0C0,TRUE
+4798,5,10,843,Xavier Prep,Palm Desert,Saints,Southern Section,CIF Desert Empire (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4799,5,10,844,Adelanto,Adelanto,Saints,Southern Section,CIF Desert Sky (Southern Section),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+4800,5,10,844,Barstow,Barstow,Aztecs,Southern Section,CIF Desert Sky (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4801,5,10,844,Granite Hills,Apple Valley,Cougars,Southern Section,CIF Desert Sky (Southern Section),Maroon,Gray,#800000,#808080,TRUE
+4802,5,10,844,Silverado,Victorville,Hawks,Southern Section,CIF Desert Sky (Southern Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4803,5,10,844,Victor Valley,Victorville,Jackrabbits,Southern Section,CIF Desert Sky (Southern Section),Green,White,#00843D,#FFFFFF,TRUE
+4804,5,10,845,Banning,Banning,Broncos,Southern Section,CIF Desert Valley (Southern Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4805,5,10,845,Coachella Valley,Thermal,Mighty Arabs,Southern Section,CIF Desert Valley (Southern Section),Kelly Green,Gold,#00843D,#FFD700,TRUE
+4806,5,10,845,Desert Hot Springs,Desert Hot Springs,Golden Eagles,Southern Section,CIF Desert Valley (Southern Section),Gold,Navy Blue,#FFD700,#002D62,TRUE
+4807,5,10,845,Yucca Valley,Yucca Valley,Trojans,Southern Section,CIF Desert Valley (Southern Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4808,5,10,846,Aliso Niguel,Aliso Viejo,Wolverines,Southern Section,CIF Epsilon (Southern Section),Teal,Black,#008C95,#000000,TRUE
+4809,5,10,846,Brea Olinda,Brea,Wildcats,Southern Section,CIF Epsilon (Southern Section),Green,Vegas Gold,#00843D,#C5B358,TRUE
+4810,5,10,846,Foothill,Santa Ana,Knights,Southern Section,CIF Epsilon (Southern Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4811,5,10,846,Newport Harbor,Newport Beach,Sailors,Southern Section,CIF Epsilon (Southern Section),Navy Blue,Gray,#002D62,#808080,TRUE
+4812,5,10,846,Tesoro,Rancho Santa Margarita,Titans,Southern Section,CIF Epsilon (Southern Section),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+4813,5,10,846,Trabuco Hills,Mission Viejo,Mustangs,Southern Section,CIF Epsilon (Southern Section),Navy Blue,Gray,#002D62,#808080,TRUE
+4814,5,10,847,Canyon,Canyon Country,Cowboys,Southern Section,CIF Foothill (Southern Section),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+4815,5,10,847,Castaic,Castaic,Coyotes,Southern Section,CIF Foothill (Southern Section),Burnt Orange,Gray,#BF5700,#808080,TRUE
+4816,5,10,847,Golden Valley,Santa Clarita,Grizzlies,Southern Section,CIF Foothill (Southern Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4817,5,10,847,Hart,Newhall,Hawks,Southern Section,CIF Foothill (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4818,5,10,847,Saugus,Saugus,Centurions,Southern Section,CIF Foothill (Southern Section),Blue,Silver,#003DA5,#C0C0C0,TRUE
+4819,5,10,847,Valencia,Valencia,Vikings,Southern Section,CIF Foothill (Southern Section),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+4820,5,10,847,West Ranch,Valencia,Wildcats,Southern Section,CIF Foothill (Southern Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4821,5,10,848,Beckman,Irvine,Patriots,Southern Section,CIF Foxtrot (Southern Section),Dark Blue,Red,#002D62,#C8102E,TRUE
+4822,5,10,848,El Dorado,Placentia,Golden Hawks,Southern Section,CIF Foxtrot (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4823,5,10,848,El Toro,Lake Forest,Chargers,Southern Section,CIF Foxtrot (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4824,5,10,848,Irvine,Irvine,Vaqueros,Southern Section,CIF Foxtrot (Southern Section),Green,Columbia Blue,#00843D,#9BCBEB,TRUE
+4825,5,10,848,Orange,Orange,Panthers,Southern Section,CIF Foxtrot (Southern Section),Orange,White,#F56600,#FFFFFF,TRUE
+4826,5,10,848,Segerstrom,Santa Ana,Jaguars,Southern Section,CIF Foxtrot (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4827,5,10,849,Chaffey,Ontario,Tigers,Southern Section,CIF Gano (Southern Section),Orange,Black,#F56600,#000000,TRUE
+4828,5,10,849,Don Lugo,Chino,Conquistadors,Southern Section,CIF Gano (Southern Section),Brown,Black,#5C4033,#000000,TRUE
+4829,5,10,849,Montclair,Montclair,Cavaliers,Southern Section,CIF Gano (Southern Section),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+4830,5,10,849,Nogales,La Puente,Nobles,Southern Section,CIF Gano (Southern Section),Kelly Green,White,#00843D,#FFFFFF,TRUE
+4831,5,10,849,Rowland,Rowland Heights,Raiders,Southern Section,CIF Gano (Southern Section),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+4832,5,10,849,Walnut,Walnut,Mustangs,Southern Section,CIF Gano (Southern Section),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+4833,5,10,850,Cerritos,Cerritos,Dons,Southern Section,CIF Gateway (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4834,5,10,850,Downey,Downey,Vikings,Southern Section,CIF Gateway (Southern Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4835,5,10,850,La Mirada,La Mirada,Matadores,Southern Section,CIF Gateway (Southern Section),Blue,Yellow,#003DA5,#FFCD00,TRUE
+4836,5,10,850,La Serna,Whittier,Lancers,Southern Section,CIF Gateway (Southern Section),Crimson,Gold,#9E1B32,#FFD700,TRUE
+4837,5,10,850,Mayfair,Lakewood,Monsoons,Southern Section,CIF Gateway (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4838,5,10,850,Warren,Downey,Bears,Southern Section,CIF Gateway (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4839,5,10,851,Brentwood School,Los Angeles,Eagles,Southern Section,CIF Gold Coast (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4840,5,10,851,Rio Hondo Prep,Arcadia,Kares,Southern Section,CIF Gold Coast (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4841,5,10,851,Viewpoint,Calabasas,Patriots,Southern Section,CIF Gold Coast (Southern Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4842,5,10,852,Antelope Valley,Lancaster,Antelopes,Southern Section,CIF Golden Desert (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4843,5,10,852,Eastside,Lancaster,Lions,Southern Section,CIF Golden Desert (Southern Section),Purple,Black,#582C83,#000000,TRUE
+4844,5,10,852,Knight,Palmdale,Hawks,Southern Section,CIF Golden Desert (Southern Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4845,5,10,852,Littlerock,Littlerock,Lobos,Southern Section,CIF Golden Desert (Southern Section),Kelly Green,Silver,#00843D,#C0C0C0,TRUE
+4846,5,10,853,Highland,Palmdale,Bulldogs,Southern Section,CIF Golden Mountain (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4847,5,10,853,Lancaster,Lancaster,Eagles,Southern Section,CIF Golden Mountain (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4848,5,10,853,Palmdale,Palmdale,Falcons,Southern Section,CIF Golden Mountain (Southern Section),Kelly Green,Black,#00843D,#000000,TRUE
+4849,5,10,853,Quartz Hill,Quartz Hill,Royals,Southern Section,CIF Golden Mountain (Southern Section),Carolina Blue,Gold,#7BAFD4,#FFD700,TRUE
+4850,5,10,854,Cabrillo,Long Beach,Jaguars,Southern Section,CIF HUB City (Southern Section),Forest Green,Black,#006341,#000000,TRUE
+4851,5,10,854,Centennial,Compton,Apaches,Southern Section,CIF HUB City (Southern Section),Scarlet,White,#CC0022,#FFFFFF,TRUE
+4852,5,10,854,Compton,Compton,Tarbabes,Southern Section,CIF HUB City (Southern Section),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+4853,5,10,854,Compton Early College,Compton,The Rising Phoenix,Southern Section,CIF HUB City (Southern Section),Purple,Gray,#582C83,#808080,TRUE
+4854,5,10,854,Dominguez,Compton,Dons,Southern Section,CIF HUB City (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4855,5,10,855,Baldwin Park,Baldwin Park,Braves,Southern Section,CIF Hacienda (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4856,5,10,855,Covina,Covina,Colts,Southern Section,CIF Hacienda (Southern Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+4857,5,10,855,Diamond Bar,Diamond Bar,Brahmas,Southern Section,CIF Hacienda (Southern Section),Purple,Yellow,#582C83,#FFCD00,TRUE
+4858,5,10,855,Los Altos,Hacienda Heights,Conquerors,Southern Section,CIF Hacienda (Southern Section),Royal Blue,Red,#0033A0,#C8102E,TRUE
+4859,5,10,855,South Hills,West Covina,Huskies,Southern Section,CIF Hacienda (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+4860,5,10,855,West Covina,West Covina,Bulldogs,Southern Section,CIF Hacienda (Southern Section),Maroon,Gold,#800000,#FFD700,TRUE
+4861,5,10,856,Arlington,Riverside,Lions,Southern Section,CIF Inland Valley (Southern Section),Maroon,Gold,#800000,#FFD700,TRUE
+4862,5,10,856,Canyon Springs,Moreno Valley,Cougars,Southern Section,CIF Inland Valley (Southern Section),Turquoise,Black,#30D5C8,#000000,TRUE
+4863,5,10,856,Citrus Hill,Perris,Hawks,Southern Section,CIF Inland Valley (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4864,5,10,856,Hemet,Hemet,Bulldogs,Southern Section,CIF Inland Valley (Southern Section),Red,Gold,#C8102E,#FFD700,TRUE
+4865,5,10,856,Heritage,Menifee,Patriots,Southern Section,CIF Inland Valley (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4866,5,10,856,Lakeside,Lake Elsinore,Lancers,Southern Section,CIF Inland Valley (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+4867,5,10,857,Cypress,Cypress,Centurions,Southern Section,CIF Iota (Southern Section),Orange,Navy Blue,#F56600,#002D62,TRUE
+4868,5,10,857,Kennedy,La Palma,Fighting Irish,Southern Section,CIF Iota (Southern Section),Kelly Green,Gold,#00843D,#FFD700,TRUE
+4869,5,10,857,Laguna Hills,Laguna Hills,Hawks,Southern Section,CIF Iota (Southern Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4870,5,10,857,Marina,Huntington Beach,Vikings,Southern Section,CIF Iota (Southern Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4871,5,10,857,Northwood,Irvine,Timberwolves,Southern Section,CIF Iota (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4872,5,10,857,Pacifica,Garden Grove,Mariners,Southern Section,CIF Iota (Southern Section),Blue,Black,#003DA5,#000000,TRUE
+4873,5,10,858,Aquinas,San Bernardino,Falcons,Southern Section,CIF Ironwood (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4874,5,10,858,Capistrano Valley Christian,San Juan Capistrano,Eagles,Southern Section,CIF Ironwood (Southern Section),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+4875,5,10,858,Heritage Christian,Northridge,Warriors,Southern Section,CIF Ironwood (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4876,5,10,858,Valley Christian,Cerritos,Defenders,Southern Section,CIF Ironwood (Southern Section),Maroon,Gold,#800000,#FFD700,TRUE
+4877,5,10,858,Village Christian,Sun Valley,Crusaders,Southern Section,CIF Ironwood (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4878,5,10,858,Western Christian,Upland,Fighting Lancers,Southern Section,CIF Ironwood (Southern Section),Blue,Black,#003DA5,#000000,TRUE
+4879,5,10,859,Liberty,Winchester,Bison,Southern Section,CIF Ivy (Southern Section),Columbia Blue,Royal Blue,#9BCBEB,#0033A0,TRUE
+4880,5,10,859,Orange Vista,Perris,Coyotes,Southern Section,CIF Ivy (Southern Section),Texas Orange,Gray,#BF5700,#808080,TRUE
+4881,5,10,859,Poly,Riverside,Bears,Southern Section,CIF Ivy (Southern Section),Green,Orange,#00843D,#F56600,TRUE
+4882,5,10,859,Rancho Christian,Temecula,Eagles,Southern Section,CIF Ivy (Southern Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4883,5,10,859,Rancho Verde,Moreno Valley,Mustangs,Southern Section,CIF Ivy (Southern Section),Silver,Red,#C0C0C0,#C8102E,TRUE
+4884,5,10,859,Vista del Lago,Moreno Valley,Ravens,Southern Section,CIF Ivy (Southern Section),Purple,Black,#582C83,#000000,TRUE
+4885,5,10,860,Canyon,Anaheim,Cobras,Southern Section,CIF Kappa (Southern Section),Brown,Gold,#5C4033,#FFD700,TRUE
+4886,5,10,860,Esperanza,Anaheim,Aztecs,Southern Section,CIF Kappa (Southern Section),Gold,Cardinal,#FFD700,#9D2235,TRUE
+4887,5,10,860,Fullerton,Fullerton,Red Hawks,Southern Section,CIF Kappa (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4888,5,10,860,Portola,Irvine,Bulldogs,Southern Section,CIF Kappa (Southern Section),Purple,Gray,#582C83,#808080,TRUE
+4889,5,10,860,St. Margaret's,San Juan Capistrano,Tartans,Southern Section,CIF Kappa (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4890,5,10,860,Sunny Hills,Fullerton,Lancers,Southern Section,CIF Kappa (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4891,5,10,861,Calvary Chapel,Santa Ana,Eagles,Southern Section,CIF Lambda (Southern Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4892,5,10,861,Fountain Valley,Fountain Valley,Barons,Southern Section,CIF Lambda (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4893,5,10,861,Sonora,La Habra,Raiders,Southern Section,CIF Lambda (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4894,5,10,861,Valencia,Placentia,Tigers,Southern Section,CIF Lambda (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4895,5,10,861,Westminster,Westminster,Lions,Southern Section,CIF Lambda (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4896,5,10,861,Woodbridge,Irvine,Warriors,Southern Section,CIF Lambda (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4897,5,10,862,California Military Institute,Perris,Rough Riders,Southern Section,CIF Manzanita (Southern Section),Vegas Gold,Black,#C5B358,#000000,TRUE
+4898,5,10,862,Hamilton,Anza,Bobcats,Southern Section,CIF Manzanita (Southern Section),Blue,Gray,#003DA5,#808080,TRUE
+4899,5,10,862,Nuview Bridge,Nuevo,Knights,Southern Section,CIF Manzanita (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4900,5,10,862,San Jacinto Valley Academy,San Jacinto,Wolves,Southern Section,CIF Manzanita (Southern Section),Maroon,Gray,#800000,#808080,TRUE
+4901,5,10,862,Silver Valley,Yermo,Trojans,Southern Section,CIF Manzanita (Southern Section),Blue,Silver,#003DA5,#C0C0C0,TRUE
+4902,5,10,862,Temecula Prep,Winchester,Patriots,Southern Section,CIF Manzanita (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4903,5,10,863,Bishop Diego,Santa Barbara,Cardinals,Southern Section,CIF Marmonte (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4904,5,10,863,Newbury Park,Newbury Park,Panthers,Southern Section,CIF Marmonte (Southern Section),Yellow,Black,#FFCD00,#000000,TRUE
+4905,5,10,863,Oaks Christian,Westlake Village,Lions,Southern Section,CIF Marmonte (Southern Section),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+4906,5,10,863,Pacifica,Oxnard,Tritons,Southern Section,CIF Marmonte (Southern Section),Dark Green,Black,#006341,#000000,TRUE
+4907,5,10,863,Simi Valley,Simi Valley,Pioneers,Southern Section,CIF Marmonte (Southern Section),Maroon,Gold,#800000,#FFD700,TRUE
+4908,5,10,863,St. Bonaventure,Ventura,Seraphs,Southern Section,CIF Marmonte (Southern Section),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+4909,5,10,864,Desert Christian Academy,Bermuda Dunes,Conquerors,Southern Section,CIF Mesquite (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4910,5,10,864,Linfield Christian,Temecula,Lions,Southern Section,CIF Mesquite (Southern Section),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+4911,5,10,864,Maranatha,Pasadena,Minutemen,Southern Section,CIF Mesquite (Southern Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4912,5,10,864,Ontario Christian,Ontario,Knights,Southern Section,CIF Mesquite (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+4913,5,10,864,Santa Rosa Academy,Menifee,Rangers,Southern Section,CIF Mesquite (Southern Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+4914,5,10,865,Bell Gardens,Bell Gardens,Lancers,Southern Section,CIF Metro (Southern Section),Maroon,Silver,#800000,#C0C0C0,TRUE
+4915,5,10,865,El Monte,El Monte,Lions,Southern Section,CIF Metro (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4916,5,10,865,El Rancho,Pico Rivera,Dons,Southern Section,CIF Metro (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4917,5,10,865,Schurr,Montebello,Spartans,Southern Section,CIF Metro (Southern Section),Dark Green,White,#006341,#FFFFFF,TRUE
+4918,5,10,866,Bellflower,Bellflower,Buccaneers,Southern Section,CIF Mid-Cities (Southern Section),Maroon,Gold,#800000,#FFD700,TRUE
+4919,5,10,866,California,Whittier,Condors,Southern Section,CIF Mid-Cities (Southern Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4920,5,10,866,Gahr,Cerritos,Gladiators,Southern Section,CIF Mid-Cities (Southern Section),Gold,White,#FFD700,#FFFFFF,TRUE
+4921,5,10,866,Norwalk,Norwalk,Lancers,Southern Section,CIF Mid-Cities (Southern Section),Purple,Gold,#582C83,#FFD700,TRUE
+4922,5,10,866,Paramount,Paramount,Pirates,Southern Section,CIF Mid-Cities (Southern Section),Maroon,White,#800000,#FFFFFF,TRUE
+4923,5,10,866,Santa Fe,Santa Fe Springs,Sentinels,Southern Section,CIF Mid-Cities (Southern Section),Yellow,Black,#FFCD00,#000000,TRUE
+4924,5,10,867,Bassett,La Puente,Olympians,Southern Section,CIF Miramonte (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4925,5,10,867,Ganesha,Pomona,Giants,Southern Section,CIF Miramonte (Southern Section),Columbia Blue,Scarlet,#9BCBEB,#CC0022,TRUE
+4926,5,10,867,Garey,Pomona,Vikings,Southern Section,CIF Miramonte (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4927,5,10,867,Pomona,Pomona,Red Devils,Southern Section,CIF Miramonte (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4928,5,10,867,Workman,City of Industry,Lobos,Southern Section,CIF Miramonte (Southern Section),Scarlet,Gold,#CC0022,#FFD700,TRUE
+4929,5,10,868,Bishop Amat,La Puente,Lancers,Southern Section,CIF Mission (Southern Section),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+4930,5,10,868,Chaminade,West Hills,Eagles,Southern Section,CIF Mission (Southern Section),Navy Blue,Orange,#002D62,#F56600,TRUE
+4931,5,10,868,Loyola,Los Angeles,Cubs,Southern Section,CIF Mission (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4932,5,10,868,Notre Dame,Sherman Oaks,Knights,Southern Section,CIF Mission (Southern Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+4933,5,10,868,Serra,Gardena,Cavaliers,Southern Section,CIF Mission (Southern Section),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+4934,5,10,868,Sierra Canyon,Chatsworth,Trailblazers,Southern Section,CIF Mission (Southern Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+4935,5,10,869,Apple Valley,Apple Valley,Sun Devils,Southern Section,CIF Mojave River (Southern Section),Orange,White,#F56600,#FFFFFF,TRUE
+4936,5,10,869,Burroughs,Ridgecrest,Burros,Southern Section,CIF Mojave River (Southern Section),Green,White,#00843D,#FFFFFF,TRUE
+4937,5,10,869,Hesperia,Hesperia,Scorpions,Southern Section,CIF Mojave River (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4938,5,10,869,Oak Hills,Hesperia,Bulldogs,Southern Section,CIF Mojave River (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4939,5,10,869,Serrano,Phelan,Diamondbacks,Southern Section,CIF Mojave River (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4940,5,10,869,Sultana,Hesperia,Sultans,Southern Section,CIF Mojave River (Southern Section),Teal,Black,#008C95,#000000,TRUE
+4941,5,10,870,Azusa,Azusa,Aztecs,Southern Section,CIF Montview (Southern Section),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+4942,5,10,870,Duarte,Duarte,Falcons,Southern Section,CIF Montview (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4943,5,10,870,La Puente,La Puente,Warriors,Southern Section,CIF Montview (Southern Section),Orange,Black,#F56600,#000000,TRUE
+4944,5,10,870,Ontario,Ontario,Jaguars,Southern Section,CIF Montview (Southern Section),Gold,Cardinal,#FFD700,#9D2235,TRUE
+4945,5,10,870,Sierra Vista,Baldwin Park,Dons,Southern Section,CIF Montview (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4946,5,10,870,Wilson,Hacienda Heights,Wildcats,Southern Section,CIF Montview (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4947,5,10,871,Jordan,Long Beach,Panthers,Southern Section,CIF Moore (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+4948,5,10,871,Lakewood,Lakewood,Lancers,Southern Section,CIF Moore (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4949,5,10,871,Long Beach Poly,Long Beach,Jackrabbits,Southern Section,CIF Moore (Southern Section),Green,Vegas Gold,#00843D,#C5B358,TRUE
+4950,5,10,871,Millikan,Long Beach,Rams,Southern Section,CIF Moore (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4951,5,10,871,Woodrow Wilson,Long Beach,Bruins,Southern Section,CIF Moore (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4952,5,10,872,Elsinore,Wildomar,Tigers,Southern Section,CIF Mountain Pass (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4953,5,10,872,San Jacinto,San Jacinto,Tigers,Southern Section,CIF Mountain Pass (Southern Section),Orange,Black,#F56600,#000000,TRUE
+4954,5,10,872,Tahquitz,Hemet,Titans,Southern Section,CIF Mountain Pass (Southern Section),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+4955,5,10,872,Temescal Canyon,Lake Elsinore,Titans,Southern Section,CIF Mountain Pass (Southern Section),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+4956,5,10,872,West Valley,Hemet,Mustangs,Southern Section,CIF Mountain Pass (Southern Section),Maroon,Gray,#800000,#808080,TRUE
+4957,5,10,873,Jurupa Valley,Jurupa Valley,Jaguars,Southern Section,CIF Mountain Valley (Southern Section),Silver,Navy Blue,#C0C0C0,#002D62,TRUE
+4958,5,10,873,La Sierra,Riverside,Eagles,Southern Section,CIF Mountain Valley (Southern Section),Navy Blue,White,#002D62,#FFFFFF,TRUE
+4959,5,10,873,Rubidoux,Jurupa Valley,Falcons,Southern Section,CIF Mountain Valley (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4960,5,10,873,San Bernardino,San Bernardino,Cardinals,Southern Section,CIF Mountain Valley (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4961,5,10,874,Beverly Hills,Beverly Hills,Normans,Southern Section,CIF Ocean (Southern Section),Orange,Black,#F56600,#000000,TRUE
+4962,5,10,874,Hawthorne,Hawthorne,Cougars,Southern Section,CIF Ocean (Southern Section),Scarlet,Gold,#CC0022,#FFD700,TRUE
+4963,5,10,874,Lawndale,Lawndale,Cardinals,Southern Section,CIF Ocean (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4964,5,10,874,Peninsula,Rolling Hills Estates,Panthers,Southern Section,CIF Ocean (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4965,5,10,874,South,Torrance,Spartans,Southern Section,CIF Ocean (Southern Section),Green,White,#00843D,#FFFFFF,TRUE
+4966,5,10,875,Buena Park,Buena Park,Coyotes,Southern Section,CIF Omicron (Southern Section),Forest Green,Black,#006341,#000000,TRUE
+4967,5,10,875,Estancia,Costa Mesa,Eagles,Southern Section,CIF Omicron (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+4968,5,10,875,Garden Grove,Garden Grove,Argonauts,Southern Section,CIF Omicron (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4969,5,10,875,Los Amigos,Fountain Valley,Lobos,Southern Section,CIF Omicron (Southern Section),Orange,Black,#F56600,#000000,TRUE
+4970,5,10,875,Santa Ana,Santa Ana,Saints,Southern Section,CIF Omicron (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4971,5,10,875,University,Irvine,Trojans,Southern Section,CIF Omicron (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4972,5,10,876,Culver City,Culver City,Centaurs,Southern Section,CIF Pioneer (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4973,5,10,876,El Segundo,El Segundo,Eagles,Southern Section,CIF Pioneer (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4974,5,10,876,North,Torrance,Saxons,Southern Section,CIF Pioneer (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4975,5,10,876,Santa Monica,Santa Monica,Vikings,Southern Section,CIF Pioneer (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4976,5,10,876,Torrance,Torrance,Tartars,Southern Section,CIF Pioneer (Southern Section),Maroon,Gray,#800000,#808080,TRUE
+4977,5,10,876,West,Torrance,Warriors,Southern Section,CIF Pioneer (Southern Section),Brown,White,#5C4033,#FFFFFF,TRUE
+4978,5,10,877,Artesia,Lakewood,Pioneers,Southern Section,CIF Rio Vista (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4979,5,10,877,Firebaugh,Lynwood,Falcons,Southern Section,CIF Rio Vista (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+4980,5,10,877,Glenn,Norwalk,Eagles,Southern Section,CIF Rio Vista (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4981,5,10,877,Lynwood,Lynwood,Knights,Southern Section,CIF Rio Vista (Southern Section),Purple,Gold,#582C83,#FFD700,TRUE
+4982,5,10,877,Pioneer,Whittier,Titans,Southern Section,CIF Rio Vista (Southern Section),Dark Green,Black,#006341,#000000,TRUE
+4983,5,10,877,Whittier,Whittier,Cardinals,Southern Section,CIF Rio Vista (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4984,5,10,878,Big Bear,Big Bear City,Bears,Southern Section,CIF River Valley (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+4985,5,10,878,Miller,Fontana,Rebels,Southern Section,CIF River Valley (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4986,5,10,878,Norte Vista,Riverside,Toros,Southern Section,CIF River Valley (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4987,5,10,878,Pacific,San Bernardino,Pirates,Southern Section,CIF River Valley (Southern Section),Purple,Silver,#582C83,#C0C0C0,TRUE
+4988,5,10,878,Patriot,Jurupa Valley,Warriors,Southern Section,CIF River Valley (Southern Section),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+4989,5,10,878,Ramona,Riverside,Rams,Southern Section,CIF River Valley (Southern Section),Light Blue,White,#ADD8E6,#FFFFFF,TRUE
+4990,5,10,879,Colton,Colton,Yellowjackets,Southern Section,CIF San Andreas (Southern Section),Crimson,Gold,#9E1B32,#FFD700,TRUE
+4991,5,10,879,Kaiser,Fontana,Cats,Southern Section,CIF San Andreas (Southern Section),Green,Black,#00843D,#000000,TRUE
+4992,5,10,879,Rialto,Rialto,Knights,Southern Section,CIF San Andreas (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+4993,5,10,879,Rim of the World,Lake Arrowhead,Fighting Scots,Southern Section,CIF San Andreas (Southern Section),Blue,Silver,#003DA5,#C0C0C0,TRUE
+4994,5,10,880,Ayala,Chino Hills,Bulldogs,Southern Section,CIF Sierra (Southern Section),Red,Black,#C8102E,#000000,TRUE
+4995,5,10,880,Bonita,La Verne,Bearcats,Southern Section,CIF Sierra (Southern Section),Green,White,#00843D,#FFFFFF,TRUE
+4996,5,10,880,Charter Oak,Covina,Chargers,Southern Section,CIF Sierra (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+4997,5,10,880,Colony,Ontario,Titans,Southern Section,CIF Sierra (Southern Section),Navy Blue,Red,#002D62,#C8102E,TRUE
+4998,5,10,880,Glendora,Glendora,Tartans,Southern Section,CIF Sierra (Southern Section),Scarlet,Black,#CC0022,#000000,TRUE
+4999,5,10,880,Northview,Covina,Vikings,Southern Section,CIF Sierra (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+5000,5,10,881,Anaheim,Anaheim,Colonists,Southern Section,CIF Sigma (Southern Section),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+5001,5,10,881,Costa Mesa,Costa Mesa,Mustangs,Southern Section,CIF Sigma (Southern Section),Green,White,#00843D,#FFFFFF,TRUE
+5002,5,10,881,Katella,Anaheim,Knights,Southern Section,CIF Sigma (Southern Section),Red,Black,#C8102E,#000000,TRUE
+5003,5,10,881,Ocean View,Huntington Beach,Seahawks,Southern Section,CIF Sigma (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+5004,5,10,881,Rancho Alamitos,Garden Grove,Vaqueros,Southern Section,CIF Sigma (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+5005,5,10,881,Saddleback,Santa Ana,Roadrunners,Southern Section,CIF Sigma (Southern Section),Green,Gold,#00843D,#FFD700,TRUE
+5006,5,10,882,Arroyo Valley,San Bernardino,Hawks,Southern Section,CIF Skyline (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+5007,5,10,882,Bloomington,Bloomington,Bruins,Southern Section,CIF Skyline (Southern Section),Light Blue,Maize,#ADD8E6,#FFCB05,TRUE
+5008,5,10,882,Carter,Rialto,Lions,Southern Section,CIF Skyline (Southern Section),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5009,5,10,882,Fontana,Fontana,Steelers,Southern Section,CIF Skyline (Southern Section),Maroon,White,#800000,#FFFFFF,TRUE
+5010,5,10,882,Indian Springs,San Bernardino,COYOTES,Southern Section,CIF Skyline (Southern Section),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+5011,5,10,882,San Gorgonio,San Bernardino,Spartans,Southern Section,CIF Skyline (Southern Section),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+5012,5,10,883,Cathedral City,Cathedral City,Lions,Southern Section,CIF Sun Valley (Southern Section),Blue,Silver,#003DA5,#C0C0C0,TRUE
+5013,5,10,883,Desert Mirage,Thermal,RAMS,Southern Section,CIF Sun Valley (Southern Section),Red,Silver,#C8102E,#C0C0C0,TRUE
+5014,5,10,883,Indio,Indio,Rajahs,Southern Section,CIF Sun Valley (Southern Section),Red,Royal Blue,#C8102E,#0033A0,TRUE
+5015,5,10,883,Twentynine Palms,Twentynine Palms,Wildcats,Southern Section,CIF Sun Valley (Southern Section),Hunter Green,White,#154734,#FFFFFF,TRUE
+5016,5,10,884,Hillcrest,Riverside,Trojans,Southern Section,CIF Sunbelt (Southern Section),Cardinal,Gold,#9D2235,#FFD700,TRUE
+5017,5,10,884,JW North,Riverside,Huskies,Southern Section,CIF Sunbelt (Southern Section),Midnight Blue,Vegas Gold,#191970,#C5B358,TRUE
+5018,5,10,884,Moreno Valley,Moreno Valley,Vikings,Southern Section,CIF Sunbelt (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+5019,5,10,884,Paloma Valley,Menifee,Wildcats,Southern Section,CIF Sunbelt (Southern Section),Maroon,Silver,#800000,#C0C0C0,TRUE
+5020,5,10,884,Perris,Perris,Panthers,Southern Section,CIF Sunbelt (Southern Section),Forest Green,Black,#006341,#000000,TRUE
+5021,5,10,884,Valley View,Moreno Valley,Eagles,Southern Section,CIF Sunbelt (Southern Section),Red,Black,#C8102E,#000000,TRUE
+5022,5,10,885,Eisenhower,Rialto,Eagles,Southern Section,CIF Sunkist (Southern Section),Kelly Green,Vegas Gold,#00843D,#C5B358,TRUE
+5023,5,10,885,Grand Terrace,Grand Terrace,Titans,Southern Section,CIF Sunkist (Southern Section),Aqua,Silver,#00B2A9,#C0C0C0,TRUE
+5024,5,10,885,Jurupa Hills,Fontana,Spartans,Southern Section,CIF Sunkist (Southern Section),Purple,Gold,#582C83,#FFD700,TRUE
+5025,5,10,885,Summit,Fontana,SkyHawks,Southern Section,CIF Sunkist (Southern Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5026,5,10,886,Bolsa Grande,Garden Grove,Matadors,Southern Section,CIF Tango (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+5027,5,10,886,Century,Santa Ana,Centurions,Southern Section,CIF Tango (Southern Section),Blue,Green,#003DA5,#00843D,TRUE
+5028,5,10,886,Godinez Fundamental,Santa Ana,Grizzlies,Southern Section,CIF Tango (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+5029,5,10,886,La Quinta,Westminster,Aztecs,Southern Section,CIF Tango (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+5030,5,10,886,Loara,Anaheim,Saxons,Southern Section,CIF Tango (Southern Section),Scarlet,Vegas Gold,#CC0022,#C5B358,TRUE
+5031,5,10,886,Magnolia,Anaheim,Sentinels,Southern Section,CIF Tango (Southern Section),Gold,Black,#FFD700,#000000,TRUE
+5032,5,10,886,Santa Ana Valley,Santa Ana,Falcons,Southern Section,CIF Tango (Southern Section),Columbia Blue,Old Gold,#9BCBEB,#CFB53B,TRUE
+5033,5,10,886,Santiago,Garden Grove,Cavaliers,Southern Section,CIF Tango (Southern Section),Purple,White,#582C83,#FFFFFF,TRUE
+5034,5,10,886,Savanna,Anaheim,Rebels,Southern Section,CIF Tango (Southern Section),Red,Gray,#C8102E,#808080,TRUE
+5035,5,10,887,Dos Pueblos,Goleta,Chargers,Southern Section,CIF Tri-County (Southern Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5036,5,10,887,Fillmore,Fillmore,Flashes,Southern Section,CIF Tri-County (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+5037,5,10,887,Hueneme,Oxnard,Vikings,Southern Section,CIF Tri-County (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+5038,5,10,887,Royal,Simi Valley,Highlanders,Southern Section,CIF Tri-County (Southern Section),Hunter Green,Gold,#154734,#FFD700,TRUE
+5039,5,10,887,San Marcos,Santa Barbara,Royals,Southern Section,CIF Tri-County (Southern Section),Scarlet,Royal Blue,#CC0022,#0033A0,TRUE
+5040,5,10,887,Santa Paula,Santa Paula,Cardinals,Southern Section,CIF Tri-County (Southern Section),Cardinal,White,#9D2235,#FFFFFF,TRUE
+5041,5,10,888,JSerra Catholic,San Juan Capistrano,Lions,Southern Section,CIF Trinity (Southern Section),Cardinal,Black,#9D2235,#000000,TRUE
+5042,5,10,888,Mater Dei,Santa Ana,Monarchs,Southern Section,CIF Trinity (Southern Section),Red,Gray,#C8102E,#808080,TRUE
+5043,5,10,888,Orange Lutheran,Orange,Lancers,Southern Section,CIF Trinity (Southern Section),Red,White,#C8102E,#FFFFFF,TRUE
+5044,5,10,888,Santa Margarita,Rancho Santa Margarita,Eagles,Southern Section,CIF Trinity (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+5045,5,10,888,Servite,Anaheim,Friars,Southern Section,CIF Trinity (Southern Section),Black,White,#000000,#FFFFFF,TRUE
+5046,5,10,888,St. John Bosco,Bellflower,Braves,Southern Section,CIF Trinity (Southern Section),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5047,5,10,889,Alta Loma,Alta Loma,Lions,Southern Section,CIF Valle Vista (Southern Section),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5048,5,10,889,Chino,Chino,Cowboys,Southern Section,CIF Valle Vista (Southern Section),Blue,White,#003DA5,#FFFFFF,TRUE
+5049,5,10,889,Claremont,Claremont,Wolfpack,Southern Section,CIF Valle Vista (Southern Section),Maroon,Gray,#800000,#808080,TRUE
+5050,5,10,889,Diamond Ranch,Pomona,Panthers,Southern Section,CIF Valle Vista (Southern Section),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5051,5,10,889,Los Osos,Rancho Cucamonga,Grizzlies,Southern Section,CIF Valle Vista (Southern Section),Old Gold,Carolina Blue,#CFB53B,#7BAFD4,TRUE
+5052,5,10,889,San Dimas,San Dimas,Saints,Southern Section,CIF Valle Vista (Southern Section),Blue,Gold,#003DA5,#FFD700,TRUE
+5053,5,11,890,South Tahoe,South Lake Tahoe,Vikings,3A,NIAA Northern (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5054,5,11,890,Truckee,Truckee,Wolverines,3A,NIAA Northern (3A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+5055,5,12,891,San Pasqual Valley,Winterhaven,Warriors,2A,AIA Metro 5 (2A),Royal Blue,Maize,#0033A0,#FFCB05,TRUE
+5056,5,13,892,North Tahoe,Tahoe City,Lakers,2A,NIAA Northern (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+5057,5,13,893,Needles,Needles,Mustangs,2A,NIAA Southern (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5749,5,8,820,Fallbrook,Fallbrook,Warriors,San Diego Section,CIF Valley (San Diego Section),Red,White,#C8102E,#FFFFFF,TRUE
+5750,5,1,714,Monta Vista,Cupertino,Matadors,Central Coast Section,CIF Freelance (Central Coast Section),Purple,Gold,#582C83,#FFD700,TRUE
+5751,5,3,748,Fulton,Van Nuys,Jaguars,Los Angeles City Section,CIF East Valley (Los Angeles City Section),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5752,5,3,754,Los Angeles,Los Angeles,Romans,Los Angeles City Section,CIF Southern (Los Angeles City Section),Blue,White,#003DA5,#FFFFFF,TRUE
+5753,5,10,1021,Saint Jeanne de Lestonnac Catholic School,Temecula,Mustangs,Southern Section,CIF Independent (Southern Section),Purple,Old Gold,#582C83,#CFB53B,TRUE

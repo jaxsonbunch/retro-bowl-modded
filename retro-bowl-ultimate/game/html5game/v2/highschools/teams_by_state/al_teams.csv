@@ -1,0 +1,396 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+1314,1,1,196,Alma Bryant,Irvington,Hurricanes,6A,Region 1-6A,Navy Blue,White,#002D62,#FFFFFF,TRUE
+1315,1,1,196,Baker,Mobile,Hornets,6A,Region 1-6A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+1316,1,1,196,Daphne,Daphne,Trojans,6A,Region 1-6A,Purple,Gold,#754ACC,#C8880A,TRUE
+1317,1,1,196,Davidson,Mobile,Warriors,6A,Region 1-6A,Gold,Black,#C8880A,#222222,TRUE
+1318,1,1,196,Fairhope,Fairhope,Pirates,6A,Region 1-6A,Blue,Gold,#034CB2,#C8880A,TRUE
+1319,1,1,196,Foley,Foley,Lions,6A,Region 1-6A,Blue,Gold,#034CB2,#C8880A,TRUE
+1320,1,1,196,Mary G. Montgomery,Semmes,Vikings,6A,Region 1-6A,Columbia Blue,Black,#046DFF,#222222,TRUE
+1321,1,1,196,Robertsdale,Robertsdale,Bears,6A,Region 1-6A,Maroon,Blue,#800000,#0033A0,TRUE
+1322,1,1,197,Auburn,Auburn,Tigers,6A,Region 2-6A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1323,1,1,197,Carver-Montgomery,Montgomery,Wolverines,6A,Region 2-6A,Green,Gold,#00843D,#FFD700,TRUE
+1324,1,1,197,Central-Phenix City,Phenix City,Red Devils,6A,Region 2-6A,Red,Black,#CC0022,#222222,TRUE
+1325,1,1,197,Dothan,Dothan,Wolves,6A,Region 2-6A,Cardinal Red,Black,#C41E3A,#000000,TRUE
+1326,1,1,197,Enterprise,Enterprise,Wildcats,6A,Region 2-6A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+1327,1,1,197,JAG,Montgomery,Jaguars,6A,Region 2-6A,Purple,Gold,#5F259F,#FFD700,TRUE
+1328,1,1,197,Opelika,Opelika,Bulldogs,6A,Region 2-6A,Red,Black,#CC0022,#222222,TRUE
+1329,1,1,197,Smiths Station,Smiths Station,Panthers,6A,Region 2-6A,Black,White,#000000,#FFFFFF,TRUE
+1330,1,1,198,Hewitt-Trussville,Trussville,Huskies,6A,Region 3-6A,Red,Gray,#CC0022,#454444,TRUE
+1331,1,1,198,Hoover,Hoover,Buccaneers,6A,Region 3-6A,Orange,Black,#D5350B,#222222,TRUE
+1332,1,1,198,Oak Mountain,Birmingham,Eagles,6A,Region 3-6A,Navy Blue,Red,#022C66,#CC0022,TRUE
+1333,1,1,198,Prattville,Prattville,Lions,6A,Region 3-6A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1334,1,1,198,Spain Park,Hoover,Jaguars,6A,Region 3-6A,Carolina Blue,Black,#046DFF,#222222,TRUE
+1335,1,1,198,Thompson,Alabaster,Warriors,6A,Region 3-6A,Red,White,#CC0022,#FFFFFF,TRUE
+1336,1,1,198,Tuscaloosa County,Northport,Wildcats,6A,Region 3-6A,Blue,White,#034CB2,#FFFFFF,TRUE
+1337,1,1,198,Vestavia Hills,Vestavia Hills,Rebels,6A,Region 3-6A,Blue,Red,#034CB2,#CC0022,TRUE
+1338,1,1,199,Bob Jones,Madison,Patriots,6A,Region 4-6A,Red,White,#CC0022,#FFFFFF,TRUE
+1339,1,1,199,Buckhorn,New Market,Bucks,6A,Region 4-6A,Navy Blue,Gold,#022C66,#C8880A,TRUE
+1340,1,1,199,Gadsden City,Gadsden,Titans,6A,Region 4-6A,Cardinal Red,Black,#CC0022,#222222,TRUE
+1341,1,1,199,Grissom,Huntsville,Tigers,6A,Region 4-6A,Orange,Brown,#CC4E10,#503604,TRUE
+1342,1,1,199,Hazel Green,Hazel Green,Trojans,6A,Region 4-6A,Red,White,#CC0022,#FFFFFF,TRUE
+1343,1,1,199,Huntsville,Huntsville,Panthers,6A,Region 4-6A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1344,1,1,199,James Clemens,Madison,Jets,6A,Region 4-6A,Navy Blue,Carolina Blue,#022C66,#046DFF,TRUE
+1345,1,1,199,Sparkman,Harvest,Senators,6A,Region 4-6A,Cardinal Red,Black,#CC0022,#222222,TRUE
+1346,1,2,200,Baldwin County,Bay Minette,Tigers,5A,Region 1-5A,Orange,Black,#CC4E10,#222222,TRUE
+1347,1,2,200,Blount,Eight Mile,Leopards,5A,Region 1-5A,Purple,White,#754ACC,#FFFFFF,TRUE
+1348,1,2,200,Elberta,Elberta,Warriors,5A,Region 1-5A,White,Black,#FFFFFF,#000000,TRUE
+1349,1,2,200,Gulf Shores,Gulf Shores,Dolphins,5A,Region 1-5A,Navy Blue,Teal,#022C66,#108073,TRUE
+1350,1,2,200,Murphy,Mobile,Panthers,5A,Region 1-5A,Blue,Gold,#034CB2,#C8880A,TRUE
+1351,1,2,200,Saraland,Saraland,Spartans,5A,Region 1-5A,Red,Silver,#CC0022,#454444,TRUE
+1352,1,2,200,Spanish Fort,Spanish Fort,Toros,5A,Region 1-5A,Red,Black,#CC0022,#222222,TRUE
+1353,1,2,200,Theodore,Theodore,Bobcats,5A,Region 1-5A,Red,White,#CC0022,#FFFFFF,TRUE
+1354,1,2,201,Benjamin Russell,Alexander City,Wildcats,5A,Region 2-5A,Maroon,Gray,#8F0018,#454444,TRUE
+1355,1,2,201,Park Crossing,Montgomery,Eagles,5A,Region 2-5A,Navy Blue,Maroon,#002D62,#800000,TRUE
+1356,1,2,201,Percy Julian,Montgomery,Phoenix,5A,Region 2-5A,Navy Blue,Orange,#002D62,#F56600,TRUE
+1357,1,2,201,Pike Road,Pike Road,Patriots,5A,Region 2-5A,Red,White,#CC0022,#FFFFFF,TRUE
+1358,1,2,201,Rehobeth,Rehobeth,Rebels,5A,Region 2-5A,Royal Blue,Black,#0033A0,#000000,TRUE
+1359,1,2,201,Russell County,Seale,Warriors,5A,Region 2-5A,Cardinal Red,Vegas Gold,#CC0022,#C5B358,TRUE
+1360,1,2,201,Stanhope Elmore,Millbrook,Mustangs,5A,Region 2-5A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1361,1,2,201,Wetumpka,Wetumpka,Indians,5A,Region 2-5A,Gold,Black,#C8880A,#222222,TRUE
+1362,1,2,202,Bessemer City,Bessemer,Tigers,5A,Region 3-5A,Purple,White,#754ACC,#FFFFFF,TRUE
+1363,1,2,202,Brookwood,Brookwood,Panthers,5A,Region 3-5A,Crimson,White,#8F0018,#FFFFFF,TRUE
+1364,1,2,202,Central-Tuscaloosa,Tuscaloosa,Falcons,5A,Region 3-5A,Red,White,#CC0022,#FFFFFF,TRUE
+1365,1,2,202,Hillcrest-Tuscaloosa,Tuscaloosa,Patriots,5A,Region 3-5A,Red,White,#CC0022,#FFFFFF,TRUE
+1366,1,2,202,Hueytown,Hueytown,Golden Gop,5A,Region 3-5A,Gold,Purple,#FFD700,#5F259F,TRUE
+1367,1,2,202,McAdory,McCalla,Yellow Jac,5A,Region 3-5A,Gold,Black,#FFD700,#000000,TRUE
+1368,1,2,202,Northridge,Tuscaloosa,Jaguars,5A,Region 3-5A,Columbia Blue,Black,#046DFF,#222222,TRUE
+1369,1,2,202,Paul W. Bryant,Cottondale,Stampede,5A,Region 3-5A,Navy Blue,Vegas Gold,#022C66,#C8880A,TRUE
+1370,1,2,203,Calera,Calera,Eagles,5A,Region 4-5A,Columbia Blue,White,#046DFF,#FFFFFF,TRUE
+1371,1,2,203,Chelsea,Chelsea,Hornets,5A,Region 4-5A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1372,1,2,203,Chilton County,Clanton,Tigers,5A,Region 4-5A,Royal Blue,Orange,#022C66,#CC4E10,TRUE
+1373,1,2,203,Helena,Helena,Huskies,5A,Region 4-5A,Blue,Black,#034CB2,#222222,TRUE
+1374,1,2,203,Homewood,Homewood,Patriots,5A,Region 4-5A,Red,White,#CC0022,#FFFFFF,TRUE
+1375,1,2,203,Mountain Brook,Mountain Brook,Spartans,5A,Region 4-5A,Dark Green,Gold,#006B3F,#FFD700,TRUE
+1376,1,2,203,Pelham,Pelham,Panthers,5A,Region 4-5A,Green,Gold,#00824B,#C8880A,TRUE
+1377,1,2,203,Ramsay,Birmingham,Rams,5A,Region 4-5A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1378,1,2,204,Cullman,Cullman,Bearcats,5A,Region 5-5A,Gold,Black,#C8880A,#222222,TRUE
+1379,1,2,204,Gardendale,Gardendale,Rockets,5A,Region 5-5A,Maroon,Gray,#8F0018,#454444,TRUE
+1380,1,2,204,Huffman,Birmingham,Vikings,5A,Region 5-5A,Forest Green,Burnt Orange,#00341E,#CC4E10,TRUE
+1381,1,2,204,Jackson-Olin,Birmingham,Mustangs,5A,Region 5-5A,Kelly Green,Gold,#00824B,#C8880A,TRUE
+1382,1,2,204,Jasper,Jasper,Vikings,5A,Region 5-5A,Gold,Black,#C8880A,#222222,TRUE
+1383,1,2,204,Minor,Adamsville,Tigers,5A,Region 5-5A,Purple,White,#754ACC,#FFFFFF,TRUE
+1384,1,2,204,Mortimer Jordan,Kimberly,Blue Devils,5A,Region 5-5A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1385,1,2,204,Parker,Birmingham,Thundering Herd,5A,Region 5-5A,Purple,White,#754ACC,#FFFFFF,TRUE
+1386,1,2,205,Clay-Chalkville,Pinson,Cougars,5A,Region 6-5A,Navy Blue,Silver,#022C66,#454444,TRUE
+1387,1,2,205,Oxford,Oxford,Yellow Jackets,5A,Region 6-5A,Old Gold,Black,#C8880A,#222222,TRUE
+1388,1,2,205,Pell City,Pell City,Panthers,5A,Region 6-5A,Gold,Black,#C8880A,#222222,TRUE
+1389,1,2,205,Pinson Valley,Pinson,Indians,5A,Region 6-5A,Cardinal Red,Vegas Gold,#CC0022,#C8880A,TRUE
+1390,1,2,205,Southside-Gadsden,Southside,Panthers,5A,Region 6-5A,Crimson,Black,#9E1B32,#000000,TRUE
+1391,1,2,205,Springville,Springville,Tigers,5A,Region 6-5A,Purple,White,#754ACC,#FFFFFF,TRUE
+1392,1,2,205,St. Clair County,Odenville,Saints,5A,Region 6-5A,Maroon,White,#800000,#FFFFFF,TRUE
+1393,1,2,206,Athens,Athens,Golden Eagles,5A,Region 7-5A,Old Gold,Black,#C8880A,#222222,TRUE
+1394,1,2,206,Austin,Decatur,Black Bear,5A,Region 7-5A,Burnt Orange,Black,#BF5700,#000000,TRUE
+1395,1,2,206,Decatur,Decatur,Red Raider,5A,Region 7-5A,Red,Black,#C8102E,#000000,TRUE
+1396,1,2,206,East Limestone,Athens,Indians,5A,Region 7-5A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1397,1,2,206,Florence,Florence,Falcons,5A,Region 7-5A,Blue,Black,#034CB2,#222222,TRUE
+1398,1,2,206,Hartselle,Hartselle,Tigers,5A,Region 7-5A,Crimson,White,#52000E,#FFFFFF,TRUE
+1399,1,2,206,Muscle Shoals,Muscle Shoals,Trojans,5A,Region 7-5A,Red,Black,#CC0022,#222222,TRUE
+1400,1,2,206,Russellville,Russellville,Golden Tigers,5A,Region 7-5A,Gold,Black,#C8880A,#222222,TRUE
+1401,1,2,207,Albertville,Albertville,Aggies,5A,Region 8-5A,Red,Black,#CC0022,#222222,TRUE
+1402,1,2,207,Arab,Arab,Knights,5A,Region 8-5A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1403,1,2,207,Boaz,Boaz,Pirates,5A,Region 8-5A,Crimson,Gray,#52000E,#454444,TRUE
+1404,1,2,207,Columbia,Huntsville,Eagles,5A,Region 8-5A,Maroon,Vegas Gold,#8F0018,#C8880A,TRUE
+1405,1,2,207,Douglas,Douglas,Eagles,5A,Region 8-5A,Red,White,#CC0022,#FFFFFF,TRUE
+1406,1,2,207,Fort Payne,Fort Payne,Wildcats,5A,Region 8-5A,Gold,Black,#C8880A,#222222,TRUE
+1407,1,2,207,Lee-Huntsville,Huntsville,Generals,5A,Region 8-5A,Carolina Blue,Navy Blue,#56A0D3,#002D62,TRUE
+1408,1,2,207,Mae Jemison,Huntsville,Jaguars,5A,Region 8-5A,Blue,Gold,#0033A0,#FFD700,TRUE
+1409,1,3,208,B.C. Rain,Mobile,Red Raiders,4A,Region 1-4A,Scarlet Red,White,#CC0033,#FFFFFF,TRUE
+1410,1,3,208,Citronelle,Citronelle,Wildcats,4A,Region 1-4A,Crimson,Vegas Gold,#52000E,#C8880A,TRUE
+1411,1,3,208,LeFlore,Mobile,Rattlers,4A,Region 1-4A,Orange,Green,#CC4E10,#00824B,TRUE
+1412,1,3,208,Orange Beach,Orange Beach,Makos,4A,Region 1-4A,Royal Blue,Orange,#0033A0,#F56600,TRUE
+1413,1,3,208,Satsuma,Satsuma,Gators,4A,Region 1-4A,Maroon,White,#8F0018,#FFFFFF,TRUE
+1414,1,3,208,Vigor,Prichard,Wolves,4A,Region 1-4A,Green,White,#00824B,#FFFFFF,TRUE
+1415,1,3,208,Williamson,Mobile,Lions,4A,Region 1-4A,Black,White,#222222,#FFFFFF,TRUE
+1416,1,3,209,Andalusia,Andalusia,Bulldogs,4A,Region 2-4A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1417,1,3,209,Ashford,Ashford,Yellow Jackets,4A,Region 2-4A,Gold,Black,#FFD700,#000000,TRUE
+1418,1,3,209,Carroll,Ozark,Eagles,4A,Region 2-4A,Red,White,#CC0022,#FFFFFF,TRUE
+1419,1,3,209,Dale County,Midland City,Warriors,4A,Region 2-4A,Red,White,#CC0022,#FFFFFF,TRUE
+1420,1,3,209,Eufaula,Eufaula,Tigers,4A,Region 2-4A,Red,White,#CC0022,#FFFFFF,TRUE
+1421,1,3,209,Headland,Headland,Rams,4A,Region 2-4A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+1422,1,3,209,New Brockton,New Brockton,Gamecocks,4A,Region 2-4A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1423,1,3,209,Straughn,Andalusia,Tigers,4A,Region 2-4A,Gold,Black,#C8880A,#222222,TRUE
+1424,1,3,210,Demopolis,Demopolis,Tigers,4A,Region 3-4A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1425,1,3,210,Holt,Tuscaloosa,Ironmen,4A,Region 3-4A,Purple,White,#5F259F,#FFFFFF,TRUE
+1426,1,3,210,Jemison,Jemison,Panthers,4A,Region 3-4A,Navy Blue,Vegas Gold,#022C66,#C8880A,TRUE
+1427,1,3,210,Montevallo,Montevallo,Bulldogs,4A,Region 3-4A,Royal Blue,Orange,#034CB2,#D5350B,TRUE
+1428,1,3,210,Northside,Northport,Rams,4A,Region 3-4A,Blue,White,#0033A0,#FFFFFF,TRUE
+1429,1,3,210,Selma,Selma,Saints,4A,Region 3-4A,Columbia Blue,Gold,#046DFF,#FFD700,TRUE
+1430,1,3,210,Shelby County,Columbiana,Wildcats,4A,Region 3-4A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1431,1,3,210,Sipsey Valley,Buhl,Bears,4A,Region 3-4A,Gold,Black,#C8880A,#222222,TRUE
+1432,1,3,211,Beauregard,Opelika,Hornets,4A,Region 4-4A,Blue,Gold,#034CB2,#C8880A,TRUE
+1433,1,3,211,Charles Henderson,Troy,Trojans,4A,Region 4-4A,Blue,Orange,#034CB2,#D5350B,TRUE
+1434,1,3,211,Elmore County,Eclectic,Panthers,4A,Region 4-4A,Maroon,White,#8F0018,#FFFFFF,TRUE
+1435,1,3,211,Greenville,Greenville,Tigers,4A,Region 4-4A,Gold,Black,#C8880A,#222222,TRUE
+1436,1,3,211,Holtville,Deatsville,Bulldogs,4A,Region 4-4A,Kelly Green,White,#00824B,#FFFFFF,TRUE
+1437,1,3,211,Marbury,Deatsville,Bulldogs,4A,Region 4-4A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1438,1,3,211,Tallassee,Tallassee,Tigers,4A,Region 4-4A,Purple,Yellow,#754ACC,#FFC005,TRUE
+1439,1,3,211,Valley,Valley,Rams,4A,Region 4-4A,Blue,Orange,#034CB2,#CC4E10,TRUE
+1440,1,3,212,Carver-Birmingham,Birmingham,Rams,4A,Region 5-4A,Red,White,#C8102E,#FFFFFF,TRUE
+1441,1,3,212,Center Point,Center Point,Eagles,4A,Region 5-4A,Red,White,#C8102E,#FFFFFF,TRUE
+1442,1,3,212,Dora,Dora,Bulldogs,4A,Region 5-4A,Blue,Gold,#034CB2,#C8880A,TRUE
+1443,1,3,212,Fairfield,Fairfield,Tigers,4A,Region 5-4A,Purple,Gold,#754ACC,#C8880A,TRUE
+1444,1,3,212,Oak Grove,Bessemer,Tigers,4A,Region 5-4A,Red,White,#CC0022,#FFFFFF,TRUE
+1445,1,3,212,Shades Valley,Irondale,Mounties,4A,Region 5-4A,Cardinal Red,Black,#C41E3A,#000000,TRUE
+1446,1,3,212,Wenonah,Birmingham,Dragons,4A,Region 5-4A,Old Gold,Black,#C8880A,#222222,TRUE
+1447,1,3,212,Woodlawn,Birmingham,Colonels,4A,Region 5-4A,Green,Gold,#00824B,#C8880A,TRUE
+1448,1,3,213,Alexandria,Alexandria,Valley Cub,4A,Region 6-4A,Orange,Black,#F56600,#000000,TRUE
+1449,1,3,213,Anniston,Anniston,Bulldogs,4A,Region 6-4A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1450,1,3,213,Central-Clay County,Lineville,Volunteers,4A,Region 6-4A,Scarlet Red,Navy Blue,#CC0033,#002D62,TRUE
+1451,1,3,213,Jacksonville,Jacksonville,Golden Eagle,4A,Region 6-4A,Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+1452,1,3,213,Leeds,Leeds,Green Wave,4A,Region 6-4A,Kelly Green,White,#00843D,#FFFFFF,TRUE
+1453,1,3,213,Lincoln,Lincoln,Golden Bears,4A,Region 6-4A,Gold,Black,#C8880A,#222222,TRUE
+1454,1,3,213,Moody,Moody,Blue Devils,4A,Region 6-4A,Navy Blue,Vegas Gold,#022C66,#C8880A,TRUE
+1455,1,3,213,Sylacauga,Sylacauga,Aggies,4A,Region 6-4A,Cardinal Red,Black,#CC0022,#222222,TRUE
+1456,1,3,214,Ardmore,Ardmore,Tigers,4A,Region 7-4A,Gold,Black,#C8880A,#222222,TRUE
+1457,1,3,214,Brooks,Killen,Lions,4A,Region 7-4A,Orange,Black,#CC4E10,#222222,TRUE
+1458,1,3,214,Deshler,Tuscumbia,Tigers,4A,Region 7-4A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1459,1,3,214,Hamilton,Hamilton,Aggies,4A,Region 7-4A,Maroon,White,#8F0018,#FFFFFF,TRUE
+1460,1,3,214,Lawrence County,Moulton,Red Devils,4A,Region 7-4A,Red,White,#CC0022,#FFFFFF,TRUE
+1461,1,3,214,Priceville,Decatur,Bulldogs,4A,Region 7-4A,Gold,Black,#FFD700,#000000,TRUE
+1462,1,3,214,West Morgan,Trinity,Rebels,4A,Region 7-4A,Maroon,Gray,#8F0018,#454444,TRUE
+1463,1,3,214,West Point,Cullman,Warriors,4A,Region 7-4A,Maroon,White,#8F0018,#FFFFFF,TRUE
+1464,1,3,215,Brewer,Somerville,Patriots,4A,Region 8-4A,Red,White,#CC0022,#FFFFFF,TRUE
+1465,1,3,215,Cherokee County,Centre,Warrior,4A,Region 8-4A,Gold,Black,#FFD700,#000000,TRUE
+1466,1,3,215,Crossville,Crossville,Lions,4A,Region 8-4A,Gold,Black,#C8880A,#222222,TRUE
+1467,1,3,215,Fairview,Cullman,Aggies,4A,Region 8-4A,Purple,Gold,#754ACC,#C8880A,TRUE
+1468,1,3,215,Good Hope,Cullman,Raiders,4A,Region 8-4A,Red,White,#CC0022,#FFFFFF,TRUE
+1469,1,3,215,Guntersville,Guntersville,Wildcats,4A,Region 8-4A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1470,1,3,215,Hayden,Hayden,Wildcats,4A,Region 8-4A,Vegas Gold,Black,#C8880A,#222222,TRUE
+1471,1,3,215,Sardis,Boaz,Lions,4A,Region 8-4A,Red,White,#CC0022,#FFFFFF,TRUE
+1472,1,3,215,Scottsboro,Scottsboro,Wildcats,4A,Region 8-4A,Old Gold,Black,#C8880A,#222222,TRUE
+1473,1,4,216,Escambia County,Atmore,Blue Devil,3A,Region 1-3A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1474,1,4,216,Excel,Excel,Panthers,3A,Region 1-3A,Old Gold,Black,#C8880A,#222222,TRUE
+1475,1,4,216,Flomaton,Flomaton,Hurricanes,3A,Region 1-3A,Green,White,#00824B,#FFFFFF,TRUE
+1476,1,4,216,Jackson,Jackson,Aggies,3A,Region 1-3A,Purple,White,#754ACC,#FFFFFF,TRUE
+1477,1,4,216,Opp,Opp,Bobcats,3A,Region 1-3A,Gold,Black,#C8880A,#222222,TRUE
+1478,1,4,216,T.R. Miller,Brewton,Tigers,3A,Region 1-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1479,1,4,216,W.S. Neal,East Brewton,Blue Eagles,3A,Region 1-3A,Royal Blue,Gold,#0033A0,#FFD700,TRUE
+1480,1,4,216,Wilcox Central,Camden,Jaguars,3A,Region 1-3A,Royal Blue,Red,#0033A0,#C8102E,TRUE
+1481,1,4,217,Beulah,Valley,Bobcats,3A,Region 2-3A,Gold,Black,#C8880A,#222222,TRUE
+1482,1,4,217,Booker T. Washington,Tuskegee,Golden Eagles,3A,Region 2-3A,Purple,Gold,#754ACC,#C8880A,TRUE
+1483,1,4,217,Bullock County,Union Springs,Hornets,3A,Region 2-3A,Old Gold,Black,#C8880A,#222222,TRUE
+1484,1,4,217,Daleville,Daleville,Warhawks,3A,Region 2-3A,Scarlet Red,Black,#CC0033,#222222,TRUE
+1485,1,4,217,Geneva,Geneva,Panthers,3A,Region 2-3A,Gold,Black,#C8880A,#222222,TRUE
+1486,1,4,217,Pike County,Brundidge,Bulldogs,3A,Region 2-3A,Purple,White,#754ACC,#FFFFFF,TRUE
+1487,1,4,217,Slocomb,Slocomb,Red Tops,3A,Region 2-3A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1488,1,4,217,Wicksburg,Newton,Panthers,3A,Region 2-3A,Gold,Black,#C8880A,#222222,TRUE
+1489,1,4,218,Bibb County,Centreville,Choctaws,3A,Region 3-3A,Purple,Gold,#754ACC,#C8880A,TRUE
+1490,1,4,218,Cordova,Cordova,Blue Devil,3A,Region 3-3A,Red,Royal Blue,#C8102E,#0033A0,TRUE
+1491,1,4,218,Corner,Dora,Yellow Jackets,3A,Region 3-3A,Gold,Black,#FFD700,#000000,TRUE
+1492,1,4,218,Fultondale,Birmingham,Wildcats,3A,Region 3-3A,Navy Blue,Orange,#022C66,#CC4E10,TRUE
+1493,1,4,218,Hale County,Moundville,Wildcats,3A,Region 3-3A,Gold,Black,#C8880A,#222222,TRUE
+1494,1,4,218,Pleasant Grove,Pleasant Grove,Spartans,3A,Region 3-3A,Purple,Gold,#754ACC,#C8880A,TRUE
+1495,1,4,218,Tarrant,Tarrant,Wildcats,3A,Region 3-3A,Vegas Gold,Navy Blue,#C5B358,#002D62,TRUE
+1496,1,4,218,West Blocton,West Blocton,Tigers,3A,Region 3-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1497,1,4,219,Ashville,Ashville,Bulldogs,3A,Region 4-3A,Green,White,#00824B,#FFFFFF,TRUE
+1498,1,4,219,Childersburg,Childersburg,Tigers,3A,Region 4-3A,Midnight Blue,White,#022C66,#FFFFFF,TRUE
+1499,1,4,219,Cleburne County,Heflin,Tigers,3A,Region 4-3A,Red,Black,#CC0022,#222222,TRUE
+1500,1,4,219,Handley,Roanoke,Tigers,3A,Region 4-3A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1501,1,4,219,Munford,Munford,Lions,3A,Region 4-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1502,1,4,219,Talladega,Talladega,Tigers,3A,Region 4-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1503,1,4,219,Weaver,Weaver,Bearcats,3A,Region 4-3A,Red,Black,#CC0022,#222222,TRUE
+1504,1,4,219,White Plains,Anniston,Wildcats,3A,Region 4-3A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1505,1,4,220,Curry,Jasper,Yellow Jackets,3A,Region 5-3A,Blue,White,#0033A0,#FFFFFF,TRUE
+1506,1,4,220,Danville,Danville,Hawks,3A,Region 5-3A,Purple,White,#754ACC,#FFFFFF,TRUE
+1507,1,4,220,East Lawrence,Trinity,Eagles,3A,Region 5-3A,Vegas Gold,Black,#C8880A,#222222,TRUE
+1508,1,4,220,Fayette County,Fayette,Tigers,3A,Region 5-3A,Orange,Black,#CC4E10,#222222,TRUE
+1509,1,4,220,Haleyville,Haleyville,Lions,3A,Region 5-3A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1510,1,4,220,Hatton,Town Creek,Hornets,3A,Region 5-3A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1511,1,4,220,Oakman,Oakman,Wildcats,3A,Region 5-3A,Blue,White,#034CB2,#FFFFFF,TRUE
+1512,1,4,220,Winfield,Winfield,Pirates,3A,Region 5-3A,Gold,Black,#C8880A,#222222,TRUE
+1513,1,4,221,Etowah,Attalla,Blue Devil,3A,Region 6-3A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1514,1,4,221,Glencoe,Glencoe,Yellow Jackets,3A,Region 6-3A,Gold,Black,#FFD700,#000000,TRUE
+1515,1,4,221,Hanceville,Hanceville,Bulldogs,3A,Region 6-3A,Purple,Gold,#754ACC,#C8880A,TRUE
+1516,1,4,221,Hokes Bluff,Hokes Bluff,Eagles,3A,Region 6-3A,Green,White,#00824B,#FFFFFF,TRUE
+1517,1,4,221,Holly Pond,Holly Pond,Broncos,3A,Region 6-3A,Green,White,#00824B,#FFFFFF,TRUE
+1518,1,4,221,Oneonta,Oneonta,Redskins,3A,Region 6-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1519,1,4,221,Susan Moore,Blountsville,Bulldogs,3A,Region 6-3A,Purple,White,#754ACC,#FFFFFF,TRUE
+1520,1,4,221,Vinemont,Vinemont,Eagles,3A,Region 6-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1521,1,4,222,Central-Florence,Florence,Wildcats,3A,Region 7-3A,Red,Black,#CC0022,#222222,TRUE
+1522,1,4,222,Clements,Athens,Colts,3A,Region 7-3A,Maroon,Black,#800000,#222222,TRUE
+1523,1,4,222,Colbert Heights,Tuscumbia,Wildcats,3A,Region 7-3A,Blue,White,#034CB2,#FFFFFF,TRUE
+1524,1,4,222,Elkmont,Elkmont,Red Devils,3A,Region 7-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1525,1,4,222,Lauderdale County,Rogersville,Tigers,3A,Region 7-3A,Maroon,White,#8F0018,#FFFFFF,TRUE
+1526,1,4,222,Rogers,Florence,Pirates,3A,Region 7-3A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+1527,1,4,222,West Limestone,Lester,Wildcats,3A,Region 7-3A,Blue,White,#034CB2,#FFFFFF,TRUE
+1528,1,4,222,Wilson,Florence,Warriors,3A,Region 7-3A,Blue,White,#034CB2,#FFFFFF,TRUE
+1529,1,4,223,Asbury,Albertville,Rams,3A,Region 8-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1530,1,4,223,DAR,Grant,Patriots,3A,Region 8-3A,Red,White,#C8102E,#FFFFFF,TRUE
+1531,1,4,223,Geraldine,Geraldine,Bulldogs,3A,Region 8-3A,Purple,White,#754ACC,#FFFFFF,TRUE
+1532,1,4,223,Madison County,Gurley,Tigers,3A,Region 8-3A,Purple,Gold,#754ACC,#C8880A,TRUE
+1533,1,4,223,New Hope,New Hope,Indians,3A,Region 8-3A,Red,White,#CC0022,#FFFFFF,TRUE
+1534,1,4,223,North Jackson,Stevenson,Chiefs,3A,Region 8-3A,Red,Black,#CC0022,#222222,TRUE
+1535,1,4,223,Plainview,Rainsville,Bears,3A,Region 8-3A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+1536,1,4,223,Sylvania,Sylvania,Rams,3A,Region 8-3A,Forest Green,Gold,#00341E,#C8880A,TRUE
+1537,1,5,224,Chickasaw,Chickasaw,Chieftains,2A,Region 1-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1538,1,5,224,Clarke County,Grove Hill,Bulldogs,2A,Region 1-2A,Blue,White,#034CB2,#FFFFFF,TRUE
+1539,1,5,224,Hillcrest-Evergreen,Evergreen,Jaguars,2A,Region 1-2A,Red,Black,#CC0022,#222222,TRUE
+1540,1,5,224,J.U. Blacksher,Uriah,Bulldogs,2A,Region 1-2A,Purple,White,#5F259F,#FFFFFF,TRUE
+1541,1,5,224,Luverne,Luverne,Tigers,2A,Region 1-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1542,1,5,224,Monroe County,Monroeville,Tigers,2A,Region 1-2A,Navy Blue,Vegas Gold,#022C66,#C8880A,TRUE
+1543,1,5,224,Thomasville,Thomasville,Tigers,2A,Region 1-2A,Maroon,Gray,#8F0018,#454444,TRUE
+1544,1,5,225,Ariton,Ariton,Purple Cat,2A,Region 2-2A,Purple,Gold,#5F259F,#FFD700,TRUE
+1545,1,5,225,Cottonwood,Cottonwood,Bears,2A,Region 2-2A,Red,Black,#CC0022,#222222,TRUE
+1546,1,5,225,G.W. Long,Skipperville,Rebels,2A,Region 2-2A,Red,Black,#C8102E,#000000,TRUE
+1547,1,5,225,Geneva County,Hartford,Bulldogs,2A,Region 2-2A,Purple,Gold,#754ACC,#C8880A,TRUE
+1548,1,5,225,Goshen,Goshen,Eagles,2A,Region 2-2A,Purple,Gold,#754ACC,#C8880A,TRUE
+1549,1,5,225,Highland Home,Highland Home,Flying Squadron,2A,Region 2-2A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1550,1,5,225,Houston County,Columbia,Lions,2A,Region 2-2A,Blue,Gold,#034CB2,#C8880A,TRUE
+1551,1,5,225,Zion Chapel,Jack,Rebels,2A,Region 2-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1552,1,5,226,Aliceville,Aliceville,Yellow Jac,2A,Region 3-2A,Blue,Gold,#0033A0,#FFD700,TRUE
+1553,1,5,226,Dallas County,Plantersville,Hornets,2A,Region 3-2A,Green,White,#00824B,#FFFFFF,TRUE
+1554,1,5,226,Greene County,Eutaw,Tigers,2A,Region 3-2A,Scarlet Red,Vegas Gold,#CC0022,#C8880A,TRUE
+1555,1,5,226,Greensboro,Greensboro,Raiders,2A,Region 3-2A,Red,Black,#CC0022,#222222,TRUE
+1556,1,5,226,Isabella,Maplesville,Mustangs,2A,Region 3-2A,Gold,Black,#C8880A,#222222,TRUE
+1557,1,5,226,Southside-Selma,Selma,Panthers,2A,Region 3-2A,Red,Black,#C8102E,#000000,TRUE
+1558,1,5,226,Sumter Central,Livingston,Jaguars,2A,Region 3-2A,Red,Black,#C8102E,#000000,TRUE
+1559,1,5,226,Thorsby,Thorsby,Rebels,2A,Region 3-2A,Maroon,White,#8F0018,#FFFFFF,TRUE
+1560,1,5,227,B.B. Comer,Sylacauga,Tigers,2A,Region 4-2A,Old Gold,Black,#CFB53B,#000000,TRUE
+1561,1,5,227,Central-Coosa,Rockford,Cougars,2A,Region 4-2A,Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+1562,1,5,227,Dadeville,Dadeville,Tigers,2A,Region 4-2A,Gold,Black,#C8880A,#222222,TRUE
+1563,1,5,227,Horseshoe Bend,New Site,Generals,2A,Region 4-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1564,1,5,227,Lanett,Lanett,Panthers,2A,Region 4-2A,Gold,Black,#C8880A,#222222,TRUE
+1565,1,5,227,Ranburne,Ranburne,Bulldogs,2A,Region 4-2A,Purple,Gray,#754ACC,#454444,TRUE
+1566,1,5,227,Randolph County,Wedowee,Tigers,2A,Region 4-2A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+1567,1,5,227,Reeltown,Notasulga,Rebels,2A,Region 4-2A,Blue,White,#034CB2,#FFFFFF,TRUE
+1568,1,5,228,Carbon Hill,Carbon Hill,Bulldogs,2A,Region 5-2A,Blue,White,#034CB2,#FFFFFF,TRUE
+1569,1,5,228,Cleveland,Cleveland,Panthers,2A,Region 5-2A,Vegas Gold,Black,#C5B358,#222222,TRUE
+1570,1,5,228,Cold Springs,Bremen,Eagles,2A,Region 5-2A,Royal Blue,Gold,#022C66,#C8880A,TRUE
+1571,1,5,228,Gordo,Gordo,Greenwave,2A,Region 5-2A,Green,Gold,#00843D,#FFD700,TRUE
+1572,1,5,228,Lamar County,Vernon,Bulldogs,2A,Region 5-2A,Vegas Gold,Black,#C8880A,#222222,TRUE
+1573,1,5,228,Locust Fork,Locust Fork,Hornets,2A,Region 5-2A,Dark Green,White,#005B34,#FFFFFF,TRUE
+1574,1,5,228,Midfield,Midfield,Patriots,2A,Region 5-2A,Red,Royal Blue,#CC0022,#0033A0,TRUE
+1575,1,5,228,Southeastern,Remlap,Mustangs,2A,Region 5-2A,Maroon,White,#8F0018,#FFFFFF,TRUE
+1576,1,5,229,Gaston,Gadsden,Bulldogs,2A,Region 6-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1577,1,5,229,Ohatchee,Ohatchee,Indians,2A,Region 6-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1578,1,5,229,Piedmont,Piedmont,Bulldogs,2A,Region 6-2A,Royal Blue,Gold,#022C66,#C8880A,TRUE
+1579,1,5,229,Pleasant Valley,Jacksonville,Raiders,2A,Region 6-2A,Columbia Blue,Red,#046DFF,#CC0022,TRUE
+1580,1,5,229,Saks,Anniston,Wildcats,2A,Region 6-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1581,1,5,229,Vincent,Vincent,Yellow Jackets,2A,Region 6-2A,Old Gold,Black,#CFB53B,#222222,TRUE
+1582,1,5,229,Walter Wellborn,Anniston,Panthers,2A,Region 6-2A,Black,White,#000000,#FFFFFF,TRUE
+1583,1,5,229,West End,Walnut Grove,Patriots,2A,Region 6-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1584,1,5,230,Colbert County,Leighton,Indians,2A,Region 7-2A,Gold,Black,#C8880A,#222222,TRUE
+1585,1,5,230,Falkville,Falkville,Blue Devils,2A,Region 7-2A,Blue,Gold,#034CB2,#C8880A,TRUE
+1586,1,5,230,J.B. Pennington,Blountsville,Tigers,2A,Region 7-2A,Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+1587,1,5,230,Lexington,Lexington,Golden Bears,2A,Region 7-2A,Purple,Gold,#754ACC,#C8880A,TRUE
+1588,1,5,230,Phil Campbell,Phil Campbell,Bobcats,2A,Region 7-2A,Vegas Gold,Black,#C8880A,#222222,TRUE
+1589,1,5,230,Sheffield,Sheffield,Bulldogs,2A,Region 7-2A,Purple,Gold,#754ACC,#C8880A,TRUE
+1590,1,5,230,Tanner,Tanner,Rattlers,2A,Region 7-2A,Green,Black,#00824B,#222222,TRUE
+1591,1,5,230,Winston County,Double Springs,Yellow Jackets,2A,Region 7-2A,Purple,Gold,#5F259F,#FFD700,TRUE
+1592,1,5,231,Brindlee Mountain,Guntersville,Lions,2A,Region 8-2A,Navy Blue,Vegas Gold,#022C66,#C8880A,TRUE
+1593,1,5,231,Collinsville,Collinsville,Panthers,2A,Region 8-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1594,1,5,231,Fyffe,Fyffe,Red Devils,2A,Region 8-2A,Red,White,#CC0022,#FFFFFF,TRUE
+1595,1,5,231,Ider,Ider,Hornets,2A,Region 8-2A,Old Gold,Black,#C8880A,#222222,TRUE
+1596,1,5,231,North Sand Mountain,Higdon,Bison,2A,Region 8-2A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1597,1,5,231,Pisgah,Pisgah,Eagles,2A,Region 8-2A,Scarlet Red,White,#CC0022,#FFFFFF,TRUE
+1598,1,5,231,Sand Rock,Sand Rock,Wildcats,2A,Region 8-2A,Maroon,White,#800000,#FFFFFF,TRUE
+1599,1,5,231,Section,Section,Lions,2A,Region 8-2A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1600,1,6,232,Choctaw County,Butler,Tigers,1A,Region 1-1A,Gold,Black,#C8880A,#222222,TRUE
+1601,1,6,232,Fruitdale,Fruitdale,Pirates,1A,Region 1-1A,Purple,White,#754ACC,#FFFFFF,TRUE
+1602,1,6,232,Leroy,Leroy,Bears,1A,Region 1-1A,Gold,Black,#C8880A,#222222,TRUE
+1603,1,6,232,Marengo,Dixons Mills,Panthers,1A,Region 1-1A,Orange,Black,#CC4E10,#222222,TRUE
+1604,1,6,232,McIntosh,McIntosh,Demons,1A,Region 1-1A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+1605,1,6,232,Millry,Millry,Wildcats,1A,Region 1-1A,Kelly Green,White,#00824B,#FFFFFF,TRUE
+1606,1,6,232,Southern Choctaw,Gilbertown,Indians,1A,Region 1-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1607,1,6,232,Washington County,Chatom,Bulldogs,1A,Region 1-1A,Maroon,Gold,#8F0018,#C8880A,TRUE
+1608,1,6,233,Abbeville,Abbeville,Yellow Jackets,1A,Region 2-1A,Maroon,White,#800000,#FFFFFF,TRUE
+1609,1,6,233,Barbour County,Clayton,Jaguars,1A,Region 2-1A,Navy Blue,Baby Blue,#022C66,#89CFF0,TRUE
+1610,1,6,233,Brantley,Brantley,Bulldogs,1A,Region 2-1A,Green,White,#00824B,#FFFFFF,TRUE
+1611,1,6,233,Elba,Elba,Tigers,1A,Region 2-1A,Gold,Black,#C8880A,#222222,TRUE
+1612,1,6,233,Florala,Florala,Wildcats,1A,Region 2-1A,Green,Gold,#00824B,#C8880A,TRUE
+1613,1,6,233,Kinston,Kinston,Bulldogs,1A,Region 2-1A,Orange,Blue,#CC4E10,#034CB2,TRUE
+1614,1,6,233,Pleasant Home,Andalusia,Eagles,1A,Region 2-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1615,1,6,233,Samson,Samson,Tigers,1A,Region 2-1A,Royal Blue,Gold,#022C66,#C8880A,TRUE
+1616,1,6,234,Breakthrough Charter,Marion,Broncos,1A,Region 3-1A,Maroon,Black,#800000,#000000,TRUE
+1617,1,6,234,Francis Marion,Marion,Rams,1A,Region 3-1A,Navy Blue,Orange,#002D62,#F56600,TRUE
+1618,1,6,234,J.F. Shields,Beatrice,Panthers,1A,Region 3-1A,Maroon,Gold,#800000,#FFD700,TRUE
+1619,1,6,234,Keith,Orrville,Bears,1A,Region 3-1A,Navy Blue,Gold,#022C66,#C8880A,TRUE
+1620,1,6,234,Linden,Linden,Patriots,1A,Region 3-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1621,1,6,234,R.C. Hatch,Uniontown,Bobcats,1A,Region 3-1A,Purple,Gold,#5F259F,#FFD700,TRUE
+1622,1,6,234,Sweet Water,Sweet Water,Bulldogs,1A,Region 3-1A,Purple,Gold,#754ACC,#C8880A,TRUE
+1623,1,6,234,University Charter,Livingston,Trailblazers,1A,Region 3-1A,Red,Carolina Blue,#C8102E,#56A0D3,TRUE
+1624,1,6,235,Billingsley,Billingsley,Bears,1A,Region 4-1A,Yellow,Black,#FFC005,#222222,TRUE
+1625,1,6,235,Calhoun,Letohatchee,Tigers,1A,Region 4-1A,Navy Blue,White,#022C66,#FFFFFF,TRUE
+1626,1,6,235,Central-Hayneville,Hayneville,Lions,1A,Region 4-1A,Green,Gold,#00824B,#C8880A,TRUE
+1627,1,6,235,Georgiana,Georgiana,Panthers,1A,Region 4-1A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1628,1,6,235,Maplesville,Maplesville,Red Devils,1A,Region 4-1A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1629,1,6,235,McKenzie,McKenzie,Tigers,1A,Region 4-1A,Navy Blue,Gold,#022C66,#C8880A,TRUE
+1630,1,6,235,Red Level,Red Level,Tigers,1A,Region 4-1A,Gold,Black,#C8880A,#222222,TRUE
+1631,1,6,235,Verbena,Verbena,Red Devils,1A,Region 4-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1632,1,6,236,Berry,Berry,Wildcats,1A,Region 5-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1633,1,6,236,Brilliant,Brilliant,Tigers,1A,Region 5-1A,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+1634,1,6,236,Hubbertville,Fayette,Lions,1A,Region 5-1A,Maroon,White,#8F0018,#FFFFFF,TRUE
+1635,1,6,236,Lynn,Lynn,Bears,1A,Region 5-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1636,1,6,236,Marion County,Guin,Red Raiders,1A,Region 5-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1637,1,6,236,Pickens County,Reform,Tornadoes,1A,Region 5-1A,Cardinal Red,White,#CC0022,#FFFFFF,TRUE
+1638,1,6,236,South Lamar,Millport,Stallions,1A,Region 5-1A,Cardinal Red,Gold,#CC0022,#C8880A,TRUE
+1639,1,6,236,Sulligent,Sulligent,Blue Devil,1A,Region 5-1A,Blue,White,#0033A0,#FFFFFF,TRUE
+1640,1,6,237,Fayetteville,Sylacauga,Wolves,1A,Region 6-1A,Gold,Black,#C8880A,#222222,TRUE
+1641,1,6,237,Lafayette,LaFayette,Bulldogs,1A,Region 6-1A,Gold,Black,#C8880A,#222222,TRUE
+1642,1,6,237,Loachapoka,Loachapoka,Indians,1A,Region 6-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1643,1,6,237,Notasulga,Notasulga,Blue Devils,1A,Region 6-1A,Royal Blue,White,#022C66,#FFFFFF,TRUE
+1644,1,6,237,Wadley,Wadley,Bulldogs,1A,Region 6-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1645,1,6,237,Winterboro,Alpine,Bulldogs,1A,Region 6-1A,Blue,White,#034CB2,#FFFFFF,TRUE
+1646,1,6,237,Woodland,Woodland,Bobcats,1A,Region 6-1A,Orange,Navy Blue,#CC4E10,#022C66,TRUE
+1647,1,6,238,Addison,Addison,Bulldogs,1A,Region 7-1A,Royal Blue,Old Gold,#022C66,#C8880A,TRUE
+1648,1,6,238,Belgreen,Russellville,Bulldogs,1A,Region 7-1A,Blue,White,#034CB2,#FFFFFF,TRUE
+1649,1,6,238,Cherokee,Cherokee,Indians,1A,Region 7-1A,Blue,Gold,#034CB2,#C8880A,TRUE
+1650,1,6,238,Hackleburg,Hackleburg,Panthers,1A,Region 7-1A,Gold,Black,#C8880A,#222222,TRUE
+1651,1,6,238,Meek,Arley,Tigers,1A,Region 7-1A,Orange,Black,#CC4E10,#222222,TRUE
+1652,1,6,238,Phillips,Bear Creek,Bears,1A,Region 7-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1653,1,6,238,Red Bay,Red Bay,Tigers,1A,Region 7-1A,Navy Blue,Orange,#022C66,#CC4E10,TRUE
+1654,1,6,238,Waterloo,Waterloo,Cougars,1A,Region 7-1A,Green,White,#00824B,#FFFFFF,TRUE
+1655,1,6,239,Appalachian,Oneonta,Eagles,1A,Region 8-1A,Blue,White,#034CB2,#FFFFFF,TRUE
+1656,1,6,239,Cedar Bluff,Cedar Bluff,Tigers,1A,Region 8-1A,Red,White,#CC0022,#FFFFFF,TRUE
+1657,1,6,239,Gaylesville,Gaylesville,Trojan,1A,Region 8-1A,Purple,White,#5F259F,#FFFFFF,TRUE
+1658,1,6,239,Ragland,Ragland,Purple Devils,1A,Region 8-1A,Purple,Old Gold,#754ACC,#C8880A,TRUE
+1659,1,6,239,Spring Garden,Spring Garden,Panthers,1A,Region 8-1A,Maroon,Gold,#8F0018,#C8880A,TRUE
+1660,1,6,239,Valley Head,Valley Head,Tigers,1A,Region 8-1A,Purple,Gold,#754ACC,#C8880A,TRUE
+1661,1,6,239,Woodville,Woodville,Panthers,1A,Region 8-1A,Gold,Black,#C8880A,#222222,TRUE
+13580,1,7,3180,Faith Academy,Mobile,Rams,AA,AHSAA Region 1 (AA),Maroon,White,#800000,#FFFFFF,FALSE
+13581,1,7,3180,Glenwood,Phenix City,Gators,AA,AHSAA Region 1 (AA),Green,White,#006341,#FFFFFF,FALSE
+13582,1,7,3180,Houston Academy,Dothan,Raiders,AA,AHSAA Region 1 (AA),Royal,White,#0033A0,#FFFFFF,FALSE
+13583,1,7,3180,McGill-Toolen Catholic,Mobile,Yellow Jackets,AA,AHSAA Region 1 (AA),Orange,Black,#F56600,#000000,FALSE
+13584,1,7,3180,Montgomery Catholic,Montgomery,Knights,AA,AHSAA Region 1 (AA),Navy,Gold,#002D62,#FFC72C,FALSE
+13585,1,7,3180,St. Michael Catholic,Fairhope,Cardinals,AA,AHSAA Region 1 (AA),Red,White,#C8102E,#FFFFFF,FALSE
+13586,1,7,3180,St. Paul's Episcopal,Mobile,Saints,AA,AHSAA Region 1 (AA),Navy,Red,#002D62,#C8102E,FALSE
+13587,1,7,3180,UMS-Wright,Mobile,Bulldogs,AA,AHSAA Region 1 (AA),Red,Gray,#C8102E,#808080,FALSE
+13588,1,7,3181,American Christian Academy,Tuscaloosa,Patriots,AA,AHSAA Region 2 (AA),Navy,Red,#002D62,#C8102E,FALSE
+13589,1,7,3181,Briarwood Christian,Birmingham,Lions,AA,AHSAA Region 2 (AA),Royal,Gold,#0033A0,#FFC72C,FALSE
+13590,1,7,3181,John Carroll Catholic,Birmingham,Cavaliers,AA,AHSAA Region 2 (AA),Green,White,#006341,#FFFFFF,FALSE
+13591,1,7,3181,Lee-Scott Academy,Auburn,Warriors,AA,AHSAA Region 2 (AA),Navy,Red,#002D62,#C8102E,FALSE
+13592,1,7,3181,Madison Academy,Madison,Mustangs,AA,AHSAA Region 2 (AA),Maroon,Gold,#800000,#FFC72C,FALSE
+13593,1,7,3181,Randolph School,Huntsville,Raiders,AA,AHSAA Region 2 (AA),Royal,White,#0033A0,#FFFFFF,FALSE
+13594,1,7,3181,St. John Paul II Catholic,Huntsville,Falcons,AA,AHSAA Region 2 (AA),Navy,Gold,#002D62,#FFC72C,FALSE
+13595,1,7,3181,Westminster Christian Academy,Huntsville,Wildcats,AA,AHSAA Region 2 (AA),Navy,White,#002D62,#FFFFFF,FALSE
+13596,1,8,3182,Bayshore Christian,Fairhope,Eagles,A,AHSAA Region 1 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13597,1,8,3182,Bayside Academy,Daphne,Admirals,A,AHSAA Region 1 (A),Navy,White,#002D62,#FFFFFF,FALSE
+13598,1,8,3182,Cottage Hill Christian,Mobile,Warriors,A,AHSAA Region 1 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13599,1,8,3182,Mobile Christian,Mobile,Leopards,A,AHSAA Region 1 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13600,1,8,3182,Northside Methodist,Dothan,Knights,A,AHSAA Region 1 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13601,1,8,3182,Providence Christian,Dothan,Eagles,A,AHSAA Region 1 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13602,1,8,3182,Snook Christian Academy,Foley,Eagles,A,AHSAA Region 1 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13603,1,8,3182,St. Luke's Episcopal,Mobile,Wildcats,A,AHSAA Region 1 (A),Red,Black,#C8102E,#000000,FALSE
+13604,1,8,3183,Alabama Christian Academy,Montgomery,Eagles,A,AHSAA Region 2 (A),Maroon,Gold,#800000,#FFC72C,FALSE
+13605,1,8,3183,Fort Dale Academy,Greenville,Eagles,A,AHSAA Region 2 (A),Navy,Red,#002D62,#C8102E,FALSE
+13606,1,8,3183,Pike Liberal Arts,Troy,Patriots,A,AHSAA Region 2 (A),Navy,Red,#002D62,#C8102E,FALSE
+13607,1,8,3183,Prattville Christian Academy,Prattville,Panthers,A,AHSAA Region 2 (A),Purple,White,#582C83,#FFFFFF,FALSE
+13608,1,8,3183,Saint James,Montgomery,Trojans,A,AHSAA Region 2 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13609,1,8,3183,Montgomery Academy,Montgomery,Eagles,A,AHSAA Region 2 (A),Navy,Red,#002D62,#C8102E,FALSE
+13610,1,8,3183,Trinity Presbyterian,Montgomery,Wildcats,A,AHSAA Region 2 (A),Navy,Red,#002D62,#C8102E,FALSE
+13611,1,8,3184,Ellwood Christian,Selma,Eagles,A,AHSAA Region 3 (A),Royal,Gold,#0033A0,#FFC72C,FALSE
+13612,1,8,3184,Holy Spirit Catholic,Tuscaloosa,Titans,A,AHSAA Region 3 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13613,1,8,3184,Hope Christian Academy,Oxford,Saints,A,AHSAA Region 3 (A),Royal,White,#0033A0,#FFFFFF,FALSE
+13614,1,8,3184,Pickens Academy,Carrollton,Pirates,A,AHSAA Region 3 (A),Red,White,#C8102E,#FFFFFF,FALSE
+13615,1,8,3184,Donoho,Anniston,Falcons,A,AHSAA Region 3 (A),Maroon,White,#800000,#FFFFFF,FALSE
+13616,1,8,3184,Tuscaloosa Academy,Tuscaloosa,Knights,A,AHSAA Region 3 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13617,1,8,3184,Victory Christian,Pell City,Lions,A,AHSAA Region 3 (A),Royal,Gold,#0033A0,#FFC72C,FALSE
+13618,1,8,3185,Coosa Christian,Gadsden,Conquerors,A,AHSAA Region 4 (A),Red,Black,#C8102E,#000000,FALSE
+13619,1,8,3185,Decatur Heritage,Decatur,Eagles,A,AHSAA Region 4 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13620,1,8,3185,Lindsay Lane Christian,Athens,Lions,A,AHSAA Region 4 (A),Navy,Orange,#002D62,#F56600,FALSE
+13621,1,8,3185,Mars Hill Bible,Florence,Panthers,A,AHSAA Region 4 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13622,1,8,3185,Shoals Christian,Florence,Flame,A,AHSAA Region 4 (A),Red,White,#C8102E,#FFFFFF,FALSE
+13623,1,8,3185,Westbrook Christian,Rainbow City,Warriors,A,AHSAA Region 4 (A),Red,White,#C8102E,#FFFFFF,FALSE
+13624,1,8,3185,Whitesburg Christian,Huntsville,Warriors,A,AHSAA Region 4 (A),Navy,Gold,#002D62,#FFC72C,FALSE
+13625,1,6,3186,Vina,Vina,Red Devils,1A,AHSAA Non-Region (1A),Red,White,#C8102E,#FFFFFF,FALSE
+13626,1,5,3187,Tharptown,Russellville,Wildcats,2A,AHSAA Non-Region (2A),Royal,White,#0033A0,#FFFFFF,FALSE

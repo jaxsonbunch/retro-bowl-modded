@@ -1,0 +1,274 @@
+UID1	UID2	RivarlyName
+32	33	O'Rourke-McFadden Trophy
+32	99	Holy War
+33	35	Bowden Bowl
+33	39	Textile Bowl
+33	148	Palmetto Bowl
+34	40	Victory Bell
+35	38	Florida Cup
+35	43	Jefferson-Eppes Trophy
+35	141	Sunshine Showdown
+36	44	Techmo Bowl
+36	142	Clean, Old-Fashioned Hate
+36	151	Gold Cowbell
+37	38	Schnellenberger Trophy
+37	46	Keg of Nails
+37	143	Governor's Cup
+38	141	Seminole War Canoe
+39	47	Victory Barrel
+40	43	South's Oldest Rivalry
+40	148	Battle of the Carolinas
+41	66	Backyard Brawl
+41	77	Keystone Classic
+41	225	City Game
+42	66	Ben Schwartzwalder Trophy
+43	44	Commonwealth Cup
+44	66	Black Diamond Trophy
+46	109	Battle for the Bell
+48	89	Bayou Bucket
+49	90	Black and Blue Bowl
+49	91	Battle for the Bones
+49	147	Mid-South Rivalry
+49	153	Paint Bucket Bowl
+50	51	Gansz Trophy
+50	70	Crab Bowl Classic
+50	96	Army-Navy Game
+50	99	Rip Miller Trophy
+50	114	Commander-in-Chief's Trophy
+51	63	Battle for the Iron Skillet
+51	87	Safeway Bowl
+51	89	Mayor's Cup
+52	56	War on I-4
+53	197	Mayor's Cup
+54	90	Battle for the Bell
+54	144	Battle for the Rag
+57	63	Bluebonnet Battle
+57	150	Battle of the Brazos
+58	60	Farmageddon
+58	69	Cy-Hawk Game
+58	146	Telephone Trophy
+59	60	Sunflower Showdown
+59	146	Border War
+61	62	Bedlam Series
+61	64	Red River Rivalry
+61	146	Tiger-Sooner Peace Pipe
+63	65	Battle for the Saddle
+64	65	Chancellor's Spurs
+64	150	Lone Star Showdown
+66	85	Friends of Coal Bowl
+67	75	Land of Lincoln Trophy
+67	76	Illibuck
+67	78	Purdue Cannon
+67	146	Arch Rivalry
+68	72	Old Brass Spittoon
+68	78	Old Oaken Bucket
+68	143	Bourbon Barrel
+69	73	Floyd of Rosedale
+69	74	Heroes Game
+69	80	Heartland Trophy
+71	72	Paul Bunyan Trophy
+71	73	Little Brown Jug
+71	75	George Jewett Trophy
+71	76	The Game
+72	77	Battle for the Land Grant
+72	99	Megaphone Trophy
+73	74	$5 Bits of Broken Chair Trophy
+73	77	Governor's Victory Bell
+73	80	Paul Bunyan's Axe
+74	80	Freedom Trophy
+74	146	Victory Bell
+78	99	Shillelagh Trophy
+82	83	Shula Bowl
+84	90	Rivalry in Dixie
+85	111	Battle for the Bell
+85	152	The Old Mountain Feud
+86	94	100 Miles of Hate
+86	161	Battle for the Palladium
+86	237	Harvey Trophy
+88	162	Royal Rivalry
+92	98	Battle of I-10
+93	160	I-35 Rivalry
+94	165	Battle of the Bluegrass
+94	234	Battle for the Red Belt
+95	162	Battle of the Blue Ridge
+96	114	Commander-in-Chief's Trophy
+97	124	Old Wagon Wheel
+97	135	Holy War
+98	120	Rio Grande Rivalry
+99	132	Legends Trophy
+99	134	Jeweled Shillelagh
+100	101	Southwick Jug
+101	192	Bill Knight Trophy
+102	108	Wagon Wheel
+102	223	Steel Tire
+103	110	Bronze Stalk Trophy
+103	214	Blue Key Victory Bell
+104	108	Anniversary Award
+104	112	Battle of I-75
+106	107	Battle for the Michigan MAC
+106	113	Victory Cannon
+107	113	Battle for the Michigan MAC
+109	111	Battle of the Bricks
+114	116	Ram-Falcon Trophy
+114	118	Kuter Trophy
+115	117	Milk Can
+115	171	Gem State Rivalry
+115	172	Gem State Rivalry
+116	125	Border War
+116	129	Rocky Mountain Showdown
+117	118	Golden Screwdriver
+117	121	Battle for the Oil Can
+117	122	Battle for the Valley
+118	122	Dick Tomey Legacy Game
+118	125	Paniolo Trophy
+119	123	Battle for Nevada
+120	126	Kit Carson Rifle
+122	132	Bill Walsh Legacy Game
+124	125	Bridger's Battle
+124	135	Battle of the Brothers
+125	217	Battle of the Basins
+126	127	Duel in the Desert
+128	132	Big Game
+129	135	Rumble in the Rockies
+130	131	Civil War
+130	136	Cascade Clash
+131	137	No Name Trophy
+133	134	Victory Bell
+136	137	Apple Cup
+137	171	Battle of the Palouse
+138	140	Iron Bowl
+138	145	Battle for Highway 82
+138	149	Third Saturday in October
+139	144	Battle for the Golden Boot
+139	146	Battle Line Rivalry
+139	150	Southwest Classic
+140	142	Deep South's Oldest Rivalry
+140	144	Tiger Bowl
+141	142	World's Largest Outdoor Cocktail Party
+143	149	Battle for the Barrel
+144	147	Magnolia Bowl
+145	147	Egg Bowl
+152	155	Deeper than Hate
+152	263	Battle for the Old Mountain Jug
+155	156	Georgia Grown Bowl
+157	158	Battle on the Bayou
+157	268	Sabine Shoe
+157	269	Cajun Crown
+157	272	Cypress Mug
+159	161	Battle for the Belt
+160	270	Battle for the Paddle
+161	166	Battle for the Ol' School Bell
+163	236	Sgt. York Trophy
+163	237	Sgt. York Trophy
+163	238	Sgt. York Trophy
+164	269	Red Beans and Rice Bowl
+164	416	Governor's Trophy
+165	251	Old Hawg Rifle
+169	179	Battle for the Golden Horseshoe
+170	171	Governor's Cup
+170	173	Governor's Cup
+170	177	Dam Cup
+171	172	Potato State Trophy
+171	173	Little Brown Stein
+173	174	Brawl of the Wild
+175	288	Grand Canyon Rivalry
+178	179	Causeway Classic
+180	288	Beehive Bowl
+185	211	Aggie-Eagle Classic
+187	195	Empire Clash
+188	197	Battle of the Blue
+188	207	Route 1 Rivalry
+190	208	The Real HU
+190	210	Battle of the Bay
+191	192	Battle for the Brice-Cowell Musket
+191	193	Ron Rogerson Memorial Trophy
+192	202	Granite Bowl
+193	199	Governor's Cup
+194	198	Capital Cup
+196	209	Battle for Greater Baltimore
+200	201	Empire State Bowl
+200	241	Liberty Cup
+201	204	Trustees' Cup
+202	205	Governor's Cup
+203	206	The Game
+208	209	Battle of the Beltway
+213	232	Mid-America Classic
+216	217	Nickel Trophy
+216	219	Sitting Bull Trophy
+217	220	Dakota Marker
+219	220	South Dakota Showdown Series
+224	228	Constitution State Rivalry
+224	326	Governor's Trophy
+234	238	Mare's Trophy
+236	237	Sgt. York Trophy
+236	238	Sgt. York Trophy
+236	277	Atlanta Football Classic
+236	278	Southern Heritage Classic
+237	238	Sgt. York Trophy
+241	243	Ram-Crusader Cup
+244	245	The Rivalry
+246	256	Hoosier Helmet Trophy
+246	383	Top Dog Trophy
+252	355	Bronze Derby
+257	259	Rail Rivalry
+258	264	Big Dog Trophy
+258	265	Military Classic of the South
+259	263	Blue Ridge Border Battle
+268	269	Battle of the Border
+270	271	NSU Challenge
+270	272	River Bell Classic
+271	289	Chief Caddo
+273	433	Chennault Cup
+274	275	Magic City Classic
+275	371	Turkey Day Classic
+276	277	Florida Classic
+278	280	Soul Bowl
+278	284	BoomBox Classic
+282	283	State Fair Classic
+282	284	Bayou Classic
+283	285	Labor Day Classic
+287	289	Battle of the Piney Woods
+293	332	Battle of the Niagara Cup
+294	373	Battle for the Peach Basket
+295	326	Elm City Rivalry
+303	305	Commemorative Classic
+312	314	Battle for the Bit
+315	338	Black & Blue Presidents' Panhandle Challenge
+328	333	Coal Bowl
+329	340	Milk Jug
+338	339	Great Valley Trophy
+353	355	Bishop's Trophy
+359	365	Fountain City Classic
+360	361	Taylor Street Showdown
+363	365	Textile Trophy
+363	369	Battle of the AUC
+369	371	Morehouse-Tuskegee Classic
+376	377	Anchor-Bone Classic
+377	381	Battle of the Valleys
+377	382	Wooden Shoes Trophy
+378	379	Miner's Cup
+381	397	Axe Bowl
+389	445	Old Hickory Stick Game
+392	394	Traveling Trophy
+393	400	Battle of 224
+402	412	26th Street Tussle
+403	409	Battle Axe
+406	409	Battle for the Paddle
+406	410	Battle of the Big Lake
+413	415	Battle for the Sledge
+417	425	Battle of the Timberlands
+418	424	Great American Classic
+419	423	Traveling Trophy
+420	423	Battle of the Ravine
+423	427	Paul Sharp Trophy
+430	435	Wagon Wheel
+430	436	Chile Bowl
+439	458	President's Cup
+440	447	Turnpike Tussle
+442	446	Miner's Bowl
+445	446	Fall Classic
+448	454	Clash for the Pass
+448	457	Colorado Classic
+449	456	Black Hills Brawl
+450	456	Eagle-Rock Trophy
+451	452	Battle for the Nyikos Cup

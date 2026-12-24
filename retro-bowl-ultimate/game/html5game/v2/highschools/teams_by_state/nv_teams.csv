@@ -1,0 +1,74 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+5058,28,1,894,Arbor View,Las Vegas,Aggies,5A,NIAA Independent (5A),Red,Gray,#C8102E,#808080,TRUE
+5059,28,1,894,Basic,Henderson,Wolves,5A,NIAA Independent (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5060,28,1,894,Canyon Springs,North Las Vegas,Pioneers,5A,NIAA Independent (5A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+5061,28,1,894,Centennial,Las Vegas,Bulldogs,5A,NIAA Independent (5A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+5062,28,1,894,Coronado,Henderson,Cougars,5A,NIAA Independent (5A),Navy Blue,Red,#002D62,#C8102E,TRUE
+5063,28,1,894,Desert Oasis,Las Vegas,Diamondbacks,5A,NIAA Independent (5A),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+5064,28,1,894,Desert Pines,Las Vegas,Jaguars,5A,NIAA Independent (5A),Blue,Black,#003DA5,#000000,TRUE
+5065,28,1,894,Foothill,Henderson,Falcons,5A,NIAA Independent (5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5066,28,1,894,Green Valley,Henderson,Gators,5A,NIAA Independent (5A),Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+5067,28,1,894,Las Vegas,Las Vegas,Wildcats,5A,NIAA Independent (5A),Red,Black,#C8102E,#000000,TRUE
+5068,28,1,894,Legacy,North Las Vegas,Longhorns,5A,NIAA Independent (5A),Burnt Orange,White,#BF5700,#FFFFFF,TRUE
+5069,28,1,894,Liberty,Henderson,Patriots,5A,NIAA Independent (5A),Red,White,#C8102E,#FFFFFF,TRUE
+5070,28,1,894,Mojave,North Las Vegas,Rattlers,5A,NIAA Independent (5A),Green,Orange,#00843D,#F56600,TRUE
+5071,28,1,894,Palo Verde,Las Vegas,Panthers,5A,NIAA Independent (5A),Green,Silver,#00843D,#C0C0C0,TRUE
+5072,28,1,894,Shadow Ridge,Las Vegas,Mustangs,5A,NIAA Independent (5A),Navy Blue,Gray,#002D62,#808080,TRUE
+5073,28,1,895,Bishop Manogue,Reno,Miners,5A,NIAA Northern (5A),Green,Gold,#00843D,#FFD700,TRUE
+5074,28,1,895,Damonte Ranch,Reno,Mustangs,5A,NIAA Northern (5A),Navy Blue,Forest Green,#002D62,#006341,TRUE
+5075,28,1,895,Douglas,Minden,Tigers,5A,NIAA Northern (5A),Orange,Black,#F56600,#000000,TRUE
+5076,28,1,895,McQueen,Reno,Lancers,5A,NIAA Northern (5A),Blue,Gray,#003DA5,#808080,TRUE
+5077,28,1,895,Reed,Sparks,Raiders,5A,NIAA Northern (5A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+5078,28,1,895,Spanish Springs,Sparks,Cougars,5A,NIAA Northern (5A),Purple,Silver,#582C83,#C0C0C0,TRUE
+5079,28,1,896,Bishop Gorman,Las Vegas,Gaels,5A,NIAA Southern (5A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+5080,28,1,896,Faith Lutheran,Las Vegas,Crusaders,5A,NIAA Southern (5A),Maroon,Gold,#800000,#FFD700,TRUE
+5081,28,1,896,Somerset Academy Losee,North Las Vegas,Lions,5A,NIAA Southern (5A),Red,Gold,#C8102E,#FFD700,TRUE
+5082,28,2,897,Bonanza,Las Vegas,Bengals,4A,NIAA Independent (4A),Brown,Gold,#5C4033,#FFD700,TRUE
+5083,28,2,897,Chaparral,Las Vegas,Cowboys,4A,NIAA Independent (4A),Orange,Black,#F56600,#000000,TRUE
+5084,28,2,897,Cheyenne,North Las Vegas,Desert Shields,4A,NIAA Independent (4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5085,28,2,897,Cimarron-Memorial,Las Vegas,Spartans,4A,NIAA Independent (4A),Maroon,Silver,#800000,#C0C0C0,TRUE
+5086,28,2,897,Clark,Las Vegas,Chargers,4A,NIAA Independent (4A),Old Gold,Black,#CFB53B,#000000,TRUE
+5087,28,2,897,Del Sol,Las Vegas,Dragons,4A,NIAA Independent (4A),Cardinal,Yellow,#9D2235,#FFCD00,TRUE
+5088,28,2,897,Durango,Las Vegas,Trailblazers,4A,NIAA Independent (4A),Purple,Gold,#582C83,#FFD700,TRUE
+5089,28,2,897,Eldorado,Las Vegas,Firehawks,4A,NIAA Independent (4A),Maroon,Gold,#800000,#FFD700,TRUE
+5090,28,2,897,Rancho,Las Vegas,Rams,4A,NIAA Independent (4A),Green,White,#00843D,#FFFFFF,TRUE
+5091,28,2,897,Sierra Vista,Las Vegas,Mountain Lions,4A,NIAA Independent (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5092,28,2,897,Silverado,Las Vegas,Skyhawks,4A,NIAA Independent (4A),Teal,Purple,#008C95,#582C83,TRUE
+5093,28,2,897,Spring Valley,Las Vegas,Grizzlies,4A,NIAA Independent (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5094,28,2,897,Sunrise Mountain,Las Vegas,Miners,4A,NIAA Independent (4A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+5095,28,2,897,Valley,Las Vegas,Vikings,4A,NIAA Independent (4A),Red,Blue,#C8102E,#003DA5,TRUE
+5096,28,2,897,Western,Las Vegas,Warriors,4A,NIAA Independent (4A),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+5097,28,2,898,Carson,Carson City,Senators,4A,NIAA Northern (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5098,28,2,898,Galena,Reno,Grizzlies,4A,NIAA Northern (4A),Gold,Black,#FFD700,#000000,TRUE
+5099,28,2,898,Hug,Reno,Hawks,4A,NIAA Northern (4A),Forest Green,White,#006341,#FFFFFF,TRUE
+5100,28,2,898,North Valleys,Reno,Panthers,4A,NIAA Northern (4A),Teal,Black,#008C95,#000000,TRUE
+5101,28,2,898,Reno,Reno,Huskies,4A,NIAA Northern (4A),Red,Blue,#C8102E,#003DA5,TRUE
+5102,28,2,898,Wooster,Reno,Colts,4A,NIAA Northern (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5103,28,2,899,Mater Academy East Las Vegas,Las Vegas,Knights,4A,NIAA Southern (4A),Red,Black,#C8102E,#000000,TRUE
+5104,28,2,899,Pinecrest Academy Cadence,Henderson,Cougars,4A,NIAA Southern (4A),Red,Black,#C8102E,#000000,TRUE
+5105,28,2,899,Pinecrest Academy Sloan Canyon,Henderson,Pirate,4A,NIAA Southern (4A),Blue,Black,#003DA5,#000000,TRUE
+5106,28,2,899,Sports Leadership & Management,Henderson,Bulls,4A,NIAA Southern (4A),Navy Blue,Green,#002D62,#00843D,TRUE
+5107,28,3,900,The Meadows School,Las Vegas,Mustangs,3A,NIAA Independent (3A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+5108,28,3,901,Churchill County,Fallon,Greenwave,3A,NIAA Northern (3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5109,28,3,901,Dayton,Dayton,Dust Devils,3A,NIAA Northern (3A),Maroon,Silver,#800000,#C0C0C0,TRUE
+5110,28,3,901,Elko,Elko,Indians,3A,NIAA Northern (3A),Maroon,White,#800000,#FFFFFF,TRUE
+5111,28,3,901,Fernley,Fernley,Vaqueros,3A,NIAA Northern (3A),Orange,Black,#F56600,#000000,TRUE
+5112,28,3,901,Lowry,Winnemucca,Buckaroos,3A,NIAA Northern (3A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+5113,28,3,901,Sparks,Sparks,Railroaders,3A,NIAA Northern (3A),Maroon,Gold,#800000,#FFD700,TRUE
+5114,28,3,901,Spring Creek,Spring Creek,Spartans,3A,NIAA Northern (3A),Purple,Silver,#582C83,#C0C0C0,TRUE
+5115,28,3,902,Boulder City,Boulder City,Eagles,3A,NIAA Southern (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+5116,28,3,902,Moapa Valley,Overton,Pirates,3A,NIAA Southern (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+5117,28,3,902,Pahrump Valley,Pahrump,Trojans,3A,NIAA Southern (3A),Maroon,Gold,#800000,#FFD700,TRUE
+5118,28,3,902,Virgin Valley,Mesquite,Bulldogs,3A,NIAA Southern (3A),Green,White,#00843D,#FFFFFF,TRUE
+5119,28,4,903,Sierra Lutheran,Carson City,Falcons,2A,NIAA Independent (2A),Maroon,Navy Blue,#800000,#002D62,TRUE
+5120,28,4,903,Silver Stage,Silver Springs,Nighthawks,2A,NIAA Independent (2A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5121,28,4,904,Battle Mountain,Battle Mountain,Longhorns,2A,NIAA Northern (2A),Green,Gold,#00843D,#FFD700,TRUE
+5122,28,4,904,Coral Academy of Science - Reno,Reno,Falcons,2A,NIAA Northern (2A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+5123,28,4,904,Incline,Incline Village,Highlanders,2A,NIAA Northern (2A),Green,Gold,#00843D,#FFD700,TRUE
+5124,28,4,904,Pershing County,Lovelock,Mustangs,2A,NIAA Northern (2A),Red,Black,#C8102E,#000000,TRUE
+5125,28,4,904,West Wendover,West Wendover,Wolverines,2A,NIAA Northern (2A),Burgundy,Black,#800020,#000000,TRUE
+5126,28,4,904,Yerington,Yerington,Lions,2A,NIAA Northern (2A),Purple,White,#582C83,#FFFFFF,TRUE
+5127,28,4,905,GV Christian,Henderson,Guardians,2A,NIAA Southern (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+5128,28,4,905,Lake Mead Christian Academy,Henderson,Eagles,2A,NIAA Southern (2A),Midnight Blue,White,#191970,#FFFFFF,TRUE
+5129,28,4,905,Lincoln County,Panaca,Lynx,2A,NIAA Southern (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5130,28,4,905,White Pine,Ely,Bobcats,2A,NIAA Southern (2A),Blue,White,#003DA5,#FFFFFF,TRUE

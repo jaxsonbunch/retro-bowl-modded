@@ -5,7 +5,6 @@ import { createGameStorage } from "./save/game-storage.js";
 import { createSaveManager } from "./save/save-manager.js";
 import { parseImport } from "./save/transfer.js";
 import { createIndexedDbVault } from "./save/vault.js";
-import { loadCopyAds } from "./ui/copy-ads.js";
 import { showUnofficialHostNotice } from "./ui/host-notice.js";
 import { createMenu } from "./ui/menu.js";
 
@@ -30,7 +29,6 @@ function startMenu() {
 
   const menu = createMenu({ engine, gameStorage, manager, offerStarterSave });
   showUnofficialHostNotice(document.getElementById("jax-root"));
-  loadCopyAds();
   keepGameHooked(engine);
 
   window.addEventListener("keydown", (event) => {

@@ -1,0 +1,51 @@
+uid	city	state
+1	Houston	TX
+2	Dallas	TX
+3	Austin	TX
+4	Miami	FL
+5	Tampa	FL
+6	Orlando	FL
+7	Jacksonville	FL
+8	Atlanta	GA
+9	Savannah	GA
+10	Birmingham	AL
+11	Mobile	AL
+12	New Orleans	LA
+13	Baton Rouge	LA
+14	Jackson	MS
+15	Memphis	TN
+16	Nashville	TN
+17	Charlotte	NC
+18	Raleigh	NC
+19	Columbia	SC
+20	Richmond	VA
+21	Baltimore	MD
+22	Philadelphia	PA
+23	Pittsburgh	PA
+24	Newark	NJ
+25	Buffalo	NY
+26	Boston	MA
+27	Cleveland	OH
+28	Columbus	OH
+29	Cincinnati	OH
+30	Detroit	MI
+31	Chicago	IL
+32	Indianapolis	IN
+33	Milwaukee	WI
+34	Minneapolis	MN
+35	Des Moines	IA
+36	St. Louis	MO
+37	Kansas City	MO
+38	Little Rock	AR
+39	Tulsa	OK
+40	Omaha	NE
+41	Denver	CO
+42	Salt Lake City	UT
+43	Phoenix	AZ
+44	Las Vegas	NV
+45	Los Angeles	CA
+46	San Diego	CA
+47	Sacramento	CA
+48	Portland	OR
+49	Seattle	WA
+50	Honolulu	HI

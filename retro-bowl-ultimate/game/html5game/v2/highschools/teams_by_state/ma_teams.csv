@@ -1,0 +1,286 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+6462,21,1,1221,Central,Springfield,Golden Eagles,Division 1,MIAA AA (Division 1),Gold,Black,#FFD700,#000000,TRUE
+6463,21,1,1222,Brookline,Brookline,Warriors,Division 1,MIAA Bay State - Carey (Division 1),Blue,Red,#003DA5,#C8102E,TRUE
+6464,21,1,1222,Framingham,Framingham,Flyers,Division 1,MIAA Bay State - Carey (Division 1),Blue,White,#003DA5,#FFFFFF,TRUE
+6465,21,1,1222,Natick,Natick,Redhawks,Division 1,MIAA Bay State - Carey (Division 1),Blue,Red,#003DA5,#C8102E,TRUE
+6466,21,1,1222,Newton North,Newtonville,Tigers,Division 1,MIAA Bay State - Carey (Division 1),Orange,Black,#F56600,#000000,TRUE
+6467,21,1,1223,Braintree,Braintree,Wamps,Division 1,MIAA Bay State - Herget (Division 1),Blue,White,#003DA5,#FFFFFF,TRUE
+6468,21,1,1223,Needham,Needham,Rockets,Division 1,MIAA Bay State - Herget (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+6469,21,1,1223,Weymouth,South Weymouth,Wildcats,Division 1,MIAA Bay State - Herget (Division 1),Maroon,Gold,#800000,#FFD700,TRUE
+6470,21,1,1224,Brockton,Brockton,Boxers,Division 1,MIAA Big Three (Division 1),Red,Black,#C8102E,#000000,TRUE
+6471,21,1,1224,Durfee,Fall River,Hilltoppers,Division 1,MIAA Big Three (Division 1),Red,Black,#C8102E,#000000,TRUE
+6472,21,1,1224,New Bedford,New Bedford,Whalers,Division 1,MIAA Big Three (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+6473,21,1,1225,Boston College High,Boston,Eagles,Division 1,MIAA Catholic (Division 1),Maroon,Gold,#800000,#FFD700,TRUE
+6474,21,1,1225,St. John's,Shrewsbury,Pioneers,Division 1,MIAA Catholic (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+6475,21,1,1225,St. John's Prep,Danvers,Eagles,Division 1,MIAA Catholic (Division 1),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6476,21,1,1225,Xaverian Brothers,Westwood,Hawks,Division 1,MIAA Catholic (Division 1),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+6477,21,1,1226,Acton-Boxborough,Acton,Revolution,Division 1,MIAA Dual County - Thorpe (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+6478,21,1,1226,Newton South,Newton,Lions,Division 1,MIAA Dual County - Thorpe (Division 1),Blue,Orange,#003DA5,#F56600,TRUE
+6479,21,1,1227,Everett,Everett,Crimson Tide,Division 1,MIAA Greater Boston (Division 1),Red,Blue,#C8102E,#003DA5,TRUE
+6480,21,1,1228,Attleboro,Attleboro,Bombardiers,Division 1,MIAA Hockomock - Kelley/Rex (Division 1),Carolina Blue,White,#7BAFD4,#FFFFFF,TRUE
+6481,21,1,1228,Franklin,Franklin,Panthers,Division 1,MIAA Hockomock - Kelley/Rex (Division 1),Carolina Blue,White,#7BAFD4,#FFFFFF,TRUE
+6482,21,1,1228,Taunton,Taunton,Tigers,Division 1,MIAA Hockomock - Kelley/Rex (Division 1),Orange,Black,#F56600,#000000,TRUE
+6483,21,1,1229,Andover,Andover,Golden Warriors,Division 1,MIAA Merrimack Valley - Large (Division 1),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6484,21,1,1229,Central Catholic,Lawrence,Raiders,Division 1,MIAA Merrimack Valley - Large (Division 1),Blue,Red,#003DA5,#C8102E,TRUE
+6485,21,1,1229,Haverhill,Haverhill,Hillies,Division 1,MIAA Merrimack Valley - Large (Division 1),Brown,Old Gold,#663300,#CC9900,TRUE
+6486,21,1,1229,Lawrence,Lawrence,Lancers,Division 1,MIAA Merrimack Valley - Large (Division 1),Blue,White,#003DA5,#FFFFFF,TRUE
+6487,21,1,1229,Methuen,Methuen,Rangers,Division 1,MIAA Merrimack Valley - Large (Division 1),Blue,White,#003DA5,#FFFFFF,TRUE
+6488,21,1,1230,Lowell,Lowell,Red Raiders,Division 1,MIAA Merrimack Valley - Small (Division 1),Red,Gray,#C8102E,#808080,TRUE
+6489,21,1,1231,Arlington,Arlington,Spy Ponders,Division 1,MIAA Middlesex - Liberty (Division 1),Red,Gray,#C8102E,#808080,TRUE
+6490,21,1,1231,Belmont,Belmont,Marauders,Division 1,MIAA Middlesex - Liberty (Division 1),Maroon,Blue,#800000,#003DA5,TRUE
+6491,21,1,1231,Lexington,Lexington,Minutemen,Division 1,MIAA Middlesex - Liberty (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+6492,21,1,1232,Leominster,Leominster,Blue Devils,Division 1,MIAA Midland Wachusett - A (Division 1),Blue,White,#003DA5,#FFFFFF,TRUE
+6493,21,1,1232,Shrewsbury,Shrewsbury,Colonials,Division 1,MIAA Midland Wachusett - A (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+6494,21,1,1232,Wachusett Regional,Holden,Mountaineers,Division 1,MIAA Midland Wachusett - A (Division 1),Green,White,#00843D,#FFFFFF,TRUE
+6495,21,2,1233,Wellesley,Wellesley,Raiders,Division 2,MIAA Bay State - Carey (Division 2),Red,Black,#C8102E,#000000,TRUE
+6496,21,2,1234,Catholic Memorial,West Roxbury,Knights,Division 2,MIAA Catholic (Division 2),Cardinal,White,#9D2235,#FFFFFF,TRUE
+6497,21,2,1235,Waltham,Waltham,Hawks,Division 2,MIAA Dual County - Foley (Division 2),Red,White,#C8102E,#FFFFFF,TRUE
+6498,21,2,1236,Cambridge Rindge & Latin,Cambridge,Falcons,Division 2,MIAA Dual County - Thorpe (Division 2),Black,Silver,#000000,#C0C0C0,TRUE
+6499,21,2,1236,Concord-Carlisle,Concord,Patriots,Division 2,MIAA Dual County - Thorpe (Division 2),Maroon,White,#800000,#FFFFFF,TRUE
+6500,21,2,1236,Lincoln-Sudbury,Sudbury,Warriors,Division 2,MIAA Dual County - Thorpe (Division 2),Blue,White,#003DA5,#FFFFFF,TRUE
+6501,21,2,1236,Westford Academy,Westford,Ghosts,Division 2,MIAA Dual County - Thorpe (Division 2),Maroon,Gray,#800000,#808080,TRUE
+6502,21,2,1237,Bishop Feehan,Attleboro,Shamrocks,Division 2,MIAA Freelance (Division 2),Green,Tan,#00843D,#D2B48C,TRUE
+6503,21,2,1238,Billerica Memorial,Billerica,Indians,Division 2,MIAA Merrimack Valley - Small (Division 2),Green,White,#00843D,#FFFFFF,TRUE
+6504,21,2,1238,Chelmsford,North Chelmsford,Lions,Division 2,MIAA Merrimack Valley - Small (Division 2),Maroon,White,#800000,#FFFFFF,TRUE
+6505,21,2,1238,North Andover,North Andover,Scrlt Knights,Division 2,MIAA Merrimack Valley - Small (Division 2),Scarlet,Black,#CC0022,#000000,TRUE
+6506,21,2,1239,Winchester,Winchester,Red & Black,Division 2,MIAA Middlesex - Liberty (Division 2),Red,Black,#C8102E,#000000,TRUE
+6507,21,2,1239,Woburn Memorial,Woburn,Tanners,Division 2,MIAA Middlesex - Liberty (Division 2),Burnt Orange,Black,#BF5700,#000000,TRUE
+6508,21,2,1240,Algonquin Regional,Northborough,Titans,Division 2,MIAA Midland Wachusett - A (Division 2),Maroon,Gold,#800000,#FFD700,TRUE
+6509,21,2,1240,Westborough,Westborough,Rangers,Division 2,MIAA Midland Wachusett - A (Division 2),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+6510,21,2,1241,Beverly,Beverly,Panthers,Division 2,MIAA Northeastern - North (Division 2),Orange,Black,#F56600,#000000,TRUE
+6511,21,2,1241,Peabody Veterans Memorial,Peabody,Tanners,Division 2,MIAA Northeastern - North (Division 2),Blue,White,#003DA5,#FFFFFF,TRUE
+6512,21,2,1242,North Quincy,North Quincy,Raiders,Division 2,MIAA Patriot - Fisher (Division 2),Red,Black,#C8102E,#000000,TRUE
+6513,21,2,1242,Quincy,Quincy,Presidents,Division 2,MIAA Patriot - Fisher (Division 2),Blue,White,#003DA5,#FFFFFF,TRUE
+6514,21,2,1243,Plymouth North,Plymouth,Blue Eagles,Division 2,MIAA Patriot - Keenan (Division 2),Blue,White,#003DA5,#FFFFFF,TRUE
+6515,21,2,1244,Bridgewater-Raynham,Bridgewater,Trojans,Division 2,MIAA Southeast (Division 2),Red,Blue,#C8102E,#003DA5,TRUE
+6516,21,2,1245,Hopkinton,Hopkinton,Hillers,Division 2,MIAA Tri-Valley - Large (Division 2),Green,Texas Orange,#00843D,#BF5700,TRUE
+6517,21,3,1246,Minnechaug Regional,Wilbraham,Falcons,Division 3,MIAA AA (Division 3),Green,White,#00843D,#FFFFFF,TRUE
+6518,21,3,1246,West Springfield,West Springfield,Terriers,Division 3,MIAA AA (Division 3),Blue,White,#003DA5,#FFFFFF,TRUE
+6519,21,3,1247,Milton,Milton,Wildcats,Division 3,MIAA Bay State - Herget (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+6520,21,3,1248,Barnstable,Hyannis,Red Hawks,Division 3,MIAA Cape & Islands - Atlantic (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+6521,21,3,1249,Malden Catholic,Malden,Lancers,Division 3,MIAA Catholic (Division 3),Blue,Gold,#003DA5,#FFD700,TRUE
+6522,21,3,1250,Doherty Memorial,Worcester,Hilanders,Division 3,MIAA Central Mass - A (Division 3),Maroon,Gold,#800000,#FFD700,TRUE
+6523,21,3,1251,Boston Latin,Boston,Wolfpack,Division 3,MIAA Dual County - Foley (Division 3),Purple,White,#582C83,#FFFFFF,TRUE
+6524,21,3,1252,Lynn Classical,Lynn,Rams,Division 3,MIAA Greater Boston (Division 3),Green,Gold,#00843D,#FFD700,TRUE
+6525,21,3,1252,Lynn English,Lynn,Bulldogs,Division 3,MIAA Greater Boston (Division 3),Maroon,Gray,#800000,#808080,TRUE
+6526,21,3,1252,Malden,Malden,Tornados,Division 3,MIAA Greater Boston (Division 3),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+6527,21,3,1252,Revere,Revere,Patriots,Division 3,MIAA Greater Boston (Division 3),Blue,White,#003DA5,#FFFFFF,TRUE
+6528,21,3,1252,Somerville,Somerville,Highlanders,Division 3,MIAA Greater Boston (Division 3),Blue,Red,#003DA5,#C8102E,TRUE
+6529,21,3,1253,King Philip Regional,Wrentham,Warriors,Division 3,MIAA Hockomock - Davenport (Division 3),Kelly Green,Gold,#00843D,#FFD700,TRUE
+6530,21,3,1253,Mansfield,Mansfield,Hornets,Division 3,MIAA Hockomock - Davenport (Division 3),Green,Silver,#00843D,#C0C0C0,TRUE
+6531,21,3,1253,North Attleborough,North Attleborough,Rocketeers,Division 3,MIAA Hockomock - Davenport (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+6532,21,3,1253,Oliver Ames,North Easton,Tigers,Division 3,MIAA Hockomock - Davenport (Division 3),Burnt Orange,Black,#BF5700,#000000,TRUE
+6533,21,3,1254,Milford,Milford,Hawks,Division 3,MIAA Hockomock - Kelley/Rex (Division 3),Sapphire,White,#0F52BA,#FFFFFF,TRUE
+6534,21,3,1254,Stoughton,Stoughton,Black Knights,Division 3,MIAA Hockomock - Kelley/Rex (Division 3),Orange,Black,#F56600,#000000,TRUE
+6535,21,3,1255,Sharon/Dedham,Sharon,Eagles,Division 3,MIAA Independent (Division 3),Maroon,Gold,#800000,#FFD700,TRUE
+6536,21,3,1256,Melrose,Melrose,Red Raiders,Division 3,MIAA Middlesex - Freedom (Division 3),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6537,21,3,1257,Reading Memorial,Reading,Rockets,Division 3,MIAA Middlesex - Liberty (Division 3),Red,Black,#C8102E,#000000,TRUE
+6538,21,3,1258,Masconomet Regional,Boxford,Chieftains,Division 3,MIAA Northeastern - North (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+6539,21,3,1259,Plymouth South,Plymouth,Panthers,Division 3,MIAA Patriot - Fisher (Division 3),Teal,Black,#008C95,#000000,TRUE
+6540,21,3,1260,Hingham,Hingham,Harbormen,Division 3,MIAA Patriot - Keenan (Division 3),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6541,21,3,1260,Marshfield,Marshfield,Rams,Division 3,MIAA Patriot - Keenan (Division 3),Green,White,#00843D,#FFFFFF,TRUE
+6542,21,3,1260,Silver Lake Regional,Kingston,Lakers,Division 3,MIAA Patriot - Keenan (Division 3),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+6543,21,3,1260,Whitman-Hanson Regional,Whitman,Panthers,Division 3,MIAA Patriot - Keenan (Division 3),Red,Black,#C8102E,#000000,TRUE
+6544,21,3,1261,Agawam,Agawam,Brownies,Division 3,MIAA Suburban - South (Division 3),Brown,Orange,#5C4033,#F56600,TRUE
+6545,21,3,1261,Chicopee Comp,Chicopee,Colts,Division 3,MIAA Suburban - South (Division 3),Blue,Gold,#003DA5,#FFD700,TRUE
+6546,21,4,1262,East Longmeadow,East Longmeadow,Spartans,Division 4,MIAA AA (Division 4),Scarlet,Gray,#CC0022,#808080,TRUE
+6547,21,4,1262,Longmeadow,Longmeadow,Lancers,Division 4,MIAA AA (Division 4),Black,White,#000000,#FFFFFF,TRUE
+6548,21,4,1262,Westfield,Westfield,Bombers,Division 4,MIAA AA (Division 4),Red,Black,#C8102E,#000000,TRUE
+6549,21,4,1263,Walpole,Walpole,Timberwolves,Division 4,MIAA Bay State - Herget (Division 4),Blue,Orange,#003DA5,#F56600,TRUE
+6550,21,4,1264,Newburyport,Newburyport,Clippers,Division 4,MIAA Cape Ann (Division 4),Scarlet,Gold,#CC0022,#FFD700,TRUE
+6551,21,4,1265,South,Worcester,Colonels,Division 4,MIAA Central Mass - A (Division 4),Scarlet,Black,#CC0022,#000000,TRUE
+6552,21,4,1265,Tantasqua Regional,Fiskdale,Warriors,Division 4,MIAA Central Mass - A (Division 4),Green,Gold,#00843D,#FFD700,TRUE
+6553,21,4,1266,Whittier RVT,Haverhill,Wildcats,Division 4,MIAA Commonwealth - Small (Division 4),Maroon,Gold,#800000,#FFD700,TRUE
+6554,21,4,1267,Bedford,Bedford,Buccaneers,Division 4,MIAA Dual County - Foley (Division 4),Blue,White,#003DA5,#FFFFFF,TRUE
+6555,21,4,1267,Wayland,Wayland,Warriors,Division 4,MIAA Dual County - Foley (Division 4),Orange,Black,#F56600,#000000,TRUE
+6556,21,4,1268,Medford,Medford,Mustangs,Division 4,MIAA Greater Boston (Division 4),Blue,White,#003DA5,#FFFFFF,TRUE
+6557,21,4,1269,Canton,Canton,Bulldogs,Division 4,MIAA Hockomock - Davenport (Division 4),Green,White,#00843D,#FFFFFF,TRUE
+6558,21,4,1270,Essex North Shore Agric & Tech School,Hathorne,Hawks,Division 4,MIAA Independent (Division 4),Green,White,#00843D,#FFFFFF,TRUE
+6559,21,4,1271,Northampton,Northampton,Blue Devils,Division 4,MIAA Intercounty - South (Division 4),Blue,Gold,#003DA5,#FFD700,TRUE
+6560,21,4,1272,Bristol-Plymouth RVT,Taunton,Craftsmen,Division 4,MIAA Mayflower - Vocational Large (Division 4),Dark Blue,Sky Blue,#002D62,#87CEEB,TRUE
+6561,21,4,1272,Diman RVT,Fall River,Bengals,Division 4,MIAA Mayflower - Vocational Large (Division 4),Orange,Black,#F56600,#000000,TRUE
+6562,21,4,1272,Southeastern RVT,South Easton,Hawks,Division 4,MIAA Mayflower - Vocational Large (Division 4),Blue,White,#003DA5,#FFFFFF,TRUE
+6563,21,4,1273,Tewksbury Memorial,Tewksbury,Redmen,Division 4,MIAA Merrimack Valley - Small (Division 4),Blue,Red,#003DA5,#C8102E,TRUE
+6564,21,4,1274,Burlington,Burlington,Red Devils,Division 4,MIAA Middlesex - Freedom (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+6565,21,4,1274,Wakefield Memorial,Wakefield,Warriors,Division 4,MIAA Middlesex - Freedom (Division 4),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6566,21,4,1275,Grafton,Grafton,Gators,Division 4,MIAA Midland Wachusett - A (Division 4),Dark Green,White,#006341,#FFFFFF,TRUE
+6567,21,4,1276,Fitchburg,Fitchburg,Red Raiders,Division 4,MIAA Midland Wachusett - B (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+6568,21,4,1276,Nashoba Regional,Bolton,Wolves,Division 4,MIAA Midland Wachusett - B (Division 4),Green,White,#00843D,#FFFFFF,TRUE
+6569,21,4,1276,Shepherd Hill Regional,Dudley,Rams,Division 4,MIAA Midland Wachusett - B (Division 4),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+6570,21,4,1277,Danvers,Danvers,Falcons,Division 4,MIAA Northeastern - North (Division 4),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6571,21,4,1277,Marblehead,Marblehead,Magicians,Division 4,MIAA Northeastern - North (Division 4),Red,Black,#C8102E,#000000,TRUE
+6572,21,4,1278,Scituate,Scituate,Sailors,Division 4,MIAA Patriot - Fisher (Division 4),Blue,White,#003DA5,#FFFFFF,TRUE
+6573,21,4,1279,Duxbury,Duxbury,Dragons,Division 4,MIAA Patriot - Keenan (Division 4),Green,White,#00843D,#FFFFFF,TRUE
+6574,21,4,1280,Greater New Bedford RVT,New Bedford,Bears,Division 4,MIAA South Coast - Blue (Division 4),Green,Gold,#00843D,#FFD700,TRUE
+6575,21,4,1280,Somerset Berkley Regional,Somerset,Raiders,Division 4,MIAA South Coast - Blue (Division 4),Blue,White,#003DA5,#FFFFFF,TRUE
+6576,21,4,1281,Middleborough,Middleborough,Sachems,Division 4,MIAA South Shore - Sullivan (Division 4),Orange,Black,#F56600,#000000,TRUE
+6577,21,4,1282,Dartmouth,South Dartmouth,High School,Division 4,MIAA Southeast (Division 4),Green,White,#00843D,#FFFFFF,TRUE
+6578,21,4,1283,Amherst-Pelham Regional,Amherst,Hurricanes,Division 4,MIAA Suburban - South (Division 4),Maroon,White,#800000,#FFFFFF,TRUE
+6579,21,4,1284,Ashland,Ashland,Clockers,Division 4,MIAA Tri-Valley - Large (Division 4),Carolina Blue,White,#7BAFD4,#FFFFFF,TRUE
+6580,21,4,1284,Holliston,Holliston,Panthers,Division 4,MIAA Tri-Valley - Large (Division 4),Sapphire,White,#0F52BA,#FFFFFF,TRUE
+6581,21,4,1284,Norwood,Norwood,Mustangs,Division 4,MIAA Tri-Valley - Large (Division 4),Blue,Yellow,#003DA5,#FFCD00,TRUE
+6582,21,4,1284,Westwood,Westwood,Wolverines,Division 4,MIAA Tri-Valley - Large (Division 4),Hunter Green,Black,#154734,#000000,TRUE
+6583,21,5,1285,Falmouth,Falmouth,Clippers,Division 5,MIAA Cape & Islands - Atlantic (Division 5),Maroon,White,#800000,#FFFFFF,TRUE
+6584,21,5,1285,Nauset Regional,North Eastham,Warriors,Division 5,MIAA Cape & Islands - Atlantic (Division 5),Gold,Black,#FFD700,#000000,TRUE
+6585,21,5,1286,Martha's Vineyard Regional,Oak Bluffs,Vineyarders,Division 5,MIAA Cape & Islands - Lighthouse (Division 5),Purple,White,#582C83,#FFFFFF,TRUE
+6586,21,5,1287,North Reading,North Reading,Hornets,Division 5,MIAA Cape Ann (Division 5),Green,Gold,#00843D,#FFD700,TRUE
+6587,21,5,1288,Archbishop Williams,Braintree,Bishops,Division 5,MIAA Catholic Central (Division 5),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+6588,21,5,1288,Bishop Stang,North Dartmouth,Spartans,Division 5,MIAA Catholic Central (Division 5),Maroon,Gray,#800000,#808080,TRUE
+6589,21,5,1288,St. Mary's,Lynn,Spartans,Division 5,MIAA Catholic Central (Division 5),Blue,Gold,#003DA5,#FFD700,TRUE
+6590,21,5,1289,Auburn,Auburn,Rockets,Division 5,MIAA Central Mass - A (Division 5),Blue,Gray,#003DA5,#808080,TRUE
+6591,21,5,1290,Blackstone Valley RVT,Upton,Beavers,Division 5,MIAA Central Mass - B (Division 5),Purple,Black,#582C83,#000000,TRUE
+6592,21,5,1291,Montachusett RVT,Fitchburg,Bulldogs,Division 5,MIAA Central Mass - C (Division 5),Purple,Gold,#582C83,#FFD700,TRUE
+6593,21,5,1292,Worcester Tech,Worcester,Eagles,Division 5,MIAA Central Mass - E (Division 5),Blue,Gray,#003DA5,#808080,TRUE
+6594,21,5,1293,Greater Lawrence Tech,Andover,Reggies,Division 5,MIAA Commonwealth - Large (Division 5),Orange,Black,#F56600,#000000,TRUE
+6595,21,5,1293,Greater Lowell Tech,Tyngsborough,Gryphons,Division 5,MIAA Commonwealth - Large (Division 5),Blue,Gold,#003DA5,#FFD700,TRUE
+6596,21,5,1293,Northeast Metro RVT,Wakefield,Knights,Division 5,MIAA Commonwealth - Large (Division 5),Gold,Black,#FFD700,#000000,TRUE
+6597,21,5,1293,Shawsheen Valley Tech,Billerica,Rams,Division 5,MIAA Commonwealth - Large (Division 5),Purple,Black,#582C83,#000000,TRUE
+6598,21,5,1294,Weston,Weston,Wildcats,Division 5,MIAA Freelance (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+6599,21,5,1295,Foxborough,Foxborough,Warriors,Division 5,MIAA Hockomock - Davenport (Division 5),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+6600,21,5,1296,Chicopee,Chicopee,Pacers,Division 5,MIAA Intercounty - South (Division 5),Maroon,Gold,#800000,#FFD700,TRUE
+6601,21,5,1296,Ludlow,Ludlow,Lions,Division 5,MIAA Intercounty - South (Division 5),Maroon,White,#800000,#FFFFFF,TRUE
+6602,21,5,1297,Dracut,Dracut,Middies,Division 5,MIAA Merrimack Valley - Small (Division 5),Carolina Blue,White,#7BAFD4,#FFFFFF,TRUE
+6603,21,5,1298,Watertown,Watertown,Raiders,Division 5,MIAA Middlesex - Freedom (Division 5),Red,Black,#C8102E,#000000,TRUE
+6604,21,5,1299,Marlborough,Marlborough,Panthers,Division 5,MIAA Midland Wachusett - B (Division 5),Orange,Black,#F56600,#000000,TRUE
+6605,21,5,1300,Oakmont Regional,Ashburnham,Spartans,Division 5,MIAA Midland Wachusett - C (Division 5),Green,White,#00843D,#FFFFFF,TRUE
+6606,21,5,1301,Groton-Dunstable,Groton,Crusaders,Division 5,MIAA Midland Wachusett - D (Division 5),Maroon,Gray,#800000,#808080,TRUE
+6607,21,5,1302,Gloucester,Gloucester,Fishermen,Division 5,MIAA Northeastern - South (Division 5),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+6608,21,5,1302,Salem,Salem,Witches,Division 5,MIAA Northeastern - South (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+6609,21,5,1302,Saugus,Saugus,Sachems,Division 5,MIAA Northeastern - South (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+6610,21,5,1302,Swampscott,Swampscott,Big Blue,Division 5,MIAA Northeastern - South (Division 5),Blue,White,#003DA5,#FFFFFF,TRUE
+6611,21,5,1303,Hanover,Hanover,Hawks,Division 5,MIAA Patriot - Fisher (Division 5),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6612,21,5,1303,Pembroke,Pembroke,Titans,Division 5,MIAA Patriot - Fisher (Division 5),Navy Blue,Red,#002D62,#C8102E,TRUE
+6613,21,5,1304,Apponequet Regional,Lakeville,Lakers,Division 5,MIAA South Coast - Blue (Division 5),Blue,White,#003DA5,#FFFFFF,TRUE
+6614,21,5,1304,Dighton-Rehoboth Regional,North Dighton,Falcons,Division 5,MIAA South Coast - Blue (Division 5),Forest Green,Gold,#006341,#FFD700,TRUE
+6615,21,5,1305,Holyoke,Holyoke,Knights,Division 5,MIAA Suburban - North (Division 5),Purple,White,#582C83,#FFFFFF,TRUE
+6616,21,5,1306,Medfield,Medfield,Warriors,Division 5,MIAA Tri-Valley - Large (Division 5),Light Blue,White,#ADD8E6,#FFFFFF,TRUE
+6617,21,5,1307,Dover-Sherborn,Dover,Raiders,Division 5,MIAA Tri-Valley - Small (Division 5),Blue,White,#003DA5,#FFFFFF,TRUE
+6618,21,5,1307,Norton,Norton,Lancers,Division 5,MIAA Tri-Valley - Small (Division 5),Purple,Black,#582C83,#000000,TRUE
+6619,21,6,1308,Dennis-Yarmouth Regional,South Yarmouth,Dolphins,Division 6,MIAA Cape & Islands - Atlantic (Division 6),Green,White,#00843D,#FFFFFF,TRUE
+6620,21,6,1309,Monomoy,Harwich,Sharks,Division 6,MIAA Cape & Islands - Lighthouse (Division 6),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+6621,21,6,1309,Nantucket,Nantucket,Whalers,Division 6,MIAA Cape & Islands - Lighthouse (Division 6),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6622,21,6,1310,Lynnfield,Lynnfield,Pioneers,Division 6,MIAA Cape Ann (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6623,21,6,1310,Pentucket Regional,West Newbury,Panthers,Division 6,MIAA Cape Ann (Division 6),Green,White,#00843D,#FFFFFF,TRUE
+6624,21,6,1310,Triton Regional/Ipswich,Byfield,Vikings,Division 6,MIAA Cape Ann (Division 6),Royal Blue,Columbia Blue,#000080,#9BDDFF,TRUE
+6625,21,6,1311,Arlington Catholic,Arlington,Cougars,Division 6,MIAA Catholic Central (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6626,21,6,1311,Bishop Fenwick,Peabody,Crusaders,Division 6,MIAA Catholic Central (Division 6),Vegas Gold,Black,#C5B358,#000000,TRUE
+6627,21,6,1311,Cardinal Spellman,Brockton,Cardinals,Division 6,MIAA Catholic Central (Division 6),Red,Gold,#C8102E,#FFD700,TRUE
+6628,21,6,1312,Bay Path RVT,Charlton,Minutemen,Division 6,MIAA Central Mass - B (Division 6),Yellow,Purple,#FFCD00,#582C83,TRUE
+6629,21,6,1313,Assabet Valley RVT,Marlborough,Aztecs,Division 6,MIAA Central Mass - C (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6630,21,6,1313,Nipmuc Regional,Upton,Coyotes,Division 6,MIAA Central Mass - C (Division 6),Hunter Green,White,#154734,#FFFFFF,TRUE
+6631,21,6,1314,Putnam Vo-Tech,Springfield,Beavers,Division 6,MIAA Independent (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6632,21,6,1315,Commerce,Springfield,Raiders,Division 6,MIAA Intercounty - South (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+6633,21,6,1316,Tri-County RVT,Franklin,Cougars,Division 6,MIAA Mayflower - Vocational Large (Division 6),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+6634,21,6,1317,Stoneham,Stoneham,Spartans,Division 6,MIAA Middlesex - Freedom (Division 6),Blue,White,#003DA5,#FFFFFF,TRUE
+6635,21,6,1317,Wilmington,Wilmington,Wildcats,Division 6,MIAA Middlesex - Freedom (Division 6),Dark Blue,White,#002D62,#FFFFFF,TRUE
+6636,21,6,1318,Hudson,Hudson,Hawks,Division 6,MIAA Midland Wachusett - C (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+6637,21,6,1318,Maynard,Maynard,Tigers,Division 6,MIAA Midland Wachusett - C (Division 6),Orange,Black,#F56600,#000000,TRUE
+6638,21,6,1319,Quabbin Regional,Barre,Panthers,Division 6,MIAA Midland Wachusett - D (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6639,21,6,1320,Winthrop,Winthrop,Vikings,Division 6,MIAA Northeastern - South (Division 6),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6640,21,6,1321,Old Rochester Regional,Mattapoisett,Bulldogs,Division 6,MIAA South Coast - Blue (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+6641,21,6,1322,Case,Swansea,Cardinals,Division 6,MIAA South Coast - Gold (Division 6),Maroon,Gold,#800000,#FFD700,TRUE
+6642,21,6,1322,Fairhaven,Fairhaven,Blue Devils,Division 6,MIAA South Coast - Gold (Division 6),Blue,White,#003DA5,#FFFFFF,TRUE
+6643,21,6,1323,Abington,Abington,Green Wave,Division 6,MIAA South Shore - Sullivan (Division 6),Green,White,#00843D,#FFFFFF,TRUE
+6644,21,6,1323,East Bridgewater,East Bridgewater,Vikings,Division 6,MIAA South Shore - Sullivan (Division 6),Dark Blue,Old Gold,#002D62,#CFB53B,TRUE
+6645,21,6,1323,Norwell,Norwell,Clippers,Division 6,MIAA South Shore - Sullivan (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+6646,21,6,1323,Sandwich,East Sandwich,Blue Knights,Division 6,MIAA South Shore - Sullivan (Division 6),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6647,21,6,1324,Belchertown,Belchertown,Orioles,Division 6,MIAA Tri-County (Division 6),Orange,Black,#F56600,#000000,TRUE
+6648,21,6,1325,Bellingham,Bellingham,Blackhawks,Division 6,MIAA Tri-Valley - Small (Division 6),Black,Gray,#000000,#808080,TRUE
+6649,21,6,1325,Medway,Medway,Mustangs,Division 6,MIAA Tri-Valley - Small (Division 6),Dark Blue,White,#002D62,#FFFFFF,TRUE
+6650,21,7,1326,Boston Latin Academy,Dorchester,Dragons,Division 7,MIAA Boston City (Division 7),Gold,Black,#FFD700,#000000,TRUE
+6651,21,7,1326,East Boston,East Boston,Jets,Division 7,MIAA Boston City (Division 7),Blue,Gold,#003DA5,#FFD700,TRUE
+6652,21,7,1326,O'Bryant,Roxbury,Tigers,Division 7,MIAA Boston City (Division 7),Blue,White,#003DA5,#FFFFFF,TRUE
+6653,21,7,1327,Amesbury,Amesbury,Redhawks,Division 7,MIAA Cape Ann (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+6654,21,7,1327,Hamilton-Wenham Regional,South Hamilton,Generals,Division 7,MIAA Cape Ann (Division 7),Blue,White,#003DA5,#FFFFFF,TRUE
+6655,21,7,1327,Manchester Essex,Manchester,Hornets,Division 7,MIAA Cape Ann (Division 7),Green,White,#00843D,#FFFFFF,TRUE
+6656,21,7,1328,Millbury,Millbury,Woolies,Division 7,MIAA Central Mass - B (Division 7),Burgundy,White,#800020,#FFFFFF,TRUE
+6657,21,7,1328,Northbridge,Whitinsville,Rams,Division 7,MIAA Central Mass - B (Division 7),Burgundy,White,#800020,#FFFFFF,TRUE
+6658,21,7,1328,Uxbridge,Uxbridge,Spartans,Division 7,MIAA Central Mass - B (Division 7),Burnt Orange,Black,#BF5700,#000000,TRUE
+6659,21,7,1329,Burncoat,Worcester,Patriots,Division 7,MIAA Central Mass - C (Division 7),Hunter Green,Black,#154734,#000000,TRUE
+6660,21,7,1330,Leicester,Leicester,Wolverines,Division 7,MIAA Central Mass - D (Division 7),Garnet,White,#73000A,#FFFFFF,TRUE
+6661,21,7,1330,St. Bernard's Central Catholic/St. Paul,Fitchburg,Bernardians,Division 7,MIAA Central Mass - D (Division 7),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+6662,21,7,1331,Lowell Catholic,Lowell,Ftng Crusaders,Division 7,MIAA Commonwealth - Small (Division 7),Blue,White,#003DA5,#FFFFFF,TRUE
+6663,21,7,1332,Chelsea,Chelsea,Red Devils,Division 7,MIAA Greater Boston (Division 7),Red,Black,#C8102E,#000000,TRUE
+6664,21,7,1333,Blue Hills RVT,Canton,Warriors,Division 7,MIAA Mayflower - Vocational Large (Division 7),Green,Blue,#00843D,#003DA5,TRUE
+6665,21,7,1334,South Shore Vo-Tech,Hanover,Vikings,Division 7,MIAA Mayflower - Vocational Small (Division 7),Green,Gold,#00843D,#FFD700,TRUE
+6666,21,7,1335,Clinton,Clinton,Gaels,Division 7,MIAA Midland Wachusett - C (Division 7),Green,Gold,#00843D,#FFD700,TRUE
+6667,21,7,1336,Gardner,Gardner,Wildcats,Division 7,MIAA Midland Wachusett - D (Division 7),Orange,Black,#F56600,#000000,TRUE
+6668,21,7,1336,Tyngsborough,Tyngsborough,Tigers,Division 7,MIAA Midland Wachusett - D (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+6669,21,7,1337,Lunenburg,Lunenburg,Blue Knights,Division 7,MIAA Midland Wachusett - E (Division 7),Blue,White,#003DA5,#FFFFFF,TRUE
+6670,21,7,1338,Seekonk,Seekonk,Warriors,Division 7,MIAA South Coast - Gold (Division 7),Blue,Powder Blue,#003DA5,#B0E0E6,TRUE
+6671,21,7,1338,West Bridgewater,West Bridgewater,Wildcats,Division 7,MIAA South Coast - Gold (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+6672,21,7,1339,Rockland,Rockland,Bulldogs,Division 7,MIAA South Shore - Sullivan (Division 7),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6673,21,7,1340,Carver,Carver,Crusaders,Division 7,MIAA South Shore - Tobin (Division 7),Cranberry,Gray,#9E1B34,#808080,TRUE
+6674,21,7,1340,Cohasset,Cohasset,Skippers,Division 7,MIAA South Shore - Tobin (Division 7),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+6675,21,7,1340,Mashpee,Mashpee,Falcons,Division 7,MIAA South Shore - Tobin (Division 7),Blue,White,#003DA5,#FFFFFF,TRUE
+6676,21,7,1341,Easthampton/Hampshire,Easthampton,Eagles,Division 7,MIAA Suburban - North (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+6677,21,7,1341,South Hadley,South Hadley,Tigers,Division 7,MIAA Suburban - North (Division 7),Orange,Black,#F56600,#000000,TRUE
+6678,21,7,1341,Taconic/Pittsfield,Pittsfield,Thunder,Division 7,MIAA Suburban - North (Division 7),Green,Gold,#00843D,#FFD700,TRUE
+6679,21,7,1342,Wahconah Regional,Dalton,Warriors,Division 7,MIAA Suburban - South (Division 7),Blue,White,#003DA5,#FFFFFF,TRUE
+6680,21,7,1343,Monument Mountain,Great Barrington,Spartans,Division 7,MIAA Tri-County (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+6681,21,8,1344,Boston English/New Mission,Boston,Bulldogs,Division 8,MIAA Boston City (Division 8),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+6682,21,8,1344,Tech Boston Academy,Dorchester,Bears,Division 8,MIAA Boston City (Division 8),Red,Cardinal,#A60113,#AC343B,TRUE
+6683,21,8,1345,Blackstone-Millville,Blackstone,Chargers,Division 8,MIAA Central Mass - D (Division 8),Purple,Gold,#582C83,#FFD700,TRUE
+6684,21,8,1345,Oxford,Oxford,Pirates,Division 8,MIAA Central Mass - D (Division 8),Orange,Black,#F56600,#000000,TRUE
+6685,21,8,1346,Bartlett,Webster,Indians,Division 8,MIAA Central Mass - E (Division 8),Green,White,#00843D,#FFFFFF,TRUE
+6686,21,8,1346,North,Worcester,Polar Bears,Division 8,MIAA Central Mass - E (Division 8),Orange,Black,#F56600,#000000,TRUE
+6687,21,8,1346,Quaboag Regional,Warren,Cougars,Division 8,MIAA Central Mass - E (Division 8),Maroon,White,#800000,#FFFFFF,TRUE
+6688,21,8,1347,Abby Kelley Foster,Worcester,Bears,Division 8,MIAA Central Mass - F (Division 8),Burgundy,Gold,#800020,#FFD700,TRUE
+6689,21,8,1347,Keefe Tech,Framingham,Broncos,Division 8,MIAA Central Mass - F (Division 8),Midnight Blue,Burnt Orange,#191970,#BF5700,TRUE
+6690,21,8,1347,Prouty,Spencer,Panthers,Division 8,MIAA Central Mass - F (Division 8),Orange,Black,#F56600,#000000,TRUE
+6691,21,8,1347,Southbridge,Southbridge,Pioneers,Division 8,MIAA Central Mass - F (Division 8),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6692,21,8,1348,KIPP Academy Lynn Collegiate,Lynn,Panthers,Division 8,MIAA Commonwealth - Small (Division 8),Royal Blue,Black,#0033A0,#000000,TRUE
+6693,21,8,1348,Lynn Vo-Tech,Lynn,Tigers,Division 8,MIAA Commonwealth - Small (Division 8),Blue,White,#003DA5,#FFFFFF,TRUE
+6694,21,8,1348,Minuteman Regional,Lexington,Revolution,Division 8,MIAA Commonwealth - Small (Division 8),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6695,21,8,1348,Nashoba Valley Tech,Westford,Vikings,Division 8,MIAA Commonwealth - Small (Division 8),Powder Blue,Black,#B0E0E6,#000000,TRUE
+6696,21,8,1349,Brighton,Brighton,Bengals,Division 8,MIAA Independent (Division 8),Orange,Black,#F56600,#000000,TRUE
+6697,21,8,1349,Cathedral/Roxbury Prep/Neighborhood Charter,Boston,Panthers,Division 8,MIAA Independent (Division 8),Green,Gold,#00843D,#FFD700,TRUE
+6698,21,8,1350,Athol,Athol,Bears,Division 8,MIAA Intercounty - North (Division 8),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6699,21,8,1350,Franklin County Tech,Turners Falls,Eagles,Division 8,MIAA Intercounty - North (Division 8),Royal Blue,Columbia Blue,#000080,#9BDDFF,TRUE
+6700,21,8,1350,Greenfield,Greenfield,Green Wave,Division 8,MIAA Intercounty - North (Division 8),Green,White,#00843D,#FFFFFF,TRUE
+6701,21,8,1350,Mahar Regional,Orange,Senators,Division 8,MIAA Intercounty - North (Division 8),Blue,Scarlet,#003DA5,#CC0022,TRUE
+6702,21,8,1350,Ware,Ware,Indians,Division 8,MIAA Intercounty - North (Division 8),Green,White,#00843D,#FFFFFF,TRUE
+6703,21,8,1351,Frontier Regional,South Deerfield,Red Hawks,Division 8,MIAA Intercounty - South (Division 8),Red,Blue,#C8102E,#003DA5,TRUE
+6704,21,8,1351,Springfield International Charter School,Springfield,Bulldogs,Division 8,MIAA Intercounty - South (Division 8),Maroon,Gray,#800000,#808080,TRUE
+6705,21,8,1352,Old Colony RVT,Rochester,Cougars,Division 8,MIAA Mayflower - Vocational Large (Division 8),Maroon,Gold,#800000,#FFD700,TRUE
+6706,21,8,1353,Atlantis/Westport,Fall River,Tritons,Division 8,MIAA Mayflower - Vocational Small (Division 8),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6707,21,8,1353,Cape Cod RVT,Harwich,Crusaders,Division 8,MIAA Mayflower - Vocational Small (Division 8),Maroon,Gold,#800000,#FFD700,TRUE
+6708,21,8,1353,Holbrook,Holbrook,Bulldogs,Division 8,MIAA Mayflower - Vocational Small (Division 8),Blue,White,#003DA5,#FFFFFF,TRUE
+6709,21,8,1353,Upper Cape Cod RVT,Bourne,Rams,Division 8,MIAA Mayflower - Vocational Small (Division 8),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+6710,21,8,1353,Wareham,Wareham,Vikings,Division 8,MIAA Mayflower - Vocational Small (Division 8),Purple,Black,#582C83,#000000,TRUE
+6711,21,8,1354,West Boylston/Tahanto,West Boylston,Lions,Division 8,MIAA Midland Wachusett - C (Division 8),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+6712,21,8,1355,Narragansett Regional,Baldwinville,Warriors,Division 8,MIAA Midland Wachusett - D (Division 8),Blue,White,#003DA5,#FFFFFF,TRUE
+6713,21,8,1356,Ayer Shirley/Littleton/Bromfield/Parker,Ayer,Panthers,Division 8,MIAA Midland Wachusett - E (Division 8),Maroon,Platinum,#800000,#E5E4E2,TRUE
+6714,21,8,1356,Murdock,Winchendon,Blue Devils,Division 8,MIAA Midland Wachusett - E (Division 8),Blue,White,#003DA5,#FFFFFF,TRUE
+6715,21,8,1357,Bourne,Bourne,Canalmen,Division 8,MIAA South Coast - Gold (Division 8),Purple,White,#582C83,#FFFFFF,TRUE
+6716,21,8,1358,Hull,Hull,Pirates,Division 8,MIAA South Shore - Tobin (Division 8),Blue,Gold,#003DA5,#FFD700,TRUE
+6717,21,8,1358,Randolph,Randolph,Blue Devils,Division 8,MIAA South Shore - Tobin (Division 8),Blue,White,#003DA5,#FFFFFF,TRUE
+6718,21,8,1359,Hoosac Valley,Cheshire,Hurricanes,Division 8,MIAA Suburban - North (Division 8),Red,White,#C8102E,#FFFFFF,TRUE
+6719,21,8,1359,Lee/Lenox Memorial,Lee,Wildcats,Division 8,MIAA Suburban - North (Division 8),Orange,Black,#F56600,#000000,TRUE
+6720,21,8,1360,McCann Tech,North Adams,Hornets,Division 8,MIAA Tri-County (Division 8),Green,Gold,#00843D,#FFD700,TRUE
+6721,21,8,1360,Pathfinder RVT,Palmer,Pioneers,Division 8,MIAA Tri-County (Division 8),Blue,Gold,#003DA5,#FFD700,TRUE
+6722,21,8,1360,Smith Vo-Tech,Northampton,Vikings,Division 8,MIAA Tri-County (Division 8),Gold,Black,#FFD700,#000000,TRUE
+6723,21,8,1361,Millis,Millis,Mohawks,Division 8,MIAA Tri-Valley - Small (Division 8),Maroon,White,#800000,#FFFFFF,TRUE
+6724,21,9,1362,Deerfield Academy,Deerfield,Big Green,NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Hunter Green,White,#154734,#FFFFFF,TRUE
+6725,21,9,1362,Dexter Southfield,Brookline,None (shield emblem),NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Maroon,Navy Blue,#800000,#002D62,TRUE
+6726,21,9,1362,Phillips Academy,Andover,Big Blue,NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Blue,White,#003DA5,#FFFFFF,TRUE
+6727,21,9,1362,Williston Northampton,Easthampton,Wildcats,NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Blue,Green,#003DA5,#00843D,TRUE
+6728,21,10,1363,Belmont Hill,Belmont,Hillies,NEPSAC Class B,NEPSAC NEPSAC - Group B (NEPSAC Class B),Maroon,Blue,#800000,#003DA5,TRUE
+6729,21,10,1363,Buckingham Browne & Nichols,Cambridge,Knights,NEPSAC Class B,NEPSAC NEPSAC - Group B (NEPSAC Class B),Blue,Gold,#003DA5,#FFD700,TRUE
+6730,21,10,1363,Milton Academy,Milton,Mustangs,NEPSAC Class B,NEPSAC NEPSAC - Group B (NEPSAC Class B),Blue,Orange,#003DA5,#F56600,TRUE
+6731,21,10,1363,St. Sebastian's School,Needham,Arrows,NEPSAC Class B,NEPSAC NEPSAC - Group B (NEPSAC Class B),Red,Black,#C8102E,#000000,TRUE
+6732,21,10,1363,Tabor Academy,Marion,Seawolves,NEPSAC Class B,NEPSAC NEPSAC - Group B (NEPSAC Class B),Red,Black,#C8102E,#000000,TRUE
+6733,21,11,1364,Austin Prep,Reading,Cougars,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Green,White,#00843D,#FFFFFF,TRUE
+6734,21,11,1364,Berkshire School,Sheffield,Bears,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Green,Gray,#00843D,#808080,TRUE
+6735,21,11,1364,Pingree,South Hamilton,Highlanders,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Green,White,#00843D,#FFFFFF,TRUE
+6736,21,11,1364,Worcester Academy,Worcester,Hilltoppers,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Maroon,White,#800000,#FFFFFF,TRUE
+6737,21,11,1365,Governor's Academy,Byfield,Governors,NEPSAC Class C,NEPSAC Independent School ISL-7 (NEPSAC Class C),Red,White,#C8102E,#FFFFFF,TRUE
+6738,21,11,1365,Lawrence Academy,Groton,Spartans,NEPSAC Class C,NEPSAC Independent School ISL-7 (NEPSAC Class C),Blue,Scarlet,#003DA5,#CC0022,TRUE
+6739,21,11,1365,Thayer Academy,Braintree,Tigers,NEPSAC Class C,NEPSAC Independent School ISL-7 (NEPSAC Class C),Burnt Orange,Black,#BF5700,#000000,TRUE
+6740,21,11,1366,Brooks,North Andover,Bishops,NEPSAC Class C,NEPSAC Independent School ISL-9 (NEPSAC Class C),Green,White,#00843D,#FFFFFF,TRUE
+6741,21,11,1366,Groton School,Groton,Zebras,NEPSAC Class C,NEPSAC Independent School ISL-9 (NEPSAC Class C),Red,Black,#C8102E,#000000,TRUE
+6742,21,11,1366,Middlesex,Concord,Zebra,NEPSAC Class C,NEPSAC Independent School ISL-9 (NEPSAC Class C),Red,White,#C8102E,#FFFFFF,TRUE
+6743,21,11,1366,Noble & Greenough,Dedham,Bulldogs,NEPSAC Class C,NEPSAC Independent School ISL-9 (NEPSAC Class C),Blue,White,#003DA5,#FFFFFF,TRUE
+6744,21,11,1366,Rivers,Weston,Red Wings,NEPSAC Class C,NEPSAC Independent School ISL-9 (NEPSAC Class C),Scarlet,White,#CC0022,#FFFFFF,TRUE
+6745,21,11,1366,Roxbury Latin,West Roxbury,Foxes,NEPSAC Class C,NEPSAC Independent School ISL-9 (NEPSAC Class C),Red,Black,#C8102E,#000000,TRUE
+6746,21,11,1366,St. Mark's,Southborough,Lions,NEPSAC Class C,NEPSAC Independent School ISL-9 (NEPSAC Class C),Navy Blue,White,#002D62,#FFFFFF,TRUE

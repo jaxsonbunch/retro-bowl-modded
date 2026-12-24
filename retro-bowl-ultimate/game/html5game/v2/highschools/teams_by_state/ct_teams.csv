@@ -1,0 +1,154 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+6309,7,1,1156,Maloney,Meriden,Spartans,L,CIAC Central Connecticut - Tier 1 (L),Green,White,#00843D,#FFFFFF,TRUE
+6310,7,1,1157,Conard,West Hartford,Red Wolves,L,CIAC Central Connecticut - Tier 2 (L),Red,Gray,#C8102E,#808080,TRUE
+6311,7,1,1157,Enfield,Enfield,Eagles,L,CIAC Central Connecticut - Tier 2 (L),Dark Green,White,#006341,#FFFFFF,TRUE
+6312,7,1,1157,Hall,West Hartford,Warriors,L,CIAC Central Connecticut - Tier 2 (L),Blue,White,#003DA5,#FFFFFF,TRUE
+6313,7,1,1157,Simsbury,Simsbury,Trojans,L,CIAC Central Connecticut - Tier 2 (L),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6314,7,1,1158,Farmington,Farmington,River Hawks,L,CIAC Central Connecticut - Tier 3 (L),Maroon,Gray,#800000,#808080,TRUE
+6315,7,1,1159,Lewis Mills/Wolcott Tech,Burlington,Spartans,L,CIAC Central Connecticut - Tier 4 (L),Blue,Black,#003DA5,#000000,TRUE
+6316,7,1,1160,ATI [Abbott Tech/Immaculate],Danbury,United,L,CIAC Connecticut Tech (L),Navy Blue,White,#1B365D,#FFFFFF,FALSE
+6317,7,1,1160,Cheney Tech/Windham Tech,Manchester,Beavers,L,CIAC Connecticut Tech (L),Kelly Green,Black,#00843D,#000000,TRUE
+6318,7,1,1160,Wilcox Tech/Kaynor RVT,Meriden,Warcats,L,CIAC Connecticut Tech (L),Navy Blue,Gold,#002366,#FFD700,TRUE
+6319,7,1,1161,Darien,Darien,Blue Wave,L,CIAC Fairfield County - East (L),Blue,White,#003DA5,#FFFFFF,TRUE
+6320,7,1,1161,Ludlowe,Fairfield,Falcons,L,CIAC Fairfield County - East (L),Blue,Light Blue,#003DA5,#ADD8E6,TRUE
+6321,7,1,1161,New Canaan,New Canaan,Rams,L,CIAC Fairfield County - East (L),Red,Black,#C8102E,#000000,TRUE
+6322,7,1,1161,Warde,Fairfield,Mustangs,L,CIAC Fairfield County - East (L),Red,Black,#C8102E,#000000,TRUE
+6323,7,1,1162,Ridgefield,Ridgefield,Tigers,L,CIAC Fairfield County - West (L),Orange,Black,#F56600,#000000,TRUE
+6324,7,1,1163,Naugatuck,Naugatuck,Greyhounds,L,CIAC Naugatuck Valley - Tier 1 (L),Garnet,Gray,#73000A,#808080,TRUE
+6325,7,1,1164,Kennedy,Waterbury,Eagles,L,CIAC Naugatuck Valley - Tier 2 (L),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6326,7,1,1164,Wilby,Waterbury,Wildcats,L,CIAC Naugatuck Valley - Tier 2 (L),Green,White,#00843D,#FFFFFF,TRUE
+6327,7,1,1165,Amity Regional,Woodbridge,Spartans,L,CIAC Southern Connecticut (L),Gold,Black,#FFD700,#000000,TRUE
+6328,7,1,1165,Cheshire,Cheshire,Rams,L,CIAC Southern Connecticut (L),Red,White,#C8102E,#FFFFFF,TRUE
+6329,7,1,1165,Notre Dame,West Haven,Green Knights,L,CIAC Southern Connecticut (L),Green,Gold,#00843D,#FFD700,TRUE
+6330,7,1,1165,Shelton,Shelton,Gaels,L,CIAC Southern Connecticut (L),Orange,Black,#F56600,#000000,TRUE
+6331,7,2,1166,Glastonbury,Glastonbury,Guardians,LL,CIAC Central Connecticut - Tier 1 (LL),Blue,White,#003DA5,#FFFFFF,TRUE
+6332,7,2,1166,Manchester,Manchester,Red Hawks,LL,CIAC Central Connecticut - Tier 1 (LL),Red,White,#C8102E,#FFFFFF,TRUE
+6333,7,2,1166,New Britain,New Britain,Hurricanes,LL,CIAC Central Connecticut - Tier 1 (LL),Cardinal,Gold,#9D2235,#FFD700,TRUE
+6334,7,2,1166,Southington,Southington,Blue Knights,LL,CIAC Central Connecticut - Tier 1 (LL),Blue,White,#003DA5,#FFFFFF,TRUE
+6335,7,2,1167,East Hartford,East Hartford,Hornets,LL,CIAC Central Connecticut - Tier 2 (LL),Gold,Black,#FFD700,#000000,TRUE
+6336,7,2,1167,South Windsor,South Windsor,Bobcats,LL,CIAC Central Connecticut - Tier 2 (LL),Maroon,Gold,#800000,#FFD700,TRUE
+6337,7,2,1168,Norwich Free Academy,Norwich,Wildcats,LL,CIAC Eastern Connecticut I (LL),Red,White,#C8102E,#FFFFFF,TRUE
+6338,7,2,1169,Bridgeport Central,Bridgeport,Hilltoppers,LL,CIAC Fairfield County - East (LL),Red,Black,#C8102E,#000000,TRUE
+6339,7,2,1169,McMahon,Norwalk,Senators,LL,CIAC Fairfield County - East (LL),Red,Blue,#C8102E,#003DA5,TRUE
+6340,7,2,1169,Norwalk,Norwalk,Bears,LL,CIAC Fairfield County - East (LL),Dark Green,White,#006341,#FFFFFF,TRUE
+6341,7,2,1170,Danbury,Danbury,Hatters,LL,CIAC Fairfield County - West (LL),Orange,Blue,#F56600,#003DA5,TRUE
+6342,7,2,1170,Greenwich,Greenwich,Cardinals,LL,CIAC Fairfield County - West (LL),Red,White,#C8102E,#FFFFFF,TRUE
+6343,7,2,1170,Stamford,Stamford,Black Knights,LL,CIAC Fairfield County - West (LL),Orange,Black,#F56600,#000000,TRUE
+6344,7,2,1170,Staples,Westport,Wreckers,LL,CIAC Fairfield County - West (LL),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6345,7,2,1170,Trumbull,Trumbull,Eagles,LL,CIAC Fairfield County - West (LL),Gold,Black,#FFD700,#000000,TRUE
+6346,7,2,1170,Westhill,Stamford,Vikings,LL,CIAC Fairfield County - West (LL),Purple,Gold,#582C83,#FFD700,TRUE
+6347,7,2,1171,Crosby,Waterbury,Bulldogs,LL,CIAC Naugatuck Valley - Tier 2 (LL),Blue,White,#003DA5,#FFFFFF,TRUE
+6348,7,2,1172,Harding,Bridgeport,Presidents,LL,CIAC South-West (LL),Blue,Gold,#003DA5,#FFD700,TRUE
+6349,7,2,1173,Fairfield Prep,Fairfield,Jesuits,LL,CIAC Southern Connecticut (LL),Red,White,#C8102E,#FFFFFF,TRUE
+6350,7,2,1173,Hamden,Hamden,Dragons,LL,CIAC Southern Connecticut (LL),Green,Gold,#00843D,#FFD700,TRUE
+6351,7,2,1173,West Haven,West Haven,Blue Devils,LL,CIAC Southern Connecticut (LL),Blue,White,#003DA5,#FFFFFF,TRUE
+6352,7,2,1173,Wilbur Cross/Career Magnet,New Haven,Governors,LL,CIAC Southern Connecticut (LL),Red,White,#C8102E,#FFFFFF,TRUE
+6353,7,3,1174,Edwin O. Smith,Storrs,Panthers,M,CIAC Central Connecticut - Tier 3 (M),Red,Black,#C8102E,#000000,TRUE
+6354,7,3,1175,Avon/St. Paul Catholic,Avon,Falcons,M,CIAC Central Connecticut - Tier 4 (M),Dark Blue,White,#002D62,#FFFFFF,TRUE
+6355,7,3,1175,Northwest Catholic,West Hartford,Lions,M,CIAC Central Connecticut - Tier 4 (M),Dark Green,White,#006341,#FFFFFF,TRUE
+6356,7,3,1176,Platt RVT,Milford,Panthers,M,CIAC Connecticut Tech (M),Red,Black,#C8102E,#000000,TRUE
+6357,7,3,1177,East Lyme,East Lyme,Vikings,M,CIAC Eastern Connecticut I (M),Maroon,White,#800000,#FFFFFF,TRUE
+6358,7,3,1177,Fitch,Groton,Falcons,M,CIAC Eastern Connecticut I (M),Scarlet,Black,#CC0022,#000000,TRUE
+6359,7,3,1177,New London,New London,Whalers,M,CIAC Eastern Connecticut I (M),Green,Gold,#00843D,#FFD700,TRUE
+6360,7,3,1178,Woodstock Academy,Woodstock,Centaurs,M,CIAC Eastern Connecticut II (M),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6361,7,3,1179,Weaver/Hartford Public/Classical Magnet,Hartford,Beavers,M,CIAC Pequot - Sassacus (M),Forest Green,White,#006341,#FFFFFF,TRUE
+6362,7,3,1180,CREC [Computer Science and Engineering/Academy],Enfield,Colts,M,CIAC Pequot - Uncas (M),Green,Black,#00843D,#000000,TRUE
+6363,7,3,1180,Rockville,Vernon,Rams,M,CIAC Pequot - Uncas (M),Blue,Gold,#003DA5,#FFD700,TRUE
+6364,7,3,1180,Windsor Locks/Suffield/East Granby/East Windsor,Windsor Locks,Raiders,M,CIAC Pequot - Uncas (M),Maroon,Gold,#800000,#FFD700,TRUE
+6365,7,3,1181,Bassick,Bridgeport,Lions,M,CIAC South-West (M),Kelly Green,White,#00843D,#FFFFFF,TRUE
+6366,7,3,1181,Brookfield,Brookfield,Bobcats,M,CIAC South-West (M),Blue,Gold,#003DA5,#FFD700,TRUE
+6367,7,3,1181,Bunnell,Stratford,Bulldogs,M,CIAC South-West (M),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+6368,7,3,1181,Masuk,Monroe,Panthers,M,CIAC South-West (M),Red,White,#C8102E,#FFFFFF,TRUE
+6369,7,3,1181,Notre Dame Prep,Fairfield,Lancers,M,CIAC South-West (M),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6370,7,3,1182,Branford,Branford,Hornets,M,CIAC Southern Connecticut (M),Red,White,#C8102E,#FFFFFF,TRUE
+6371,7,3,1182,East Haven,East Haven,Yellowjackets,M,CIAC Southern Connecticut (M),Blue,Gold,#003DA5,#FFD700,TRUE
+6372,7,3,1182,Guilford,Guilford,Grizzlies,M,CIAC Southern Connecticut (M),Green,White,#00843D,#FFFFFF,TRUE
+6373,7,3,1182,Lyman Hall,Wallingford,Trojans,M,CIAC Southern Connecticut (M),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6374,7,3,1182,North Haven,North Haven,Nighthawks,M,CIAC Southern Connecticut (M),Maroon,White,#800000,#FFFFFF,TRUE
+6375,7,4,1183,Bristol Central,Bristol,Rams,MM,CIAC Central Connecticut - Tier 2 (MM),Maroon,White,#800000,#FFFFFF,TRUE
+6376,7,4,1183,Platt,Meriden,Panthers,MM,CIAC Central Connecticut - Tier 2 (MM),Dark Blue,Gold,#002D62,#FFD700,TRUE
+6377,7,4,1183,Windsor,Windsor,Warriors,MM,CIAC Central Connecticut - Tier 2 (MM),Maroon,White,#800000,#FFFFFF,TRUE
+6378,7,4,1184,Bristol Eastern,Bristol,Lancers,MM,CIAC Central Connecticut - Tier 3 (MM),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+6379,7,4,1184,Middletown,Middletown,Blue Dragons,MM,CIAC Central Connecticut - Tier 3 (MM),Royal Blue,Carolina Blue,#000080,#75B2DD,TRUE
+6380,7,4,1184,Newington,Newington,Nor'easters,MM,CIAC Central Connecticut - Tier 3 (MM),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+6381,7,4,1184,Wethersfield,Wethersfield,Eagles,MM,CIAC Central Connecticut - Tier 3 (MM),Dark Blue,White,#002D62,#FFFFFF,TRUE
+6382,7,4,1185,Thames River co-op [Norwich RVT/Grasso RVT],Norwich,Crusaders,MM,CIAC Connecticut Tech (MM),Scarlet,White,#E62117,#FFFFFF,TRUE
+6383,7,4,1185,Vinal Tech/Goodwin Tech,Middletown,Titans,MM,CIAC Connecticut Tech (MM),Blue,Burnt Orange,#003DA5,#BF5700,TRUE
+6384,7,4,1186,Valley Panthers [Plainfield/Ellis Tech/Putnam/Tourtellotte],Central Village,Panthers,MM,CIAC Eastern Connecticut III (MM),Orange,Black,#F56600,#000000,TRUE
+6385,7,4,1187,Wilton,Wilton,Warriors,MM,CIAC Fairfield County - East (MM),Navy Blue,White,#002D62,#FFFFFF,TRUE
+6386,7,4,1188,St. Joseph,Trumbull,Cadets,MM,CIAC Fairfield County - West (MM),Maroon,Gold,#800000,#FFD700,TRUE
+6387,7,4,1189,Holy Cross,Waterbury,Crusaders,MM,CIAC Naugatuck Valley - Tier 1 (MM),Green,Gold,#00843D,#FFD700,TRUE
+6388,7,4,1190,Torrington,Torrington,Raiders,MM,CIAC Naugatuck Valley - Tier 2 (MM),Maroon,White,#800000,#FFFFFF,TRUE
+6389,7,4,1191,SMSA/Bulkeley/HMTCA/University,Hartford,Tigerhawks,MM,CIAC Pequot - Uncas (MM),Scarlet,White,#E62117,#FFFFFF,TRUE
+6390,7,4,1192,Bethel,Bethel,Wildcats,MM,CIAC South-West (MM),Maroon,White,#800000,#FFFFFF,TRUE
+6391,7,4,1192,New Milford,New Milford,Green Wave,MM,CIAC South-West (MM),Dark Green,White,#006341,#FFFFFF,TRUE
+6392,7,4,1192,Newtown,Newtown,Nighthawks,MM,CIAC South-West (MM),Dark Blue,Gold,#002D62,#FFD700,TRUE
+6393,7,4,1192,Pomperaug,Southbury,Panthers,MM,CIAC South-West (MM),Red,Gray,#C8102E,#808080,TRUE
+6394,7,4,1192,Stratford,Stratford,Red Devils,MM,CIAC South-West (MM),Scarlet,Gold,#CC0022,#FFD700,TRUE
+6395,7,4,1193,Hillhouse,New Haven,Academics,MM,CIAC Southern Connecticut (MM),Dark Blue,White,#002D62,#FFFFFF,TRUE
+6396,7,4,1193,Xavier,Middletown,Falcons,MM,CIAC Southern Connecticut (MM),Black,White,#000000,#FFFFFF,TRUE
+6397,7,5,1194,Bloomfield,Bloomfield,Warhawks,S,CIAC Central Connecticut - Tier 3 (S),Orange,Blue,#F56600,#003DA5,TRUE
+6398,7,5,1195,East Catholic,Manchester,Eagles,S,CIAC Central Connecticut - Tier 4 (S),Blue,White,#003DA5,#FFFFFF,TRUE
+6399,7,5,1195,Tolland,Tolland,Eagles,S,CIAC Central Connecticut - Tier 4 (S),Blue,Red,#003DA5,#C8102E,TRUE
+6400,7,5,1196,Bacon Academy/Lyman Memorial,Colchester,Bobcats,S,CIAC Eastern Connecticut III (S),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+6401,7,5,1196,Montville/St. Bernard,Oakdale,Wolves,S,CIAC Eastern Connecticut III (S),Orange,Black,#F56600,#000000,TRUE
+6402,7,5,1196,Stonington,Stonington,Bears,S,CIAC Eastern Connecticut III (S),Brown,White,#5C4033,#FFFFFF,TRUE
+6403,7,5,1196,Windham/Bolton/Coventry/Parish Hill,Willimantic,Whippets,S,CIAC Eastern Connecticut III (S),Maroon,Navy Blue,#800000,#002D62,TRUE
+6404,7,5,1197,Seymour,Seymour,Wildcats,S,CIAC Naugatuck Valley - Tier 1 (S),Blue,Gold,#003DA5,#FFD700,TRUE
+6405,7,5,1197,Waterbury Career Academy,Waterbury,Spartans,S,CIAC Naugatuck Valley - Tier 1 (S),Vegas Gold,Black,#C5B358,#000000,TRUE
+6406,7,5,1197,Woodland Regional,Beacon Falls,Hawks,S,CIAC Naugatuck Valley - Tier 1 (S),Vegas Gold,Black,#C5B358,#000000,TRUE
+6407,7,5,1198,Derby,Derby,Red Raiders,S,CIAC Naugatuck Valley - Tier 2 (S),Red,White,#C8102E,#FFFFFF,TRUE
+6408,7,5,1198,Oxford,Oxford,Wolverines,S,CIAC Naugatuck Valley - Tier 2 (S),Dark Blue,Light Blue,#002D62,#ADD8E6,TRUE
+6409,7,5,1198,Wolcott,Wolcott,Eagles,S,CIAC Naugatuck Valley - Tier 2 (S),Red,Gray,#C8102E,#808080,TRUE
+6410,7,5,1199,Capital Prep/Achievement First,Hartford,Trailblazers,S,CIAC Pequot - Sassacus (S),Orange,White,#FF7F00,#FFFFFF,TRUE
+6411,7,5,1199,Coginchaug Regional/East Hampton/Hale Ray,Durham,Blue Devils,S,CIAC Pequot - Sassacus (S),Blue,White,#003DA5,#FFFFFF,TRUE
+6412,7,5,1199,Cromwell/Portland,Cromwell,Panthers,S,CIAC Pequot - Sassacus (S),Black,Gray,#0B0B0C,#74757A,TRUE
+6413,7,5,1199,Haddam-Killingworth,Higganum,Cougars,S,CIAC Pequot - Sassacus (S),Blue,Gold,#003DA5,#FFD700,TRUE
+6414,7,5,1199,Morgan/Old Saybrook/Westbrook,Clinton,Huskies,S,CIAC Pequot - Sassacus (S),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6415,7,5,1199,North Branford,North Branford,Thunderbirds,S,CIAC Pequot - Sassacus (S),Purple,White,#582C83,#FFFFFF,TRUE
+6416,7,5,1199,Valley Regional/Old Lyme,Deep River,Warriors,S,CIAC Pequot - Sassacus (S),Red,Black,#C8102E,#000000,TRUE
+6417,7,5,1200,Granby Memorial/Canton,Granby,Bears,S,CIAC Pequot - Uncas (S),Maroon,Gold,#800000,#FFD700,TRUE
+6418,7,5,1200,Stafford/Somers,Stafford Springs,Bulldogs,S,CIAC Pequot - Uncas (S),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6419,7,5,1201,New Fairfield,New Fairfield,Rebels,S,CIAC South-West (S),Scarlet,Blue,#CC0022,#003DA5,TRUE
+6420,7,5,1202,Sheehan,Wallingford,Titans,S,CIAC Southern Connecticut (S),Maroon,Gold,#800000,#FFD700,TRUE
+6421,7,6,1203,Berlin,Berlin,Redcoats,SS,CIAC Central Connecticut - Tier 2 (SS),Red,Blue,#C8102E,#003DA5,TRUE
+6422,7,6,1204,Plainville,Plainville,Blue Devils,SS,CIAC Central Connecticut - Tier 4 (SS),Blue,White,#003DA5,#FFFFFF,TRUE
+6423,7,6,1204,RHAM,Hebron,Raptors,SS,CIAC Central Connecticut - Tier 4 (SS),Dark Blue,Gold,#002D62,#FFD700,TRUE
+6424,7,6,1204,Rocky Hill,Rocky Hill,Terriers,SS,CIAC Central Connecticut - Tier 4 (SS),Blue,White,#003DA5,#FFFFFF,TRUE
+6425,7,6,1205,Bullard-Havens,Bridgeport,Tigers,SS,CIAC Connecticut Tech (SS),Orange,Black,#F56600,#000000,TRUE
+6426,7,6,1205,O'Brien RVT,Ansonia,Condors,SS,CIAC Connecticut Tech (SS),Green,Gold,#00843D,#FFD700,TRUE
+6427,7,6,1205,Prince RVT,Hartford,Falcons,SS,CIAC Connecticut Tech (SS),Purple,Yellow,#582C83,#FFCD00,TRUE
+6428,7,6,1206,Killingly,Killingly,Trailblazers,SS,CIAC Eastern Connecticut I (SS),Cardinal,White,#9D2235,#FFFFFF,TRUE
+6429,7,6,1207,Ledyard,Ledyard,Colonels,SS,CIAC Eastern Connecticut II (SS),Dark Blue,Gold,#002D62,#FFD700,TRUE
+6430,7,6,1207,Waterford,Waterford,Lancers,SS,CIAC Eastern Connecticut II (SS),Blue,White,#003DA5,#FFFFFF,TRUE
+6431,7,6,1208,Griswold/Wheeler,Griswold,Wolverines,SS,CIAC Eastern Connecticut III (SS),Green,White,#008000,#FFFFFF,TRUE
+6432,7,6,1209,Amistad,New Haven,Wolves,SS,CIAC Independent (SS),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+6433,7,6,1210,Ansonia,Ansonia,Chargers,SS,CIAC Naugatuck Valley - Tier 1 (SS),Blue,White,#003DA5,#FFFFFF,TRUE
+6434,7,6,1210,Gilbert/Northwestern/Housatonic,Winsted,Yellowjackets,SS,CIAC Naugatuck Valley - Tier 1 (SS),Red,White,#C8102E,#FFFFFF,TRUE
+6435,7,6,1210,Watertown,Watertown,Warriors,SS,CIAC Naugatuck Valley - Tier 1 (SS),Orange,White,#F56600,#FFFFFF,TRUE
+6436,7,6,1211,Nonnewaug/Lakeview/Shepaug Valley,Woodbury,Chiefs,SS,CIAC Naugatuck Valley - Tier 2 (SS),Navy Blue,White,#002366,#FFFFFF,TRUE
+6437,7,6,1212,Ellington,Ellington,Knights,SS,CIAC Pequot - Uncas (SS),Purple,Gold,#582C83,#FFD700,TRUE
+6438,7,6,1213,Joel Barlow,Redding,Falcons,SS,CIAC South-West (SS),Vegas Gold,Black,#C5B358,#000000,TRUE
+6439,7,6,1213,Weston,Weston,Trojans,SS,CIAC South-West (SS),Navy Blue,Gold,#002D62,#FFD700,TRUE
+6440,7,6,1214,Foran,Milford,Lions,SS,CIAC Southern Connecticut (SS),Red,Blue,#C8102E,#003DA5,TRUE
+6441,7,6,1214,Hand,Madison,Tigers,SS,CIAC Southern Connecticut (SS),Gold,Black,#FFD700,#000000,TRUE
+6442,7,6,1214,Law,Milford,Lawmen,SS,CIAC Southern Connecticut (SS),Vegas Gold,Black,#C5B358,#000000,TRUE
+6443,7,7,1215,St. Thomas More,Oakdale,Chancellors,Independent Prep,Independent Prep Freelance (Independent Prep),Blue,White,#003DA5,#FFFFFF,TRUE
+6444,7,7,1216,Hopkins,New Haven,Hilltoppers,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Maroon,White,#800000,#FFFFFF,TRUE
+6445,7,7,1216,King,Stamford,Vikings,Independent Prep,Independent Prep Metropolitan Independent (Independent Prep),Blue,Red,#003DA5,#C8102E,TRUE
+6446,7,8,1217,St. Luke's,New Canaan,Storm,Independent Prep,NEPSAC Evergreen (Independent Prep),Maroon,White,#800000,#FFFFFF,TRUE
+6447,7,9,1218,Avon Old Farms,Avon,Beavers,NEPSAC Class A,NEPSAC Founders (NEPSAC Class A),Red,Blue,#C8102E,#003DA5,TRUE
+6448,7,9,1218,Choate Rosemary Hall School,Wallingford,Wild Boars,NEPSAC Class A,NEPSAC Founders (NEPSAC Class A),Blue,Gold,#003DA5,#FFD700,TRUE
+6449,7,9,1218,Hotchkiss School,Lakeville,Bearcats,NEPSAC Class A,NEPSAC Founders (NEPSAC Class A),Blue,White,#003DA5,#FFFFFF,TRUE
+6450,7,9,1218,Kent School,Kent,Lions,NEPSAC Class A,NEPSAC Founders (NEPSAC Class A),Blue,Gray,#003DA5,#808080,TRUE
+6451,7,9,1218,Loomis Chaffee School,Windsor,Pelicans,NEPSAC Class A,NEPSAC Founders (NEPSAC Class A),Maroon,White,#800000,#FFFFFF,TRUE
+6452,7,9,1218,Taft School,Watertown,Big Red,NEPSAC Class A,NEPSAC Founders (NEPSAC Class A),Red,Blue,#C8102E,#003DA5,TRUE
+6453,7,9,1219,Brunswick School,Greenwich,Bruins,NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Brown,Gold,#5C4033,#FFD700,TRUE
+6454,7,9,1219,Cheshire Academy,Cheshire,Cats,NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Blue,White,#003DA5,#FFFFFF,TRUE
+6455,7,9,1219,Salisbury School,Salisbury,Knights,NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Red,Black,#DC143C,#000000,TRUE
+6456,7,9,1219,Suffield Academy,Suffield,Tigers,NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Orange,Black,#F56600,#000000,TRUE
+6457,7,10,1220,Canterbury School,New Milford,Saints,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Dark Blue,Blue,#002D62,#003DA5,TRUE
+6458,7,10,1220,Capital Prep Harbor,Bridgeport,Sharks,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Gray,White,#808080,#FFFFFF,TRUE
+6459,7,10,1220,Greenwich Country Day,Greenwich,Tigers,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Orange,Black,#F56600,#000000,TRUE
+6460,7,10,1220,Hamden Hall Country Day,Hamden,Hornets,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Forest Green,Kelly Green,#006341,#00843D,TRUE
+6461,7,10,1220,Kingswood Oxford,West Hartford,Wyverns,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Red,Black,#C8102E,#000000,TRUE

@@ -1,0 +1,515 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+11254,13,1,2526,Red Hill,Bridgeport,Salukis,1A,IHSA Black Diamond (1A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11255,13,1,2526,Sesser-Valier/Waltonville,Sesser,Red Devils,1A,IHSA Black Diamond (1A),Maroon,White,#800000,#FFFFFF,TRUE
+11256,13,1,2527,Carlyle,Carlyle,Indians,1A,IHSA Cahokia - Illinois (1A),Purple,Old Gold,#68357C,#F6C542,TRUE
+11257,13,1,2527,Dupo,Dupo,Tigers,1A,IHSA Cahokia - Illinois (1A),Maroon,White,#800000,#FFFFFF,TRUE
+11258,13,1,2528,Orr,Chicago,Spartans,1A,IHSA Chicago Public - White Central (1A),Gold,Black,#FFD700,#000000,TRUE
+11259,13,1,2529,Dwight,Dwight,Trojans,1A,IHSA Chicagoland Prairie (1A),Green,White,#179600,#FFFFFF,TRUE
+11260,13,1,2529,Marquette,Ottawa,Crusaders,1A,IHSA Chicagoland Prairie (1A),Royal Blue,Vegas Gold,#000080,#C5B358,TRUE
+11261,13,1,2530,Heyworth,Heyworth,Hornets,1A,IHSA Heart of Central Illinois - Small (1A),Orange,Black,#FF1A00,#000000,TRUE
+11262,13,1,2530,LeRoy,Leroy,Panthers,1A,IHSA Heart of Central Illinois - Small (1A),Burgundy,Tan,#580727,#A7996B,TRUE
+11263,13,1,2530,Tremont,Tremont,Turks,1A,IHSA Heart of Central Illinois - Small (1A),Maroon,White,#800000,#FFFFFF,TRUE
+11264,13,1,2530,Tuscola,Tuscola,Warriors,1A,IHSA Heart of Central Illinois - Small (1A),Old Gold,Black,#F1D143,#000000,TRUE
+11265,13,1,2531,Astoria/VIT,Astoria,Rebels,1A,IHSA Independent (1A),Purple,Green,#8D38C9,#008000,TRUE
+11266,13,1,2532,Arthur-Lovington/Atwood-Hammond,Arthur,Knights,1A,IHSA Lincoln Prairie (1A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11267,13,1,2532,Cumberland,Toledo,Pirates,1A,IHSA Lincoln Prairie (1A),Columbia Blue,Gold,#9BDDFF,#FFD700,TRUE
+11268,13,1,2532,Fisher,Fisher,Bunnies,1A,IHSA Lincoln Prairie (1A),Orange,Black,#FF7F00,#000000,TRUE
+11269,13,1,2532,Nokomis,Nokomis,Redskins,1A,IHSA Lincoln Prairie (1A),Scarlet,Black,#FF0000,#000000,TRUE
+11270,13,1,2532,Sullivan,Sullivan,Redskins,1A,IHSA Lincoln Prairie (1A),Scarlet,Black,#FF0000,#000000,TRUE
+11271,13,1,2532,Villa Grove/Heritage,Villa Grove,Blue Devils,1A,IHSA Lincoln Prairie (1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+11272,13,1,2533,Bureau Valley,Manlius,Storm,1A,IHSA Lincoln Trail-Prairieland - Large (1A),Royal Blue,Columbia Blue,#000080,#66CCFF,TRUE
+11273,13,1,2534,Abingdon/Avon,Abingdon,Tornadoes,1A,IHSA Lincoln Trail-Prairieland - Small (1A),Hunter Green,Gold,#1F3E00,#F0CF01,TRUE
+11274,13,1,2534,Annawan-Wethersfield,Kewanee,Titans,1A,IHSA Lincoln Trail-Prairieland - Small (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11275,13,1,2534,Havana,Havana,Ducks,1A,IHSA Lincoln Trail-Prairieland - Small (1A),Maroon,White,#800000,#FFFFFF,TRUE
+11276,13,1,2534,Monmouth United,Monmouth,Red Storm,1A,IHSA Lincoln Trail-Prairieland - Small (1A),Gray,Columbia Blue,#546376,#9BDDFF,TRUE
+11277,13,1,2534,Princeville,Princeville,Prince/Princess,1A,IHSA Lincoln Trail-Prairieland - Small (1A),Maroon,White,#800000,#FFFFFF,TRUE
+11278,13,1,2534,Stark County,Toulon,Rebels,1A,IHSA Lincoln Trail-Prairieland - Small (1A),Scarlet,Black,#FF0000,#000000,TRUE
+11279,13,1,2535,Casey-Westfield,Casey,Warriors,1A,IHSA Little Illini (1A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11280,13,1,2536,Forreston,Forreston,Cardinals,1A,IHSA Northwest Upstate Illini (1A),Gray,Black,#546376,#000000,TRUE
+11281,13,1,2536,Fulton,Fulton,Steamers,1A,IHSA Northwest Upstate Illini (1A),Scarlet,Black,#FF0000,#000000,TRUE
+11282,13,1,2536,Galena,Galena,Pirates,1A,IHSA Northwest Upstate Illini (1A),Royal Blue,White,#0020C2,#FFFFFF,TRUE
+11283,13,1,2536,Lena-Winslow,Lena,Panthers,1A,IHSA Northwest Upstate Illini (1A),Gold,Black,#FFD700,#000000,TRUE
+11284,13,1,2536,Morrison,Morrison,Mustangs,1A,IHSA Northwest Upstate Illini (1A),Scarlet,Royal Blue,#FF0000,#0000FF,TRUE
+11285,13,1,2536,Stockton,Stockton,Blackhawks,1A,IHSA Northwest Upstate Illini (1A),Maroon,Gold,#800000,#FFD700,TRUE
+11286,13,1,2537,Athens,Athens,Warriors,1A,IHSA Sangamo (1A),Green,White,#00A000,#FFFFFF,TRUE
+11287,13,1,2538,Newman Central Catholic,Sterling,Comets,1A,IHSA Three Rivers - Rock (1A),Royal Blue,Silver,#0000FF,#CCCCCC,TRUE
+11288,13,1,2538,Orion,Orion,Chargers,1A,IHSA Three Rivers - Rock (1A),Scarlet,Black,#D40000,#000000,TRUE
+11289,13,1,2538,Rockridge,Taylor Ridge,Rockets,1A,IHSA Three Rivers - Rock (1A),Maroon,White,#800000,#FFFFFF,TRUE
+11290,13,1,2539,Clifton Central,Clifton,Comets,1A,IHSA Vermilion Valley (1A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11291,13,1,2539,Momence,Momence,Redskins,1A,IHSA Vermilion Valley (1A),Scarlet,White,#C40000,#FFFFFF,TRUE
+11292,13,1,2539,Oakwood,Fithian,Comets,1A,IHSA Vermilion Valley (1A),Purple,White,#8D38C9,#FFFFFF,TRUE
+11293,13,1,2539,Salt Fork,Sidell,Storm,1A,IHSA Vermilion Valley (1A),Black,Silver,#000000,#C0C0C0,TRUE
+11294,13,1,2540,Brown County,Mt. Sterling,Hornets,1A,IHSA Western Illinois Valley - North (1A),Green,White,#008000,#FFFFFF,TRUE
+11295,13,1,2540,Camp Point Central,Camp Point,Panthers,1A,IHSA Western Illinois Valley - North (1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+11296,13,1,2540,Triopia/Meredosia-Chambersburg/Virginia,Concord,Trojans,1A,IHSA Western Illinois Valley - North (1A),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+11297,13,1,2541,Calhoun/Brussels,Hardin,Warriors,1A,IHSA Western Illinois Valley - South (1A),Red,Black,#C8102E,#000000,TRUE
+11298,13,1,2541,Carrollton,Carrollton,Hawks,1A,IHSA Western Illinois Valley - South (1A),Green,White,#00A000,#FFFFFF,TRUE
+11299,13,1,2541,Greenfield/Northwestern,Greenfield,Tigers,1A,IHSA Western Illinois Valley - South (1A),Orange,Black,#FF7F00,#000000,TRUE
+11300,13,1,2541,Pleasant Hill/Western,Pleasant Hill,Wolves,1A,IHSA Western Illinois Valley - South (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+11301,13,1,2541,West Central co-op [Winchester-Bluffs],Winchester,Cougars,1A,IHSA Western Illinois Valley - South (1A),Black,Silver,#000000,#CCCCCC,TRUE
+11302,13,2,2542,Oregon,Oregon,Hawks,2A,IHSA Big Northern (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11303,13,2,2542,Stillman Valley,Stillman Valley,Cardinals,2A,IHSA Big Northern (2A),Red,Black,#CB132D,#000000,TRUE
+11304,13,2,2542,Winnebago,Winnebago,Indians,2A,IHSA Big Northern (2A),Orange,Black,#E77D09,#000000,TRUE
+11305,13,2,2543,Carmi-White County,Carmi,Bulldogs,2A,IHSA Black Diamond (2A),Maroon,White,#800000,#FFFFFF,TRUE
+11306,13,2,2543,Christopher-Zeigler-Royalton,Christopher,Bearcats,2A,IHSA Black Diamond (2A),Orange,Blue,#F56600,#003DA5,TRUE
+11307,13,2,2543,Flora,Flora,Wolves,2A,IHSA Black Diamond (2A),Orange,Royal Blue,#FF7F00,#0020C2,TRUE
+11308,13,2,2543,Hamilton County,McLeansboro,Foxes,2A,IHSA Black Diamond (2A),Green,White,#008000,#FFFFFF,TRUE
+11309,13,2,2543,Johnston City,Johnston City,Indians,2A,IHSA Black Diamond (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11310,13,2,2544,Chester,Chester,Yellowjackets,2A,IHSA Cahokia - Illinois (2A),Orange,Black,#FF7F00,#000000,TRUE
+11311,13,2,2544,Red Bud,Red Bud,Musketeers,2A,IHSA Cahokia - Illinois (2A),Brown,Gray,#663333,#999999,TRUE
+11312,13,2,2544,Wesclin,Trenton,Warriors,2A,IHSA Cahokia - Illinois (2A),Orange,Black,#F56600,#000000,TRUE
+11313,13,2,2545,Chicago Marshall,Chicago,Commandos,2A,IHSA Chicago Public - Red West (2A),Maroon,Gold,#800000,#FFD700,TRUE
+11314,13,2,2546,Aurora Christian,Aurora,Eagles,2A,IHSA Chicagoland Christian (2A),Red,Silver,#BF1E2E,#CCCCCC,TRUE
+11315,13,2,2547,St. Teresa,Decatur,Bulldogs,2A,IHSA Freelance (2A),Royal Blue,Orange,#0020C2,#FF7F00,TRUE
+11316,13,2,2548,Central A & M,Moweaqua,Raiders,2A,IHSA Heart of Central Illinois - Large (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11317,13,2,2548,El Paso-Gridley,El Paso,Titans,2A,IHSA Heart of Central Illinois - Large (2A),Purple,Black,#5B1D77,#000000,TRUE
+11318,13,2,2548,Shelbyville,Shelbyville,Rams,2A,IHSA Heart of Central Illinois - Large (2A),Purple,White,#8D38C9,#FFFFFF,TRUE
+11319,13,2,2548,Tri-Valley,Downs,Vikings,2A,IHSA Heart of Central Illinois - Large (2A),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11320,13,2,2548,Warrensburg-Latham,Warrensburg,Cardinals,2A,IHSA Heart of Central Illinois - Large (2A),Red,Gold,#C41E3A,#FFD700,TRUE
+11321,13,2,2549,Peotone,Peotone,Blue Devils,2A,IHSA Illinois Central Eight (2A),Royal Blue,White,#013088,#FFFFFF,TRUE
+11322,13,2,2549,Reed-Custer,Braidwood,Comets,2A,IHSA Illinois Central Eight (2A),Gold,Black,#FFD700,#000000,TRUE
+11323,13,2,2549,Wilmington,Wilmington,Wildcats,2A,IHSA Illinois Central Eight (2A),Purple,White,#8D38C9,#FFFFFF,TRUE
+11324,13,2,2550,Sangamon Valley/Tri-City,Niantic,Storm,2A,IHSA Lincoln Prairie (2A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+11325,13,2,2551,Elmwood/Brimfield,Elmwood,Trojans,2A,IHSA Lincoln Trail-Prairieland - Large (2A),Orange,Black,#F56600,#000000,TRUE
+11326,13,2,2551,Farmington,Farmington,Farmers,2A,IHSA Lincoln Trail-Prairieland - Large (2A),Navy Blue,Gold,#231648,#FFD700,TRUE
+11327,13,2,2551,Hamilton/Warsaw,Hamilton,Titans,2A,IHSA Lincoln Trail-Prairieland - Large (2A),Red,Black,#C8102E,#000000,TRUE
+11328,13,2,2551,Illini West,Carthage,Chargers,2A,IHSA Lincoln Trail-Prairieland - Large (2A),Royal Blue,Orange,#000080,#FF7F00,TRUE
+11329,13,2,2552,Marshall,Marshall,Lions,2A,IHSA Little Illini (2A),Gray,White,#546376,#FFFFFF,TRUE
+11330,13,2,2552,Newton,Newton,Eagles,2A,IHSA Little Illini (2A),Orange,Royal Blue,#FF7010,#0000CC,TRUE
+11331,13,2,2553,Pearl City-Eastland,Pearl City,Wildcats,2A,IHSA Northwest Upstate Illini (2A),Royal Blue,Black,#0033A0,#000000,TRUE
+11332,13,2,2554,Auburn,Auburn,Trojans,2A,IHSA Sangamo (2A),Royal Blue,Silver,#0B0CFC,#B6BAD3,TRUE
+11333,13,2,2554,Maroa-Forsyth,Maroa,Trojans,2A,IHSA Sangamo (2A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11334,13,2,2554,Pleasant Plains,Pleasant Plains,Cardinals,2A,IHSA Sangamo (2A),Scarlet,Royal Blue,#FF0000,#0020C2,TRUE
+11335,13,2,2554,Riverton,Riverton,Hawks,2A,IHSA Sangamo (2A),Royal Blue,Orange,#104DB4,#F55C04,TRUE
+11336,13,2,2555,Carlinville,Carlinville,Cavaliers,2A,IHSA South Central (2A),Royal Blue,Red,#0000FF,#CC2233,TRUE
+11337,13,2,2555,Pana,Pana,Panthers,2A,IHSA South Central (2A),Orange,Royal Blue,#FF7F00,#0020C2,TRUE
+11338,13,2,2555,Southwestern,Piasa,Piasa Birds,2A,IHSA South Central (2A),Green,Athletic Gold,#00824B,#FFC005,TRUE
+11339,13,2,2555,Vandalia,Vandalia,Vandals,2A,IHSA South Central (2A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11340,13,2,2556,DuQuoin,Duquoin,Indians,2A,IHSA Southern Illinois River-to-River - Mississippi (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11341,13,2,2556,Frankfort,West Frankfort,Redbirds,2A,IHSA Southern Illinois River-to-River - Mississippi (2A),Orange,Silver,#FF1A00,#CCCCCC,TRUE
+11342,13,2,2556,Nashville,Nashville,Hornets,2A,IHSA Southern Illinois River-to-River - Mississippi (2A),Royal Blue,Scarlet,#0000FF,#FF0000,TRUE
+11343,13,2,2557,Erie-Prophetstown,Erie,Cardinals,2A,IHSA Three Rivers - Rock (2A),Scarlet,Black,#FF0000,#000000,TRUE
+11344,13,2,2557,Riverdale,Port Byron,Rams,2A,IHSA Three Rivers - Rock (2A),Gold,Black,#FFD700,#000000,TRUE
+11345,13,2,2558,Bismarck-Henning/Rossville-Alvin,Bismarck,Blue Devils,2A,IHSA Vermilion Valley (2A),Royal Blue,White,#2A5AFA,#FFFFFF,TRUE
+11346,13,2,2558,Georgetown-Ridge Farm/Chrisman,Georgetown,Buffaloes,2A,IHSA Vermilion Valley (2A),Purple,Gold,#582C83,#FFD700,TRUE
+11347,13,2,2558,Westville,Westville,Tigers,2A,IHSA Vermilion Valley (2A),Orange,Black,#FF7F00,#000000,TRUE
+11348,13,2,2559,Beardstown,Beardstown,Tigers,2A,IHSA Western Illinois Valley - North (2A),Orange,Black,#FF7F00,#000000,TRUE
+11349,13,2,2559,Routt Catholic/Lutheran,Jacksonville,Rockets,2A,IHSA Western Illinois Valley - North (2A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+11350,13,3,2560,Byron,Byron,Tigers,3A,IHSA Big Northern (3A),Orange,Black,#FF7F00,#000000,TRUE
+11351,13,3,2560,Durand/Pecatonica,Durand,Rivermen,3A,IHSA Big Northern (3A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+11352,13,3,2560,Genoa-Kingston,Genoa,Cogs,3A,IHSA Big Northern (3A),Orange,Royal Blue,#FF7F00,#0020C2,TRUE
+11353,13,3,2560,North Boone,Poplar Grove,Vikings,3A,IHSA Big Northern (3A),Green,White,#008000,#FFFFFF,TRUE
+11354,13,3,2561,Fairfield,Fairfield,Mules,3A,IHSA Black Diamond (3A),Scarlet,Black,#FF0000,#000000,TRUE
+11355,13,3,2562,IC Catholic Prep,Elmhurst,Knights,3A,IHSA CCL - White (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11356,13,3,2563,Sparta/Steeleville,Sparta,Bulldogs,3A,IHSA Cahokia - Illinois (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11357,13,3,2564,Columbia,Columbia,Eagles,3A,IHSA Cahokia - Mississippi (3A),Royal Blue,White,#0020C2,#FFFFFF,TRUE
+11358,13,3,2565,Dyett,Chicago,Eagles,3A,IHSA Chicago Public - Red South (3A),Gold,Black,#FFD700,#000000,TRUE
+11359,13,3,2565,South Shore International,Chicago,Tars,3A,IHSA Chicago Public - Red South (3A),Kelly Green,Royal Blue,#00843D,#0033A0,TRUE
+11360,13,3,2566,Woodlawn,Chicago,Warriors,3A,IHSA Chicago Public - White South (3A),Maroon,Navy Blue,#800000,#002D62,TRUE
+11361,13,3,2567,Bishop McNamara,Kankakee,Fighting Irish,3A,IHSA Chicagoland Christian (3A),Forest Green,White,#336633,#FFFFFF,TRUE
+11362,13,3,2567,Chicago Christian,Palos Heights,Knights,3A,IHSA Chicagoland Christian (3A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11363,13,3,2567,Chicago Hope Academy,Chicago,Eagles,3A,IHSA Chicagoland Christian (3A),Navy Blue,White,#093162,#E8ECF0,TRUE
+11364,13,3,2567,Marian Central Catholic,Woodstock,Hurricanes,3A,IHSA Chicagoland Christian (3A),Silver,Columbia Blue,#E4E4E4,#66CCFF,TRUE
+11365,13,3,2568,St. Bede,Peru,Bruins,3A,IHSA Chicagoland Prairie (3A),Green,White,#228B22,#FFFFFF,TRUE
+11366,13,3,2569,Althoff Catholic,Belleville,Crusaders,3A,IHSA Freelance (3A),Navy Blue,Old Gold,#0C1033,#BD972E,TRUE
+11367,13,3,2569,Mater Dei,Breese,Knights,3A,IHSA Freelance (3A),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+11368,13,3,2569,Roxana,Roxana,Shells,3A,IHSA Freelance (3A),Scarlet,Navy Blue,#C91400,#001B64,TRUE
+11369,13,3,2570,Eureka,Eureka,Hornets,3A,IHSA Heart of Central Illinois - Large (3A),Green,White,#008000,#FFFFFF,TRUE
+11370,13,3,2571,Bloomington Central Catholic,Bloomington,Saints,3A,IHSA Illini Prairie (3A),Navy Blue,Tan,#0E2849,#C6B286,TRUE
+11371,13,3,2571,Monticello,Monticello,Sages,3A,IHSA Illini Prairie (3A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11372,13,3,2571,Pontiac,Pontiac,Indians,3A,IHSA Illini Prairie (3A),Navy Blue,Scarlet,#022C66,#D5350B,TRUE
+11373,13,3,2571,Prairie Central,Fairbury,Hawks,3A,IHSA Illini Prairie (3A),Columbia Blue,Royal Blue,#9BDDFF,#000080,TRUE
+11374,13,3,2571,St. Joseph-Ogden,St. Joseph,Spartans,3A,IHSA Illini Prairie (3A),Burgundy,White,#681324,#FFFFFF,TRUE
+11375,13,3,2571,Tolono Unity,Tolono,Rockets,3A,IHSA Illini Prairie (3A),Maroon,White,#8F0018,#FFFFFF,TRUE
+11376,13,3,2572,Lisle,Lisle,Lions,3A,IHSA Illinois Central Eight (3A),Royal Blue,White,#000080,#FFFFFF,TRUE
+11377,13,3,2572,Manteno,Manteno,Panthers,3A,IHSA Illinois Central Eight (3A),Royal Blue,White,#4F0093,#FFFFFF,TRUE
+11378,13,3,2573,Johnsburg,Johnsburg,Skyhawks,3A,IHSA Kishwaukee River (3A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11379,13,3,2573,Richmond-Burton,Richmond,Rockets,3A,IHSA Kishwaukee River (3A),Maroon,Gold,#800000,#FFD700,TRUE
+11380,13,3,2573,Sandwich,Sandwich,Indians,3A,IHSA Kishwaukee River (3A),Orange,Black,#FF7F00,#000000,TRUE
+11381,13,3,2574,Macomb,Macomb,Bombers,3A,IHSA Lincoln Trail-Prairieland - Large (3A),Orange,Black,#FF7F00,#000000,TRUE
+11382,13,3,2575,Mt. Carmel,Mt Carmel,Aces,3A,IHSA Little Illini (3A),Gold,Maroon,#FFD700,#800000,TRUE
+11383,13,3,2575,Paris,Paris,Tigers,3A,IHSA Little Illini (3A),Orange,Black,#FE5200,#000000,TRUE
+11384,13,3,2575,Robinson,Robinson,Maroons,3A,IHSA Little Illini (3A),Maroon,White,#800000,#FFFFFF,TRUE
+11385,13,3,2576,Olympia,Stanford,Spartans,3A,IHSA Sangamo (3A),Carolina Blue,Navy Blue,#2AC1F1,#27448A,TRUE
+11386,13,3,2576,PORTA/Ashland-Chandlerville Central/Greenview,Petersburg,Bluejays,3A,IHSA Sangamo (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11387,13,3,2576,Williamsville,Williamsville,Bullets,3A,IHSA Sangamo (3A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11388,13,3,2577,Greenville,Greenville,Comets,3A,IHSA South Central (3A),Royal Blue,White,#002D9C,#FFFFFF,TRUE
+11389,13,3,2577,Hillsboro,Hillsboro,Hilltoppers,3A,IHSA South Central (3A),Orange,Black,#FF7F00,#000000,TRUE
+11390,13,3,2577,Staunton/Bunker Hill,Staunton,Bulldogs,3A,IHSA South Central (3A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+11391,13,3,2578,Benton,Benton,Rangers,3A,IHSA Southern Illinois River-to-River - Mississippi (3A),Maroon,White,#800000,#FFFFFF,TRUE
+11392,13,3,2579,Harrisburg,Harrisburg,Bulldogs,3A,IHSA Southern Illinois River-to-River - Ohio (3A),Purple,White,#8D38C9,#FFFFFF,TRUE
+11393,13,3,2579,Massac County,Metropolis,Patriots,3A,IHSA Southern Illinois River-to-River - Ohio (3A),Scarlet,Royal Blue,#FF0000,#0020C2,TRUE
+11394,13,3,2580,Kewanee,Kewanee,Boilermakers,3A,IHSA Three Rivers - Mississippi (3A),Orange,Black,#FF7F00,#000000,TRUE
+11395,13,3,2580,Mendota,Mendota,Trojans,3A,IHSA Three Rivers - Mississippi (3A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11396,13,3,2580,Monmouth-Roseville,Monmouth,Titans,3A,IHSA Three Rivers - Mississippi (3A),Navy Blue,Silver,#003366,#CCCCCC,TRUE
+11397,13,3,2580,Princeton,Princeton,Tigers,3A,IHSA Three Rivers - Mississippi (3A),Royal Blue,White,#0020C2,#FFFFFF,TRUE
+11398,13,4,2581,Effingham,Effingham,Flaming Hearts,4A,IHSA Apollo (4A),Scarlet,Green,#FF0000,#008000,TRUE
+11399,13,4,2581,Mt. Zion,Mt Zion,Braves,4A,IHSA Apollo (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11400,13,4,2581,Taylorville,Taylorville,Tornadoes,4A,IHSA Apollo (4A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11401,13,4,2582,Dixon,Dixon,Dukes And Duchesses,4A,IHSA Big Northern (4A),Purple,White,#8D38C9,#FFFFFF,TRUE
+11402,13,4,2583,Peoria Notre Dame,Peoria,Irish,4A,IHSA Big Twelve (4A),Navy Blue,Green,#004B7F,#00A651,TRUE
+11403,13,4,2584,Montini Catholic,Lombard,Broncos,4A,IHSA CCL - Green (4A),Burgundy,Yellow,#631536,#F0C635,TRUE
+11404,13,4,2585,Marmion,Aurora,Cadets,4A,IHSA CCL - Purple (4A),Scarlet,Royal Blue,#CC0022,#034CB2,TRUE
+11405,13,4,2586,Leo,Chicago,Lions,4A,IHSA CCL - Red (4A),Orange,Black,#FF7F00,#000000,TRUE
+11406,13,4,2587,Breese Central,Breese,Cougars,4A,IHSA Cahokia - Mississippi (4A),Royal Blue,White,#6929C4,#FFFFFF,TRUE
+11407,13,4,2587,Centralia,Centralia,Orphans,4A,IHSA Cahokia - Mississippi (4A),Red,White,#CC2233,#FFFFFF,TRUE
+11408,13,4,2587,Civic Memorial,Bethalto,Eagles,4A,IHSA Cahokia - Mississippi (4A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11409,13,4,2587,Freeburg,Freeburg,Midgets,4A,IHSA Cahokia - Mississippi (4A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11410,13,4,2587,Jersey,Jerseyville,Panthers,4A,IHSA Cahokia - Mississippi (4A),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+11411,13,4,2587,Waterloo,Waterloo,Bulldogs,4A,IHSA Cahokia - Mississippi (4A),Orange,Black,#FF7F00,#000000,TRUE
+11412,13,4,2588,Lincoln,Lincoln,Railsplitters,4A,IHSA Central State Eight - East (4A),Scarlet,Green,#FF0000,#008000,TRUE
+11413,13,4,2588,MacArthur,Decatur,Generals,4A,IHSA Central State Eight - East (4A),Silver,Royal Blue,#CCCCCC,#0020C2,TRUE
+11414,13,4,2588,Rochester,Rochester,Rockets,4A,IHSA Central State Eight - East (4A),Royal Blue,White,#000080,#FFFFFF,TRUE
+11415,13,4,2589,Jacksonville,Jacksonville,Crimsons,4A,IHSA Central State Eight - West (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11416,13,4,2589,Quincy Notre Dame,Quincy,Raiders,4A,IHSA Central State Eight - West (4A),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11417,13,4,2589,Sacred Heart-Griffin,Springfield,Cyclones,4A,IHSA Central State Eight - West (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+11418,13,4,2590,Johnson,Chicago,Pumas,4A,IHSA Chicago Public - Red South (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11419,13,4,2591,Clark,Chicago,Eagles,4A,IHSA Chicago Public - Red West (4A),Gold,Black,#FFD700,#000000,TRUE
+11420,13,4,2591,North Lawndale,Chicago,Phoenix,4A,IHSA Chicago Public - Red West (4A),Gray,Gold,#546376,#FFD700,TRUE
+11421,13,4,2592,Carver,Chicago,Challengers,4A,IHSA Chicago Public - White South (4A),Green,Gold,#008000,#FFD700,TRUE
+11422,13,4,2593,Phoenix Military,Chicago,Firebirds,4A,IHSA Chicago Public - White West (4A),Red,Black,#D42741,#000000,TRUE
+11423,13,4,2593,Rauner,Chicago,Wildcats,4A,IHSA Chicago Public - White West (4A),Royal Blue,White,#000080,#FFFFFF,TRUE
+11424,13,4,2594,Aurora Central Catholic,Aurora,Chargers,4A,IHSA Freelance (4A),Navy Blue,Old Gold,#15489A,#F3D246,TRUE
+11425,13,4,2594,Marquette Catholic,Alton,Explorers,4A,IHSA Freelance (4A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11426,13,4,2595,Illinois Valley Central,Chillicothe,Grey Ghosts,4A,IHSA Illini Prairie (4A),Maroon,Silver,#800000,#CCCCCC,TRUE
+11427,13,4,2596,Coal City,Coal City,Coalers,4A,IHSA Illinois Central Eight (4A),Green,White,#228B22,#FFFFFF,TRUE
+11428,13,4,2597,Morris,Morris,Warriors,4A,IHSA Interstate 8 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+11429,13,4,2597,Rochelle,Rochelle,Hubs,4A,IHSA Interstate 8 (4A),Purple,White,#332A86,#FFFFFF,TRUE
+11430,13,4,2598,Marengo,Marengo,Indians,4A,IHSA Kishwaukee River (4A),Burgundy,Black,#7B0520,#000000,TRUE
+11431,13,4,2598,Plano,Plano,Reapers,4A,IHSA Kishwaukee River (4A),Purple,White,#8D38C9,#FFFFFF,TRUE
+11432,13,4,2598,Woodstock North,Woodstock,Thunder,4A,IHSA Kishwaukee River (4A),Teal,Black,#008080,#000000,TRUE
+11433,13,4,2599,Richland County,Olney,Tigers,4A,IHSA Little Illini (4A),Silver,Black,#9AA4A5,#000000,TRUE
+11434,13,4,2600,East Peoria,East Peoria,Raiders,4A,IHSA Mid-Illini (4A),Maroon,Gold,#800000,#FFD700,TRUE
+11435,13,4,2600,Metamora,Metamora,Redbirds,4A,IHSA Mid-Illini (4A),Gray,Red,#777777,#AD1115,TRUE
+11436,13,4,2601,North Chicago,North Chicago,Warhawks,4A,IHSA Northern Lake County (4A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11437,13,4,2602,Cahokia,Cahokia,Comanches,4A,IHSA South Seven (4A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11438,13,4,2602,Highland,Highland,Bulldogs,4A,IHSA South Seven (4A),Scarlet,Black,#D80000,#000000,TRUE
+11439,13,4,2603,Hillcrest,Country Club Hills,Hawks,4A,IHSA South Suburban - Blue (4A),Columbia Blue,Royal Blue,#9BDDFF,#000080,TRUE
+11440,13,4,2603,Tinley Park,Tinley Park,Titans,4A,IHSA South Suburban - Blue (4A),Orange,Gold,#FF1A00,#FFD700,TRUE
+11441,13,4,2604,Evergreen Park,Evergreen Park,Mustangs,4A,IHSA South Suburban - Red (4A),Silver,Green,#CCCCCC,#228B22,TRUE
+11442,13,4,2605,Carterville,Carterville,Lions,4A,IHSA Southern Illinois River-to-River - Ohio (4A),Royal Blue,Orange,#000080,#FF7F00,TRUE
+11443,13,4,2605,Salem,Salem,Wildcats,4A,IHSA Southern Illinois River-to-River - Ohio (4A),Green,Orange,#228B22,#FF1A00,TRUE
+11444,13,4,2606,Geneseo,Geneseo,Maple Leafs,4A,IHSA Western Big 6 (4A),Gray,White,#5A5A5A,#FFFFFF,TRUE
+11445,13,4,2606,Sterling,Sterling,Golden Warriors,4A,IHSA Western Big 6 (4A),Navy Blue,Gold,#142656,#FFD700,TRUE
+11446,13,5,2607,Mahomet-Seymour,Mahomet,Bulldogs,5A,IHSA Apollo (5A),Burnt Orange,Navy Blue,#CC4E10,#022C66,TRUE
+11447,13,5,2608,Bloomington,Bloomington,Purple Raiders,5A,IHSA Big Twelve (5A),Purple,Gold,#542A7C,#FFD700,TRUE
+11448,13,5,2608,Centennial,Champaign,Chargers,5A,IHSA Big Twelve (5A),Royal Blue,Royal Blue,#254EAC,#000080,TRUE
+11449,13,5,2608,Danville,Danville,Vikings,5A,IHSA Big Twelve (5A),Maroon,White,#800000,#FFFFFF,TRUE
+11450,13,5,2608,Peoria,Peoria,Lions,5A,IHSA Big Twelve (5A),Maroon,Black,#800000,#000000,TRUE
+11451,13,5,2609,St. Francis,Wheaton,Spartans,5A,IHSA CCL - Green (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+11452,13,5,2610,Providence Catholic,New Lenox,Celtics,5A,IHSA CCL - Orange (5A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+11453,13,5,2611,Springfield,Springfield,Springfield,5A,IHSA Central State Eight - West (5A),Scarlet,Black,#FF0000,#000000,TRUE
+11454,13,5,2612,Deerfield,Deerfield,Warriors,5A,IHSA Central Suburban - Central (5A),Scarlet,Scarlet,#E90306,#FF0000,TRUE
+11455,13,5,2613,Comer,Chicago,Catamounts,5A,IHSA Chicago Public - Red South (5A),Green,White,#008000,#FFFFFF,TRUE
+11456,13,5,2613,Corliss/Butler College Prep,Chicago,Trojans,5A,IHSA Chicago Public - Red South (5A),Gold,Black,#FFD700,#000000,TRUE
+11457,13,5,2614,Agricultural Science,Chicago,Cyclones,5A,IHSA Chicago Public - Red Southwest (5A),Green,Gold,#00A000,#FFD700,TRUE
+11458,13,5,2615,King,Chicago,Jaguars,5A,IHSA Chicago Public - Red Star (5A),Gold,Black,#FFD700,#000000,TRUE
+11459,13,5,2615,Morgan Park,Chicago,Mustangs,5A,IHSA Chicago Public - Red Star (5A),Green,White,#228B22,#FFFFFF,TRUE
+11460,13,5,2615,Payton College Prep,Chicago,Grizzlies,5A,IHSA Chicago Public - Red Star (5A),Navy Blue,Orange,#014A76,#EC7921,TRUE
+11461,13,5,2616,Senn,Chicago,Bulldogs,5A,IHSA Chicago Public - White Central (5A),Green,White,#228B22,#FFFFFF,TRUE
+11462,13,5,2617,Wheaton Academy,West Chicago,Warriors,5A,IHSA Chicagoland Christian (5A),Maroon,White,#800000,#FFFFFF,TRUE
+11463,13,5,2618,Cary-Grove,Cary,Trojans,5A,IHSA Fox Valley (5A),Royal Blue,White,#000080,#FFFFFF,TRUE
+11464,13,5,2618,Crystal Lake South,Crystal Lake,Gators,5A,IHSA Fox Valley (5A),Green,Gold,#008000,#FFD700,TRUE
+11465,13,5,2618,Prairie Ridge,Crystal Lake,Wolves,5A,IHSA Fox Valley (5A),Maroon,Silver,#800000,#CCCCCC,TRUE
+11466,13,5,2619,Kaneland,Maple Park,Knights,5A,IHSA Interstate 8 (5A),Gray,Silver,#5A5A5A,#CCCCCC,TRUE
+11467,13,5,2619,LaSalle-Peru,LaSalle,Cavaliers,5A,IHSA Interstate 8 (5A),Scarlet,Green,#FF0000,#008000,TRUE
+11468,13,5,2619,Sycamore,Sycamore,Spartans,5A,IHSA Interstate 8 (5A),Gray,Gold,#5E5E5E,#FFD700,TRUE
+11469,13,5,2620,Woodstock,Woodstock,Blue Streaks,5A,IHSA Kishwaukee River (5A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11470,13,5,2621,Morton,Morton,Potters,5A,IHSA Mid-Illini (5A),Scarlet,Silver,#C40000,#CCCCCC,TRUE
+11471,13,5,2621,Washington,Washington,Panthers,5A,IHSA Mid-Illini (5A),Orange,Black,#FF7F00,#000000,TRUE
+11472,13,5,2622,Belvidere,Belvidere,Buccaneers,5A,IHSA Northern Illinois (5A),Purple,Yellow,#7140A0,#FBC205,TRUE
+11473,13,5,2622,Belvidere North,Belvidere,Blue Thunder,5A,IHSA Northern Illinois (5A),Royal Blue,Orange,#000080,#FF1A00,TRUE
+11474,13,5,2622,Freeport,Freeport,Pretzels,5A,IHSA Northern Illinois (5A),Black,Black,#272727,#000000,TRUE
+11475,13,5,2623,Antioch,Antioch,Sequoits,5A,IHSA Northern Lake County (5A),Red,Silver,#CC2233,#CCCCCC,TRUE
+11476,13,5,2623,Grayslake Central,Grayslake,Rams,5A,IHSA Northern Lake County (5A),Green,White,#008000,#FFFFFF,TRUE
+11477,13,5,2623,Grayslake North,Grayslake,Knights,5A,IHSA Northern Lake County (5A),Vegas Gold,Black,#B1953A,#000000,TRUE
+11478,13,5,2623,Lakes,Lake Villa,Eagles,5A,IHSA Northern Lake County (5A),Royal Blue,White,#0020C2,#FFFFFF,TRUE
+11479,13,5,2623,Wauconda,Wauconda,Bulldogs,5A,IHSA Northern Lake County (5A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11480,13,5,2624,Carbondale,Carbondale,Terriers,5A,IHSA South Seven (5A),Black,White,#000000,#FFFFFF,TRUE
+11481,13,5,2624,Marion,Marion,Wildcats,5A,IHSA South Seven (5A),Royal Blue,Gold,#000080,#FFD700,TRUE
+11482,13,5,2624,Mt. Vernon,Mt Vernon,Rams,5A,IHSA South Seven (5A),Orange,Black,#FF7F00,#000000,TRUE
+11483,13,5,2625,Lemont,Lemont,Lemont HS,5A,IHSA South Suburban - Blue (5A),Silver,Royal Blue,#CCCCCC,#000080,TRUE
+11484,13,5,2625,Oak Forest,Oak Forest,Bengals,5A,IHSA South Suburban - Blue (5A),Gold,Black,#FFD700,#000000,TRUE
+11485,13,5,2625,Thornton Fractional North,Calumet City,Meteors,5A,IHSA South Suburban - Blue (5A),Purple,Gold,#8D38C9,#FFD700,TRUE
+11486,13,5,2626,Crete-Monee,Crete,Warriors,5A,IHSA Southland (5A),Royal Blue,Gold,#000066,#FFD700,TRUE
+11487,13,5,2626,Kankakee,Kankakee,Kays,5A,IHSA Southland (5A),Maroon,Columbia Blue,#800000,#66CCFF,TRUE
+11488,13,5,2627,Mascoutah,Mascoutah,Indians,5A,IHSA Southwestern (5A),Purple,White,#5A3A79,#FFFFFF,TRUE
+11489,13,5,2627,Triad,Troy,Knights,5A,IHSA Southwestern (5A),Scarlet,White,#C90627,#FFFFFF,TRUE
+11490,13,5,2628,Fenton,Bensenville,Bison,5A,IHSA UpState 8 - East (5A),Orange,Royal Blue,#FF7F00,#0000FF,TRUE
+11491,13,5,2628,Glenbard South,Glen Ellyn,Raiders,5A,IHSA UpState 8 - East (5A),Navy Blue,Royal Blue,#2E5597,#0000FF,TRUE
+11492,13,5,2629,Hinsdale South,Darien,Hornets,5A,IHSA West Suburban - Gold (5A),Silver,Gold,#E5E6E8,#FFD700,TRUE
+11493,13,5,2630,Galesburg,Galesburg,Silver Streaks,5A,IHSA Western Big 6 (5A),Silver,Gold,#CCCCCC,#FFD700,TRUE
+11494,13,6,2631,Champaign Central,Champaign,Maroons,6A,IHSA Big Twelve (6A),Silver,White,#E4E4E4,#FFFFFF,TRUE
+11495,13,6,2631,Normal West,Normal,Wildcats,6A,IHSA Big Twelve (6A),Gray,Black,#999999,#000000,TRUE
+11496,13,6,2631,Richwoods,Peoria,Knights,6A,IHSA Big Twelve (6A),Forest Green,White,#1F592D,#FFFFFF,TRUE
+11497,13,6,2632,Nazareth Academy,LaGrange Park,Roadrunners,6A,IHSA CCL - Green (6A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+11498,13,6,2633,Carmel,Mundelein,Corsairs,6A,IHSA CCL - Orange (6A),Brown,White,#663300,#FFFFFF,TRUE
+11499,13,6,2633,Fenwick,Oak Park,Friars,6A,IHSA CCL - Orange (6A),Black,White,#000000,#FFFFFF,TRUE
+11500,13,6,2634,Niles Notre Dame,Niles,Dons,6A,IHSA CCL - Purple (6A),Green,White,#00A000,#FFFFFF,TRUE
+11501,13,6,2635,Joliet Catholic,Joliet,Hilltoppers,6A,IHSA CCL - White (6A),Columbia Blue,Brown,#9BCBEB,#5C4033,TRUE
+11502,13,6,2636,Glenwood,Chatham,Titans,6A,IHSA Central State Eight - East (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11503,13,6,2637,Highland Park,Highland Park,Giants,6A,IHSA Central Suburban - Central (6A),Royal Blue,White,#0020C2,#FFFFFF,TRUE
+11504,13,6,2638,Maine West,Des Plaines,Warriors,6A,IHSA Central Suburban - North (6A),Columbia Blue,Gold,#9BDDFF,#FFD700,TRUE
+11505,13,6,2639,Muchin College Prep,Chicago,Mountain Lions,6A,IHSA Chicago Public - Red North (6A),Teal,Gray,#008C95,#808080,TRUE
+11506,13,6,2640,Amundsen,Chicago,Vikings,6A,IHSA Chicago Public - Red Shield (6A),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+11507,13,6,2640,Bulls College Prep,Chicago,Bulls,6A,IHSA Chicago Public - Red Shield (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11508,13,6,2641,Brooks,Chicago,Eagles,6A,IHSA Chicago Public - Red Southwest (6A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11509,13,6,2641,Goode STEM Academy,Chicago,Knights,6A,IHSA Chicago Public - Red Southwest (6A),Scarlet,Black,#ED3325,#040707,TRUE
+11510,13,6,2641,Lindblom,Chicago,Eagles,6A,IHSA Chicago Public - Red Southwest (6A),Maroon,Gold,#800000,#FFD700,TRUE
+11511,13,6,2642,Simeon,Chicago,Wolverines,6A,IHSA Chicago Public - Red Star (6A),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11512,13,6,2643,UIC College Prep,Chicago,Firecats,6A,IHSA Chicago Public - Red West (6A),Scarlet,Royal Blue,#FF0000,#000080,TRUE
+11513,13,6,2644,Kennedy,Chicago,Crusaders,6A,IHSA Chicago Public - White West (6A),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11514,13,6,2645,Geneva,Geneva,Vikings,6A,IHSA DuKane (6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+11515,13,6,2645,St. Charles East,St. Charles,Fighting Saints,6A,IHSA DuKane (6A),Orange,Black,#E25225,#010101,TRUE
+11516,13,6,2645,Wheaton North,Wheaton,Falcons,6A,IHSA DuKane (6A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+11517,13,6,2645,Wheaton-Warrenville South,Wheaton,Tigers,6A,IHSA DuKane (6A),Orange,Black,#F56600,#000000,TRUE
+11518,13,6,2646,Central,Burlington,Rockets,6A,IHSA Fox Valley (6A),Royal Blue,White,#034CB2,#FFFFFF,TRUE
+11519,13,6,2647,Dunlap,Dunlap,Eagles,6A,IHSA Mid-Illini (6A),Maroon,Gold,#800000,#FFD700,TRUE
+11520,13,6,2647,Pekin,Pekin,Dragons,6A,IHSA Mid-Illini (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11521,13,6,2648,Elk Grove,Elk Grove Village,Grenadiers,6A,IHSA Mid-Suburban - East (6A),Green,Athletic Gold,#228B22,#FAAA09,TRUE
+11522,13,6,2648,Rolling Meadows,Rolling Meadows,Mustangs,6A,IHSA Mid-Suburban - East (6A),Purple,Yellow,#61269D,#FDC625,TRUE
+11523,13,6,2649,Lake Zurich,Lake Zurich,Bears,6A,IHSA North Suburban (6A),Royal Blue,White,#0020C2,#FFFFFF,TRUE
+11524,13,6,2649,Libertyville,Libertyville,Wildcats,6A,IHSA North Suburban (6A),Red,Black,#D42741,#000000,TRUE
+11525,13,6,2650,Harlem,Machesney Park,Huskies,6A,IHSA Northern Illinois (6A),Orange,Black,#FF7F00,#000000,TRUE
+11526,13,6,2650,Hononegah,Rockton,Indians,6A,IHSA Northern Illinois (6A),Purple,Yellow,#43126B,#F2CE2E,TRUE
+11527,13,6,2650,Rockford East,Rockford,E-Rabs,6A,IHSA Northern Illinois (6A),Scarlet,Black,#FF0000,#000000,TRUE
+11528,13,6,2651,Grant Community,Fox Lake,Bulldogs,6A,IHSA Northern Lake County (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11529,13,6,2652,Thornton Fractional South,Lansing,Red Wolves,6A,IHSA South Suburban - Blue (6A),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+11530,13,6,2653,Oak Lawn,Oak Lawn,Spartans,6A,IHSA South Suburban - Red (6A),Green,White,#00A000,#FFFFFF,TRUE
+11531,13,6,2653,Shepard,Palos Heights,Astros,6A,IHSA South Suburban - Red (6A),Brown,Burnt Orange,#663300,#9A4002,TRUE
+11532,13,6,2654,Bradley-Bourbonnais,Bradley,Boilermakers,6A,IHSA South West Suburban (6A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11533,13,6,2655,Thornton,Harvey,Wildcats,6A,IHSA Southland (6A),Purple,White,#8D38C9,#FFFFFF,TRUE
+11534,13,6,2655,Thornwood,South Holland,Thunderbirds,6A,IHSA Southland (6A),Royal Blue,Gold,#000080,#FFD700,TRUE
+11535,13,6,2656,Plainfield East,Plainfield,Bengals,6A,IHSA Southwest Prairie - East (6A),Burnt Orange,Green,#CC4E10,#00824B,TRUE
+11536,13,6,2657,Riverside-Brookfield,Riverside,Bulldogs,6A,IHSA UpState 8 - East (6A),Navy Blue,White,#0A1642,#FFFFFF,TRUE
+11537,13,6,2658,Streamwood,Streamwood,Sabres,6A,IHSA UpState 8 - West (6A),Gold,Black,#FFD700,#000000,TRUE
+11538,13,6,2659,Addison Trail,Addison,Blazers,6A,IHSA West Suburban - Gold (6A),Royal Blue,White,#000080,#FFFFFF,TRUE
+11539,13,6,2659,Willowbrook,Villa Park,Warriors,6A,IHSA West Suburban - Gold (6A),Columbia Blue,Silver,#9BDDFF,#CCCCCC,TRUE
+11540,13,6,2660,East Moline United,East Moline,Panthers,6A,IHSA Western Big 6 (6A),Orange,Black,#EB5F21,#000000,TRUE
+11541,13,6,2660,Quincy,Quincy,Blue Devils,6A,IHSA Western Big 6 (6A),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11542,13,7,2661,Normal Community,Normal,Ironmen,7A,IHSA Big Twelve (7A),Gray,Black,#5A5A5A,#000000,TRUE
+11543,13,7,2662,Brother Rice,Chicago,Crusaders,7A,IHSA CCL - Blue (7A),Maroon,Burnt Orange,#800000,#BF5700,TRUE
+11544,13,7,2663,St. Rita,Chicago,Mustangs,7A,IHSA CCL - Green (7A),Red,Blue,#C8102E,#003DA5,TRUE
+11545,13,7,2664,Benet Academy,Lisle,Redwings,7A,IHSA CCL - Purple (7A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+11546,13,7,2664,St. Patrick,Chicago,Shamrocks,7A,IHSA CCL - Purple (7A),Forest Green,Tan,#286140,#B9975B,TRUE
+11547,13,7,2665,DePaul College Prep,Chicago,Rams,7A,IHSA CCL - White (7A),Navy Blue,Silver,#1A2954,#CCCCCC,TRUE
+11548,13,7,2665,St. Laurence,Burbank,Vikings,7A,IHSA CCL - White (7A),Gold,Black,#FFD700,#000000,TRUE
+11549,13,7,2666,Glenbrook North,Northbrook,Spartans,7A,IHSA Central Suburban - Central (7A),Gold,Black,#FFD700,#001408,TRUE
+11550,13,7,2667,Niles North,Skokie,Vikings,7A,IHSA Central Suburban - North (7A),Purple,White,#8D38C9,#FFFFFF,TRUE
+11551,13,7,2668,Prosser,Chicago,Falcons,7A,IHSA Chicago Public - Red North (7A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11552,13,7,2668,Westinghouse,Chicago,Warriors,7A,IHSA Chicago Public - Red North (7A),Green,Gold,#009A30,#FFD700,TRUE
+11553,13,7,2669,Kenwood,Chicago,Broncos,7A,IHSA Chicago Public - Red Shield (7A),Columbia Blue,Scarlet,#9BDDFF,#FF0000,TRUE
+11554,13,7,2669,Lincoln Park,Chicago,Lions,7A,IHSA Chicago Public - Red Shield (7A),Royal Blue,Old Gold,#0020C2,#CC9900,TRUE
+11555,13,7,2670,Batavia,Batavia,Bulldogs,7A,IHSA DuKane (7A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+11556,13,7,2670,Glenbard North,Carol Stream,Panthers,7A,IHSA DuKane (7A),Old Gold,Black,#CFB53B,#000000,TRUE
+11557,13,7,2670,St. Charles North,St. Charles,North Stars,7A,IHSA DuKane (7A),Navy Blue,Silver,#082553,#B5B7B4,TRUE
+11558,13,7,2671,Hampshire,Hampshire,Whip-Purs,7A,IHSA Fox Valley (7A),Purple,White,#9B569D,#FFFFFF,TRUE
+11559,13,7,2671,Jacobs,Algonquin,Golden Eagles,7A,IHSA Fox Valley (7A),Brown,Athletic Gold,#381C00,#FAB627,TRUE
+11560,13,7,2671,McHenry,Mchenry,Warriors,7A,IHSA Fox Valley (7A),Athletic Gold,Black,#F7941E,#000000,TRUE
+11561,13,7,2672,Elgin,Elgin,Maroons,7A,IHSA Independent (7A),Maroon,Tan,#800000,#EFE6AB,TRUE
+11562,13,7,2673,Buffalo Grove,Buffalo Grove,Bison,7A,IHSA Mid-Suburban - East (7A),Royal Blue,Burnt Orange,#000080,#CF5300,TRUE
+11563,13,7,2673,Hersey,Arlington Heights,Huskies,7A,IHSA Mid-Suburban - East (7A),Orange,Brown,#F56600,#5C4033,TRUE
+11564,13,7,2673,Prospect,Mt. Prospect,Knights,7A,IHSA Mid-Suburban - East (7A),Royal Blue,Carolina Blue,#000080,#75B2DD,TRUE
+11565,13,7,2674,Hoffman Estates,Hoffman Estates,Hawks,7A,IHSA Mid-Suburban - West (7A),Royal Blue,Burnt Orange,#0000FF,#CF5300,TRUE
+11566,13,7,2674,Palatine,Palatine,Pirates,7A,IHSA Mid-Suburban - West (7A),Orange,Silver,#FF1A00,#CCCCCC,TRUE
+11567,13,7,2675,Mundelein,Mundelein,Mustangs,7A,IHSA North Suburban (7A),Orange,Silver,#FF1A00,#CCCCCC,TRUE
+11568,13,7,2675,Zion-Benton,Zion,Zee-Bees,7A,IHSA North Suburban (7A),Maroon,White,#800000,#FFFFFF,TRUE
+11569,13,7,2676,Guilford,Rockford,Vikings,7A,IHSA Northern Illinois (7A),Carolina Blue,White,#8FB3E0,#FFFFFF,TRUE
+11570,13,7,2676,Jefferson,Rockford,J-Hawks,7A,IHSA Northern Illinois (7A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11571,13,7,2677,Reavis,Burbank,Rams,7A,IHSA South Suburban - Red (7A),Navy Blue,White,#0B2C6D,#FFFFFF,TRUE
+11572,13,7,2677,Richards,Oak Lawn,Bulldogs,7A,IHSA South Suburban - Red (7A),Old Gold,Black,#CFB53B,#000000,TRUE
+11573,13,7,2678,Andrew,Tinley Park,Thunderbolts,7A,IHSA South West Suburban (7A),Gold,Black,#FFD700,#000000,TRUE
+11574,13,7,2678,Lincoln-Way Central,New Lenox,Knights,7A,IHSA South West Suburban (7A),Black,Black,#272727,#000000,TRUE
+11575,13,7,2678,Lincoln-Way West,New Lenox,Warriors,7A,IHSA South West Suburban (7A),Red,Black,#D42741,#000000,TRUE
+11576,13,7,2679,Rich Township,Olympia Fields,Raptors,7A,IHSA Southland (7A),Red,Black,#C80F2E,#000000,TRUE
+11577,13,7,2680,Plainfield South,Plainfield,Cougars,7A,IHSA Southwest Prairie - East (7A),Royal Blue,Green,#000080,#228B22,TRUE
+11578,13,7,2681,Plainfield North,Plainfield,Tigers,7A,IHSA Southwest Prairie - West (7A),Maroon,White,#990000,#FFFFFF,TRUE
+11579,13,7,2681,Yorkville,Yorkville,Foxes,7A,IHSA Southwest Prairie - West (7A),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11580,13,7,2682,Belleville East,Belleville,Lancers,7A,IHSA Southwestern (7A),Carolina Blue,Royal Blue,#8AA4D9,#000080,TRUE
+11581,13,7,2682,Collinsville,Collinsville,Kahoks,7A,IHSA Southwestern (7A),Silver,White,#C4C0BD,#FFFFFF,TRUE
+11582,13,7,2682,East St. Louis,East St. Louis,Flyers,7A,IHSA Southwestern (7A),Orange,Blue,#F56600,#003DA5,TRUE
+11583,13,7,2682,Edwardsville,Edwardsville,Tigers,7A,IHSA Southwestern (7A),Orange,Black,#FF7F00,#000000,TRUE
+11584,13,7,2683,Glenbard East,Lombard,Rams,7A,IHSA UpState 8 - East (7A),Gray,Black,#546376,#000000,TRUE
+11585,13,7,2683,West Chicago,West Chicago,Wildcats,7A,IHSA UpState 8 - East (7A),Royal Blue,White,#000080,#FFFFFF,TRUE
+11586,13,7,2684,Bartlett,Bartlett,Hawks,7A,IHSA UpState 8 - West (7A),Forest Green,Royal Blue,#355E3B,#000080,TRUE
+11587,13,7,2685,Downers Grove North,Downers Grove,Trojans,7A,IHSA West Suburban - Silver (7A),Purple,White,#582C83,#FFFFFF,TRUE
+11588,13,7,2685,Glenbard West,Glen Ellyn,Hilltoppers,7A,IHSA West Suburban - Silver (7A),Forest Green,White,#006341,#FFFFFF,TRUE
+11589,13,7,2686,Moline,Moline,Maroons,7A,IHSA Western Big 6 (7A),Maroon,White,#800000,#FFFFFF,TRUE
+11590,13,8,2687,Chicago Mt. Carmel,Chicago,Caravan,8A,IHSA CCL - Blue (8A),Brown,White,#5C4033,#FFFFFF,TRUE
+11591,13,8,2687,Loyola Academy,Wilmette,Ramblers,8A,IHSA CCL - Blue (8A),Maroon,Gold,#800000,#FFD700,TRUE
+11592,13,8,2687,Marist,Chicago,RedHawks,8A,IHSA CCL - Blue (8A),Red,White,#C8102E,#FFFFFF,TRUE
+11593,13,8,2688,Saint Ignatius College Prep,Chicago,Wolfpack,8A,IHSA CCL - Orange (8A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+11594,13,8,2689,Evanston,Evanston,Wildkits,8A,IHSA Central Suburban - South (8A),Burnt Orange,Navy Blue,#C34614,#0C223F,TRUE
+11595,13,8,2689,Glenbrook South,Glenview,Titans,8A,IHSA Central Suburban - South (8A),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11596,13,8,2689,Maine South,Park Ridge,Hawks,8A,IHSA Central Suburban - South (8A),Scarlet,Black,#FF0000,#000000,TRUE
+11597,13,8,2689,New Trier,Winnetka,Trevians,8A,IHSA Central Suburban - South (8A),Dark Blue,Hunter Green,#002D62,#154734,TRUE
+11598,13,8,2690,Curie,Chicago,Condors,8A,IHSA Chicago Public - Red North (8A),Scarlet,Royal Blue,#FF0000,#0020C2,TRUE
+11599,13,8,2691,Lane Tech,Chicago,Champions,8A,IHSA Chicago Public - Red Shield (8A),Gray,Old Gold,#5A5A5A,#CC9900,TRUE
+11600,13,8,2691,Whitney Young,Chicago,Dolphins,8A,IHSA Chicago Public - Red Shield (8A),Orange,Royal Blue,#FF7F00,#000080,TRUE
+11601,13,8,2692,Perspectives Leadership/IIT/Joslin/Tech,Chicago,Warriors,8A,IHSA Chicago Public - Red Southwest (8A),Maroon,Columbia Blue,#800000,#9BCBEB,TRUE
+11602,13,8,2693,Taft,Chicago,Eagles,8A,IHSA Chicago Public - Red Star (8A),Silver,Royal Blue,#CCCCCC,#0020C2,TRUE
+11603,13,8,2694,Von Steuben,Chicago,Panthers,8A,IHSA Chicago Public - White North (8A),Silver,Orange,#CCCCCC,#FF1A00,TRUE
+11604,13,8,2695,Lake Park,Roselle,Lancers,8A,IHSA DuKane (8A),Royal Blue,White,#0020C2,#FFFFFF,TRUE
+11605,13,8,2696,Metea Valley,Aurora,Mustangs,8A,IHSA DuPage Valley (8A),Gold,Black,#FFD700,#000000,TRUE
+11606,13,8,2696,Naperville Central,Naperville,Redhawks,8A,IHSA DuPage Valley (8A),Red,White,#ED3442,#FFFFFF,TRUE
+11607,13,8,2696,Naperville North,Naperville,Huskies,8A,IHSA DuPage Valley (8A),Burnt Orange,Navy Blue,#E67817,#04325A,TRUE
+11608,13,8,2696,Neuqua Valley,Naperville,Wildcats,8A,IHSA DuPage Valley (8A),Royal Blue,Gold,#000080,#FFD700,TRUE
+11609,13,8,2696,Waubonsie Valley,Aurora,Warriors,8A,IHSA DuPage Valley (8A),Green,Gold,#008000,#FFD700,TRUE
+11610,13,8,2697,Dundee-Crown,Carpentersville,Chargers,8A,IHSA Fox Valley (8A),Navy Blue,Burgundy,#024A8D,#841618,TRUE
+11611,13,8,2697,Huntley,Huntley,Red Raiders,8A,IHSA Fox Valley (8A),Gray,White,#546376,#FFFFFF,TRUE
+11612,13,8,2698,Barrington,Barrington,Broncos,8A,IHSA Mid-Suburban - West (8A),Orange,Black,#FF1A00,#000000,TRUE
+11613,13,8,2698,Conant,Hoffman Estates,Cougars,8A,IHSA Mid-Suburban - West (8A),Royal Blue,Orange,#000080,#FF1A00,TRUE
+11614,13,8,2698,Fremd,Palatine,Vikings,8A,IHSA Mid-Suburban - West (8A),Green,Gold,#228B22,#FFD700,TRUE
+11615,13,8,2699,Stevenson,Lincolnshire,Patriots,8A,IHSA North Suburban (8A),Green,Gold,#228B22,#FFD700,TRUE
+11616,13,8,2699,Warren Township,Gurnee,Blue Devils,8A,IHSA North Suburban (8A),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11617,13,8,2700,Homewood-Flossmoor,Flossmoor,Vikings,8A,IHSA South West Suburban (8A),Maroon,White,#880000,#FFFFFF,TRUE
+11618,13,8,2700,Lincoln-Way East,Frankfort,Griffins,8A,IHSA South West Suburban (8A),Black,White,#000000,#FFFFFF,TRUE
+11619,13,8,2700,Lockport,Lockport,Porters,8A,IHSA South West Suburban (8A),Maroon,Copper,#8F0018,#C8880A,TRUE
+11620,13,8,2700,Sandburg,Orland Park,Eagles,8A,IHSA South West Suburban (8A),Navy Blue,Gold,#003C77,#FFD700,TRUE
+11621,13,8,2701,Bloom,Chicago Heights,Blazing Trojans,8A,IHSA Southland (8A),Royal Blue,Vegas Gold,#0000FF,#C5B358,TRUE
+11622,13,8,2702,Joliet Central,Joliet,Steelmen,8A,IHSA Southwest Prairie - East (8A),Navy Blue,Royal Blue,#032E63,#0020C2,TRUE
+11623,13,8,2702,Joliet West,Joliet,Tigers,8A,IHSA Southwest Prairie - East (8A),Gray,Black,#404040,#030203,TRUE
+11624,13,8,2703,Bolingbrook,Bolingbrook,Raiders,8A,IHSA Southwest Prairie - West (8A),Scarlet,Black,#FF0000,#000000,TRUE
+11625,13,8,2703,Minooka,Minooka,Indians,8A,IHSA Southwest Prairie - West (8A),Gray,Black,#546376,#000000,TRUE
+11626,13,8,2703,Oswego,Oswego,Panthers,8A,IHSA Southwest Prairie - West (8A),Blue,Orange,#003DA5,#F56600,TRUE
+11627,13,8,2703,Oswego East,Oswego,Wolves,8A,IHSA Southwest Prairie - West (8A),Navy Blue,Silver,#1A3668,#BCBCC4,TRUE
+11628,13,8,2704,O'Fallon,Ofallon,Panthers,8A,IHSA Southwestern (8A),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11629,13,8,2705,Aurora East,Aurora,Tomcats,8A,IHSA UpState 8 - West (8A),Scarlet,Black,#FF0000,#000000,TRUE
+11630,13,8,2705,South Elgin,South Elgin,Storm,8A,IHSA UpState 8 - West (8A),Navy Blue,Scarlet,#181E40,#CF011B,TRUE
+11631,13,8,2705,West Aurora,Aurora,Blackhawks,8A,IHSA UpState 8 - West (8A),Navy Blue,Scarlet,#253163,#D90026,TRUE
+11632,13,8,2706,Downers Grove South,Downers Grove,Mustangs,8A,IHSA West Suburban - Gold (8A),Royal Blue,Columbia Blue,#000080,#66CCFF,TRUE
+11633,13,8,2706,Leyden,Franklin Park,Eagles,8A,IHSA West Suburban - Gold (8A),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11634,13,8,2707,Hinsdale Central,Hinsdale,Red Devils,8A,IHSA West Suburban - Silver (8A),Gray,White,#5A5A5A,#FFFFFF,TRUE
+11635,13,8,2707,Lyons,LaGrange,Lions,8A,IHSA West Suburban - Silver (8A),Navy Blue,Vegas Gold,#003E7C,#E8CA71,TRUE
+11636,13,8,2707,Oak Park-River Forest,Oak Park,Huskies,8A,IHSA West Suburban - Silver (8A),Orange,Royal Blue,#FF7F00,#0020C2,TRUE
+11637,13,8,2707,York,Elmhurst,Dukes,8A,IHSA West Suburban - Silver (8A),Green,White,#00833F,#FFFFFF,TRUE
+11638,13,9,2708,Charleston,Charleston,Trojans,Playoff class unassigned,IHSA Apollo (Playoff class unassigned),Orange,Gold,#FF1A00,#FFD700,TRUE
+11639,13,9,2708,Mattoon,Mattoon,Green Wave,Playoff class unassigned,IHSA Apollo (Playoff class unassigned),Forest Green,Gold,#355E3B,#FFD700,TRUE
+11640,13,9,2709,Lutheran,Rockford,Crusaders,Playoff class unassigned,IHSA Big Northern (Playoff class unassigned),Purple,White,#4A2465,#FFFFFF,TRUE
+11641,13,9,2709,Rock Falls,Rock Falls,Rockets,Playoff class unassigned,IHSA Big Northern (Playoff class unassigned),Green,Black,#008000,#000000,TRUE
+11642,13,9,2710,Manual,Peoria,Rams,Playoff class unassigned,IHSA Big Twelve (Playoff class unassigned),Scarlet,Black,#D5350B,#222222,TRUE
+11643,13,9,2710,Urbana,Urbana,Tigers,Playoff class unassigned,IHSA Big Twelve (Playoff class unassigned),Copper,White,#ED9144,#FFFFFF,TRUE
+11644,13,9,2711,Edwards County,Albion,Lions,Playoff class unassigned,IHSA Black Diamond (Playoff class unassigned),Scarlet,Black,#FF0000,#000000,TRUE
+11645,13,9,2711,Eldorado,Eldorado,Eagles,Playoff class unassigned,IHSA Black Diamond (Playoff class unassigned),Purple,Gold,#800080,#FFD700,TRUE
+11646,13,9,2712,De La Salle,Chicago,Meteors,Playoff class unassigned,IHSA CCL - Red (Playoff class unassigned),Carolina Blue,Gold,#0079C1,#FEDA00,TRUE
+11647,13,9,2712,Marian Catholic,Chicago Heights,Spartans,Playoff class unassigned,IHSA CCL - Red (Playoff class unassigned),Gray,Gold,#5E5E5E,#FFD700,TRUE
+11648,13,9,2712,Saint Viator,Arlington Heights,Lions,Playoff class unassigned,IHSA CCL - Red (Playoff class unassigned),Royal Blue,White,#000080,#FFFFFF,TRUE
+11649,13,9,2713,East Alton-Wood River,Wood River,Oilers,Playoff class unassigned,IHSA Cahokia - Mississippi (Playoff class unassigned),Burgundy,Athletic Gold,#540009,#FFAF18,TRUE
+11650,13,9,2714,Decatur Eisenhower,Decatur,Panthers,Playoff class unassigned,IHSA Central State Eight - East (Playoff class unassigned),Black,White,#000000,#FFFFFF,TRUE
+11651,13,9,2714,Normal University,Normal,Pioneers,Playoff class unassigned,IHSA Central State Eight - East (Playoff class unassigned),Green,Athletic Gold,#138733,#F5B710,TRUE
+11652,13,9,2715,Lanphier,Springfield,Lions,Playoff class unassigned,IHSA Central State Eight - West (Playoff class unassigned),Orange,White,#FF7F00,#FFFFFF,TRUE
+11653,13,9,2715,Springfield Southeast,Springfield,Spartans,Playoff class unassigned,IHSA Central State Eight - West (Playoff class unassigned),Navy Blue,Vegas Gold,#003366,#C5B358,TRUE
+11654,13,9,2716,Niles West,Skokie,Wolves,Playoff class unassigned,IHSA Central Suburban - Central (Playoff class unassigned),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11655,13,9,2717,Maine East,Park Ridge,Blue Demons,Playoff class unassigned,IHSA Central Suburban - North (Playoff class unassigned),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11656,13,9,2717,Vernon Hills,Vernon Hills,Cougars,Playoff class unassigned,IHSA Central Suburban - North (Playoff class unassigned),Navy Blue,Silver,#0059A2,#BFC4C8,TRUE
+11657,13,9,2718,Chicago Academy/Disney II,Chicago,Cougar,Playoff class unassigned,IHSA Chicago Public - Blue North (Playoff class unassigned),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11658,13,9,2718,Marine Leadership Academy,Chicago,Bulldogs,Playoff class unassigned,IHSA Chicago Public - Blue North (Playoff class unassigned),Orange,Gold,#FF1A00,#FFD700,TRUE
+11659,13,9,2718,Noble Street College Prep,Chicago,Golden Tigers,Playoff class unassigned,IHSA Chicago Public - Blue North (Playoff class unassigned),Gray,Red,#546376,#D42741,TRUE
+11660,13,9,2718,Pritzker,Chicago,Jaguars,Playoff class unassigned,IHSA Chicago Public - Blue North (Playoff class unassigned),Royal Blue,Gold,#000080,#FFD700,TRUE
+11661,13,9,2718,Steinmetz College Prep,Chicago,Silver Streaks,Playoff class unassigned,IHSA Chicago Public - Blue North (Playoff class unassigned),Silver,Green,#CCCCCC,#006400,TRUE
+11662,13,9,2718,Uplift/Alcott/DeVry Advantage Academy,Chicago,Titans,Playoff class unassigned,IHSA Chicago Public - Blue North (Playoff class unassigned),Maroon,Gold,#800000,#FFD700,TRUE
+11663,13,9,2719,Back of the Yards College Prep,Chicago,Bobcats,Playoff class unassigned,IHSA Chicago Public - Blue South (Playoff class unassigned),Burgundy,White,#7B0C13,#F4EBEC,TRUE
+11664,13,9,2719,Chicago Washington,Chicago,Patriots,Playoff class unassigned,IHSA Chicago Public - Blue South (Playoff class unassigned),Gray,White,#546376,#FFFFFF,TRUE
+11665,13,9,2719,Christian Fenger Academy,Chicago,Titans,Playoff class unassigned,IHSA Chicago Public - Blue South (Playoff class unassigned),Scarlet,Green,#FF0000,#008000,TRUE
+11666,13,9,2719,DuSable/Tilden/Air Force Academy,Chicago,Panthers,Playoff class unassigned,IHSA Chicago Public - Blue South (Playoff class unassigned),Maroon,Gold,#800000,#FFD700,TRUE
+11667,13,9,2719,Englewood Stem,Chicago,Panthers,Playoff class unassigned,IHSA Chicago Public - Blue South (Playoff class unassigned),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+11668,13,9,2719,Hansberry,Chicago,Tigers,Playoff class unassigned,IHSA Chicago Public - Blue South (Playoff class unassigned),Burgundy,Old Gold,#640E33,#DDB424,TRUE
+11669,13,9,2720,Gage Park,Chicago,Fighting Owls,Playoff class unassigned,IHSA Chicago Public - Blue West (Playoff class unassigned),Maroon,White,#800000,#FFFFFF,TRUE
+11670,13,9,2720,Kelly,Chicago,Trojans,Playoff class unassigned,IHSA Chicago Public - Blue West (Playoff class unassigned),Forest Green,White,#216045,#FFFFFF,TRUE
+11671,13,9,2720,Little Village,Chicago,Phoenix,Playoff class unassigned,IHSA Chicago Public - Blue West (Playoff class unassigned),Athletic Gold,Black,#FEAB0C,#02020B,TRUE
+11672,13,9,2720,Rowe-Clark,Chicago,Masai Lions,Playoff class unassigned,IHSA Chicago Public - Blue West (Playoff class unassigned),Columbia Blue,Gold,#9BDDFF,#FFD700,TRUE
+11673,13,9,2721,Mather,Chicago,Rangers,Playoff class unassigned,IHSA Chicago Public - Red North (Playoff class unassigned),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11674,13,9,2721,Urban Prep-Bronzeville/Urban Prep-Englewood,Chicago,Lions,Playoff class unassigned,IHSA Chicago Public - Red North (Playoff class unassigned),Red,Vegas Gold,#C8102E,#C5B358,TRUE
+11675,13,9,2722,Chicago Vocational,Chicago,Cavaliers,Playoff class unassigned,IHSA Chicago Public - Red South (Playoff class unassigned),Royal Blue,Gold,#000080,#FFD700,TRUE
+11676,13,9,2723,Hyde Park,Chicago,Thunderbirds,Playoff class unassigned,IHSA Chicago Public - Red Southwest (Playoff class unassigned),Royal Blue,White,#000080,#FFFFFF,TRUE
+11677,13,9,2724,Phillips,Chicago,Wildcats,Playoff class unassigned,IHSA Chicago Public - Red Star (Playoff class unassigned),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11678,13,9,2725,Chicago Sullivan,Chicago,Tigers,Playoff class unassigned,IHSA Chicago Public - Red West (Playoff class unassigned),Navy Blue,Copper,#022C66,#C8880A,TRUE
+11679,13,9,2725,Crane Medical,Chicago,Cougars,Playoff class unassigned,IHSA Chicago Public - Red West (Playoff class unassigned),Scarlet,Royal Blue,#FF0000,#0020C2,TRUE
+11680,13,9,2726,Chicago Military Academy,Chicago,Eagles,Playoff class unassigned,IHSA Chicago Public - White Central (Playoff class unassigned),Hunter Green,Gold,#4B5320,#FFD700,TRUE
+11681,13,9,2726,Collins,Chicago,Warriors,Playoff class unassigned,IHSA Chicago Public - White Central (Playoff class unassigned),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+11682,13,9,2726,Dunbar,Chicago,Mightymen,Playoff class unassigned,IHSA Chicago Public - White Central (Playoff class unassigned),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11683,13,9,2726,Richards,Chicago,Warriors,Playoff class unassigned,IHSA Chicago Public - White Central (Playoff class unassigned),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11684,13,9,2727,Clemente,Chicago,Wildcats,Playoff class unassigned,IHSA Chicago Public - White North (Playoff class unassigned),Royal Blue,Gold,#0000FF,#FFD700,TRUE
+11685,13,9,2727,Foreman,Chicago,Hornets,Playoff class unassigned,IHSA Chicago Public - White North (Playoff class unassigned),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11686,13,9,2727,Lake View,Chicago,Wildcats,Playoff class unassigned,IHSA Chicago Public - White North (Playoff class unassigned),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11687,13,9,2727,Schurz,Chicago,Bulldogs,Playoff class unassigned,IHSA Chicago Public - White North (Playoff class unassigned),Purple,Gold,#8D38C9,#FFD700,TRUE
+11688,13,9,2727,The Noble Academy,Chicago,Griffins,Playoff class unassigned,IHSA Chicago Public - White North (Playoff class unassigned),Scarlet,Yellow,#AB010B,#FECB00,TRUE
+11689,13,9,2728,Bogan,Chicago,Bengals,Playoff class unassigned,IHSA Chicago Public - White South (Playoff class unassigned),Orange,Black,#FF7F00,#000000,TRUE
+11690,13,9,2728,Bowen/Baker College Prep,Chicago,Boilermakers and Bobcats,Playoff class unassigned,IHSA Chicago Public - White South (Playoff class unassigned),Purple,Gold,#582C83,#FFD700,TRUE
+11691,13,9,2728,Julian,Chicago,Jaguars,Playoff class unassigned,IHSA Chicago Public - White South (Playoff class unassigned),Orange,Brown,#FF7F00,#663300,TRUE
+11692,13,9,2728,Longwood,Chicago,Panthers,Playoff class unassigned,IHSA Chicago Public - White South (Playoff class unassigned),Royal Blue,Old Gold,#0000FF,#CFB53B,TRUE
+11693,13,9,2729,Hubbard,Chicago,Greyhounds,Playoff class unassigned,IHSA Chicago Public - White West (Playoff class unassigned),Orange,Silver,#FF1A00,#CCCCCC,TRUE
+11694,13,9,2729,ITW David Speer Academy,Chicago,Pride,Playoff class unassigned,IHSA Chicago Public - White West (Playoff class unassigned),Burgundy,White,#640A26,#FFFFFF,TRUE
+11695,13,9,2729,Solorio,Chicago,Warriors,Playoff class unassigned,IHSA Chicago Public - White West (Playoff class unassigned),Burgundy,Old Gold,#590000,#E1B923,TRUE
+11696,13,9,2730,Christ the King,Chicago,Gladiators,Playoff class unassigned,IHSA Chicagoland Christian (Playoff class unassigned),Gold,Maroon,#FFD700,#800000,TRUE
+11697,13,9,2730,St. Edward,Elgin,Green Wave,Playoff class unassigned,IHSA Chicagoland Christian (Playoff class unassigned),Green,Gold,#008000,#FFD700,TRUE
+11698,13,9,2731,Seneca,Seneca,Fighting Irish,Playoff class unassigned,IHSA Chicagoland Prairie (Playoff class unassigned),Green,White,#4CBB17,#FFFFFF,TRUE
+11699,13,9,2732,DeKalb,Dekalb,Barbs,Playoff class unassigned,IHSA DuPage Valley (Playoff class unassigned),Athletic Gold,Black,#EE9014,#000000,TRUE
+11700,13,9,2733,Crystal Lake Central,Crystal Lake,Tigers,Playoff class unassigned,IHSA Fox Valley (Playoff class unassigned),Orange,Black,#FF7F00,#000000,TRUE
+11701,13,9,2734,Jones,Chicago,Eagles,Playoff class unassigned,IHSA Freelance (Playoff class unassigned),Royal Blue,White,#000080,#FFFFFF,TRUE
+11702,13,9,2734,Madison,Madison,Trojans,Playoff class unassigned,IHSA Freelance (Playoff class unassigned),Green,White,#008000,#FFFFFF,TRUE
+11703,13,9,2734,Vienna/Goreville,Vienna,Eagles,Playoff class unassigned,IHSA Freelance (Playoff class unassigned),Royal Blue,Orange,#0033A0,#F56600,TRUE
+11704,13,9,2734,Walther Christian Academy,Melrose Park,Broncos,Playoff class unassigned,IHSA Freelance (Playoff class unassigned),Green,White,#008000,#FFFFFF,TRUE
+11705,13,9,2734,Westmont,Westmont,Sentinels,Playoff class unassigned,IHSA Freelance (Playoff class unassigned),Burgundy,Gold,#8C001A,#FFD700,TRUE
+11706,13,9,2735,Clinton,Clinton,Maroons,Playoff class unassigned,IHSA Heart of Central Illinois - Large (Playoff class unassigned),Maroon,Gold,#800000,#FFD700,TRUE
+11707,13,9,2735,Ridgeview/Lexington,Colfax,Mustangs,Playoff class unassigned,IHSA Heart of Central Illinois - Large (Playoff class unassigned),Navy Blue,White,#002D62,#FFFFFF,TRUE
+11708,13,9,2736,Deer Creek-Mackinaw,Mackinaw,Chiefs,Playoff class unassigned,IHSA Heart of Central Illinois - Small (Playoff class unassigned),Scarlet,Black,#AF0313,#000000,TRUE
+11709,13,9,2736,Gibson City-Melvin-Sibley,Gibson City,Falcons,Playoff class unassigned,IHSA Heart of Central Illinois - Small (Playoff class unassigned),Scarlet,Black,#FF0000,#000000,TRUE
+11710,13,9,2737,Paxton-Buckley-Loda,Paxton,Panthers,Playoff class unassigned,IHSA Illini Prairie (Playoff class unassigned),Royal Blue,Gold,#0020C2,#FFD700,TRUE
+11711,13,9,2737,Rantoul,Rantoul,Eagles,Playoff class unassigned,IHSA Illini Prairie (Playoff class unassigned),Purple,Old Gold,#500A73,#C9A436,TRUE
+11712,13,9,2738,Herscher,Herscher,Tigers,Playoff class unassigned,IHSA Illinois Central Eight (Playoff class unassigned),Old Gold,Black,#CA971C,#000000,TRUE
+11713,13,9,2738,Streator,Streator,Bulldogs,Playoff class unassigned,IHSA Illinois Central Eight (Playoff class unassigned),Silver,White,#E4E4E4,#FFFFFF,TRUE
+11714,13,9,2739,Illinois Crusaders,Big Rock,Crusaders,Playoff class unassigned,IHSA Independent (Playoff class unassigned),Blue,Gold,#003DA5,#FFD700,TRUE
+11715,13,9,2740,Ottawa,Ottawa,Pirates,Playoff class unassigned,IHSA Interstate 8 (Playoff class unassigned),Burgundy,White,#7F1818,#FFFFFF,TRUE
+11716,13,9,2741,Harvard,Harvard,Hornets,Playoff class unassigned,IHSA Kishwaukee River (Playoff class unassigned),Athletic Gold,Gold,#FAB60B,#FFD700,TRUE
+11717,13,9,2742,Arcola,Arcola,Purple Riders,Playoff class unassigned,IHSA Lincoln Prairie (Playoff class unassigned),Purple,White,#8D38C9,#FFFFFF,TRUE
+11718,13,9,2742,Argenta-Oreana,Argenta,Bombers,Playoff class unassigned,IHSA Lincoln Prairie (Playoff class unassigned),Navy Blue,Orange,#073168,#F36E19,TRUE
+11719,13,9,2742,Tri-County [Kansas/Shiloh/Oakland],Kansas,Titans,Playoff class unassigned,IHSA Lincoln Prairie (Playoff class unassigned),Orange,Purple,#EB711A,#58016E,TRUE
+11720,13,9,2743,Knoxville,Knoxville,Blue Bullets,Playoff class unassigned,IHSA Lincoln Trail-Prairieland - Large (Playoff class unassigned),Royal Blue,Old Gold,#000080,#CFB53B,TRUE
+11721,13,9,2744,Lewistown/Cuba/Spoon River Valley,Lewistown,Miners,Playoff class unassigned,IHSA Lincoln Trail-Prairieland - Small (Playoff class unassigned),Red,Black,#C8102E,#000000,TRUE
+11722,13,9,2744,ROWVA/Williamsfield,Oneida,Cougars,Playoff class unassigned,IHSA Lincoln Trail-Prairieland - Small (Playoff class unassigned),Gold,White,#FFD700,#FFFFFF,TRUE
+11723,13,9,2744,Rushville-Industry,Rushville,Rockets,Playoff class unassigned,IHSA Lincoln Trail-Prairieland - Small (Playoff class unassigned),Purple,Gold,#8D38C9,#FFD700,TRUE
+11724,13,9,2745,Lawrenceville,Lawrenceville,Indians,Playoff class unassigned,IHSA Little Illini (Playoff class unassigned),Scarlet,White,#CC0000,#FFFFFF,TRUE
+11725,13,9,2746,Canton,Canton,Little Giants,Playoff class unassigned,IHSA Mid-Illini (Playoff class unassigned),Purple,Yellow,#532D90,#FECC17,TRUE
+11726,13,9,2746,Limestone,Bartonville,Rockets,Playoff class unassigned,IHSA Mid-Illini (Playoff class unassigned),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11727,13,9,2747,Wheeling,Wheeling,Wildcats,Playoff class unassigned,IHSA Mid-Suburban - East (Playoff class unassigned),Royal Blue,Copper,#034CB2,#C8880A,TRUE
+11728,13,9,2748,Schaumburg,Schaumburg,Saxons,Playoff class unassigned,IHSA Mid-Suburban - West (Playoff class unassigned),Burgundy,Black,#5B0000,#0B0B0B,TRUE
+11729,13,9,2749,Lake Forest,Lake Forest,Scouts,Playoff class unassigned,IHSA North Suburban (Playoff class unassigned),Gray,Red,#546376,#D42741,TRUE
+11730,13,9,2749,Waukegan,Waukegan,Bulldogs,Playoff class unassigned,IHSA North Suburban (Playoff class unassigned),Forest Green,Black,#1B6031,#030404,TRUE
+11731,13,9,2750,Boylan Catholic,Rockford,Titans,Playoff class unassigned,IHSA Northern Illinois (Playoff class unassigned),Forest Green,White,#004812,#FFFFFF,TRUE
+11732,13,9,2750,Rockford Auburn,Rockford,Knights,Playoff class unassigned,IHSA Northern Illinois (Playoff class unassigned),Scarlet,Black,#DF0F23,#000000,TRUE
+11733,13,9,2751,Round Lake,Round Lake,Panthers,Playoff class unassigned,IHSA Northern Lake County (Playoff class unassigned),Royal Blue,Gold,#000080,#FFD700,TRUE
+11734,13,9,2752,Dakota,Dakota,Indians,Playoff class unassigned,IHSA Northwest Upstate Illini (Playoff class unassigned),Maroon,White,#800000,#FFFFFF,TRUE
+11735,13,9,2753,New Berlin/Franklin/Waverly,New Berlin,Pretzels,Playoff class unassigned,IHSA Sangamo (Playoff class unassigned),Navy Blue,Orange,#002D62,#F56600,TRUE
+11736,13,9,2753,Pittsfield,Pittsfield,Saukees,Playoff class unassigned,IHSA Sangamo (Playoff class unassigned),Scarlet,Black,#FF0000,#000000,TRUE
+11737,13,9,2754,Gillespie,Gillespie,Miners,Playoff class unassigned,IHSA South Central (Playoff class unassigned),Orange,Black,#FF7F00,#000000,TRUE
+11738,13,9,2754,Litchfield/Mt. Olive,Litchfield,Purple Panthers,Playoff class unassigned,IHSA South Central (Playoff class unassigned),Purple,White,#582C83,#FFFFFF,TRUE
+11739,13,9,2754,North Mac,Virden,Panthers,Playoff class unassigned,IHSA South Central (Playoff class unassigned),Columbia Blue,Black,#9BDDFF,#000000,TRUE
+11740,13,9,2755,Bremen,Midlothian,Braves,Playoff class unassigned,IHSA South Suburban - Blue (Playoff class unassigned),Scarlet,Silver,#FF0000,#CCCCCC,TRUE
+11741,13,9,2756,Argo,Summit,Argonauts,Playoff class unassigned,IHSA South Suburban - Red (Playoff class unassigned),Maroon,White,#800000,#FFFFFF,TRUE
+11742,13,9,2756,Blue Island Eisenhower,Blue Island,Cardinals,Playoff class unassigned,IHSA South Suburban - Red (Playoff class unassigned),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11743,13,9,2757,Stagg,Palos Hills,Chargers,Playoff class unassigned,IHSA South West Suburban (Playoff class unassigned),Royal Blue,Burnt Orange,#000080,#CF5300,TRUE
+11744,13,9,2758,Anna-Jonesboro,Anna,Wildcats,Playoff class unassigned,IHSA Southern Illinois River-to-River - Mississippi (Playoff class unassigned),Black,Silver,#231F20,#B5B6B6,TRUE
+11745,13,9,2758,Pinckneyville,Pinckneyville,Panthers,Playoff class unassigned,IHSA Southern Illinois River-to-River - Mississippi (Playoff class unassigned),Columbia Blue,White,#9BDDFF,#FFFFFF,TRUE
+11746,13,9,2759,Herrin,Herrin,Tigers,Playoff class unassigned,IHSA Southern Illinois River-to-River - Ohio (Playoff class unassigned),Orange,Black,#FF7F00,#000000,TRUE
+11747,13,9,2759,Murphysboro,Murphysboro,Red Devils,Playoff class unassigned,IHSA Southern Illinois River-to-River - Ohio (Playoff class unassigned),Scarlet,Old Gold,#D40000,#FBEC5D,TRUE
+11748,13,9,2760,Thornridge,Dolton,Falcons,Playoff class unassigned,IHSA Southland (Playoff class unassigned),Columbia Blue,Silver,#9BDDFF,#CCCCCC,TRUE
+11749,13,9,2761,Plainfield Central,Plainfield,Wildcats,Playoff class unassigned,IHSA Southwest Prairie - East (Playoff class unassigned),Green,White,#228B22,#FFFFFF,TRUE
+11750,13,9,2761,Romeoville,Romeoville,Spartans,Playoff class unassigned,IHSA Southwest Prairie - East (Playoff class unassigned),Royal Blue,Orange,#000080,#FF7F00,TRUE
+11751,13,9,2762,Alton,Alton,Redbirds,Playoff class unassigned,IHSA Southwestern (Playoff class unassigned),Maroon,Silver,#700203,#CCCCCC,TRUE
+11752,13,9,2762,Belleville West,Belleville,Maroons,Playoff class unassigned,IHSA Southwestern (Playoff class unassigned),Burgundy,White,#80001E,#FFFFFF,TRUE
+11753,13,9,2762,Granite City,Granite City,Warriors,Playoff class unassigned,IHSA Southwestern (Playoff class unassigned),Scarlet,Black,#FE0203,#000000,TRUE
+11754,13,9,2763,Hall/Putnam County,Spring Valley,Red Devils,Playoff class unassigned,IHSA Three Rivers - Mississippi (Playoff class unassigned),Scarlet,White,#CC0022,#FFFFFF,TRUE
+11755,13,9,2763,Sherrard,Sherrard,Tigers,Playoff class unassigned,IHSA Three Rivers - Mississippi (Playoff class unassigned),Athletic Gold,Purple,#FAA11D,#45196F,TRUE
+11756,13,9,2764,Mercer County,Aledo,Golden Eagles,Playoff class unassigned,IHSA Three Rivers - Rock (Playoff class unassigned),Royal Blue,Vegas Gold,#000080,#C5B358,TRUE
+11757,13,9,2765,Elmwood Park,Elmwood Park,Tigers,Playoff class unassigned,IHSA UpState 8 - East (Playoff class unassigned),Gold,Black,#FFD700,#000000,TRUE
+11758,13,9,2765,Ridgewood,Norridge,Rebels,Playoff class unassigned,IHSA UpState 8 - East (Playoff class unassigned),Green,White,#00A000,#FFFFFF,TRUE
+11759,13,9,2766,Larkin,Elgin,Royals,Playoff class unassigned,IHSA UpState 8 - West (Playoff class unassigned),Navy Blue,White,#022C66,#FFFFFF,TRUE
+11760,13,9,2767,Hoopeston/Armstrong,Hoopeston,Cornjerkers,Playoff class unassigned,IHSA Vermilion Valley (Playoff class unassigned),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+11761,13,9,2767,Iroquois West,Gilman,Raiders,Playoff class unassigned,IHSA Vermilion Valley (Playoff class unassigned),Scarlet,Royal Blue,#FF0000,#0020C2,TRUE
+11762,13,9,2768,Berwyn/Cicero Morton,Cicero,Mustangs,Playoff class unassigned,IHSA West Suburban - Gold (Playoff class unassigned),Maroon,White,#800000,#FFFFFF,TRUE
+11763,13,9,2768,Proviso East,Maywood,Pirates,Playoff class unassigned,IHSA West Suburban - Gold (Playoff class unassigned),Royal Blue,White,#0000FF,#FFFFFF,TRUE
+11764,13,9,2769,Proviso West,Hillside,Panthers,Playoff class unassigned,IHSA West Suburban - Silver (Playoff class unassigned),Scarlet,White,#FF0000,#FFFFFF,TRUE
+11765,13,9,2770,Rock Island,Rock Island,Rocks,Playoff class unassigned,IHSA Western Big 6 (Playoff class unassigned),Maroon,Gold,#990000,#FFD700,TRUE
+11766,13,9,2771,Unity/Seymour,Mendon,Mustangs,Playoff class unassigned,IHSA Western Illinois Valley - North (Playoff class unassigned),Maroon,White,#800000,#FFFFFF,TRUE
+11767,13,9,2772,North Greene,White Hall,Spartans,Playoff class unassigned,IHSA Western Illinois Valley - South (Playoff class unassigned),Royal Blue,White,#0000FF,#FFFFFF,TRUE

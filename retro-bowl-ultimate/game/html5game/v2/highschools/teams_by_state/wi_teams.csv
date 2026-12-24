@@ -1,0 +1,353 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+13157,49,1,3045,Sun Prairie East,Sun Prairie,Cardinals,Division 1,WIAA Badger - Large (Division 1),Scarlet,White,#E62117,#FFFFFF,TRUE
+13158,49,1,3045,Sun Prairie West,Sun Prairie,Wolves,Division 1,WIAA Badger - Large (Division 1),Navy Blue,Sky Blue,#002D62,#87CEEB,TRUE
+13159,49,1,3045,Waunakee,Waunakee,Warriors,Division 1,WIAA Badger - Large (Division 1),Purple,White,#582C83,#FFFFFF,TRUE
+13160,49,1,3046,Janesville Craig,Janesville,Cougars,Division 1,WIAA Big Eight (Division 1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13161,49,1,3046,Janesville Parker,Janesville,Vikings,Division 1,WIAA Big Eight (Division 1),Kelly Green,Gold,#00843D,#FFD700,TRUE
+13162,49,1,3046,Madison East,Madison,Purgolders,Division 1,WIAA Big Eight (Division 1),Purple,Gold,#582C83,#FFD700,TRUE
+13163,49,1,3046,Madison La Follette,Madison,Lancers,Division 1,WIAA Big Eight (Division 1),Cardinal,Gray,#9D2235,#808080,TRUE
+13164,49,1,3046,Madison Memorial,Madison,Spartans,Division 1,WIAA Big Eight (Division 1),Forest Green,White,#006341,#FFFFFF,TRUE
+13165,49,1,3046,Madison West,Madison,Regents,Division 1,WIAA Big Eight (Division 1),Maize,Blue,#FFCB05,#003DA5,TRUE
+13166,49,1,3046,Middleton,Middleton,Cardinals,Division 1,WIAA Big Eight (Division 1),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13167,49,1,3046,Verona,Verona,Wildcats,Division 1,WIAA Big Eight (Division 1),Orange,Black,#F56600,#000000,TRUE
+13168,49,1,3047,Chippewa Falls,Chippewa Falls,Cardinals,Division 1,WIAA Big Rivers (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+13169,49,1,3047,Hudson,Hudson,Raiders,Division 1,WIAA Big Rivers (Division 1),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13170,49,1,3048,Arrowhead,Hartland,Warhawks,Division 1,WIAA Classic Eight (Division 1),Columbia Blue,Scarlet,#9BCBEB,#CC0022,TRUE
+13171,49,1,3048,Franklin,Franklin,Sabers,Division 1,WIAA Classic Eight (Division 1),Vegas Gold,Black,#C5B358,#000000,TRUE
+13172,49,1,3048,Mukwonago,Mukwonago,Indians,Division 1,WIAA Classic Eight (Division 1),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13173,49,1,3048,Muskego,Muskego,Warriors,Division 1,WIAA Classic Eight (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+13174,49,1,3048,Oconomowoc,Oconomowoc,Raccoons,Division 1,WIAA Classic Eight (Division 1),Purple,Gold,#582C83,#FFD700,TRUE
+13175,49,1,3049,Appleton West,Appleton,Terrors,Division 1,WIAA Fox River Classic - North (Division 1),Orange,Royal Blue,#F56600,#0033A0,TRUE
+13176,49,1,3049,Bay Port,Green Bay,Pirates,Division 1,WIAA Fox River Classic - North (Division 1),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+13177,49,1,3049,De Pere,De Pere,Redbirds,Division 1,WIAA Fox River Classic - North (Division 1),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13178,49,1,3049,Green Bay Preble,Green Bay,Hornets,Division 1,WIAA Fox River Classic - North (Division 1),Green,Gold,#00843D,#FFD700,TRUE
+13179,49,1,3049,West De Pere,De Pere,Phantoms,Division 1,WIAA Fox River Classic - North (Division 1),Orange,Black,#F56600,#000000,TRUE
+13180,49,1,3050,Manitowoc Lincoln,Manitowoc,Ships,Division 1,WIAA Fox River Classic - South (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+13181,49,1,3050,Sheboygan North,Sheboygan,Raiders,Division 1,WIAA Fox River Classic - South (Division 1),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13182,49,1,3051,Appleton East,Appleton,Patriots,Division 1,WIAA Fox Valley (Division 1),Scarlet,White,#CC0022,#FFFFFF,TRUE
+13183,49,1,3051,Appleton North,Appleton,Lightning,Division 1,WIAA Fox Valley (Division 1),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+13184,49,1,3051,Fond du Lac,Fond du Lac,Cardinals,Division 1,WIAA Fox Valley (Division 1),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13185,49,1,3051,Hortonville,Hortonville,Polar Bears,Division 1,WIAA Fox Valley (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+13186,49,1,3051,Kimberly,Kimberly,Papermaker Wasp,Division 1,WIAA Fox Valley (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+13187,49,1,3051,Neenah,Neenah,Rockets,Division 1,WIAA Fox Valley (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+13188,49,1,3051,Oshkosh West,Oshkosh,Wildcats,Division 1,WIAA Fox Valley (Division 1),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13189,49,1,3052,Brookfield East,Brookfield,Spartans,Division 1,WIAA Greater Metro (Division 1),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+13190,49,1,3052,Hamilton,Sussex,Chargers,Division 1,WIAA Greater Metro (Division 1),Red,White,#C8102E,#FFFFFF,TRUE
+13191,49,1,3052,Marquette University High,Milwaukee,Hilltoppers,Division 1,WIAA Greater Metro (Division 1),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13192,49,1,3053,Pulaski/Carmen Science & Tech South/Carmen Science & Tech Southeast,Milwaukee,Rams,Division 1,WIAA Milwaukee City - Blackbourn (Division 1),Maroon,Royal Blue,#990000,#000080,TRUE
+13193,49,1,3054,Bradley Tech/Milwaukee Arts,Milwaukee,Trojans,Division 1,WIAA Milwaukee City - Richardson (Division 1),Purple,White,#4C2A85,#FFF3FF,TRUE
+13194,49,1,3054,Milwaukee Hamilton/Audubon,Milwaukee,Wildcats,Division 1,WIAA Milwaukee City - Richardson (Division 1),Green,Gold,#00843D,#FFD700,TRUE
+13195,49,1,3054,Milwaukee Reagan,Milwaukee,Huskies,Division 1,WIAA Milwaukee City - Richardson (Division 1),Royal Blue,Platinum,#0033A0,#E5E4E2,TRUE
+13196,49,1,3054,Riverside/Golda Meir,Milwaukee,Tigers,Division 1,WIAA Milwaukee City - Richardson (Division 1),Orange,Black,#F56600,#000000,TRUE
+13197,49,1,3055,Indian Trail,Kenosha,Hawks,Division 1,WIAA Southeast (Division 1),Purple,Black,#582C83,#000000,TRUE
+13198,49,1,3055,Kenosha Bradford,Kenosha,Devils,Division 1,WIAA Southeast (Division 1),Maroon,Black,#800000,#000000,TRUE
+13199,49,1,3055,Kenosha Tremper,Kenosha,Trojans,Division 1,WIAA Southeast (Division 1),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+13200,49,1,3055,Oak Creek,Oak Creek,Knights,Division 1,WIAA Southeast (Division 1),Blue,White,#003DA5,#FFFFFF,TRUE
+13201,49,1,3055,Racine Case,Racine,Eagles,Division 1,WIAA Southeast (Division 1),Dark Green,Gold,#006341,#FFD700,TRUE
+13202,49,1,3056,Badger,Lake Geneva,Badgers,Division 1,WIAA Southern Lakes (Division 1),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13203,49,1,3057,D.C. Everest,Schofield,Evergreens,Division 1,WIAA Wisconsin Valley (Division 1),Green,White,#00843D,#FFFFFF,TRUE
+13204,49,1,3057,Eau Claire Memorial,Eau Claire,Old Abes,Division 1,WIAA Wisconsin Valley (Division 1),Purple,White,#582C83,#FFFFFF,TRUE
+13205,49,1,3057,Eau Claire North,Eau Claire,Huskies,Division 1,WIAA Wisconsin Valley (Division 1),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+13206,49,1,3057,Stevens Point,Stevens Point,Panthers,Division 1,WIAA Wisconsin Valley (Division 1),Red,Black,#C8102E,#000000,TRUE
+13207,49,1,3057,Wausau West,Wausau,Warriors,Division 1,WIAA Wisconsin Valley (Division 1),Blue,Gold,#003DA5,#FFD700,TRUE
+13208,49,2,3058,DeForest,DeForest,Norskies,Division 2,WIAA Badger - Large (Division 2),Purple,Gold,#582C83,#FFD700,TRUE
+13209,49,2,3058,Milton,Milton,Red Hawks,Division 2,WIAA Badger - Large (Division 2),Red,Black,#C8102E,#000000,TRUE
+13210,49,2,3058,Monona Grove,Monona,Silver Eagles,Division 2,WIAA Badger - Large (Division 2),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+13211,49,2,3058,Oregon,Oregon,Panthers,Division 2,WIAA Badger - Large (Division 2),Orange,Black,#F56600,#000000,TRUE
+13212,49,2,3058,Watertown,Watertown,Goslings,Division 2,WIAA Badger - Large (Division 2),Blue,White,#003DA5,#FFFFFF,TRUE
+13213,49,2,3059,Beaver Dam,Beaver Dam,Golden Beavers,Division 2,WIAA Badger - Small (Division 2),Green,Yellow,#00843D,#FFCD00,TRUE
+13214,49,2,3060,Menomonie,Menomonie,Mustangs,Division 2,WIAA Big Rivers (Division 2),Maroon,White,#800000,#FFFFFF,TRUE
+13215,49,2,3060,New Richmond,New Richmond,Tigers,Division 2,WIAA Big Rivers (Division 2),Orange,Black,#F56600,#000000,TRUE
+13216,49,2,3060,Rice Lake,Rice Lake,Warriors,Division 2,WIAA Big Rivers (Division 2),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13217,49,2,3060,River Falls,River Falls,Wildcats,Division 2,WIAA Big Rivers (Division 2),Gold,Navy Blue,#FFD700,#002D62,TRUE
+13218,49,2,3060,Superior,Superior,Spartans,Division 2,WIAA Big Rivers (Division 2),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+13219,49,2,3061,Kettle Moraine,Wales,Lasers,Division 2,WIAA Classic Eight (Division 2),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13220,49,2,3062,Ashwaubenon,Green Bay,Jaguars,Division 2,WIAA Fox River Classic - North (Division 2),Green,Gold,#00843D,#FFD700,TRUE
+13221,49,2,3062,Green Bay Southwest,Green Bay,Trojans,Division 2,WIAA Fox River Classic - North (Division 2),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+13222,49,2,3062,Pulaski,Pulaski,Red Raiders,Division 2,WIAA Fox River Classic - North (Division 2),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13223,49,2,3063,Green Bay East,Green Bay,Red Devils,Division 2,WIAA Fox River Classic - South (Division 2),Red,White,#C8102E,#FFFFFF,TRUE
+13224,49,2,3063,Menasha,Menasha,Bluejays,Division 2,WIAA Fox River Classic - South (Division 2),Blue,White,#003DA5,#FFFFFF,TRUE
+13225,49,2,3063,Notre Dame Academy,Green Bay,Tritons,Division 2,WIAA Fox River Classic - South (Division 2),Royal Blue,Kelly Green,#0033A0,#00843D,TRUE
+13226,49,2,3063,Oshkosh North,Oshkosh,Spartans,Division 2,WIAA Fox River Classic - South (Division 2),Green,Gold,#00843D,#FFD700,TRUE
+13227,49,2,3063,Sheboygan South,Sheboygan,Redwings,Division 2,WIAA Fox River Classic - South (Division 2),Scarlet,White,#CC0022,#FFFFFF,TRUE
+13228,49,2,3064,Kaukauna,Kaukauna,Galloping Ghosts,Division 2,WIAA Fox Valley (Division 2),Orange,Black,#F56600,#000000,TRUE
+13229,49,2,3065,Grafton,Grafton,Black Hawks,Division 2,WIAA Glacier Trails (Division 2),Orange,Black,#F56600,#000000,TRUE
+13230,49,2,3065,Nicolet,Glendale,Knights,Division 2,WIAA Glacier Trails (Division 2),Blue,White,#003DA5,#FFFFFF,TRUE
+13231,49,2,3065,West Bend West,West Bend,Spartans,Division 2,WIAA Glacier Trails (Division 2),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+13232,49,2,3066,Wausau East,Wausau,Lumberjacks,Division 2,WIAA Great Northern (Division 2),Red,White,#C8102E,#FFFFFF,TRUE
+13233,49,2,3067,Brookfield Central,Brookfield,Lancers,Division 2,WIAA Greater Metro (Division 2),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+13234,49,2,3067,Germantown,Germantown,Warhawks,Division 2,WIAA Greater Metro (Division 2),Blue,Gold,#003DA5,#FFD700,TRUE
+13235,49,2,3067,Menomonee Falls,Menomonee Falls,Phoenix,Division 2,WIAA Greater Metro (Division 2),Burgundy,Gray,#800020,#808080,TRUE
+13236,49,2,3068,Holmen,Holmen,Vikings,Division 2,WIAA Mississippi Valley (Division 2),Maroon,White,#800000,#FFFFFF,TRUE
+13237,49,2,3068,La Crosse Central,La Crosse,Riverhawks,Division 2,WIAA Mississippi Valley (Division 2),Red,Black,#C8102E,#000000,TRUE
+13238,49,2,3069,Cedarburg,Cedarburg,Bulldogs,Division 2,WIAA North Shore (Division 2),Orange,Black,#F56600,#000000,TRUE
+13239,49,2,3069,Hartford,Hartford,Orioles,Division 2,WIAA North Shore (Division 2),Orange,Black,#F56600,#000000,TRUE
+13240,49,2,3069,Homestead,Mequon,Highlanders,Division 2,WIAA North Shore (Division 2),Red,White,#C8102E,#FFFFFF,TRUE
+13241,49,2,3069,Slinger,Slinger,Owls,Division 2,WIAA North Shore (Division 2),Scarlet,Blue,#CC0022,#003DA5,TRUE
+13242,49,2,3069,Waukesha West,Waukesha,Wolverines,Division 2,WIAA North Shore (Division 2),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13243,49,2,3070,Waukesha South,Waukesha,Blackshirts,Division 2,WIAA Parkland (Division 2),Red,White,#C8102E,#FFFFFF,TRUE
+13244,49,2,3070,Wauwatosa East,Wauwatosa,Red Raiders,Division 2,WIAA Parkland (Division 2),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13245,49,2,3071,Milwaukee King,Milwaukee,Generals,Division 2,WIAA Southeast (Division 2),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13246,49,2,3071,Racine Horlick,Racine,Rebels,Division 2,WIAA Southeast (Division 2),Scarlet,Gray,#CC0022,#808080,TRUE
+13247,49,2,3071,Racine Park,Racine,Panthers,Division 2,WIAA Southeast (Division 2),Orange,Blue,#F56600,#003DA5,TRUE
+13248,49,2,3072,Beloit Memorial,Beloit,Knights,Division 2,WIAA Southern Lakes (Division 2),Purple,White,#582C83,#FFFFFF,TRUE
+13249,49,2,3072,Burlington,Burlington,Demons,Division 2,WIAA Southern Lakes (Division 2),Orange,Black,#F56600,#000000,TRUE
+13250,49,2,3072,Elkhorn,Elkhorn,Elks,Division 2,WIAA Southern Lakes (Division 2),Purple,Gold,#582C83,#FFD700,TRUE
+13251,49,2,3072,Union Grove,Union Grove,Broncos,Division 2,WIAA Southern Lakes (Division 2),Red,White,#C8102E,#FFFFFF,TRUE
+13252,49,2,3072,Westosha Central,Salem,Falcons,Division 2,WIAA Southern Lakes (Division 2),Maroon,Gray,#800000,#808080,TRUE
+13253,49,2,3073,Marshfield,Marshfield,Tigers,Division 2,WIAA Wisconsin Valley (Division 2),Orange,Black,#F56600,#000000,TRUE
+13254,49,2,3073,Wisconsin Rapids Lincoln,Wisconsin Rapids,Red Raiders,Division 2,WIAA Wisconsin Valley (Division 2),Scarlet,White,#CC0022,#FFFFFF,TRUE
+13255,49,2,3074,Greenfield,Greenfield,Hawks,Division 2,WIAA Woodland (Division 2),Forest Green,Gold,#006341,#FFD700,TRUE
+13256,49,2,3074,West Allis Central,West Allis,Bulldogs,Division 2,WIAA Woodland (Division 2),Maroon,Gold,#800000,#FFD700,TRUE
+13257,49,2,3074,West Allis Hale,West Allis,Huskies,Division 2,WIAA Woodland (Division 2),Green,White,#00843D,#FFFFFF,TRUE
+13258,49,3,3075,Fort Atkinson,Fort Atkinson,Blackhawks,Division 3,WIAA Badger - Small (Division 3),Cardinal,Black,#9D2235,#000000,TRUE
+13259,49,3,3075,McFarland,McFarland,Spartans,Division 3,WIAA Badger - Small (Division 3),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+13260,49,3,3075,Monroe,Monroe,Cheesemakers,Division 3,WIAA Badger - Small (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+13261,49,3,3075,Mount Horeb/Barneveld,Mount Horeb,Vikings,Division 3,WIAA Badger - Small (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+13262,49,3,3075,Sauk Prairie,Prairie du Sac,Eagles,Division 3,WIAA Badger - Small (Division 3),Red,Black,#C8102E,#000000,TRUE
+13263,49,3,3075,Stoughton,Stoughton,Vikings,Division 3,WIAA Badger - Small (Division 3),Purple,White,#582C83,#FFFFFF,TRUE
+13264,49,3,3076,Fox Valley Lutheran,Appleton,Fox,Division 3,WIAA Bay (Division 3),Maroon,Gray,#800000,#808080,TRUE
+13265,49,3,3076,New London,New London,Bulldogs,Division 3,WIAA Bay (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+13266,49,3,3076,Shawano Community,Shawano,Hawks,Division 3,WIAA Bay (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+13267,49,3,3076,Waupaca,Waupaca,Comets,Division 3,WIAA Bay (Division 3),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13268,49,3,3076,Winneconne,Winneconne,Wolves,Division 3,WIAA Bay (Division 3),Maroon,White,#800000,#FFFFFF,TRUE
+13269,49,3,3077,Portage,Portage,Warriors,Division 3,WIAA Capitol (Division 3),Orange,Black,#F56600,#000000,TRUE
+13270,49,3,3078,Green Bay West,Green Bay,Wildcats,Division 3,WIAA Fox River Classic - South (Division 3),Purple,White,#582C83,#FFFFFF,TRUE
+13271,49,3,3079,Kettle Moraine Lutheran,Jackson,Chargers,Division 3,WIAA Glacier Trails (Division 3),Forest Green,White,#006341,#FFFFFF,TRUE
+13272,49,3,3079,Plymouth,Plymouth,Panthers,Division 3,WIAA Glacier Trails (Division 3),Orange,Black,#F56600,#000000,TRUE
+13273,49,3,3079,Port Washington,Port Washington,Pirates,Division 3,WIAA Glacier Trails (Division 3),Green,White,#00843D,#FFFFFF,TRUE
+13274,49,3,3079,West Bend East,West Bend,Suns,Division 3,WIAA Glacier Trails (Division 3),Old Gold,Maroon,#CFB53B,#800000,TRUE
+13275,49,3,3080,Antigo,Antigo,Red Robins,Division 3,WIAA Great Northern (Division 3),Maroon,White,#800000,#FFFFFF,TRUE
+13276,49,3,3080,Lakeland,Minocqua,Thunderbirds,Division 3,WIAA Great Northern (Division 3),Black,White,#000000,#FFFFFF,TRUE
+13277,49,3,3080,Medford,Medford,Raiders,Division 3,WIAA Great Northern (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+13278,49,3,3080,Merrill,Merrill,Bluejays,Division 3,WIAA Great Northern (Division 3),Blue,White,#003DA5,#FFFFFF,TRUE
+13279,49,3,3080,Rhinelander,Rhinelander,Hodags,Division 3,WIAA Great Northern (Division 3),Kelly Green,White,#00843D,#FFFFFF,TRUE
+13280,49,3,3081,Catholic Memorial,Waukesha,Crusaders,Division 3,WIAA Greater Metro (Division 3),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13281,49,3,3082,Hayward/Lac Courte Oreilles,Hayward,Hurricanes,Division 3,WIAA Heart O'North (Division 3),Gold,Black,#FFD700,#000000,TRUE
+13282,49,3,3083,Martin Luther,Greendale,Spartans,Division 3,WIAA Metro Classic (Division 3),Green,Gold,#00843D,#FFD700,TRUE
+13283,49,3,3084,Baldwin-Woodville,Baldwin,Blackhawks,Division 3,WIAA Middle Border (Division 3),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+13284,49,3,3085,Cudahy,Cudahy,Packers,Division 3,WIAA Midwest Classic - Large (Division 3),Purple,Gold,#582C83,#FFD700,TRUE
+13285,49,3,3085,Pius XI Catholic,Milwaukee,Popes,Division 3,WIAA Midwest Classic - Large (Division 3),Gold,White,#FFD700,#FFFFFF,TRUE
+13286,49,3,3086,Milwaukee Washington,Milwaukee,Purgolders,Division 3,WIAA Milwaukee City - Blackbourn (Division 3),Purple,Gold,#8D38C9,#FFD700,TRUE
+13287,49,3,3087,Milwaukee Bay View,Milwaukee,Redcats,Division 3,WIAA Milwaukee City - Richardson (Division 3),Scarlet,Black,#CC0022,#000000,TRUE
+13288,49,3,3088,Baraboo,Baraboo,Thunderbirds,Division 3,WIAA Mississippi Valley (Division 3),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+13289,49,3,3088,La Crosse Logan,La Crosse,Rangers,Division 3,WIAA Mississippi Valley (Division 3),Red,White,#C8102E,#FFFFFF,TRUE
+13290,49,3,3088,Onalaska,Onalaska,Hilltoppers,Division 3,WIAA Mississippi Valley (Division 3),Purple,White,#582C83,#FFFFFF,TRUE
+13291,49,3,3088,Reedsburg,Reedsburg,Beavers,Division 3,WIAA Mississippi Valley (Division 3),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13292,49,3,3088,Sparta,Sparta,Spartans,Division 3,WIAA Mississippi Valley (Division 3),Crimson,Old Gold,#9E1B32,#CFB53B,TRUE
+13293,49,3,3088,Tomah,Tomah,Timberwolves,Division 3,WIAA Mississippi Valley (Division 3),Gold,White,#FFD700,#FFFFFF,TRUE
+13294,49,3,3089,Whitefish Bay,Whitefish Bay,Blue Dukes,Division 3,WIAA North Shore (Division 3),Blue,Gray,#003DA5,#808080,TRUE
+13295,49,3,3089,Wisconsin Lutheran,Milwaukee,Vikings,Division 3,WIAA North Shore (Division 3),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13296,49,3,3090,Luxemburg-Casco,Luxemburg,Spartans,Division 3,WIAA Northeastern (Division 3),Cardinal,Gold,#9D2235,#FFD700,TRUE
+13297,49,3,3091,New Berlin Eisenhower,New Berlin,Lions,Division 3,WIAA Parkland (Division 3),Purple,Gold,#582C83,#FFD700,TRUE
+13298,49,3,3091,New Berlin West,New Berlin,Vikings,Division 3,WIAA Parkland (Division 3),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13299,49,3,3091,Pewaukee,Pewaukee,Pirates,Division 3,WIAA Parkland (Division 3),Red,Black,#C8102E,#000000,TRUE
+13300,49,3,3091,Waukesha North,Waukesha,Northstars,Division 3,WIAA Parkland (Division 3),Purple,White,#582C83,#FFFFFF,TRUE
+13301,49,3,3091,Wauwatosa West,Wauwatosa,Trojans,Division 3,WIAA Parkland (Division 3),Forest Green,White,#006341,#FFFFFF,TRUE
+13302,49,3,3092,Waterford,Waterford,Wolverines,Division 3,WIAA Southern Lakes (Division 3),Green,White,#00843D,#FFFFFF,TRUE
+13303,49,3,3092,Wilmot,Wilmot,Panthers,Division 3,WIAA Southern Lakes (Division 3),Red,Black,#C8102E,#000000,TRUE
+13304,49,3,3093,Greendale,Greendale,Panthers,Division 3,WIAA Woodland (Division 3),Kelly Green,White,#00843D,#FFFFFF,TRUE
+13305,49,3,3093,Milwaukee Lutheran,Milwaukee,Red Knights,Division 3,WIAA Woodland (Division 3),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13306,49,3,3093,South Milwaukee,South Milwaukee,Rockets,Division 3,WIAA Woodland (Division 3),Scarlet,White,#CC0022,#FFFFFF,TRUE
+13307,49,3,3093,Whitnall,Greenfield,Falcons,Division 3,WIAA Woodland (Division 3),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13308,49,4,3094,Edgewood,Madison,Crusaders,Division 4,WIAA Badger - Small (Division 4),Maroon,Gold,#800000,#FFD700,TRUE
+13309,49,4,3095,Seymour,Seymour,Thunder,Division 4,WIAA Bay (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+13310,49,4,3095,Xavier,Appleton,Hawks,Division 4,WIAA Bay (Division 4),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13311,49,4,3096,Edgerton,Edgerton,Crimson Tide,Division 4,WIAA Capitol (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+13312,49,4,3096,Jefferson,Jefferson,Eagles,Division 4,WIAA Capitol (Division 4),Maroon,White,#800000,#FFFFFF,TRUE
+13313,49,4,3096,Lake Mills,Lake Mills,L-Cats,Division 4,WIAA Capitol (Division 4),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13314,49,4,3096,Lakeside Lutheran,Lake Mills,Warriors,Division 4,WIAA Capitol (Division 4),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+13315,49,4,3096,Lodi,Lodi,Blue Devils,Division 4,WIAA Capitol (Division 4),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13316,49,4,3097,Stratford,Stratford,Tigers,Division 4,WIAA Central Wisconsin (Division 4),Burnt Orange,Black,#BF5700,#000000,TRUE
+13317,49,4,3098,Aquinas,La Crosse,Blugolds,Division 4,WIAA Coulee (Division 4),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+13318,49,4,3098,Black River Falls,Black River Falls,Tigers,Division 4,WIAA Coulee (Division 4),Orange,Black,#F56600,#000000,TRUE
+13319,49,4,3098,West Salem,West Salem,Panthers,Division 4,WIAA Coulee (Division 4),Orange,Black,#F56600,#000000,TRUE
+13320,49,4,3099,Two Rivers,Two Rivers,Raiders,Division 4,WIAA Eastern Wisconsin (Division 4),Purple,Gold,#582C83,#FFD700,TRUE
+13321,49,4,3100,Kewaskum,Kewaskum,Indians,Division 4,WIAA Glacier Trails (Division 4),Green,Gold,#00843D,#FFD700,TRUE
+13322,49,4,3101,Mosinee,Mosinee,Indians,Division 4,WIAA Great Northern (Division 4),Purple,White,#582C83,#FFFFFF,TRUE
+13323,49,4,3102,Ashland,Ashland,Oredockers,Division 4,WIAA Heart O'North (Division 4),Purple,Gold,#582C83,#FFD700,TRUE
+13324,49,4,3102,Northwestern,Maple,Tigers,Division 4,WIAA Heart O'North (Division 4),Gold,Black,#FFD700,#000000,TRUE
+13325,49,4,3103,Brown Deer,Brown Deer,Falcons,Division 4,WIAA Metro Classic (Division 4),Gold,Black,#FFD700,#000000,TRUE
+13326,49,4,3103,Shoreland Lutheran,Somers,Pacers,Division 4,WIAA Metro Classic (Division 4),Gold,Black,#FFD700,#000000,TRUE
+13327,49,4,3103,St. Catherine's,Racine,Angels,Division 4,WIAA Metro Classic (Division 4),Black,White,#000000,#FFFFFF,TRUE
+13328,49,4,3103,St. Thomas More,Milwaukee,Cavaliers,Division 4,WIAA Metro Classic (Division 4),Columbia Blue,Gray,#9BCBEB,#808080,TRUE
+13329,49,4,3104,Altoona,Altoona,Railroaders,Division 4,WIAA Middle Border (Division 4),Scarlet,Black,#CC0022,#000000,TRUE
+13330,49,4,3104,Ellsworth,Ellsworth,Panthers,Division 4,WIAA Middle Border (Division 4),Purple,White,#582C83,#FFFFFF,TRUE
+13331,49,4,3104,Osceola,Osceola,Chieftains,Division 4,WIAA Middle Border (Division 4),Kelly Green,White,#00843D,#FFFFFF,TRUE
+13332,49,4,3104,Somerset,Somerset,Spartans,Division 4,WIAA Middle Border (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+13333,49,4,3104,St. Croix Central,Hammond,Panthers,Division 4,WIAA Middle Border (Division 4),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13334,49,4,3105,St. Francis,St. Francis,Mariners,Division 4,WIAA Midwest Classic - Large (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+13335,49,4,3106,Fuller Collegiate Academy,Milwaukee,Lions,Division 4,WIAA Milwaukee City - Blackbourn (Division 4),Gold,Black,#FFD700,#000000,TRUE
+13336,49,4,3107,Milwaukee School of Languages,Milwaukee,Hawks,Division 4,WIAA Milwaukee City - Richardson (Division 4),Blue,White,#003DA5,#FFFFFF,TRUE
+13337,49,4,3108,Denmark,Denmark,Vikings,Division 4,WIAA Northeastern (Division 4),Purple,Gold,#582C83,#FFD700,TRUE
+13338,49,4,3108,Freedom,Freedom,Irish,Division 4,WIAA Northeastern (Division 4),Forest Green,Gold,#006341,#FFD700,TRUE
+13339,49,4,3108,Kohler/Sheboygan Area Lutheran/Sheboygan County Christian,Sheboygan,Bombers,Division 4,WIAA Northeastern (Division 4),Green,Gold,#00843D,#FFD700,TRUE
+13340,49,4,3108,Little Chute,Little Chute,Mustangs,Division 4,WIAA Northeastern (Division 4),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+13341,49,4,3108,Sheboygan Falls,Sheboygan Falls,Falcons,Division 4,WIAA Northeastern (Division 4),Purple,Gold,#582C83,#FFD700,TRUE
+13342,49,4,3108,Wrightstown,Wrightstown,Tigers,Division 4,WIAA Northeastern (Division 4),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13343,49,4,3109,Marinette,Marinette,Marines,Division 4,WIAA Packerland (Division 4),Purple,White,#582C83,#FFFFFF,TRUE
+13344,49,4,3109,Oconto Falls,Oconto Falls,Panthers,Division 4,WIAA Packerland (Division 4),Orange,Black,#F56600,#000000,TRUE
+13345,49,4,3110,Big Foot,Walworth,Chiefs,Division 4,WIAA Rock Valley (Division 4),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+13346,49,4,3110,Delavan-Darien,Delavan,Comets,Division 4,WIAA Rock Valley (Division 4),Royal Blue,Yellow,#0033A0,#FFCD00,TRUE
+13347,49,4,3110,Evansville,Evansville,Blue Devils,Division 4,WIAA Rock Valley (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+13348,49,4,3110,Turner,Beloit,Trojans,Division 4,WIAA Rock Valley (Division 4),Blue,Gold,#003DA5,#FFD700,TRUE
+13349,49,4,3110,Whitewater,Whitewater,Whippets,Division 4,WIAA Rock Valley (Division 4),Red,White,#C8102E,#FFFFFF,TRUE
+13350,49,4,3111,Berlin,Berlin,Indians,Division 4,WIAA South Central (Division 4),Red,Green,#C8102E,#00843D,TRUE
+13351,49,4,3111,Mauston,Mauston,Golden Eagles,Division 4,WIAA South Central (Division 4),Blue,Gold,#003DA5,#FFD700,TRUE
+13352,49,4,3111,Ripon,Ripon,Tigers,Division 4,WIAA South Central (Division 4),Orange,Black,#F56600,#000000,TRUE
+13353,49,4,3111,Waupun,Waupun,Warriors,Division 4,WIAA South Central (Division 4),Gold,Black,#FFD700,#000000,TRUE
+13354,49,4,3111,Wisconsin Dells,Wisconsin Dells,Chiefs,Division 4,WIAA South Central (Division 4),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+13355,49,4,3112,Platteville,Platteville,Hillmen,Division 4,WIAA Southwest Wisconsin (Division 4),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13356,49,4,3113,Campbellsport,Campbellsport,Cougars,Division 4,WIAA Wisconsin Flyway (Division 4),Blue,Gold,#003DA5,#FFD700,TRUE
+13357,49,4,3113,North Fond du Lac,North Fond du Lac,Orioles,Division 4,WIAA Wisconsin Flyway (Division 4),Orange,Black,#F56600,#000000,TRUE
+13358,49,5,3114,Oostburg,Oostburg,Flying Dutchman,Division 5,WIAA Big East (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13359,49,5,3114,Random Lake/Ozaukee,Random Lake,Bison,Division 5,WIAA Big East (Division 5),Navy Blue,White,#1B365D,#FFFFFF,FALSE
+13360,49,5,3115,Columbus,Columbus,Cardinals,Division 5,WIAA Capitol (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13361,49,5,3116,Amherst,Amherst,Falcons,Division 5,WIAA Central Wisconsin (Division 5),Blue,White,#003DA5,#FFFFFF,TRUE
+13362,49,5,3116,Spencer/Columbus,Spencer,Rockets,Division 5,WIAA Central Wisconsin (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13363,49,5,3116,Wittenberg-Birnamwood,Wittenberg,Chargers,Division 5,WIAA Central Wisconsin (Division 5),Green,Gold,#00843D,#FFD700,TRUE
+13364,49,5,3117,Durand-Arkansaw,Durand,Panthers,Division 5,WIAA Cloverbelt (Division 5),Purple,Gold,#582C83,#FFD700,TRUE
+13365,49,5,3117,Elk Mound,Elk Mound,Mounders,Division 5,WIAA Cloverbelt (Division 5),Orange,Black,#F56600,#000000,TRUE
+13366,49,5,3117,Neillsville/Granton,Neillsville,Warriors,Division 5,WIAA Cloverbelt (Division 5),Green,White,#00843D,#FFFFFF,TRUE
+13367,49,5,3118,Arcadia,Arcadia,Raiders,Division 5,WIAA Coulee (Division 5),Red,Black,#C8102E,#000000,TRUE
+13368,49,5,3118,Gale-Ettrick-Trempealeau,Galesville,Red Hawks,Division 5,WIAA Coulee (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13369,49,5,3118,Viroqua,Viroqua,Blackhawks,Division 5,WIAA Coulee (Division 5),Orange,Black,#F56600,#000000,TRUE
+13370,49,5,3119,Brillion,Brillion,Lions,Division 5,WIAA Eastern Wisconsin (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13371,49,5,3119,Chilton,Chilton,Tigers,Division 5,WIAA Eastern Wisconsin (Division 5),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13372,49,5,3119,Kiel,Kiel,Raiders,Division 5,WIAA Eastern Wisconsin (Division 5),Purple,White,#582C83,#FFFFFF,TRUE
+13373,49,5,3119,New Holstein,New Holstein,Huskies,Division 5,WIAA Eastern Wisconsin (Division 5),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13374,49,5,3120,Tomahawk,Tomahawk,Hatchets,Division 5,WIAA Great Northern (Division 5),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13375,49,5,3121,Bloomer,Bloomer,Blackhawks,Division 5,WIAA Heart O'North (Division 5),Orange,Black,#F56600,#000000,TRUE
+13376,49,5,3121,Spooner,Spooner,Rails,Division 5,WIAA Heart O'North (Division 5),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13377,49,5,3121,St. Croix Falls,St. Croix Falls,Saints,Division 5,WIAA Heart O'North (Division 5),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13378,49,5,3122,Grantsburg,Grantsburg,Pirates,Division 5,WIAA Lakeland (Division 5),Purple,White,#582C83,#FFFFFF,TRUE
+13379,49,5,3123,Lake Country Lutheran,Hartland,Lightning,Division 5,WIAA Metro Classic (Division 5),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+13380,49,5,3123,Luther Prep,Watertown,Phoenix,Division 5,WIAA Metro Classic (Division 5),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+13381,49,5,3124,Amery,Amery,Warriors,Division 5,WIAA Middle Border (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13382,49,5,3124,Prescott,Prescott,Cardinals,Division 5,WIAA Middle Border (Division 5),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13383,49,5,3125,Kingdom Prep Lutheran,Wauwatosa,Wolfpack,Division 5,WIAA Midwest Classic - Large (Division 5),Navy Blue,Blue,#002D62,#003DA5,TRUE
+13384,49,5,3125,Milwaukee Academy of Science,Milwaukee,Nova,Division 5,WIAA Midwest Classic - Large (Division 5),Silver,Navy Blue,#C0C0C0,#002D62,TRUE
+13385,49,5,3125,University School of Milwaukee,Milwaukee,Wildcats,Division 5,WIAA Midwest Classic - Large (Division 5),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13386,49,5,3126,Brookfield Academy,Brookfield,Blue Knights,Division 5,WIAA Midwest Classic - Small (Division 5),Blue,Gold,#003DA5,#FFD700,TRUE
+13387,49,5,3126,Racine Lutheran,Racine,Crusaders,Division 5,WIAA Midwest Classic - Small (Division 5),Purple,Gold,#582C83,#FFD700,TRUE
+13388,49,5,3127,Barack Obama Career & Tech,Milwaukee,Cougars,Division 5,WIAA Milwaukee City - Blackbourn (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13389,49,5,3127,Milwaukee North/Wisconsin Conservatory of Lifelong Learning,Milwaukee,Blue Devils,Division 5,WIAA Milwaukee City - Blackbourn (Division 5),Blue,White,#003DA5,#FFFFFF,TRUE
+13390,49,5,3128,Clintonville,Clintonville,Truckers,Division 5,WIAA Northwoods (Division 5),Burnt Orange,Black,#BF5700,#000000,TRUE
+13391,49,5,3128,Northland Pines,Eagle River,Eagles,Division 5,WIAA Northwoods (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13392,49,5,3129,Peshtigo,Peshtigo,Bulldogs,Division 5,WIAA Packerland (Division 5),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13393,49,5,3129,Sturgeon Bay,Sturgeon Bay,Clippers,Division 5,WIAA Packerland (Division 5),Scarlet,White,#CC0022,#FFFFFF,TRUE
+13394,49,5,3130,East Troy,East Troy,Trojans,Division 5,WIAA Rock Valley (Division 5),Yellow,Black,#FFCD00,#000000,TRUE
+13395,49,5,3131,Adams-Friendship,Adams,Green Devils,Division 5,WIAA South Central (Division 5),Green,White,#00843D,#FFFFFF,TRUE
+13396,49,5,3131,Wautoma,Wautoma,Hornets,Division 5,WIAA South Central (Division 5),Orange,Black,#F56600,#000000,TRUE
+13397,49,5,3132,Brodhead/Juda,Brodhead,Cardinals,Division 5,WIAA Southwest Wisconsin (Division 5),Scarlet,White,#CC0022,#FFFFFF,TRUE
+13398,49,5,3132,Dodgeville,Dodgeville,Dodgers,Division 5,WIAA Southwest Wisconsin (Division 5),Orange,Black,#F56600,#000000,TRUE
+13399,49,5,3132,Richland Center,Richland Center,Hornets,Division 5,WIAA Southwest Wisconsin (Division 5),Orange,Black,#F56600,#000000,TRUE
+13400,49,5,3132,River Valley,Spring Green,Blackhawks,Division 5,WIAA Southwest Wisconsin (Division 5),Black,White,#000000,#FFFFFF,TRUE
+13401,49,5,3133,Darlington,Darlington,Redbirds,Division 5,WIAA Southwest Wisconsin Activities (Division 5),Red,White,#C8102E,#FFFFFF,TRUE
+13402,49,5,3133,New Glarus,New Glarus,Knights,Division 5,WIAA Southwest Wisconsin Activities (Division 5),Scarlet,Royal Blue,#CC0022,#0033A0,TRUE
+13403,49,5,3133,Southwestern/East Dubuque,Hazel Green,Wildcats,Division 5,WIAA Southwest Wisconsin Activities (Division 5),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13404,49,5,3134,Parkview/Albany,Orfordville,Vikings,Division 5,WIAA Trailways (Division 5),Royal Blue,White,#003F96,#FFFFFF,TRUE
+13405,49,5,3134,Westfield Area,Westfield,Pioneers,Division 5,WIAA Trailways (Division 5),Purple,Gold,#582C83,#FFD700,TRUE
+13406,49,5,3135,Mayville,Mayville,Cardinals,Division 5,WIAA Wisconsin Flyway (Division 5),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13407,49,5,3135,Omro,Omro,Foxes,Division 5,WIAA Wisconsin Flyway (Division 5),Maroon,Gold,#800000,#FFD700,TRUE
+13408,49,5,3135,Winnebago Lutheran Academy,Fond du Lac,Vikings,Division 5,WIAA Wisconsin Flyway (Division 5),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13409,49,6,3136,Cedar Grove-Belgium,Cedar Grove,Rockets,Division 6,WIAA Big East (Division 6),Orange,Black,#F56600,#000000,TRUE
+13410,49,6,3136,Howards Grove,Howards Grove,Tigers,Division 6,WIAA Big East (Division 6),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13411,49,6,3136,Manitowoc Lutheran,Manitowoc,Lancers,Division 6,WIAA Big East (Division 6),Red,Gray,#C8102E,#808080,TRUE
+13412,49,6,3136,Mishicot,Mishicot,Indians,Division 6,WIAA Big East (Division 6),Orange,Black,#F56600,#000000,TRUE
+13413,49,6,3137,Colby,Colby,Hornets,Division 6,WIAA Central Wisconsin (Division 6),Green,Gold,#00843D,#FFD700,TRUE
+13414,49,6,3137,Marathon,Marathon,Red Raiders,Division 6,WIAA Central Wisconsin (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+13415,49,6,3137,Weyauwega-Fremont,Weyauwega,Warhawks,Division 6,WIAA Central Wisconsin (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+13416,49,6,3138,Fall Creek,Fall Creek,Crickets,Division 6,WIAA Cloverbelt (Division 6),Green,White,#00843D,#FFFFFF,TRUE
+13417,49,6,3138,Mondovi,Mondovi,Buffaloes,Division 6,WIAA Cloverbelt (Division 6),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13418,49,6,3138,Regis,Eau Claire,Ramblers,Division 6,WIAA Cloverbelt (Division 6),Kelly Green,White,#00843D,#FFFFFF,TRUE
+13419,49,6,3138,Stanley-Boyd,Stanley,Orioles,Division 6,WIAA Cloverbelt (Division 6),Orange,Black,#F56600,#000000,TRUE
+13420,49,6,3139,Luther,Onalaska,Knights,Division 6,WIAA Coulee (Division 6),Vegas Gold,Black,#C5B358,#000000,TRUE
+13421,49,6,3139,Westby,Westby,Norse,Division 6,WIAA Coulee (Division 6),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13422,49,6,3140,Belleville,Belleville,Wildcats,Division 6,WIAA Eastern Suburban (Division 6),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13423,49,6,3140,Cambridge,Cambridge,Bluejays,Division 6,WIAA Eastern Suburban (Division 6),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13424,49,6,3140,Horicon/Hustisford,Horicon,Marshmen,Division 6,WIAA Eastern Suburban (Division 6),Orange,Red,#F56600,#C8102E,TRUE
+13425,49,6,3140,Markesan,Markesan,Hornets,Division 6,WIAA Eastern Suburban (Division 6),Navy Blue,Gold,#002D62,#FFD700,TRUE
+13426,49,6,3140,Marshall,Marshall,Cardinals,Division 6,WIAA Eastern Suburban (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+13427,49,6,3140,Pardeeville,Pardeeville,Bulldogs,Division 6,WIAA Eastern Suburban (Division 6),Gold,Blue,#FFD700,#003DA5,TRUE
+13428,49,6,3140,Poynette,Poynette,Pumas,Division 6,WIAA Eastern Suburban (Division 6),Orange,Black,#F56600,#000000,TRUE
+13429,49,6,3141,St. Mary Catholic,Neenah,Zephyrs,Division 6,WIAA Eastern Wisconsin (Division 6),Columbia Blue,Gold,#9BCBEB,#FFD700,TRUE
+13430,49,6,3141,Valders,Valders,Vikings,Division 6,WIAA Eastern Wisconsin (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+13431,49,6,3142,Barron,Barron,Golden Bears,Division 6,WIAA Heart O'North (Division 6),Maroon,Gold,#800000,#FFD700,TRUE
+13432,49,6,3142,Cumberland,Cumberland,Beavers,Division 6,WIAA Heart O'North (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+13433,49,6,3143,Cameron,Cameron,Comets,Division 6,WIAA Lakeland (Division 6),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+13434,49,6,3143,Chetek-Weyerhaeuser,Chetek,Bulldogs,Division 6,WIAA Lakeland (Division 6),Purple,White,#582C83,#FFFFFF,TRUE
+13435,49,6,3143,Ladysmith,Ladysmith,Lumberjacks,Division 6,WIAA Lakeland (Division 6),Purple,Gold,#582C83,#FFD700,TRUE
+13436,49,6,3143,Unity,Balsam Lake,Eagles,Division 6,WIAA Lakeland (Division 6),Scarlet,Columbia Blue,#CC0022,#9BCBEB,TRUE
+13437,49,6,3144,Auburndale,Auburndale,Eagles,Division 6,WIAA Marawood (Division 6),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13438,49,6,3144,Edgar,Edgar,Wildcats,Division 6,WIAA Marawood (Division 6),Green,Gold,#00843D,#FFD700,TRUE
+13439,49,6,3144,Loyal/Greenwood,Loyal,Greyhounds,Division 6,WIAA Marawood (Division 6),Maroon,Silver,#800000,#CCCCCC,TRUE
+13440,49,6,3145,Catholic Central/Kenosha Christian Life,Burlington,Hilltoppers,Division 6,WIAA Midwest Classic - Small (Division 6),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13441,49,6,3145,Living Word Lutheran,Jackson,Timberwolves,Division 6,WIAA Midwest Classic - Small (Division 6),Red,Silver,#C8102E,#C0C0C0,TRUE
+13442,49,6,3145,St. Joseph,Kenosha,Lancers,Division 6,WIAA Midwest Classic - Small (Division 6),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13443,49,6,3146,Bonduel,Bonduel,Bears,Division 6,WIAA Packerland (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+13444,49,6,3146,Kewaunee,Kewaunee,Storm,Division 6,WIAA Packerland (Division 6),Purple,Gold,#582C83,#FFD700,TRUE
+13445,49,6,3146,Oconto,Oconto,Blue Devils,Division 6,WIAA Packerland (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+13446,49,6,3146,Southern Door,Brussels,Eagles,Division 6,WIAA Packerland (Division 6),Columbia Blue,Red,#9BCBEB,#C8102E,TRUE
+13447,49,6,3147,Clinton,Clinton,Cougars,Division 6,WIAA Rock Valley (Division 6),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13448,49,6,3148,Potosi/Cassville,Potosi,Chieftains,Division 6,WIAA Six Rivers (Division 6),Green,White,#00843D,#FFFFFF,TRUE
+13449,49,6,3149,Nekoosa,Nekoosa,Papermakers,Division 6,WIAA South Central (Division 6),Navy Blue,White,#002D62,#FFFFFF,TRUE
+13450,49,6,3150,Lancaster,Lancaster,Flying Arrows,Division 6,WIAA Southwest Wisconsin (Division 6),Blue,Gold,#003DA5,#FFD700,TRUE
+13451,49,6,3150,Prairie du Chien,Prairie du Chien,Blackhawks,Division 6,WIAA Southwest Wisconsin (Division 6),Maroon,White,#800000,#FFFFFF,TRUE
+13452,49,6,3151,Benton/Scales Mound IL/Shullsburg,Benton,Knights,Division 6,WIAA Southwest Wisconsin Activities (Division 6),Gold,Black,#FFD700,#000000,TRUE
+13453,49,6,3151,Cuba City,Cuba City,Cubans,Division 6,WIAA Southwest Wisconsin Activities (Division 6),Gold,Black,#FFD700,#000000,TRUE
+13454,49,6,3151,Fennimore,Fennimore,Golden Eagles,Division 6,WIAA Southwest Wisconsin Activities (Division 6),Maroon,Gold,#800000,#FFD700,TRUE
+13455,49,6,3151,Mineral Point,Mineral Point,Pointers,Division 6,WIAA Southwest Wisconsin Activities (Division 6),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13456,49,6,3152,Fall River/Rio,Fall River,Pirates,Division 6,WIAA Trailways (Division 6),Scarlet,Black,#D8281B,#000000,TRUE
+13457,49,6,3152,Randolph/Cambria-Friesland,Randolph,Rockets,Division 6,WIAA Trailways (Division 6),Blue,White,#003DA5,#FFFFFF,TRUE
+13458,49,6,3153,Laconia,Rosendale,Spartans,Division 6,WIAA Wisconsin Flyway (Division 6),Green,Gold,#00843D,#FFD700,TRUE
+13459,49,6,3153,Lomira,Lomira,Lions,Division 6,WIAA Wisconsin Flyway (Division 6),Red,White,#C8102E,#FFFFFF,TRUE
+13460,49,6,3153,St. Mary's Springs,Fond du Lac,The Ledger,Division 6,WIAA Wisconsin Flyway (Division 6),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13461,49,7,3154,Hilbert,Hilbert,Wolves,Division 7,WIAA Big East (Division 7),Blue,White,#003DA5,#FFFFFF,TRUE
+13462,49,7,3154,Reedsville,Reedsville,Panthers,Division 7,WIAA Big East (Division 7),Orange,Black,#F56600,#000000,TRUE
+13463,49,7,3155,Augusta,Augusta,Beavers,Division 7,WIAA Dairyland (Division 7),Purple,White,#582C83,#FFFFFF,TRUE
+13464,49,7,3155,Blair-Taylor,Blair,Wildcats,Division 7,WIAA Dairyland (Division 7),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+13465,49,7,3155,Cochrane-Fountain City,Fountain City,Pirates,Division 7,WIAA Dairyland (Division 7),Red,Black,#C8102E,#000000,TRUE
+13466,49,7,3155,Eleva-Strum,Strum,Cardinals,Division 7,WIAA Dairyland (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+13467,49,7,3155,Independence/Gilmanton,Independence,Indees,Division 7,WIAA Dairyland (Division 7),Purple,White,#582C83,#FFFFFF,TRUE
+13468,49,7,3155,Melrose-Mindoro,Melrose,Mustangs,Division 7,WIAA Dairyland (Division 7),Green,Gold,#00843D,#FFD700,TRUE
+13469,49,7,3155,Pepin/Alma,Pepin,Eagles,Division 7,WIAA Dairyland (Division 7),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13470,49,7,3155,Whitehall,Whitehall,Norse,Division 7,WIAA Dairyland (Division 7),Orange,Black,#F56600,#000000,TRUE
+13471,49,7,3156,Boyceville,Boyceville,Bulldogs,Division 7,WIAA Dunn-St. Croix (Division 7),Purple,White,#582C83,#FFFFFF,TRUE
+13472,49,7,3156,Colfax,Colfax,Vikings,Division 7,WIAA Dunn-St. Croix (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+13473,49,7,3156,Elmwood/Plum City,Elmwood,Wolves,Division 7,WIAA Dunn-St. Croix (Division 7),Black,Silver,#000000,#C0C0C0,TRUE
+13474,49,7,3156,Glenwood City,Glenwood City,Hilltoppers,Division 7,WIAA Dunn-St. Croix (Division 7),Blue,White,#003DA5,#FFFFFF,TRUE
+13475,49,7,3156,McDonell Central,Chippewa Falls,Macks,Division 7,WIAA Dunn-St. Croix (Division 7),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13476,49,7,3156,Osseo-Fairchild,Osseo,Thunder,Division 7,WIAA Dunn-St. Croix (Division 7),Orange,Black,#F56600,#000000,TRUE
+13477,49,7,3156,Spring Valley,Spring Valley,Cardinals,Division 7,WIAA Dunn-St. Croix (Division 7),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13478,49,7,3157,Waterloo,Waterloo,Pirates,Division 7,WIAA Eastern Suburban (Division 7),Maroon,Gold,#800000,#FFD700,TRUE
+13479,49,7,3158,Roncalli,Manitowoc,Jets,Division 7,WIAA Eastern Wisconsin (Division 7),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+13480,49,7,3159,Cadott,Cadott,Hornets,Division 7,WIAA Lakeland (Division 7),Gold,Black,#FFD700,#000000,TRUE
+13481,49,7,3159,Webster,Webster,Tigers,Division 7,WIAA Lakeland (Division 7),Orange,Black,#F56600,#000000,TRUE
+13482,49,7,3160,Abbotsford,Abbotsford,Falcons,Division 7,WIAA Marawood (Division 7),Red,Black,#C8102E,#000000,TRUE
+13483,49,7,3160,Pacelli,Stevens Point,Cardinals,Division 7,WIAA Marawood (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+13484,49,7,3160,Pittsville,Pittsville,Panthers,Division 7,WIAA Marawood (Division 7),Purple,Gold,#582C83,#FFD700,TRUE
+13485,49,7,3161,Coleman,Coleman,Cougars,Division 7,WIAA Northwoods (Division 7),Green,White,#00843D,#FFFFFF,TRUE
+13486,49,7,3161,Crandon,Crandon,Cardinals,Division 7,WIAA Northwoods (Division 7),Cardinal,White,#9D2235,#FFFFFF,TRUE
+13487,49,7,3161,Crivitz,Crivitz,Wolverines,Division 7,WIAA Northwoods (Division 7),Blue,Gold,#003DA5,#FFD700,TRUE
+13488,49,7,3161,Manawa,Manawa,Wolves,Division 7,WIAA Northwoods (Division 7),Red,Black,#C8102E,#000000,TRUE
+13489,49,7,3161,Shiocton,Shiocton,Chiefs,Division 7,WIAA Northwoods (Division 7),Forest Green,White,#006341,#FFFFFF,TRUE
+13490,49,7,3162,Bangor,Bangor,Cardinals,Division 7,WIAA Scenic Bluffs (Division 7),Red,Black,#C8102E,#000000,TRUE
+13491,49,7,3162,Brookwood,Ontario,Falcons,Division 7,WIAA Scenic Bluffs (Division 7),Red,Black,#C8102E,#000000,TRUE
+13492,49,7,3162,Cashton,Cashton,Eagles,Division 7,WIAA Scenic Bluffs (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+13493,49,7,3162,Hillsboro,Hillsboro,Tigers,Division 7,WIAA Scenic Bluffs (Division 7),Orange,Black,#F56600,#000000,TRUE
+13494,49,7,3162,Ithaca/Weston,Richland Center,Bulldogs,Division 7,WIAA Scenic Bluffs (Division 7),Purple,Carolina Blue,#582C83,#7BAFD4,TRUE
+13495,49,7,3162,Necedah,Necedah,Cardinals,Division 7,WIAA Scenic Bluffs (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+13496,49,7,3162,New Lisbon,New Lisbon,Rockets,Division 7,WIAA Scenic Bluffs (Division 7),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+13497,49,7,3162,Royall,Elroy,Panthers,Division 7,WIAA Scenic Bluffs (Division 7),Gold,Black,#FFD700,#000000,TRUE
+13498,49,7,3163,Argyle/Pecatonica,Blanchardville,Vikings,Division 7,WIAA Six Rivers (Division 7),Kelly Green,Gold,#00843D,#FFD700,TRUE
+13499,49,7,3163,Black Hawk/Warren IL,South Wayne,Warriors,Division 7,WIAA Six Rivers (Division 7),Scarlet,Black,#FF0000,#000000,TRUE
+13500,49,7,3163,Boscobel,Boscobel,Bulldogs,Division 7,WIAA Six Rivers (Division 7),Red,White,#C8102E,#FFFFFF,TRUE
+13501,49,7,3163,Iowa-Grant,Livingston,Panthers,Division 7,WIAA Six Rivers (Division 7),Red,Black,#C8102E,#000000,TRUE
+13502,49,7,3163,River Ridge,Patch Grove,Timberwolves,Division 7,WIAA Six Rivers (Division 7),Purple,Silver,#582C83,#C0C0C0,TRUE
+13503,49,7,3163,Riverdale,Muscoda,Chieftains,Division 7,WIAA Six Rivers (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+13504,49,7,3163,Wauzeka-Steuben/Seneca,Wauzeka,Blue-Golds,Division 7,WIAA Six Rivers (Division 7),Blue,Gold,#003DA5,#FFD700,TRUE
+13505,49,7,3164,Deerfield,Deerfield,Demons,Division 7,WIAA Trailways (Division 7),Maroon,White,#800000,#FFFFFF,TRUE
+13506,49,7,3164,Dodgeland,Juneau,Trojans,Division 7,WIAA Trailways (Division 7),Purple,White,#582C83,#FFFFFF,TRUE
+13507,49,7,3164,Johnson Creek,Johnson Creek,Bluejays,Division 7,WIAA Trailways (Division 7),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+13508,49,7,3164,Lourdes Academy,Oshkosh,Knights,Division 7,WIAA Trailways (Division 7),Red,White,#C8102E,#FFFFFF,TRUE

@@ -1,0 +1,224 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+5438,3,1,966,Brophy College Prep,Phoenix,Broncos,6A,AIA Central (6A),Red,White,#C8102E,#FFFFFF,TRUE
+5439,3,1,966,Higley,Gilbert,Knights,6A,AIA Central (6A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5440,3,1,966,Saguaro,Scottsdale,Sabercats,6A,AIA Central (6A),Gold,Black,#FFD700,#000000,TRUE
+5441,3,1,966,Shadow Ridge,Surprise,Stallions,6A,AIA Central (6A),Burgundy,Gold,#800020,#FFD700,TRUE
+5442,3,1,966,Williams Field,Gilbert,Black Hawks,6A,AIA Central (6A),Red,Black,#C8102E,#000000,TRUE
+5443,3,1,967,Boulder Creek,Anthem,Jaguars,6A,AIA Desert Valley (6A),Red,Black,#C8102E,#000000,TRUE
+5444,3,1,967,Centennial,Peoria,Coyotes,6A,AIA Desert Valley (6A),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+5445,3,1,967,Liberty,Peoria,Lions,6A,AIA Desert Valley (6A),Red,Black,#C8102E,#000000,TRUE
+5446,3,1,967,Mountain Ridge,Glendale,Mountain Lions,6A,AIA Desert Valley (6A),Burgundy,Forest Green,#800020,#006341,TRUE
+5447,3,1,967,O'Connor,Phoenix,Eagles,6A,AIA Desert Valley (6A),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+5448,3,1,968,Desert Ridge,Mesa,Jaguars,6A,AIA East Valley (6A),Red,Black,#C8102E,#000000,TRUE
+5449,3,1,968,Highland,Gilbert,Hawks,6A,AIA East Valley (6A),Teal,Black,#008C95,#000000,TRUE
+5450,3,1,968,Mountain View,Mesa,Toros,6A,AIA East Valley (6A),Red,Blue,#C8102E,#003DA5,TRUE
+5451,3,1,968,Red Mountain,Mesa,Mountain Lions,6A,AIA East Valley (6A),Cardinal,Black,#9D2235,#000000,TRUE
+5452,3,1,969,Cactus Canyon,Laveen,Champions,6A,AIA Fiesta (6A),Purple,Silver,#582C83,#C0C0C0,TRUE
+5453,3,1,969,Chandler,Chandler,Wolves,6A,AIA Fiesta (6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5454,3,1,969,Hamilton,Chandler,Huskies,6A,AIA Fiesta (6A),Maroon,Silver,#800000,#C0C0C0,TRUE
+5455,3,1,969,Pinnacle,Phoenix,Pioneers,6A,AIA Fiesta (6A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5456,3,1,969,Valley Vista,Surprise,Monsoon,6A,AIA Fiesta (6A),Purple,Black,#582C83,#000000,TRUE
+5457,3,1,970,ALA - Queen Creek,Queen Creek,Patriots,6A,AIA Southeast (6A),Red,White,#C8102E,#FFFFFF,TRUE
+5458,3,1,970,Casteel,Queen Creek,Colts,6A,AIA Southeast (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5459,3,1,970,Corona del Sol,Tempe,Aztecs,6A,AIA Southeast (6A),Burnt Orange,Yellow,#BF5700,#FFCD00,TRUE
+5460,3,1,970,Desert Vista,Phoenix,Thunder,6A,AIA Southeast (6A),Midnight Blue,Vegas Gold,#191970,#C5B358,TRUE
+5461,3,1,970,Queen Creek,Queen Creek,Bulldogs,6A,AIA Southeast (6A),Purple,Gold,#582C83,#FFD700,TRUE
+5462,3,1,971,Basha,Chandler,Bears,6A,AIA Southern (6A),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+5463,3,1,971,Mesa,Mesa,Jackrabbits,6A,AIA Southern (6A),Purple,Gold,#582C83,#FFD700,TRUE
+5464,3,1,971,Perry,Gilbert,Pumas,6A,AIA Southern (6A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+5465,3,1,971,Salpointe Catholic,Tucson,Lancers,6A,AIA Southern (6A),Maroon,Gold,#800000,#FFD700,TRUE
+5466,3,1,971,Westwood,Mesa,Warriors,6A,AIA Southern (6A),Orange,Blue,#F56600,#003DA5,TRUE
+5467,3,2,972,Dobson,Mesa,Mustangs,5A,AIA Central Valley (5A),Silver,Blue,#C0C0C0,#003DA5,TRUE
+5468,3,2,972,Goldwater,Phoenix,Bulldogs,5A,AIA Central Valley (5A),Gold,Black,#FFD700,#000000,TRUE
+5469,3,2,972,Ironwood,Glendale,Eagles,5A,AIA Central Valley (5A),Red,Gray,#C8102E,#808080,TRUE
+5470,3,2,972,McClintock,Tempe,Chargers,5A,AIA Central Valley (5A),Red,Blue,#C8102E,#003DA5,TRUE
+5471,3,2,972,Paradise Valley,Phoenix,Trojans,5A,AIA Central Valley (5A),Red,White,#C8102E,#FFFFFF,TRUE
+5472,3,2,972,Sunnyslope,Phoenix,Vikings,5A,AIA Central Valley (5A),Green,White,#00843D,#FFFFFF,TRUE
+5473,3,2,973,Canyon View,Waddell,Jaguars,5A,AIA Desert West (5A),Royal Blue,Black,#0033A0,#000000,TRUE
+5474,3,2,973,Desert Edge,Goodyear,Scorpions,5A,AIA Desert West (5A),Copper,Black,#B87333,#000000,TRUE
+5475,3,2,973,Kellis,Glendale,Cougars,5A,AIA Desert West (5A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+5476,3,2,973,Millennium,Goodyear,Tigers,5A,AIA Desert West (5A),Purple,Silver,#582C83,#C0C0C0,TRUE
+5477,3,2,973,Tolleson,Tolleson,Wolverines,5A,AIA Desert West (5A),Maroon,Gold,#800000,#FFD700,TRUE
+5478,3,2,973,Verrado,Buckeye,Vipers,5A,AIA Desert West (5A),Gold,Black,#FFD700,#000000,TRUE
+5479,3,2,974,Academies of South Mountain,Phoenix,Jaguars,5A,AIA Metro (5A),Columbia Blue,Scarlet,#9BCBEB,#CC0022,TRUE
+5480,3,2,974,Browne,Phoenix,Bruins,5A,AIA Metro (5A),Orange,Chocolate,#F56600,#5B342E,TRUE
+5481,3,2,974,Camelback,Phoenix,Spartans,5A,AIA Metro (5A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+5482,3,2,974,Central,Phoenix,Bobcats,5A,AIA Metro (5A),Red,Gray,#C8102E,#808080,TRUE
+5483,3,2,974,Fairfax,Laveen,Stampede,5A,AIA Metro (5A),Midnight Blue,Sky Blue,#191970,#87CEEB,TRUE
+5484,3,2,974,North,Phoenix,Mustangs,5A,AIA Metro (5A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+5485,3,2,975,Cactus Shadows,Cave Creek,Falcons,5A,AIA Northeast Valley (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5486,3,2,975,Chaparral,Scottsdale,Firebirds,5A,AIA Northeast Valley (5A),Scarlet,Old Gold,#CC0022,#CFB53B,TRUE
+5487,3,2,975,Desert Mountain,Scottsdale,Wolves,5A,AIA Northeast Valley (5A),Maroon,Gray,#800000,#808080,TRUE
+5488,3,2,975,Horizon,Scottsdale,Huskies,5A,AIA Northeast Valley (5A),Green,Gold,#00843D,#FFD700,TRUE
+5489,3,2,975,Notre Dame Prep,Scottsdale,Saints,5A,AIA Northeast Valley (5A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+5490,3,2,976,Apollo,Glendale,Hawks,5A,AIA Northwest (5A),Blue,Vegas Gold,#003DA5,#C5B358,TRUE
+5491,3,2,976,Cactus,Glendale,Cobras,5A,AIA Northwest (5A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+5492,3,2,976,Sunrise Mountain,Peoria,Mustangs,5A,AIA Northwest (5A),Purple,Gold,#582C83,#FFD700,TRUE
+5493,3,2,976,West Point,Avondale,Dragons,5A,AIA Northwest (5A),Red,Black,#C8102E,#000000,TRUE
+5494,3,2,976,Willow Canyon,Surprise,Wildcats,5A,AIA Northwest (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+5495,3,2,976,Yuma Catholic,Yuma,Shamrocks,5A,AIA Northwest (5A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+5496,3,2,977,ALA - Gilbert North,Gilbert,Eagles,5A,AIA San Tan (5A),Navy Blue,Gray,#002D62,#808080,TRUE
+5497,3,2,977,Arizona College Prep,Chandler,Knights,5A,AIA San Tan (5A),Purple,Black,#582C83,#000000,TRUE
+5498,3,2,977,Campo Verde,Gilbert,Coyotes,5A,AIA San Tan (5A),Dark Green,Copper,#006341,#B87333,TRUE
+5499,3,2,977,Gilbert,Gilbert,Tigers,5A,AIA San Tan (5A),Gold,Black,#FFD700,#000000,TRUE
+5500,3,2,977,Mountain Pointe,Phoenix,Pride,5A,AIA San Tan (5A),Maroon,Gold,#800000,#FFD700,TRUE
+5501,3,2,977,Skyline,Mesa,Coyotes,5A,AIA San Tan (5A),Dark Green,Vegas Gold,#006341,#C5B358,TRUE
+5502,3,2,978,Buena,Sierra Vista,Colts,5A,AIA Sonoran (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5503,3,2,978,Canyon del Oro,Tucson,Dorados,5A,AIA Sonoran (5A),Forest Green,Gold,#006341,#FFD700,TRUE
+5504,3,2,978,Casa Grande,Casa Grande,Cougars,5A,AIA Sonoran (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+5505,3,2,978,Ironwood Ridge,Tucson,Nighthawks,5A,AIA Sonoran (5A),Blue,Platinum,#003DA5,#E5E4E2,TRUE
+5506,3,2,978,Marana,Tucson,Tigers,5A,AIA Sonoran (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+5507,3,2,978,Tucson High Magnet School,Tucson,Badgers,5A,AIA Sonoran (5A),Red,White,#C8102E,#FFFFFF,TRUE
+5508,3,2,978,Vista Grande,Casa Grande,Spartans,5A,AIA Sonoran (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5509,3,2,979,Cienega,Vail,Bobcats,5A,AIA Southern (5A),Navy Blue,Copper,#002D62,#B87333,TRUE
+5510,3,2,979,Desert View,Tucson,Jaguars,5A,AIA Southern (5A),Silver,Maroon,#C0C0C0,#800000,TRUE
+5511,3,2,979,Flowing Wells,Tucson,Caballeros,5A,AIA Southern (5A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+5512,3,2,979,Maricopa,Maricopa,Rams,5A,AIA Southern (5A),Red,Black,#C8102E,#000000,TRUE
+5513,3,2,979,Mountain View,Tucson,Mountain Lions,5A,AIA Southern (5A),Black,Silver,#000000,#C0C0C0,TRUE
+5514,3,2,979,Nogales,Nogales,Apaches,5A,AIA Southern (5A),Maroon,Gold,#800000,#FFD700,TRUE
+5515,3,2,979,Sunnyside,Tucson,Blue Devils,5A,AIA Southern (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5516,3,3,980,Glendale,Glendale,Cardinals,4A,AIA Black Canyon (4A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+5517,3,3,980,Greenway,Phoenix,Demons,4A,AIA Black Canyon (4A),Green,Gold,#00843D,#FFD700,TRUE
+5518,3,3,980,Independence,Glendale,Patriots,4A,AIA Black Canyon (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5519,3,3,980,Marcos de Niza,Tempe,Padres,4A,AIA Black Canyon (4A),Brown,Gold,#5C4033,#FFD700,TRUE
+5520,3,3,980,Moon Valley,Phoenix,Rockets,4A,AIA Black Canyon (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+5521,3,3,980,Tempe,Tempe,Buffaloes,4A,AIA Black Canyon (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5522,3,3,981,Alhambra,Phoenix,Lions,4A,AIA Copper Sky (4A),Red,Green,#C8102E,#00843D,TRUE
+5523,3,3,981,Carl Hayden Community,Phoenix,Falcons,4A,AIA Copper Sky (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+5524,3,3,981,Copper Canyon,Glendale,Aztecs,4A,AIA Copper Sky (4A),Copper,Black,#B87333,#000000,TRUE
+5525,3,3,981,Maryvale,Phoenix,Panthers,4A,AIA Copper Sky (4A),Gold,Black,#FFD700,#000000,TRUE
+5526,3,3,981,North Canyon,Phoenix,Rattlers,4A,AIA Copper Sky (4A),Purple,Black,#582C83,#000000,TRUE
+5527,3,3,981,Washington,Phoenix,Rams,4A,AIA Copper Sky (4A),Purple,White,#582C83,#FFFFFF,TRUE
+5528,3,3,982,Arcadia,Phoenix,Titans,4A,AIA Desert Sky (4A),Red,Royal Blue,#C8102E,#0033A0,TRUE
+5529,3,3,982,Combs,San Tan Valley,Coyotes,4A,AIA Desert Sky (4A),Red,Black,#C8102E,#000000,TRUE
+5530,3,3,982,Eastmark,Mesa,Firebirds,4A,AIA Desert Sky (4A),Teal,Texas Orange,#008C95,#BF5700,TRUE
+5531,3,3,982,Mesquite,Gilbert,Wildcats,4A,AIA Desert Sky (4A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5532,3,3,982,Poston Butte,San Tan Valley,Broncos,4A,AIA Desert Sky (4A),Navy Blue,Orange,#002D62,#F56600,TRUE
+5533,3,3,982,Snowflake,Snowflake,Lobos,4A,AIA Desert Sky (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+5534,3,3,983,Cibola,Yuma,Raiders,4A,AIA Desert Southwest (4A),Old Gold,Black,#CFB53B,#000000,TRUE
+5535,3,3,983,Gila Ridge,Yuma,Hawks,4A,AIA Desert Southwest (4A),Carolina Blue,Silver,#7BAFD4,#C0C0C0,TRUE
+5536,3,3,983,Kofa,Yuma,Kings,4A,AIA Desert Southwest (4A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+5537,3,3,983,Somerton,Somerton,Toros,4A,AIA Desert Southwest (4A),Navy Blue,Copper,#002D62,#B87333,TRUE
+5538,3,3,983,Yuma,Yuma,Criminals,4A,AIA Desert Southwest (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5539,3,3,984,Cholla,Tucson,Chargers,4A,AIA Gila (4A),Navy Blue,Orange,#002D62,#F56600,TRUE
+5540,3,3,984,Empire,Tucson,Ravens,4A,AIA Gila (4A),Red,Black,#C8102E,#000000,TRUE
+5541,3,3,984,Pueblo,Tucson,Warriors,4A,AIA Gila (4A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+5542,3,3,984,Rincon/University,Tucson,Rangers,4A,AIA Gila (4A),Purple,Black,#582C83,#000000,TRUE
+5543,3,3,984,Rio Rico,Rio Rico,Hawks,4A,AIA Gila (4A),Red,Vegas Gold,#C8102E,#C5B358,TRUE
+5544,3,3,984,Sahuarita,Sahuarita,Mustangs,4A,AIA Gila (4A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+5545,3,3,985,Bradshaw Mountain,Prescott Valley,Bears,4A,AIA Grand Canyon (4A),Red,Black,#C8102E,#000000,TRUE
+5546,3,3,985,Coconino,Flagstaff,Panthers,4A,AIA Grand Canyon (4A),Red,Black,#C8102E,#000000,TRUE
+5547,3,3,985,Flagstaff,Flagstaff,Eagles,4A,AIA Grand Canyon (4A),Green,Brown,#00843D,#5C4033,TRUE
+5548,3,3,985,Lee Williams,Kingman,Volunteers,4A,AIA Grand Canyon (4A),Red,Black,#C8102E,#000000,TRUE
+5549,3,3,985,Mingus,Cottonwood,Marauders,4A,AIA Grand Canyon (4A),Red,Gray,#C8102E,#808080,TRUE
+5550,3,3,985,Mohave,Bullhead City,Thunderbirds,4A,AIA Grand Canyon (4A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+5551,3,3,985,Prescott,Prescott,Badgers,4A,AIA Grand Canyon (4A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+5552,3,3,986,Amphitheater,Tucson,Panthers,4A,AIA Kino (4A),Green,White,#00843D,#FFFFFF,TRUE
+5553,3,3,986,Catalina Foothills,Tucson,Falcons,4A,AIA Kino (4A),Midnight Blue,Platinum,#191970,#E5E4E2,TRUE
+5554,3,3,986,Douglas,Douglas,Bulldogs,4A,AIA Kino (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5555,3,3,986,Mica Mountain,Tucson,Thunderbolts,4A,AIA Kino (4A),Powder Blue,Black,#B0E0E6,#000000,TRUE
+5556,3,3,986,Sahuaro,Tucson,Cougars,4A,AIA Kino (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+5557,3,3,986,Walden Grove,Sahuarita,Wolves,4A,AIA Kino (4A),Cardinal,Black,#9D2235,#000000,TRUE
+5558,3,3,987,ALA - West Foothills,Waddell,Guardians,4A,AIA Skyline (4A),Red,White,#C8102E,#FFFFFF,TRUE
+5559,3,3,987,Northwest Christian,Phoenix,Crusaders,4A,AIA Skyline (4A),Purple,White,#582C83,#FFFFFF,TRUE
+5560,3,3,987,Paradise Honors,Surprise,Panthers,4A,AIA Skyline (4A),Royal Blue,Black,#0033A0,#000000,TRUE
+5561,3,3,987,Peoria,Peoria,Panthers,4A,AIA Skyline (4A),Green,Gold,#00843D,#FFD700,TRUE
+5562,3,3,987,St. Mary's,Phoenix,Knights,4A,AIA Skyline (4A),Green,White,#00843D,#FFFFFF,TRUE
+5563,3,3,987,Thunderbird,Phoenix,Titans,4A,AIA Skyline (4A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+5564,3,3,988,Agua Fria,Avondale,Owls,4A,AIA Southwest (4A),Red,Gray,#C8102E,#808080,TRUE
+5565,3,3,988,Desert Sunrise,Maricopa,-,4A,AIA Southwest (4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5566,3,3,988,La Joya Community,Avondale,Lobos,4A,AIA Southwest (4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5567,3,3,988,Sierra Linda,Phoenix,Bulldogs,4A,AIA Southwest (4A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+5568,3,3,988,Westview,Avondale,Knights,4A,AIA Southwest (4A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5569,3,3,989,Buckeye,Buckeye,Hawks,4A,AIA West Valley (4A),Blue,Gold,#003DA5,#FFD700,TRUE
+5570,3,3,989,Deer Valley,Glendale,Skyhawks,4A,AIA West Valley (4A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+5571,3,3,989,Estrella Foothills,Goodyear,Wolves,4A,AIA West Valley (4A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+5572,3,3,989,Lake Havasu,Lake Havasu City,Knights,4A,AIA West Valley (4A),Purple,Yellow,#582C83,#FFCD00,TRUE
+5573,3,3,989,Youngker,Buckeye,Roughriders,4A,AIA West Valley (4A),Dark Green,Black,#006341,#000000,TRUE
+5574,3,4,990,Coolidge,Coolidge,Bears,3A,AIA East (3A),Scarlet,Royal Blue,#CC0022,#0033A0,TRUE
+5575,3,4,990,Florence,Florence,Gophers,3A,AIA East (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5576,3,4,990,Pusch Ridge Christian Academy,Tucson,Lions,3A,AIA East (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5577,3,4,990,Sabino,Tucson,Sabercats,3A,AIA East (3A),Purple,Gold,#582C83,#FFD700,TRUE
+5578,3,4,990,Safford,Safford,Bulldogs,3A,AIA East (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+5579,3,4,990,San Tan Foothills,Queen Creek,Sabercats,3A,AIA East (3A),Blue,Black,#003DA5,#000000,TRUE
+5580,3,4,990,Thatcher,Thatcher,Eagles,3A,AIA East (3A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5581,3,4,991,ALA - Vistancia,Peoria,Defenders,3A,AIA Independent (3A),Red,Blue,#C8102E,#003DA5,TRUE
+5582,3,4,991,Heritage Academy Gateway,Queen Creek,Heroes,3A,AIA Independent (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5583,3,4,991,Heritage Academy Maricopa,Maricopa,Heroes,3A,AIA Independent (3A),Navy Blue,Red,#002D62,#C8102E,TRUE
+5584,3,4,991,Wickenburg,Wickenburg,Wranglers,3A,AIA Independent (3A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+5585,3,4,992,ALA - Ironwood,Ironwood,Warriors,3A,AIA Metro (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5586,3,4,992,Benjamin Franklin,Queen Creek,Chargers,3A,AIA Metro (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5587,3,4,992,Crismon,Queen Creek,Rattlers,3A,AIA Metro (3A),Carolina Blue,Royal Blue,#7BAFD4,#0033A0,TRUE
+5588,3,4,992,Gilbert Christian,Gilbert,Knights,3A,AIA Metro (3A),Green,Gold,#00843D,#FFD700,TRUE
+5589,3,4,992,Seton Catholic,Chandler,Sentinels,3A,AIA Metro (3A),Red,Gold,#C8102E,#FFD700,TRUE
+5590,3,4,992,Valley Christian,Chandler,Trojans,3A,AIA Metro (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5591,3,4,993,ALA - Mesa North,Mesa,Mavericks,3A,AIA Mountain (3A),Blue,Gray,#003DA5,#808080,TRUE
+5592,3,4,993,Apache Junction,Apache Junction,Prospectors,3A,AIA Mountain (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5593,3,4,993,Blue Ridge,Lakeside,Yellow Jackets,3A,AIA Mountain (3A),Purple,Gold,#582C83,#FFD700,TRUE
+5594,3,4,993,Payson,Payson,Longhorns,3A,AIA Mountain (3A),Purple,Gold,#582C83,#FFD700,TRUE
+5595,3,4,993,Round Valley,Eagar,Elks,3A,AIA Mountain (3A),Gold,Black,#FFD700,#000000,TRUE
+5596,3,4,993,Show Low,Show Low,Cougars,3A,AIA Mountain (3A),Forest Green,Gold,#006341,#FFD700,TRUE
+5597,3,4,994,Chinle,Chinle,Wildcats,3A,AIA North (3A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5598,3,4,994,Ganado,Ganado,Hornets,3A,AIA North (3A),Maroon,Carolina Blue,#800000,#7BAFD4,TRUE
+5599,3,4,994,Monument Valley,Kayenta,Mustangs,3A,AIA North (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5600,3,4,994,Page,Page,Sand Devils,3A,AIA North (3A),Red,Black,#C8102E,#000000,TRUE
+5601,3,4,994,Window Rock,Fort Defiance,Fighting Scouts,3A,AIA North (3A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+5602,3,4,994,Winslow,Winslow,Bulldogs,3A,AIA North (3A),Maroon,White,#800000,#FFFFFF,TRUE
+5603,3,4,995,Dysart,El Mirage,Demons,3A,AIA West (3A),Red,White,#C8102E,#FFFFFF,TRUE
+5604,3,4,995,Kingman,Kingman,Bulldogs,3A,AIA West (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+5605,3,4,995,Odyssey Institute,Buckeye,Minotaur,3A,AIA West (3A),Maroon,Black,#800000,#000000,TRUE
+5606,3,4,995,River Valley,Mohave Valley,Dust Devils,3A,AIA West (3A),Red,Gray,#C8102E,#808080,TRUE
+5607,3,4,995,Shadow Mountain,Phoenix,Matadors,3A,AIA West (3A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+5608,3,5,996,ALA - Anthem South,Florence,Titans,2A,AIA Metro 1 (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+5609,3,5,996,Arete Prep,Gilbert,CHARGERS,2A,AIA Metro 1 (2A),Dark Green,Black,#006341,#000000,TRUE
+5610,3,5,996,Chandler Prep,Chandler,Titans,2A,AIA Metro 1 (2A),Red,Black,#C8102E,#000000,TRUE
+5611,3,5,996,Lincoln Prep,Chandler,Lightning,2A,AIA Metro 1 (2A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+5612,3,5,996,San Tan Charter,Gilbert,Roadrunners,2A,AIA Metro 1 (2A),Green,Gold,#00843D,#FFD700,TRUE
+5613,3,5,997,Holbrook,Holbrook,Roadrunners,2A,AIA North 1 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5614,3,5,997,Pinon,Pinon,Eagles,2A,AIA North 1 (2A),Teal,Black,#008C95,#000000,TRUE
+5615,3,5,997,Red Mesa,Teec Nos Pos,Redskins,2A,AIA North 1 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5616,3,5,998,Bisbee,Bisbee,Pumas,2A,AIA South 1 (2A),Red,Gray,#C8102E,#808080,TRUE
+5617,3,5,998,Palo Verde,Tucson,Titans,2A,AIA South 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+5618,3,5,998,Santa Rita,Tucson,Eagles,2A,AIA South 1 (2A),Green,Gold,#00843D,#FFD700,TRUE
+5619,3,5,998,Tanque Verde,Tucson,Hawks,2A,AIA South 1 (2A),Green,Black,#00843D,#000000,TRUE
+5620,3,5,998,Tombstone,Tombstone,Yellow Jackets,2A,AIA South 1 (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+5621,3,5,999,ALA - Sierra Vista,Sierra Vista,Guardians,2A,AIA Metro 2 (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+5622,3,5,999,Arizona Lutheran Academy,Phoenix,Coyotes,2A,AIA Metro 2 (2A),Gold,Black,#FFD700,#000000,TRUE
+5623,3,5,999,Heritage Academy Mesa,Mesa,Heroes,2A,AIA Metro 2 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5624,3,5,999,Madison Highland Prep,Phoenix,Heat,2A,AIA Metro 2 (2A),Blue,Scarlet,#003DA5,#CC0022,TRUE
+5625,3,5,999,Parker,Parker,Broncs,2A,AIA Metro 2 (2A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+5626,3,5,999,Scottsdale Preparatory Academy,Scottsdale,Spartans,2A,AIA Metro 2 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+5627,3,5,1000,Alchesay,Whiteriver,Falcons,2A,AIA North 2 (2A),Yellow,Columbia Blue,#FFCD00,#9BCBEB,TRUE
+5628,3,5,1000,Greyhills Academy,Tuba City,Ftng Knights,2A,AIA North 2 (2A),Teal,White,#008C95,#FFFFFF,TRUE
+5629,3,5,1000,Hopi,Keams Canyon,Bruins,2A,AIA North 2 (2A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5630,3,5,1000,Tuba City,Tuba City,Warriors,2A,AIA North 2 (2A),Green,White,#00843D,#FFFFFF,TRUE
+5631,3,5,1000,Valley,Sanders,Pirates,2A,AIA North 2 (2A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+5632,3,5,1001,Benson,Benson,Bobcats,2A,AIA South 2 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+5633,3,5,1001,Desert Christian,Tucson,Eagles,2A,AIA South 2 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5634,3,5,1001,Santa Cruz Valley,Eloy,Dust Devils,2A,AIA South 2 (2A),Silver,Scarlet,#C0C0C0,#CC0022,TRUE
+5635,3,5,1001,Willcox,Willcox,Cowboys,2A,AIA South 2 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5636,3,5,1002,Bourgade Catholic,Phoenix,Golden Eagles,2A,AIA Metro 3 (2A),Dark Blue,Maize,#002D62,#FFCB05,TRUE
+5637,3,5,1002,Camp Verde,Camp Verde,Cowboys,2A,AIA Metro 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5638,3,5,1002,Chino Valley,Chino Valley,Cougars,2A,AIA Metro 3 (2A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5639,3,5,1002,Cortez,Phoenix,Colts,2A,AIA Metro 3 (2A),Red,Black,#C8102E,#000000,TRUE
+5640,3,5,1002,Fountain Hills,Fountain Hills,Falcons,2A,AIA Metro 3 (2A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+5641,3,5,1002,Scottsdale Christian Academy,Phoenix,Eagles,2A,AIA Metro 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5642,3,5,1003,Desert Star,Fort Mohave,Titans,2A,AIA Metro 4 (2A),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+5643,3,5,1003,Highland Prep,Surprise,Honey Badgers,2A,AIA Metro 4 (2A),Gold,Black,#FFD700,#000000,TRUE
+5644,3,5,1003,Mountainside,Wittmann,Wolves,2A,AIA Metro 4 (2A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+5645,3,5,1003,Phoenix Christian,Phoenix,Cougars,2A,AIA Metro 4 (2A),Green,Gray,#00843D,#808080,TRUE
+5646,3,5,1003,Trivium Prep,Goodyear,Knights,2A,AIA Metro 4 (2A),Crimson,Black,#9E1B32,#000000,TRUE
+5647,3,5,1003,Veritas Prep,Phoenix,Falcons,2A,AIA Metro 4 (2A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+5648,3,5,1004,Antelope,Wellton,Rams,2A,AIA Metro 5 (2A),Red,Blue,#C8102E,#003DA5,TRUE
+5649,3,5,1004,Heritage Academy Laveen,Laveen,Heroes,2A,AIA Metro 5 (2A),Blue,Red,#003DA5,#C8102E,TRUE
+5650,3,5,1004,Highland Prep West,Avondale,HORNETS,2A,AIA Metro 5 (2A),Kelly Green,Black,#00843D,#000000,TRUE
+5651,3,5,1005,Globe,Globe,Tigers,2A,AIA East (2A),Orange,Black,#F56600,#000000,TRUE
+5652,3,5,1005,Miami,Miami,Vandals,2A,AIA East (2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+5653,3,5,1005,Morenci,Morenci,Wildcats,2A,AIA East (2A),Red,Black,#C8102E,#000000,TRUE
+5654,3,5,1005,Pima,Pima,Roughriders,2A,AIA East (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+5655,3,5,1005,St. Johns,St. Johns,Redskins,2A,AIA East (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5656,3,5,1006,Catalina,Tucson,Trojans,2A,AIA Independent (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+5657,3,5,1006,Coronado,Scottsdale,Dons,2A,AIA Independent (2A),Scarlet,Navy Blue,#CC0022,#002D62,TRUE
+5658,3,5,1006,San Carlos,San Carlos,Braves,2A,AIA Independent (2A),Red,White,#C8102E,#FFFFFF,TRUE
+5659,3,5,1006,St. John Paul II Catholic,Avondale,Lions,2A,AIA Independent (2A),Teal,Black,#008C95,#000000,TRUE
+5660,3,6,1007,AZ Compass Prep,Chandler,Dragons,Independent,Independent National Independent (Independent),Green,White,#00843D,#FFFFFF,TRUE

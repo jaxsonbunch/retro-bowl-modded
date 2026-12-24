@@ -1,0 +1,120 @@
+division_name,state_id,league_id,conf_id
+NY CHSFL CHSFL AA | Catholic AA I,32,1,1367
+NY CHSFL CHSFL AA | Catholic AA II,32,1,1368
+NY CHSFL CHSFL AAA | Catholic AAA,32,2,1369
+NY Independent Prep Independent Prep | Freelance,32,3,1370
+NY Independent Prep Independent Prep | Metropolitan Independent,32,3,1371
+NY Monsignor Martin Monsignor Martin | Monsignor Martin A,32,4,1372
+NY Monsignor Martin Monsignor Martin | Monsignor Martin B,32,4,1373
+NY NEPSAC NEPSAC Class B | NEPSAC - Group B,32,5,1374
+NY NYSPHSAA A | Independent,32,6,1375
+NY NYSPHSAA A | Section 1 A - League A,32,6,1376
+NY NYSPHSAA A | Section 1 A - League B,32,6,1377
+NY NYSPHSAA A | Section 2 A - Capital,32,6,1378
+NY NYSPHSAA A | Section 2 A - Grasso,32,6,1379
+NY NYSPHSAA A | Section 2 B,32,6,1380
+NY NYSPHSAA A | Section 3 A - American,32,6,1381
+NY NYSPHSAA A | Section 3 A - National,32,6,1382
+NY NYSPHSAA A | Section 4 A,32,6,1383
+NY NYSPHSAA A | Section 5 A,32,6,1384
+NY NYSPHSAA A | Section 5 B,32,6,1385
+NY NYSPHSAA A | Section 6 A - 1,32,6,1386
+NY NYSPHSAA A | Section 6 A - 2,32,6,1387
+NY NYSPHSAA A | Section 6 B - 1,32,6,1388
+NY NYSPHSAA A | Section 9 A-1,32,6,1389
+NY NYSPHSAA A | Section 9 A-2,32,6,1390
+NY NYSPHSAA A | Section 9 B-1,32,6,1391
+NY NYSPHSAA A | Section 9 Freelance,32,6,1392
+NY NYSPHSAA AA | Section 1 A - League B,32,7,1393
+NY NYSPHSAA AA | Section 1 AA - League A,32,7,1394
+NY NYSPHSAA AA | Section 1 AA - League B,32,7,1395
+NY NYSPHSAA AA | Section 2 AA,32,7,1396
+NY NYSPHSAA AA | Section 3 A - American,32,7,1397
+NY NYSPHSAA AA | Section 3 AA 1,32,7,1398
+NY NYSPHSAA AA | Section 3 AA 2,32,7,1399
+NY NYSPHSAA AA | Section 4 AA,32,7,1400
+NY NYSPHSAA AA | Section 5 A,32,7,1401
+NY NYSPHSAA AA | Section 5 AA,32,7,1402
+NY NYSPHSAA AA | Section 6 AA,32,7,1403
+NY NYSPHSAA AA | Section 9 AA,32,7,1404
+NY NYSPHSAA B | Independent,32,8,1405
+NY NYSPHSAA B | Section 1 B - League A,32,8,1406
+NY NYSPHSAA B | Section 1 B - League B,32,8,1407
+NY NYSPHSAA B | Section 1 B/C/D,32,8,1408
+NY NYSPHSAA B | Section 10,32,8,1409
+NY NYSPHSAA B | Section 2 B,32,8,1410
+NY NYSPHSAA B | Section 3 A - American,32,8,1411
+NY NYSPHSAA B | Section 3 A - National,32,8,1412
+NY NYSPHSAA B | Section 3 B - 1,32,8,1413
+NY NYSPHSAA B | Section 3 B - 2,32,8,1414
+NY NYSPHSAA B | Section 3 B - 3,32,8,1415
+NY NYSPHSAA B | Section 3 C - 3,32,8,1416
+NY NYSPHSAA B | Section 4 B,32,8,1417
+NY NYSPHSAA B | Section 4 C-1,32,8,1418
+NY NYSPHSAA B | Section 5 A,32,8,1419
+NY NYSPHSAA B | Section 5 B,32,8,1420
+NY NYSPHSAA B | Section 5 Wayne-Finger Lakes - East,32,8,1421
+NY NYSPHSAA B | Section 6 A - 2,32,8,1422
+NY NYSPHSAA B | Section 6 B - 1,32,8,1423
+NY NYSPHSAA B | Section 6 B - 2,32,8,1424
+NY NYSPHSAA B | Section 6 C - North,32,8,1425
+NY NYSPHSAA B | Section 7,32,8,1426
+NY NYSPHSAA B | Section 9 B-1,32,8,1427
+NY NYSPHSAA B | Section 9 C,32,8,1428
+NY NYSPHSAA C | Independent,32,9,1429
+NY NYSPHSAA C | Section 1 B/C/D,32,9,1430
+NY NYSPHSAA C | Section 10,32,9,1431
+NY NYSPHSAA C | Section 2 C - East,32,9,1432
+NY NYSPHSAA C | Section 2 C - West,32,9,1433
+NY NYSPHSAA C | Section 2 D,32,9,1434
+NY NYSPHSAA C | Section 3 C - 1,32,9,1435
+NY NYSPHSAA C | Section 3 C - 2,32,9,1436
+NY NYSPHSAA C | Section 3 C - 3,32,9,1437
+NY NYSPHSAA C | Section 3 D - East,32,9,1438
+NY NYSPHSAA C | Section 3 D - North-West,32,9,1439
+NY NYSPHSAA C | Section 4 C-2,32,9,1440
+NY NYSPHSAA C | Section 4 D-2,32,9,1441
+NY NYSPHSAA C | Section 5 C,32,9,1442
+NY NYSPHSAA C | Section 5 Wayne-Finger Lakes - East,32,9,1443
+NY NYSPHSAA C | Section 6 C - North,32,9,1444
+NY NYSPHSAA C | Section 6 C - South,32,9,1445
+NY NYSPHSAA C | Section 7,32,9,1446
+NY NYSPHSAA C | Section 9 C,32,9,1447
+NY NYSPHSAA C | Section 9 D,32,9,1448
+NY NYSPHSAA D | Section 1 B/C/D,32,10,1449
+NY NYSPHSAA D | Section 2 D,32,10,1450
+NY NYSPHSAA D | Section 3 D - East,32,10,1451
+NY NYSPHSAA D | Section 3 D - North-West,32,10,1452
+NY NYSPHSAA D | Section 4 D-1,32,10,1453
+NY NYSPHSAA D | Section 4 D-2,32,10,1454
+NY NYSPHSAA D | Section 5 D,32,10,1455
+NY NYSPHSAA D | Section 5 Wayne-Finger Lakes - West,32,10,1456
+NY NYSPHSAA D | Section 6 C - South,32,10,1457
+NY NYSPHSAA D | Section 6 D,32,10,1458
+NY NYSPHSAA D | Section 7,32,10,1459
+NY NYSPHSAA D | Section 9 D,32,10,1460
+NY NYSPHSAA I | Independent,32,11,1461
+NY NYSPHSAA I | Section 11 Division I,32,11,1462
+NY NYSPHSAA I | Section 11 Division II,32,11,1463
+NY NYSPHSAA I | Section 8 Conference I,32,11,1464
+NY NYSPHSAA II | Section 11 Division I,32,12,1465
+NY NYSPHSAA II | Section 11 Division II,32,12,1466
+NY NYSPHSAA II | Section 8 Conference II,32,12,1467
+NY NYSPHSAA III | Section 11 Division II,32,13,1468
+NY NYSPHSAA III | Section 11 Division III,32,13,1469
+NY NYSPHSAA III | Section 8 Conference III,32,13,1470
+NY NYSPHSAA IV | Independent,32,14,1471
+NY NYSPHSAA IV | Section 11 Division III,32,14,1472
+NY NYSPHSAA IV | Section 11 Division IV,32,14,1473
+NY NYSPHSAA IV | Section 8 Conference IV,32,14,1474
+NY NYSPHSAA Independent | Independent,32,15,1475
+NY NYSPHSAA Independent | Section 1 Hudson Valley,32,15,1476
+NY NYSPHSAA Independent | Section 5 Wayne-Finger Lakes - East,32,15,1477
+NY NYSPHSAA Independent | Section 5 Wayne-Finger Lakes - West,32,15,1478
+NY NYSPHSAA Independent | Section 9 Freelance,32,15,1479
+NY PSAL PSAL 1A | PSAL 1A,32,16,1480
+NY PSAL PSAL 1A | PSAL 2A,32,16,1481
+NY PSAL PSAL 2A | PSAL 2A,32,17,1482
+NY PSAL PSAL 2A | PSAL 3A,32,17,1483
+NY PSAL PSAL 3A | PSAL 3A,32,18,1484
+NY PSAL PSAL 4A | PSAL 4A,32,19,1485

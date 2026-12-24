@@ -1,0 +1,54 @@
+uid	name	tla	div_0_name	div_1_name	tier	divisions	active	real_life_tier_name	real_life_name	prestige	completion
+2	Atlantic Coast Conference	ACC	A	C	1	2	0	FBS	Atlantic Coast Conference	3	champ
+3	American Athletic Conference	AAC	American	Not Used	1	1	1	FBS	American Athletic Conference	2	champ
+4	Big 12 Conference	B12	C12	Not Used	1	1	1	FBS	Big 12 Conference	3	champ
+5	Big Ten Conference	B1G	West	East	1	2	0	FBS	Big Ten Conference	3	champ
+6	Conference USA	CUSA	East	West	1	1	1	FBS	Conference USA	2	champ
+7	FBS Independents	IND	Independents	Not Used	1	1	1	FBS	FBS Independents	0	no_completion
+8	Mid-American Conference	MAC	East	West	1	2	0	FBS	Mid-American Conference	2	champ
+9	Mountain West Conference	MWC	East	West	1	2	0	FBS	Mountain West Conference	2	champ
+10	Pac-12 Conference	P12	Pacific	Not Used	1	1	1	FBS	Pac-12 Conference	2	champ
+11	Southeastern Conference	SEC	East	West	1	2	0	FBS	Southeastern Conference	3	champ
+12	Sun Belt Conference	SBC	East	West	1	2	1	FBS	Sun Belt Conference	2	champ
+20	ASUN Conference	ASUN	Sol	Not Used	2	1	0	FCS	ASUN Conference	1	end_season
+21	Big Sky Conference	BSKY	Sky	Not Used	2	1	1	FCS	Big Sky Conference	1	end_season
+22	Big South Conference	BSOU	Southern	Not Used	2	1	0	FCS	Big South Conference	1	end_season
+23	Colonial Athletic Association	CAA	Pilgrim	Not Used	2	1	0	FCS	Colonial Athletic Association	1	end_season
+24	Ivy League	IVY	Academic	Not Used	2	1	1	FCS	Ivy League	1	end_season
+25	Mid-Eastern Athletic Conference	MEAC	Eastern	Not Used	2	1	1	FCS	Mid-Eastern Athletic Conference	1	end_season
+26	Missouri Valley Football Conference	MVFC	Missouri	Not Used	2	1	1	FCS	Missouri Valley Football Conference	1	end_season
+27	Northeast Conference	NEC	Northeast	Not Used	2	1	1	FCS	Northeast Conference	1	end_season
+28	Ohio Valley Conference	OVC	Ohio	Not Used	2	1	0	FCS	Ohio Valley Conference	1	end_season
+29	Patriot League	PAT	Revolution	Not Used	2	1	1	FCS	Patriot League	1	end_season
+30	Pioneer Football League	PFL	Homestead	Not Used	2	1	1	FCS	Pioneer Football League	1	end_season
+31	Southern Conference	SCON	South	Not Used	2	1	1	FCS	Southern Conference	1	end_season
+32	Southland Conference	SLND	South-Southwest	Not Used	2	1	1	FCS	Southland Conference	1	end_season
+33	Southwestern Athletic Conference	SWAC	East	West	2	2	1	FCS	Southwestern Athletic Conference	1	champ
+34	Western Athletic Conference	WAC	Western	Not Used	2	1	0	FCS	Western Athletic Conference	1	end_season
+13	Mountain West Conference	MWC	Mountain	Not Used	1	1	1	FBS	Mountain West Conference	2	champ
+14	Atlantic Coast Conference	ACC	Atlantic	Not Used	1	1	1	FBS	Atlantic Coast Conference	3	champ
+15	Mid-American Conference	MAC	Midwest	Not Used	1	1	1	FBS	Mid-American Conference	2	champ
+16	Big Ten Conference	B1G	Large X	Not Used	1	1	1	FBS	Big Ten Conference	3	champ
+17	Southeastern Conference	SEC	East South	Not Used	1	1	1	FBS	Southeastern Conference	3	champ
+//18	Pac-12 Conference	P12	Pacific	Not Used	1	1	1	FBS	Pac-12 Conference	0	no_completion
+35	Coastal Athletic Association	CAA	Littoral	Not Used	2	1	1	FCS	Coastal Athletic Association	1	end_season
+36	Big South-OVC Football Association	BSOV	Big Valley	Not Used	2	1	1	FCS	Big South-OVC Football Association	1	end_season
+37	United Athletic Conference	UAC	Unified	Not Used	2	1	1	FCS	United Athletic Conference	1	end_season
+38	FCS Independents	IND	Independents	Not Used	2	1	1	FCS	FCS Independents	0	no_completion
+40	Central Intercollegiate Athletic Association	CIAA	D2	Not Used	3	1	1	D2	Central Intercollegiate Athletic Association	1	champ
+41	Mountain East Conference	MEC	D2	Not Used	3	1	1	D2	Mountain East Conference	1	end_season
+42	Northeast-10 Conference	NE10	D2	Not Used	3	1	1	D2	Northeast-10 Conference	1	end_season
+43	Pennsylvania State Athletic Conference	PSAC	D2	Not Used	3	1	1	D2	Pennsylvania State Athletic Conference	1	champ
+44	Conference Carolinas	CAR	D2	Not Used	3	1	1	D2	Conference Carolinas	1	champ
+45	South Atlantic Conference	SAC	D2	Not Used	3	1	1	D2	South Atlantic Conference	1	end_season
+46	Southern Intercollegiate Athletic Conference	SIAC	D2	Not Used	3	1	1	D2	Southern Intercollegiate Athletic Conference	1	champ
+47	Gulf South Conference	GSC	D2	Not Used	3	1	1	D2	Gulf South Conference	1	end_season
+48	Great Lakes Intercollegiate Athletic Conference	GLIAC	D2	Not Used	3	1	1	D2	Great Lakes Intercollegiate Athletic Conference	1	end_season
+49	Great Lakes Valley Conference	GLVC	D2	Not Used	3	1	1	D2	Great Lakes Valley Conference	1	end_season
+50	Great Midwest Athletic Conference	GMAC	D2	Not Used	3	1	1	D2	Great Midwest Athletic Conference	1	end_season
+51	Northern Sun Intercollegiate Conference	NSIC	D2	Not Used	3	1	1	D2	Northern Sun Intercollegiate Conference	1	end_season
+52	Great American Conference	GAC	D2	Not Used	3	1	1	D2	Great American Conference	1	end_season
+53	Lone Star Conference	LSC	D2	Not Used	3	1	1	D2	Lone Star Conference	1	end_season
+54	Mid-America Intercollegiate Athletics Association	MIAA	D2	Not Used	3	1	1	D2	Mid-America Intercollegiate Athletics Association	1	end_season
+55	Rocky Mountain Athletic Conference	RMAC	D2	Not Used	3	1	1	D2	Rocky Mountain Athletic Conference	1	end_season
+56	D2 Independents	IND	D2	Not Used	3	1	1	D2	D2 Independents	1	end_season

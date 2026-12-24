@@ -1,0 +1,466 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+2006,10,1,297,Camden County,Kingsland,Wildcats,7A,GHSA Region 1 (7A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+2007,10,1,297,Colquitt County,Norman Park,Packers,7A,GHSA Region 1 (7A),Gold,Black,#FFD700,#000000,TRUE
+2008,10,1,297,Lowndes,Valdosta,Vikings,7A,GHSA Region 1 (7A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+2009,10,1,297,Richmond Hill,Richmond Hill,Wildcats,7A,GHSA Region 1 (7A),Gold,Black,#FFD700,#000000,TRUE
+2010,10,1,297,Valdosta,Valdosta,Wildcats,7A,GHSA Region 1 (7A),Gold,Black,#FFD700,#000000,TRUE
+2011,10,1,298,Carrollton,Carrollton,Trojans,7A,GHSA Region 2 (7A),Old Gold,Black,#CFB53B,#000000,TRUE
+2012,10,1,298,Douglas County,Douglasville,Tigers,7A,GHSA Region 2 (7A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2013,10,1,298,East Coweta,Sharpsburg,Indians,7A,GHSA Region 2 (7A),Purple,Gold,#582C83,#FFD700,TRUE
+2014,10,1,298,Northgate,Newnan,Vikings,7A,GHSA Region 2 (7A),Crimson,White,#9E1B32,#FFFFFF,TRUE
+2015,10,1,298,Westlake,Atlanta,Lions,7A,GHSA Region 2 (7A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+2016,10,1,299,Campbell,Smyrna,Spartans,7A,GHSA Region 3 (7A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+2017,10,1,299,Harrison,Kennesaw,Hoyas,7A,GHSA Region 3 (7A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+2018,10,1,299,Hillgrove,Powder Springs,Hawks,7A,GHSA Region 3 (7A),Crimson,Silver,#9E1B32,#C0C0C0,TRUE
+2019,10,1,299,Kennesaw Mountain,Kennesaw,Mustangs,7A,GHSA Region 3 (7A),Green,Silver,#00843D,#C0C0C0,TRUE
+2020,10,1,299,McEachern,Powder Springs,Indians,7A,GHSA Region 3 (7A),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+2021,10,1,299,North Atlanta,Atlanta,Warriors,7A,GHSA Region 3 (7A),Silver,Black,#C0C0C0,#000000,TRUE
+2022,10,1,299,Pebblebrook,Mableton,Falcons,7A,GHSA Region 3 (7A),Navy Blue,Burgundy,#002D62,#800020,TRUE
+2023,10,1,300,Archer,Lawrenceville,Tigers,7A,GHSA Region 4 (7A),Red,Silver,#C8102E,#C0C0C0,TRUE
+2024,10,1,300,Grayson,Loganville,Rams,7A,GHSA Region 4 (7A),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+2025,10,1,300,Newton,Covington,Rams,7A,GHSA Region 4 (7A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2026,10,1,300,Rockdale County,conyers,Bulldogs,7A,GHSA Region 4 (7A),Red,Black,#C8102E,#000000,TRUE
+2027,10,1,300,South Gwinnett,Snellville,Comets,7A,GHSA Region 4 (7A),Blue,Gray,#003DA5,#808080,TRUE
+2028,10,1,301,Cherokee,Canton,Warriors,7A,GHSA Region 5 (7A),Red,White,#C8102E,#FFFFFF,TRUE
+2029,10,1,301,Etowah,Woodstock,Eagles,7A,GHSA Region 5 (7A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2030,10,1,301,Marietta,Marietta,Blue Devils,7A,GHSA Region 5 (7A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2031,10,1,301,North Cobb,Kennesaw,Warriors,7A,GHSA Region 5 (7A),Orange,White,#F56600,#FFFFFF,TRUE
+2032,10,1,301,North Paulding,Dallas,Wolfpack,7A,GHSA Region 5 (7A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2033,10,1,301,Paulding County,Dallas,Patriots,7A,GHSA Region 5 (7A),Red,White,#C8102E,#FFFFFF,TRUE
+2034,10,1,301,Walton,Marietta,Raiders,7A,GHSA Region 5 (7A),Red,White,#C8102E,#FFFFFF,TRUE
+2035,10,1,301,Wheeler,Marietta,Wildcats,7A,GHSA Region 5 (7A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2036,10,1,302,Denmark,Alpharetta,Danes,7A,GHSA Region 6 (7A),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+2037,10,1,302,Forsyth Central,Cumming,Bulldogs,7A,GHSA Region 6 (7A),Red,Black,#C8102E,#000000,TRUE
+2038,10,1,302,Lambert,Suwanee,Longhorns,7A,GHSA Region 6 (7A),Crimson,Black,#9E1B32,#000000,TRUE
+2039,10,1,302,North Forsyth,Cumming,Raiders,7A,GHSA Region 6 (7A),Purple,Black,#582C83,#000000,TRUE
+2040,10,1,302,South Forsyth,Cumming,War Eagles,7A,GHSA Region 6 (7A),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+2041,10,1,302,West Forsyth,Cumming,Wolverines,7A,GHSA Region 6 (7A),Navy Blue,Notre Dame Gold,#002D62,#C99700,TRUE
+2042,10,1,303,Berkmar,Lilburn,Patriots,7A,GHSA Region 7 (7A),Red,White,#C8102E,#FFFFFF,TRUE
+2043,10,1,303,Brookwood,Snellville,Broncos,7A,GHSA Region 7 (7A),Maroon,Gold,#800000,#FFD700,TRUE
+2044,10,1,303,Duluth,Duluth,Wildcats,7A,GHSA Region 7 (7A),Purple,White,#582C83,#FFFFFF,TRUE
+2045,10,1,303,Norcross,Norcross,Blue Devils,7A,GHSA Region 7 (7A),Blue,White,#003DA5,#FFFFFF,TRUE
+2046,10,1,303,North Gwinnett,Suwanee,Bulldogs,7A,GHSA Region 7 (7A),Red,Black,#C8102E,#000000,TRUE
+2047,10,1,303,Parkview,Lilburn,Panthers,7A,GHSA Region 7 (7A),Orange,White,#F56600,#FFFFFF,TRUE
+2048,10,1,303,Peachtree Ridge,Suwanee,Lions,7A,GHSA Region 7 (7A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2049,10,1,304,Buford,Buford,Wolves,7A,GHSA Region 8 (7A),Green,Gold,#00843D,#FFD700,TRUE
+2050,10,1,304,Central Gwinnett,Lawrenceville,Black Knights,7A,GHSA Region 8 (7A),Gold,Black,#FFD700,#000000,TRUE
+2051,10,1,304,Collins Hill,Suwanee,Eagles,7A,GHSA Region 8 (7A),Green,Silver,#00843D,#C0C0C0,TRUE
+2052,10,1,304,Dacula,Dacula,Falcons,7A,GHSA Region 8 (7A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2053,10,1,304,Discovery,Lawrenceville,Titans,7A,GHSA Region 8 (7A),Navy Blue,Gray,#002D62,#808080,TRUE
+2054,10,1,304,Mill Creek,Hoschton,Hawks,7A,GHSA Region 8 (7A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+2055,10,1,304,Seckinger,Buford,Jaguars,7A,GHSA Region 8 (7A),Blue,Black,#003DA5,#000000,TRUE
+2056,10,2,305,Bradwell Institute,Hinesville,Tigers,6A,GHSA Region 1 (6A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2057,10,2,305,Brunswick,Brunswick,Pirates,6A,GHSA Region 1 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+2058,10,2,305,Effingham County,Springfield,Rebels,6A,GHSA Region 1 (6A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2059,10,2,305,Glynn Academy,Brunswick,Terrors,6A,GHSA Region 1 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2060,10,2,305,Greenbrier,Evans,Wolf Pack,6A,GHSA Region 1 (6A),Green,Gold,#00843D,#FFD700,TRUE
+2061,10,2,305,Grovetown,Grovetown,Warriors,6A,GHSA Region 1 (6A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2062,10,2,305,"Lakeside, Evans",Evans,Panthers,6A,GHSA Region 1 (6A),Maroon,Silver,#800000,#C0C0C0,TRUE
+2063,10,2,305,South Effingham,Guyton,Mustangs,6A,GHSA Region 1 (6A),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+2064,10,2,306,Coffee,Douglas,Trojans,6A,GHSA Region 2 (6A),Maroon,White,#800000,#FFFFFF,TRUE
+2065,10,2,306,Houston County,Warner Robins,Bears,6A,GHSA Region 2 (6A),Black,Silver,#000000,#C0C0C0,TRUE
+2066,10,2,306,Lee County,Leesburg,Trojans,6A,GHSA Region 2 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2067,10,2,306,"Northside, Warner Robins",Warner Robins,Eagles,6A,GHSA Region 2 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+2068,10,2,306,Thomas County Central,Thomasville,Yellow Jackets,6A,GHSA Region 2 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+2069,10,2,306,Tift County,Tifton,Blue Devils,6A,GHSA Region 2 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+2070,10,2,306,Veterans,Kathleen,Warhawks,6A,GHSA Region 2 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2071,10,2,307,Creekside,Fairburn,Seminoles,6A,GHSA Region 3 (6A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+2072,10,2,307,Langston Hughes,Fairburn,Panthers,6A,GHSA Region 3 (6A),Green,Gold,#00843D,#FFD700,TRUE
+2073,10,2,307,Lovejoy,Hampton,Wildcats,6A,GHSA Region 3 (6A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+2074,10,2,307,McIntosh,Peachtree City,Chiefs,6A,GHSA Region 3 (6A),Kelly Green,Black,#00843D,#000000,TRUE
+2075,10,2,307,Morrow,Ellenwood,Mustangs,6A,GHSA Region 3 (6A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+2076,10,2,307,Newnan,Newnan,Cougars,6A,GHSA Region 3 (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2077,10,2,307,"Northside, Columbus",Columbus,Patriots,6A,GHSA Region 3 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2078,10,2,307,Tri-Cities,East Point,Bulldogs,6A,GHSA Region 3 (6A),Red,Black,#C8102E,#000000,TRUE
+2079,10,2,307,Woodward Academy,College Park,War Eagles,6A,GHSA Region 3 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2080,10,2,308,Alcovy,Covington,Tigers,6A,GHSA Region 4 (6A),Safety Gold,Black,#FFD100,#000000,TRUE
+2081,10,2,308,Chamblee,Chamblee,Bulldogs,6A,GHSA Region 4 (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+2082,10,2,308,Decatur,Decatur,Bulldogs,6A,GHSA Region 4 (6A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2083,10,2,308,Dunwoody,Dunwoody,Wildcats,6A,GHSA Region 4 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2084,10,2,308,"Heritage, Conyers",Conyers,Patriots,6A,GHSA Region 4 (6A),Blue,White,#003DA5,#FFFFFF,TRUE
+2085,10,2,308,"Lakeside, DeKalb",Atlanta,Vikings,6A,GHSA Region 4 (6A),Purple,Gold,#582C83,#FFD700,TRUE
+2086,10,2,308,Meadowcreek,Norcross,Mustangs,6A,GHSA Region 4 (6A),Carolina Blue,White,#7BAFD4,#FFFFFF,TRUE
+2087,10,2,308,Midtown,Atlanta,Knights,6A,GHSA Region 4 (6A),Cardinal,Gray,#9D2235,#808080,TRUE
+2088,10,2,308,Shiloh,Snellville,Generals,6A,GHSA Region 4 (6A),Black,Silver,#000000,#C0C0C0,TRUE
+2089,10,2,309,Alexander,Douglasville,Cougars,6A,GHSA Region 5 (6A),Red,Black,#C8102E,#000000,TRUE
+2090,10,2,309,Chapel Hill,Douglasville,Panthers,6A,GHSA Region 5 (6A),Purple,Black,#582C83,#000000,TRUE
+2091,10,2,309,East Paulding,Dallas,Raiders,6A,GHSA Region 5 (6A),Black,Silver,#000000,#C0C0C0,TRUE
+2092,10,2,309,Hiram,Hiram,Hornets,6A,GHSA Region 5 (6A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+2093,10,2,309,New Manchester,Douglasville,Jaguars,6A,GHSA Region 5 (6A),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+2094,10,2,309,Osborne,Marietta,Cardinals,6A,GHSA Region 5 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2095,10,2,309,South Cobb,Austell,Eagles,6A,GHSA Region 5 (6A),Navy Blue,Orange,#002D62,#F56600,TRUE
+2096,10,2,309,South Paulding,Douglasville,Spartans,6A,GHSA Region 5 (6A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+2097,10,2,310,Creekview,Canton,Grizzlies,6A,GHSA Region 6 (6A),Blue,Green,#003DA5,#00843D,TRUE
+2098,10,2,310,Kell,Marietta,Longhorns,6A,GHSA Region 6 (6A),Copper,White,#B87333,#FFFFFF,TRUE
+2099,10,2,310,Lassiter,Marietta,Trojans,6A,GHSA Region 6 (6A),Maroon,Gold,#800000,#FFD700,TRUE
+2100,10,2,310,Pope,Marietta,Greyhounds,6A,GHSA Region 6 (6A),Carolina Blue,Navy Blue,#7BAFD4,#002D62,TRUE
+2101,10,2,310,River Ridge,Woodstock,Knights,6A,GHSA Region 6 (6A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2102,10,2,310,Rome,Rome,Wolves,6A,GHSA Region 6 (6A),Red,Vegas Gold,#C8102E,#C5B358,TRUE
+2103,10,2,310,Sequoyah,Canton,Chiefs,6A,GHSA Region 6 (6A),Gold,Black,#FFD700,#000000,TRUE
+2104,10,2,310,Woodstock,Woodstock,Wolverines,6A,GHSA Region 6 (6A),Navy Blue,Cardinal,#002D62,#9D2235,TRUE
+2105,10,2,311,Alpharetta,Alpharetta,Raiders,6A,GHSA Region 7 (6A),Cardinal,Black,#9D2235,#000000,TRUE
+2106,10,2,311,Gainesville,Gainesville,Red Elephants,6A,GHSA Region 7 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2107,10,2,311,Johns Creek,Johns Creek,Gladiators,6A,GHSA Region 7 (6A),Crimson,Vegas Gold,#9E1B32,#C5B358,TRUE
+2108,10,2,311,Lanier,Sugar Hill,Longhorns,6A,GHSA Region 7 (6A),Orange,White,#F56600,#FFFFFF,TRUE
+2109,10,2,311,Milton,Milton,Eagles,6A,GHSA Region 7 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2110,10,2,311,Riverwood,Sandy Springs,Raiders,6A,GHSA Region 7 (6A),Blue,Red,#003DA5,#C8102E,TRUE
+2111,10,2,311,Roswell,Roswell,Hornets,6A,GHSA Region 7 (6A),Green,White,#00843D,#FFFFFF,TRUE
+2112,10,2,312,Apalachee,Winder,Wildcats,6A,GHSA Region 8 (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2113,10,2,312,Cedar Shoals,Athens,Jaguars,6A,GHSA Region 8 (6A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+2114,10,2,312,Clarke Central,Athens,Gladiators,6A,GHSA Region 8 (6A),Red,Gold,#C8102E,#FFD700,TRUE
+2115,10,2,312,Habersham Central,Mt. Airy,Raiders,6A,GHSA Region 8 (6A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+2116,10,2,312,Jackson County,Hoschton,Panthers,6A,GHSA Region 8 (6A),Red,Black,#C8102E,#000000,TRUE
+2117,10,2,312,Loganville,Loganville,Red Devils,6A,GHSA Region 8 (6A),Red,White,#C8102E,#FFFFFF,TRUE
+2118,10,2,312,Mountain View,Lawrenceville,Bears,6A,GHSA Region 8 (6A),Metallic Vegas Gold,Black,#C5B358,#000000,TRUE
+2119,10,2,312,Walnut Grove,Loganville,Warriors,6A,GHSA Region 8 (6A),Green,Black,#00843D,#000000,TRUE
+2120,10,3,313,Benedictine,Savannah,Cadets,5A,GHSA Region 1 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+2121,10,3,313,Evans,Evans,Knights,5A,GHSA Region 1 (5A),Gold,Black,#FFD700,#000000,TRUE
+2122,10,3,313,Groves,Savannah,Rebels,5A,GHSA Region 1 (5A),Athletic Gold,Black,#FFB81C,#000000,TRUE
+2123,10,3,313,Jenkins,Savannah,Warriors,5A,GHSA Region 1 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+2124,10,3,313,Richmond Academy,Augusta,Musketeers,5A,GHSA Region 1 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2125,10,3,313,Statesboro,Statesboro,Blue Devils,5A,GHSA Region 1 (5A),Blue,White,#003DA5,#FFFFFF,TRUE
+2126,10,3,313,Ware County,Waycross,Gators,5A,GHSA Region 1 (5A),Green,Gold,#00843D,#FFD700,TRUE
+2127,10,3,313,Wayne County,Jesup,Yellow Jackets,5A,GHSA Region 1 (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2128,10,3,314,Eagles Landing,McDonough,Golden Eagles,5A,GHSA Region 2 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+2129,10,3,314,Jones County,Gray,Greyhounds,5A,GHSA Region 2 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2130,10,3,314,Locust Grove,Locust Grove,Wildcats,5A,GHSA Region 2 (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2131,10,3,314,Ola,McDonough,Mustangs,5A,GHSA Region 2 (5A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+2132,10,3,314,Perry,Perry,Panthers,5A,GHSA Region 2 (5A),Maroon,White,#800000,#FFFFFF,TRUE
+2133,10,3,314,Union Grove,McDonough,Wolverines,5A,GHSA Region 2 (5A),Maroon,Gray,#800000,#808080,TRUE
+2134,10,3,314,Warner Robins,Warner Robins,Demons,5A,GHSA Region 2 (5A),Cardinal,White,#9D2235,#FFFFFF,TRUE
+2135,10,3,315,"Central, Carroll",Carrollton,Lions,5A,GHSA Region 3 (5A),Maroon,Gray,#800000,#808080,TRUE
+2136,10,3,315,Griffin,Griffin,Bears,5A,GHSA Region 3 (5A),Forest Green,Gold,#006341,#FFD700,TRUE
+2137,10,3,315,Harris County,Hamilton,Tigers,5A,GHSA Region 3 (5A),Gold,Black,#FFD700,#000000,TRUE
+2138,10,3,315,LaGrange,LaGrange,Grangers,5A,GHSA Region 3 (5A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2139,10,3,315,Lithia Springs,Lithia Springs,Lions,5A,GHSA Region 3 (5A),Green,Gold,#00843D,#FFD700,TRUE
+2140,10,3,315,Starrs Mill,Fayetteville,Panthers,5A,GHSA Region 3 (5A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+2141,10,3,315,Whitewater,Fayetteville,Wildcats,5A,GHSA Region 3 (5A),Cardinal,Silver,#9D2235,#C0C0C0,TRUE
+2142,10,3,316,Arabia Mountain,Stonecrest,Rams,5A,GHSA Region 4 (5A),Winter Green,White,#008D7D,#FFFFFF,TRUE
+2143,10,3,316,Drew,Riverdale,Titans,5A,GHSA Region 4 (5A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+2144,10,3,316,Dutchtown,Hampton,Bulldog,5A,GHSA Region 4 (5A),Red,Black,#C8102E,#000000,TRUE
+2145,10,3,316,Eastside,Covington,Eagles,5A,GHSA Region 4 (5A),Dark Green,Silver,#006341,#C0C0C0,TRUE
+2146,10,3,316,Forest Park,Forest Park,Panthers,5A,GHSA Region 4 (5A),Wine,Gold,#722F37,#FFD700,TRUE
+2147,10,3,316,Jonesboro,Jonesboro,Cardinals,5A,GHSA Region 4 (5A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+2148,10,3,316,M. L. King,Lithonia,Lions,5A,GHSA Region 4 (5A),Crimson,Silver,#9E1B32,#C0C0C0,TRUE
+2149,10,3,316,Mundys Mill,Jonesboro,Tigers,5A,GHSA Region 4 (5A),Navy Blue,Orange,#002D62,#F56600,TRUE
+2150,10,3,316,Stockbridge,Stockbridge,Tigers,5A,GHSA Region 4 (5A),Green,Orange,#00843D,#F56600,TRUE
+2151,10,3,317,Banneker,Atlanta,Trojans,5A,GHSA Region 5 (5A),Red,Silver,#C8102E,#C0C0C0,TRUE
+2152,10,3,317,Cross Keys,Brookhaven,Phoenix,5A,GHSA Region 5 (5A),Green,Gold,#00843D,#FFD700,TRUE
+2153,10,3,317,Druid Hills,Atlanta,Red Devils,5A,GHSA Region 5 (5A),Red,Black,#C8102E,#000000,TRUE
+2154,10,3,317,"Jackson, Atlanta",Atlanta,Jaguars,5A,GHSA Region 5 (5A),Gold,Cardinal,#FFD700,#9D2235,TRUE
+2155,10,3,317,Lithonia,Lithonia,Bulldogs,5A,GHSA Region 5 (5A),Gold,Black,#FFD700,#000000,TRUE
+2156,10,3,317,Mays,Atlanta,Raiders,5A,GHSA Region 5 (5A),Carolina Blue,Corn Gold,#7BAFD4,#FFD700,TRUE
+2157,10,3,317,Southwest DeKalb,Decatur,Panthers,5A,GHSA Region 5 (5A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2158,10,3,317,Tucker,Tucker,Tigers,5A,GHSA Region 5 (5A),Maroon,Gold,#800000,#FFD700,TRUE
+2159,10,3,318,Blessed Trinity,Roswell,Titans,5A,GHSA Region 6 (5A),Hunter Green,Vegas Gold,#154734,#C5B358,TRUE
+2160,10,3,318,Cambridge,Milton,Bears,5A,GHSA Region 6 (5A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+2161,10,3,318,Centennial,Roswell,Knights,5A,GHSA Region 6 (5A),Royal Blue,Black,#0033A0,#000000,TRUE
+2162,10,3,318,Chattahoochee,Johns Creek,Cougars,5A,GHSA Region 6 (5A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2163,10,3,318,Marist,Atlanta,War Eagles,5A,GHSA Region 6 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+2164,10,3,318,Northview,Johns Creek,Titans,5A,GHSA Region 6 (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2165,10,3,318,Sprayberry,Marietta,Yellow Jackets,5A,GHSA Region 6 (5A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2166,10,3,318,St. Pius X,Atlanta,Golden Lions,5A,GHSA Region 6 (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+2167,10,3,319,Allatoona,Acworth,Buccaneers,5A,GHSA Region 7 (5A),Red,Black,#C8102E,#000000,TRUE
+2168,10,3,319,Cartersville,Cartersville,Purple Hurricanes,5A,GHSA Region 7 (5A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+2169,10,3,319,Cass,White,Colonels,5A,GHSA Region 7 (5A),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+2170,10,3,319,Cedartown,Cedartown,Bulldogs,5A,GHSA Region 7 (5A),Red,Black,#C8102E,#000000,TRUE
+2171,10,3,319,Dalton,Dalton,Catamounts,5A,GHSA Region 7 (5A),Red,White,#C8102E,#FFFFFF,TRUE
+2172,10,3,319,Villa Rica,Villa Rica,Wildcats,5A,GHSA Region 7 (5A),Purple,Gold,#582C83,#FFD700,TRUE
+2173,10,3,319,"Woodland, Cartersville",Cartersville,Wildcats,5A,GHSA Region 7 (5A),Cardinal,Navy Blue,#9D2235,#002D62,TRUE
+2174,10,3,320,East Forsyth,Gainesville,Broncos,5A,GHSA Region 8 (5A),Navy Blue,Orange,#002D62,#F56600,TRUE
+2175,10,3,320,Flowery Branch,Flowery Branch,Falcons,5A,GHSA Region 8 (5A),Red,Black,#C8102E,#000000,TRUE
+2176,10,3,320,Jefferson,Jefferson,Dragons,5A,GHSA Region 8 (5A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+2177,10,3,320,"Johnson, Gainesville",Gainesville,Knights,5A,GHSA Region 8 (5A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+2178,10,3,320,Madison County,Danielsville,Red Raiders,5A,GHSA Region 8 (5A),Red,Gray,#C8102E,#808080,TRUE
+2179,10,3,320,North Oconee,Bogart,Titans,5A,GHSA Region 8 (5A),Scarlet,Black,#CC0022,#000000,TRUE
+2180,10,3,320,Winder-Barrow,Winder,Bulldoggs,5A,GHSA Region 8 (5A),Red,Black,#C8102E,#000000,TRUE
+2181,10,4,321,Bainbridge,Bainbridge,Bearcats,4A,GHSA Region 1 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+2182,10,4,321,Cairo,Cairo,Syrupmakers,4A,GHSA Region 1 (4A),Red,Black,#C8102E,#000000,TRUE
+2183,10,4,321,Columbus,Columbus,Blue Devils,4A,GHSA Region 1 (4A),Royal Blue,Orange,#0033A0,#F56600,TRUE
+2184,10,4,321,Dougherty,Albany,Trojans,4A,GHSA Region 1 (4A),Maroon,White,#800000,#FFFFFF,TRUE
+2185,10,4,321,Hardaway,Columbus,Golden Hawks,4A,GHSA Region 1 (4A),Gold,Scarlet,#FFD700,#CC0022,TRUE
+2186,10,4,321,Monroe,Albany,Tornadoes,4A,GHSA Region 1 (4A),Green,Gold,#00843D,#FFD700,TRUE
+2187,10,4,321,Shaw,Columbus,Raiders,4A,GHSA Region 1 (4A),Black,Silver,#000000,#C0C0C0,TRUE
+2188,10,4,321,Spencer,Columbus,Greenwave,4A,GHSA Region 1 (4A),Green,Gold,#00843D,#FFD700,TRUE
+2189,10,4,321,Westover,Albany,Patriots,4A,GHSA Region 1 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2190,10,4,322,Baldwin,Milledgeville,Braves,4A,GHSA Region 2 (4A),Red,Black,#C8102E,#000000,TRUE
+2191,10,4,322,Howard,Macon,Huskies,4A,GHSA Region 2 (4A),Cardinal,Black,#9D2235,#000000,TRUE
+2192,10,4,322,Mary Persons,Forsyth,Bulldogs,4A,GHSA Region 2 (4A),Gold,Black,#FFD700,#000000,TRUE
+2193,10,4,322,Peach County,Fort Valley,Trojans,4A,GHSA Region 2 (4A),Gold,Black,#FFD700,#000000,TRUE
+2194,10,4,322,Spalding,Griffin,Jaguars,4A,GHSA Region 2 (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2195,10,4,322,Troup County,LaGrange,Tigers,4A,GHSA Region 2 (4A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2196,10,4,322,Upson-Lee,Thomaston,Knights,4A,GHSA Region 2 (4A),Purple,Black,#582C83,#000000,TRUE
+2197,10,4,322,"Westside, Macon",Macon,Seminoles,4A,GHSA Region 2 (4A),Garnet,Gold,#73000A,#FFD700,TRUE
+2198,10,4,323,Harlem,Harlem,Bulldogs,4A,GHSA Region 3 (4A),Red,Black,#C8102E,#000000,TRUE
+2199,10,4,323,Liberty County,Hinesville,Panthers,4A,GHSA Region 3 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2200,10,4,323,Long County,Ludowici,Blue Tide,4A,GHSA Region 3 (4A),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+2201,10,4,323,New Hampstead,Bloomingdale,Phoenix,4A,GHSA Region 3 (4A),Burgundy,Gold,#800020,#FFD700,TRUE
+2202,10,4,323,Southeast Bulloch,Brooklet,Yellow Jackets,4A,GHSA Region 3 (4A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2203,10,4,323,West Laurens,Dexter,Raiders,4A,GHSA Region 3 (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2204,10,4,323,Windsor Forest,Savannah,Knights,4A,GHSA Region 3 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2205,10,4,324,Fayette County,Fayetteville,Tigers,4A,GHSA Region 4 (4A),Gold,Black,#FFD700,#000000,TRUE
+2206,10,4,324,Hampton,Hampton,Hornets,4A,GHSA Region 4 (4A),Purple,Gold,#582C83,#FFD700,TRUE
+2207,10,4,324,Luella,Locust Grove,Lions,4A,GHSA Region 4 (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2208,10,4,324,McDonough,McDonough,Warhawks,4A,GHSA Region 4 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2209,10,4,324,"Mt. Zion, Jonesboro",Jonesboro,Bulldogs,4A,GHSA Region 4 (4A),Red,Black,#C8102E,#000000,TRUE
+2210,10,4,324,North Clayton,College Park,Eagles,4A,GHSA Region 4 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+2211,10,4,324,Riverdale,Riverdale,Raiders,4A,GHSA Region 4 (4A),Black,Silver,#000000,#C0C0C0,TRUE
+2212,10,4,324,Sandy Creek,Tyrone,Fighting Patriots,4A,GHSA Region 4 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2213,10,4,324,"Woodland, Stockbridge",Stockbridge,Wolfpack,4A,GHSA Region 4 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2214,10,4,325,Clarkston,Clarkston,Angoras,4A,GHSA Region 5 (4A),Green,Gold,#00843D,#FFD700,TRUE
+2215,10,4,325,"Douglass, Atlanta",Atlanta,Astros,4A,GHSA Region 5 (4A),Gold,Black,#FFD700,#000000,TRUE
+2216,10,4,325,Greater Atlanta Christian,Norcross,Spartans,4A,GHSA Region 5 (4A),Red,Gold,#C8102E,#FFD700,TRUE
+2217,10,4,325,North Springs,Sandy Springs,Spartans,4A,GHSA Region 5 (4A),Navy Blue,Orange,#002D62,#F56600,TRUE
+2218,10,4,325,Pace Academy,Atlanta,Knights,4A,GHSA Region 5 (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2219,10,4,325,Salem,Conyers,Seminoles,4A,GHSA Region 5 (4A),Garnet,Vegas Gold,#73000A,#C5B358,TRUE
+2220,10,4,325,Stephenson,Stone Mountain,Jaguars,4A,GHSA Region 5 (4A),Royal Blue,Black,#0033A0,#000000,TRUE
+2221,10,4,325,Stone Mountain,Stone Mountain,Pirates,4A,GHSA Region 5 (4A),Red,White,#C8102E,#FFFFFF,TRUE
+2222,10,4,325,Westminster,Atlanta,Wildcats,4A,GHSA Region 5 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2223,10,4,326,Chestatee,Gainesville,War Eagles,4A,GHSA Region 6 (4A),Maroon,Black,#800000,#000000,TRUE
+2224,10,4,326,Dawson County,Dawsonville,Tigers,4A,GHSA Region 6 (4A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+2225,10,4,326,Gilmer,Ellijay,Bobcats,4A,GHSA Region 6 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+2226,10,4,326,North Hall,Gainesville,Trojans,4A,GHSA Region 6 (4A),Forest Green,White,#006341,#FFFFFF,TRUE
+2227,10,4,326,Pickens,Jasper,Dragons,4A,GHSA Region 6 (4A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+2228,10,4,326,White County,Cleveland,Warriors,4A,GHSA Region 6 (4A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2229,10,4,327,Adairsville,Adairsville,Tigers,4A,GHSA Region 7 (4A),Green,White,#00843D,#FFFFFF,TRUE
+2230,10,4,327,Calhoun,Calhoun,Yellow Jackets,4A,GHSA Region 7 (4A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2231,10,4,327,"Heritage, Catoosa",Ringgold,Generals,4A,GHSA Region 7 (4A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2232,10,4,327,Northwest Whitfield,Tunnel Hill,Bruins,4A,GHSA Region 7 (4A),Blue,Orange,#003DA5,#F56600,TRUE
+2233,10,4,327,Ridgeland,Rossville,Panthers,4A,GHSA Region 7 (4A),Black,Silver,#000000,#C0C0C0,TRUE
+2234,10,4,327,Southeast Whitfield,Dalton,Raiders,4A,GHSA Region 7 (4A),Maroon,Silver,#800000,#C0C0C0,TRUE
+2235,10,4,328,Cherokee Bluff,Flowery Branch,Bears,4A,GHSA Region 8 (4A),Purple,Silver,#582C83,#C0C0C0,TRUE
+2236,10,4,328,East Hall,Gainesville,Vikings,4A,GHSA Region 8 (4A),Gold,Black,#FFD700,#000000,TRUE
+2237,10,4,328,East Jackson,Commerce,Eagles,4A,GHSA Region 8 (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2238,10,4,328,Monroe Area,Monroe,Purple Hurricanes,4A,GHSA Region 8 (4A),Purple,White,#582C83,#FFFFFF,TRUE
+2239,10,4,328,Oconee County,Watkinsville,Warriors,4A,GHSA Region 8 (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+2240,10,4,328,West Hall,Oakwood,Spartans,4A,GHSA Region 8 (4A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2241,10,5,329,"Carver, Columbus",Columbus,Tigers,3A,GHSA Region 1 (3A),Crimson,Columbia Blue,#9E1B32,#9BCBEB,TRUE
+2242,10,5,329,Crisp County,Cordele,Cougars,3A,GHSA Region 1 (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2243,10,5,329,Jordan,Columbus,Red Jackets,3A,GHSA Region 1 (3A),Carmine,Gray,#960018,#808080,TRUE
+2244,10,5,329,Kendrick,Columbus,Cherokees,3A,GHSA Region 1 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2245,10,5,329,Sumter County,Americus,Panthers,3A,GHSA Region 1 (3A),Royal Blue,Vegas Gold,#0033A0,#C5B358,TRUE
+2246,10,5,329,Worth County,Sylvester,Rams,3A,GHSA Region 1 (3A),Gold,Black,#FFD700,#000000,TRUE
+2247,10,5,330,Callaway,Hogansville,Cavaliers,3A,GHSA Region 2 (3A),Crimson,Black,#9E1B32,#000000,TRUE
+2248,10,5,330,"Central, Macon",Macon,Chargers,3A,GHSA Region 2 (3A),Orange,White,#F56600,#FFFFFF,TRUE
+2249,10,5,330,Jackson,Jackson,Red Devils,3A,GHSA Region 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2250,10,5,330,Lamar County,Barnesville,Trojans,3A,GHSA Region 2 (3A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2251,10,5,330,Northeast,Macon,Raiders,3A,GHSA Region 2 (3A),Red,Black,#C8102E,#000000,TRUE
+2252,10,5,330,Pike County,Zebulon,Pirates,3A,GHSA Region 2 (3A),Red,Gray,#C8102E,#808080,TRUE
+2253,10,5,330,Rutland,Macon,Hurricanes,3A,GHSA Region 2 (3A),Green,Orange,#00843D,#F56600,TRUE
+2254,10,5,330,Southwest,Macon,Patriots,3A,GHSA Region 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2255,10,5,331,Appling County,Baxley,Pirates,3A,GHSA Region 3 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2256,10,5,331,Beach,Savannah,Bulldogs,3A,GHSA Region 3 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2257,10,5,331,Brantley County,Nahunta,Herons,3A,GHSA Region 3 (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2258,10,5,331,Islands,Savannah,Sharks,3A,GHSA Region 3 (3A),Teal,Black,#008C95,#000000,TRUE
+2259,10,5,331,"Johnson, Savannah",Savannah,Atom Smashers,3A,GHSA Region 3 (3A),Blue,Orange,#003DA5,#F56600,TRUE
+2260,10,5,331,Pierce County,Blackshear,Bears,3A,GHSA Region 3 (3A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+2261,10,5,331,Tattnall County,Reidsville,Battle Creek Warriors,3A,GHSA Region 3 (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2262,10,5,331,Toombs County,Lyons,Bulldogs,3A,GHSA Region 3 (3A),Red,Navy Blue,#C8102E,#002D62,TRUE
+2263,10,5,332,Burke County,Waynesboro,Bears,3A,GHSA Region 4 (3A),Royal Blue,Black,#0033A0,#000000,TRUE
+2264,10,5,332,Butler,Augusta,Bulldogs,3A,GHSA Region 4 (3A),Gold,White,#FFD700,#FFFFFF,TRUE
+2265,10,5,332,Cross Creek,Augusta,RazorBacks,3A,GHSA Region 4 (3A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+2266,10,5,332,Hephzibah,Hephzibah,Rebels,3A,GHSA Region 4 (3A),Red,Black,#C8102E,#000000,TRUE
+2267,10,5,332,Thomson,Thomson,Bulldogs,3A,GHSA Region 4 (3A),Gold,Black,#FFD700,#000000,TRUE
+2268,10,5,332,Washington County,Sandersville,Golden Hawks,3A,GHSA Region 4 (3A),Gold,Black,#FFD700,#000000,TRUE
+2269,10,5,332,"Westside, Augusta",Augusta,Patriots,3A,GHSA Region 4 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+2270,10,5,333,Haralson County,Tallapoosa,Rebels,3A,GHSA Region 5 (3A),Blue,Gray,#003DA5,#808080,TRUE
+2271,10,5,333,Holy Innocents,Atlanta,Golden Bears,3A,GHSA Region 5 (3A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+2272,10,5,333,KIPP Atlanta Collegiate,Atlanta,Warriors,3A,GHSA Region 5 (3A),Collegiate Purple,Kelly Green,#582C83,#00843D,TRUE
+2273,10,5,333,Lovett,Atlanta,Lions,3A,GHSA Region 5 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2274,10,5,333,North Cobb Christian,Kennesaw,Eagles,3A,GHSA Region 5 (3A),Navy Blue,Carolina Blue,#002D62,#7BAFD4,TRUE
+2275,10,5,333,Temple,Temple,Tigers,3A,GHSA Region 5 (3A),Gold,Black,#FFD700,#000000,TRUE
+2276,10,5,333,Therrell,Atlanta,Panthers,3A,GHSA Region 5 (3A),Red,Black,#C8102E,#000000,TRUE
+2277,10,5,333,Wesleyan,Peachtree Corners,Wolves,3A,GHSA Region 5 (3A),Green,Gold,#00843D,#FFD700,TRUE
+2278,10,5,334,"Carver, Atlanta",Atlanta,Panthers,3A,GHSA Region 6 (3A),Maroon,Gray,#800000,#808080,TRUE
+2279,10,5,334,Cedar Grove,Ellenwood,Saints,3A,GHSA Region 6 (3A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+2280,10,5,334,Columbia,Decatur,Eagles,3A,GHSA Region 6 (3A),Orange,Blue,#F56600,#003DA5,TRUE
+2281,10,5,334,Hapeville,Atlanta,Hornets,3A,GHSA Region 6 (3A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2282,10,5,334,McNair,Atlanta,Mustangs,3A,GHSA Region 6 (3A),Red,Silver,#C8102E,#C0C0C0,TRUE
+2283,10,5,334,Miller Grove,Lithonia,Wolverines,3A,GHSA Region 6 (3A),Purple,White,#582C83,#FFFFFF,TRUE
+2284,10,5,334,Redan,Stone Mountain,Raiders,3A,GHSA Region 6 (3A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2285,10,5,334,South Atlanta,Atlanta,Hornets,3A,GHSA Region 6 (3A),Purple,Turquoise,#582C83,#30D5C8,TRUE
+2286,10,5,335,Coahulla Creek,Dalton,Colts,3A,GHSA Region 7 (3A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2287,10,5,335,LaFayette,LaFayette,Ramblers,3A,GHSA Region 7 (3A),Orange,Black,#F56600,#000000,TRUE
+2288,10,5,335,Murray County,Chatsworth,Indians,3A,GHSA Region 7 (3A),Green,White,#00843D,#FFFFFF,TRUE
+2289,10,5,335,North Murray,Chatsworth,Mountaineers,3A,GHSA Region 7 (3A),Gold,Black,#FFD700,#000000,TRUE
+2290,10,5,335,Ringgold,Ringgold,Tigers,3A,GHSA Region 7 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2291,10,5,335,Rockmart,Rockmart,Yellow Jackets,3A,GHSA Region 7 (3A),Gold,Black,#FFD700,#000000,TRUE
+2292,10,5,335,Sonoraville,Calhoun,Phoenix,3A,GHSA Region 7 (3A),Red,Black,#C8102E,#000000,TRUE
+2293,10,5,335,Union County,Blairsville,Panthers,3A,GHSA Region 7 (3A),Purple,Gold,#582C83,#FFD700,TRUE
+2294,10,5,336,Elbert County,Elberton,Blue Devils,3A,GHSA Region 8 (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2295,10,5,336,Franklin County,Carnesville,Lions,3A,GHSA Region 8 (3A),Green,White,#00843D,#FFFFFF,TRUE
+2296,10,5,336,Hart County,Hartwell,Bulldogs,3A,GHSA Region 8 (3A),Orange,Black,#F56600,#000000,TRUE
+2297,10,5,336,Hebron Christian,Dacula,Lions,3A,GHSA Region 8 (3A),Cardinal,Vegas Gold,#9D2235,#C5B358,TRUE
+2298,10,5,336,Lumpkin County,Dahlonega,Indians,3A,GHSA Region 8 (3A),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+2299,10,5,336,Morgan County,Madison,Bulldogs,3A,GHSA Region 8 (3A),Red,Black,#C8102E,#000000,TRUE
+2300,10,5,336,Stephens County,Toccoa,Indians,3A,GHSA Region 8 (3A),Red,Black,#C8102E,#000000,TRUE
+2301,10,5,337,Towers,Decatur,Titans,3A,GHSA Non-Region (3A),Maroon,Gray,#800000,#808080,TRUE
+2302,10,6,338,Bacon County,Alma,Red Raiders,2A,GHSA Region 1 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2303,10,6,338,Berrien,Nashville,Rebels,2A,GHSA Region 1 (2A),Red,Gray,#C8102E,#808080,TRUE
+2304,10,6,338,Brooks County,Quitman,Trojans,2A,GHSA Region 1 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2305,10,6,338,Cook,Adel,Hornets,2A,GHSA Region 1 (2A),Gold,Black,#FFD700,#000000,TRUE
+2306,10,6,338,Fitzgerald,Fitzgerald,Purple Hurricane,2A,GHSA Region 1 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+2307,10,6,338,Jeff Davis,Hazlehurst,Yellow Jackets,2A,GHSA Region 1 (2A),Blue,Gold,#003DA5,#FFD700,TRUE
+2308,10,6,338,Thomasville,Thomasville,Bulldogs,2A,GHSA Region 1 (2A),Red,Gold,#C8102E,#FFD700,TRUE
+2309,10,6,339,ACE Charter,Macon,Gryphon,2A,GHSA Region 2 (2A),Royal Blue,Emerald Green,#0033A0,#009B77,TRUE
+2310,10,6,339,Bleckley County,Cochran,Royals,2A,GHSA Region 2 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+2311,10,6,339,Dodge County,Eastman,Indians,2A,GHSA Region 2 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2312,10,6,339,Dublin,Dublin,Fighting Irish,2A,GHSA Region 2 (2A),Green,Gold,#00843D,#FFD700,TRUE
+2313,10,6,339,East Laurens,East Dublin,Falcons,2A,GHSA Region 2 (2A),Gold,Black,#FFD700,#000000,TRUE
+2314,10,6,339,Swainsboro,Swainsboro,Tigers,2A,GHSA Region 2 (2A),Gold,Black,#FFD700,#000000,TRUE
+2315,10,6,339,Vidalia,Vidalia,Indians,2A,GHSA Region 2 (2A),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+2316,10,6,340,Bryan County,Pembroke,Redskins,2A,GHSA Region 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2317,10,6,340,Calvary Day School,Savannah,Cavaliers,2A,GHSA Region 3 (2A),Purple,Gold,#582C83,#FFD700,TRUE
+2318,10,6,340,Metter,Metter,Tigers,2A,GHSA Region 3 (2A),Orange,White,#F56600,#FFFFFF,TRUE
+2319,10,6,340,Savannah,Savannah,Blue Jackets,2A,GHSA Region 3 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2320,10,6,340,Savannah Christian,Savannah,Raiders,2A,GHSA Region 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2321,10,6,340,Screven County,Sylvania,Gamecocks,2A,GHSA Region 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2322,10,6,341,Aquinas,Augusta,Fightin' Irish,2A,GHSA Region 4 (2A),Forest Green,Vegas Gold,#006341,#C5B358,TRUE
+2323,10,6,341,Glenn Hills,Augusta,Spartans,2A,GHSA Region 4 (2A),Columbia Blue,Silver,#9BCBEB,#C0C0C0,TRUE
+2324,10,6,341,Jasper County,Monticello,Hurricanes,2A,GHSA Region 4 (2A),Purple,White,#582C83,#FFFFFF,TRUE
+2325,10,6,341,Jefferson County,Louisville,Warriors,2A,GHSA Region 4 (2A),Gold,Navy Blue,#FFD700,#002D62,TRUE
+2326,10,6,341,"Johnson, Augusta",Augusta,Panthers,2A,GHSA Region 4 (2A),Purple,White,#582C83,#FFFFFF,TRUE
+2327,10,6,341,Josey,Augusta,Eagles,2A,GHSA Region 4 (2A),Green,White,#00843D,#FFFFFF,TRUE
+2328,10,6,341,Laney,Augusta,Wildcats,2A,GHSA Region 4 (2A),Red,Gray,#C8102E,#808080,TRUE
+2329,10,6,341,Putnam County,Eatonton,War Eagles,2A,GHSA Region 4 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2330,10,6,341,Social Circle,Social Circle,Redskins,2A,GHSA Region 4 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2331,10,6,342,Eagles Landing Christian,McDonough,Chargers,2A,GHSA Region 5 (2A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2332,10,6,342,Landmark Christian,Fairburn,War Eagles,2A,GHSA Region 5 (2A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2333,10,6,342,Trinity Christian,Sharpsburg,Lions,2A,GHSA Region 5 (2A),Purple,Black,#582C83,#000000,TRUE
+2334,10,6,342,Utopian Academy,Morrow,Eagles,2A,GHSA Region 5 (2A),Burgundy,Black,#800020,#000000,TRUE
+2335,10,6,342,Washington,Atlanta,Bulldogs,2A,GHSA Region 5 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2336,10,6,342,Whitefield Academy,Smyrna,WolfPack,2A,GHSA Region 5 (2A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2337,10,7,351,Wilson Academy,Stone Mountain,Warriors,1A,GHSA Region 5 (1A),Gold,Black,#FFD700,#000000,TRUE
+2338,10,6,343,Armuchee,Rome,Indians,2A,GHSA Region 6 (2A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+2339,10,6,343,Bremen,Bremen,Blue Devils,2A,GHSA Region 6 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2340,10,6,343,Coosa,Rome,Eagles,2A,GHSA Region 6 (2A),Black,White,#000000,#FFFFFF,TRUE
+2341,10,6,343,Darlington,Rome,Tigers,2A,GHSA Region 6 (2A),Purple,White,#582C83,#FFFFFF,TRUE
+2342,10,6,343,Heard County,Franklin,Braves,2A,GHSA Region 6 (2A),Maroon,Gray,#800000,#808080,TRUE
+2343,10,6,343,Model,Rome,Blue Devils,2A,GHSA Region 6 (2A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2344,10,6,343,"Mt. Zion, Carroll",Mt. Zion,Eagles,2A,GHSA Region 6 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2345,10,6,343,Pepperell,Lindale,Dragons,2A,GHSA Region 6 (2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2346,10,6,344,Chattooga,Summerville,Indians,2A,GHSA Region 7 (2A),Red,Black,#C8102E,#000000,TRUE
+2347,10,6,344,Christian Heritage,Dalton,Lions,2A,GHSA Region 7 (2A),Crimson,Gold,#9E1B32,#FFD700,TRUE
+2348,10,6,344,Dade County,Trenton,Wolverines,2A,GHSA Region 7 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+2349,10,6,344,Fannin County,Blue Ridge,Rebels,2A,GHSA Region 7 (2A),Blue,Gray,#003DA5,#808080,TRUE
+2350,10,6,344,Gordon Central,Calhoun,Warriors,2A,GHSA Region 7 (2A),Blue,Silver,#003DA5,#C0C0C0,TRUE
+2351,10,6,344,Gordon Lee,Chickamauga,Trojans,2A,GHSA Region 7 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2352,10,6,344,Lakeview-Ft. Oglethorpe,Fort Oglethorpe,Warrior,2A,GHSA Region 7 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2353,10,6,345,Athens Academy,Athens,Spartans,2A,GHSA Region 8 (2A),Forest Green,White,#006341,#FFFFFF,TRUE
+2354,10,6,345,Banks County,Homer,Leopards,2A,GHSA Region 8 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+2355,10,6,345,Commerce,Commerce,Tigers,2A,GHSA Region 8 (2A),Gold,Black,#FFD700,#000000,TRUE
+2356,10,6,345,Oglethorpe County,Lexington,Patriots,2A,GHSA Region 8 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2357,10,6,345,Prince Avenue Christian,Bogart,Wolverines,2A,GHSA Region 8 (2A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2358,10,6,345,Providence Christian,Lilburn,Storm,2A,GHSA Region 8 (2A),Navy Blue,Red,#002D62,#C8102E,TRUE
+2359,10,6,345,Rabun County,Tiger,Wildcats,2A,GHSA Region 8 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+2360,10,6,346,Fellowship Christian,Roswell,Paladins,2A,GHSA Region 9 (2A),Navy Blue,Gray,#002D62,#808080,TRUE
+2361,10,6,346,Kings Ridge,Alpharetta,Tigers,2A,GHSA Region 9 (2A),Purple,White,#582C83,#FFFFFF,TRUE
+2362,10,6,346,Mount Vernon,Atlanta,Mustangs,2A,GHSA Region 9 (2A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2363,10,6,346,Mt. Bethel Christian Academy,Marietta,Eagles,2A,GHSA Region 9 (2A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2364,10,6,346,Mt. Paran Christian,Kennesaw,Eagles,2A,GHSA Region 9 (2A),Royal Blue,Black,#0033A0,#000000,TRUE
+2365,10,6,346,Mt. Pisgah Christian,Johns Creek,Patriots,2A,GHSA Region 9 (2A),Navy Blue,Scarlet,#002D62,#CC0022,TRUE
+2366,10,6,346,St. Francis,Alpharetta,Knights,2A,GHSA Region 9 (2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2367,10,6,346,Walker,Marietta,Wolverines,2A,GHSA Region 9 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+2368,10,7,347,Baconton,Baconton,Blazers,1A,GHSA Region 1 (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2369,10,7,347,Calhoun County,Edison,Cougars,1A,GHSA Region 1 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2370,10,7,347,Early County,Blakely,Bobcats,1A,GHSA Region 1 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+2371,10,7,347,Miller County,Colquitt,Pirates,1A,GHSA Region 1 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2372,10,7,347,Pelham,Pelham,Hornets,1A,GHSA Region 1 (1A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2373,10,7,347,Randolph-Clay,Cuthbert,Red Devils,1A,GHSA Region 1 (1A),Red,Black,#C8102E,#000000,TRUE
+2374,10,7,347,Seminole County,Donalsonville,Indians,1A,GHSA Region 1 (1A),Green,White,#00843D,#FFFFFF,TRUE
+2375,10,7,347,Southwest Georgia STEM Charter,Shellman,Aggies,1A,GHSA Region 1 (1A),Red,Gray,#C8102E,#808080,TRUE
+2376,10,7,347,Terrell County,Dawson,Greenwave,1A,GHSA Region 1 (1A),Green,Gold,#00843D,#FFD700,TRUE
+2377,10,7,348,Atkinson County,Pearson,Rebels,1A,GHSA Region 2 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2378,10,7,348,Charlton County,Folkston,Indians,1A,GHSA Region 2 (1A),Red,Black,#C8102E,#000000,TRUE
+2379,10,7,348,Clinch County,Homerville,Panthers,1A,GHSA Region 2 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2380,10,7,348,Irwin County,Ocilla,Indians,1A,GHSA Region 2 (1A),Red,Gray,#C8102E,#808080,TRUE
+2381,10,7,348,Lanier County,Lakeland,Bulldogs,1A,GHSA Region 2 (1A),Red,Black,#C8102E,#000000,TRUE
+2382,10,7,348,Mitchell County,Camilla,Eagles,1A,GHSA Region 2 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2383,10,7,349,Claxton,Claxton,Tigers,1A,GHSA Region 3 (1A),Gold,Black,#FFD700,#000000,TRUE
+2384,10,7,349,Emanuel County Institute,Twin City,Bulldogs,1A,GHSA Region 3 (1A),Red,Black,#C8102E,#000000,TRUE
+2385,10,7,349,McIntosh County Academy,Darien,Buccaneers,1A,GHSA Region 3 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+2386,10,7,349,Montgomery County,Mt. Vernon,Eagles,1A,GHSA Region 3 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2387,10,7,349,Portal,Portal,Panthers,1A,GHSA Region 3 (1A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2388,10,7,350,Dooly County,Vienna,Bobcats,1A,GHSA Region 4 (1A),Cardinal,Gold,#9D2235,#FFD700,TRUE
+2389,10,7,350,Hawkinsville,Hawkinsville,Red Devils,1A,GHSA Region 4 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2390,10,7,350,Telfair County,McRae,Trojans,1A,GHSA Region 4 (1A),Columbia Blue,Black,#9BCBEB,#000000,TRUE
+2391,10,7,350,Treutlen,Soperton,Vikings,1A,GHSA Region 4 (1A),Red,Black,#C8102E,#000000,TRUE
+2392,10,7,350,Turner County,Ashburn,Titans,1A,GHSA Region 4 (1A),Orange,Blue,#F56600,#003DA5,TRUE
+2393,10,7,350,Wheeler County,Alamo,Bulldogs,1A,GHSA Region 4 (1A),Red,Black,#C8102E,#000000,TRUE
+2394,10,7,350,Wilcox County,Rochelle,Patriots,1A,GHSA Region 4 (1A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2395,10,7,351,Georgia Military College,Milledgeville,Bulldogs,1A,GHSA Region 5 (1A),Red,Black,#C8102E,#000000,TRUE
+2396,10,7,351,Glascock County,Gibson,Panthers,1A,GHSA Region 5 (1A),Orange,Black,#F56600,#000000,TRUE
+2397,10,7,351,Hancock Central,Sparta,Bulldogs,1A,GHSA Region 5 (1A),Maroon,Gold,#800000,#FFD700,TRUE
+2398,10,7,351,Jenkins County,Millen,War Eagles,1A,GHSA Region 5 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2399,10,7,351,Johnson County,Wrightsville,Trojans,1A,GHSA Region 5 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2400,10,7,351,Twiggs County,Jeffersonville,Cobras,1A,GHSA Region 5 (1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2401,10,7,351,Wilkinson County,Irwinton,Warriors,1A,GHSA Region 5 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+2402,10,7,352,"Central, Talbotton",Talbotton,Hawks,1A,GHSA Region 6 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+2403,10,7,352,Chattahoochee County,Cusseta,Panthers,1A,GHSA Region 6 (1A),Gold,Black,#FFD700,#000000,TRUE
+2404,10,7,352,Crawford County,Roberta,Eagles,1A,GHSA Region 6 (1A),Purple,Gold,#582C83,#FFD700,TRUE
+2405,10,7,352,Macon County,Montezuma,Bulldogs,1A,GHSA Region 6 (1A),Red,Gray,#C8102E,#808080,TRUE
+2406,10,7,352,Marion County,Buena Vista,Eagles,1A,GHSA Region 6 (1A),Red,Black,#C8102E,#000000,TRUE
+2407,10,7,352,Schley County,Ellaville,Wildcats,1A,GHSA Region 6 (1A),Black,Silver,#000000,#C0C0C0,TRUE
+2408,10,7,352,Taylor County,Butler,Vikings,1A,GHSA Region 6 (1A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+2409,10,7,353,B.E.S.T Academy,Atlanta,Eagles,1A,GHSA Region 7 (1A),Navy Blue,Old Gold,#002D62,#CFB53B,TRUE
+2410,10,7,353,Bowdon,Bowdon,Red Devils,1A,GHSA Region 7 (1A),Red,Black,#C8102E,#000000,TRUE
+2411,10,7,353,Greenville,Greenville,Patriots,1A,GHSA Region 7 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2412,10,7,353,Manchester,Manchester,Blue Devils,1A,GHSA Region 7 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2413,10,7,353,Trion,Trion,Bulldogs,1A,GHSA Region 7 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2414,10,7,354,Greene County,Greensboro,Tigers,1A,GHSA Region 8 (1A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2415,10,7,354,Lake Oconee Academy,Greensboro,Titans,1A,GHSA Region 8 (1A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+2416,10,7,354,Lincoln County,Lincolnton,Red Devils,1A,GHSA Region 8 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+2417,10,7,354,Warren County,Warrenton,Screaming Devils,1A,GHSA Region 8 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+2418,10,7,354,Washington-Wilkes,Washington,Tigers,1A,GHSA Region 8 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+2419,10,7,355,Scintilla Charter Academy,Valdosta,Spartans,1A,GHSA Non-Region (1A),Red,Black,#C8102E,#000000,TRUE
+2420,10,7,355,Towns County,Hiawassee,Indians,1A,GHSA Non-Region (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2421,10,8,356,Covenant Academy,Macon,Rams,GIAA-1A,GIAA District 2 (GIAA-1A),Red,Blue,#C8102E,#003DA5,TRUE
+2422,10,8,356,Flint River Academy,Woodbury,Wildcats,GIAA-1A,GIAA District 2 (GIAA-1A),Gold,Black,#FFD700,#000000,TRUE
+2423,10,8,356,Windsor Academy,Macon,Knights,GIAA-1A,GIAA District 2 (GIAA-1A),Blue,White,#003DA5,#FFFFFF,TRUE
+2424,10,8,357,Robert Toombs Christian Academy,Lyons,Crusaders,GIAA-1A,GIAA District 4 (GIAA-1A),Carolina Blue,Royal Blue,#75B2DD,#000080,TRUE
+2425,10,8,357,Thomas Jefferson Academy,Louisville,Jaguars,GIAA-1A,GIAA District 4 (GIAA-1A),Blue,Gold,#003DA5,#FFD700,TRUE
+2426,10,9,358,Gatewood School,Eatonton,Gators,GIAA-2A,GIAA District 2 (GIAA-2A),Green,Gold,#00843D,#FFD700,TRUE
+2427,10,9,358,Piedmont Academy,Monticello,Cougars,GIAA-2A,GIAA District 2 (GIAA-2A),Blue,White,#003DA5,#FFFFFF,TRUE
+2428,10,9,358,"Trinity Christian School, Dublin",Dublin,Crusaders,GIAA-2A,GIAA District 2 (GIAA-2A),Blue,White,#003DA5,#FFFFFF,TRUE
+2429,10,9,359,Brookwood School,Thomasville,Warriors,GIAA-2A,GIAA District 3 (GIAA-2A),Royal Blue,White,#010065,#FFFFFF,TRUE
+2430,10,9,359,Sherwood Christian Academy,Albany,Eagles,GIAA-2A,GIAA District 3 (GIAA-2A),Red,Blue,#C8102E,#003DA5,TRUE
+2431,10,9,359,Southland Academy,Americus,Raiders,GIAA-2A,GIAA District 3 (GIAA-2A),Vegas Gold,Black,#C5B358,#000000,TRUE
+2432,10,9,359,Southwest Georgia Academy,Damascus,Warriors,GIAA-2A,GIAA District 3 (GIAA-2A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2433,10,9,359,Valwood School,Valdosta,Valiants,GIAA-2A,GIAA District 3 (GIAA-2A),Navy Blue,Orange,#002D62,#F56600,TRUE
+2434,10,9,360,Brentwood School,Sandersville,War Eagles,GIAA-2A,GIAA District 4 (GIAA-2A),Blue,Gold,#003DA5,#FFD700,TRUE
+2435,10,9,360,Briarwood Academy,Warrenton,Buccaneers,GIAA-2A,GIAA District 4 (GIAA-2A),Red,Black,#C8102E,#000000,TRUE
+2436,10,9,360,Edmund Burke Academy,Waynesboro,Spartans,GIAA-2A,GIAA District 4 (GIAA-2A),Red,White,#C8102E,#FFFFFF,TRUE
+2437,10,9,360,Pinewood Christian Academy,Bellville,Patriots,GIAA-2A,GIAA District 4 (GIAA-2A),Kelly Green,White,#00843D,#FFFFFF,TRUE
+2438,10,10,361,Augusta Preparatory Day School,Martinez,Cavaliers,GIAA-3A,GIAA District 1 (GIAA-3A),Yellow,Navy Blue,#FBCA27,#304659,TRUE
+2439,10,10,361,Dominion Christian School,Marietta,Knights,GIAA-3A,GIAA District 1 (GIAA-3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+2440,10,10,361,The Heritage School,Newnan,Hawks,GIAA-3A,GIAA District 1 (GIAA-3A),Blue,Red,#003DA5,#C8102E,TRUE
+2441,10,10,361,"Westminster Schools, Augusta",Augusta,Wildcats,GIAA-3A,GIAA District 1 (GIAA-3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2442,10,10,362,Frederica Academy,St. Simons Island,Knights,GIAA-3A,GIAA District 2 (GIAA-3A),Green,Black,#00843D,#000000,TRUE
+2443,10,10,362,St. Andrew's School,Savannah,Lions,GIAA-3A,GIAA District 2 (GIAA-3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+2444,10,10,363,Central Fellowship Christian Academy,Macon,Lancers,GIAA-3A,GIAA District 3 (GIAA-3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2445,10,10,363,Deerfield-Windsor School,Albany,Knights,GIAA-3A,GIAA District 3 (GIAA-3A),Blue,Red,#003DA5,#C8102E,TRUE
+2446,10,10,363,Terrell Academy,Dawson,Eagles,GIAA-3A,GIAA District 3 (GIAA-3A),Navy Blue,White,#002366,#FFFFFF,TRUE
+2447,10,10,363,Tiftarea Academy,Chula,Panthers,GIAA-3A,GIAA District 3 (GIAA-3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+2448,10,10,363,Westfield School,Perry,Hornets,GIAA-3A,GIAA District 3 (GIAA-3A),Green,Gold,#00843D,#FFD700,TRUE
+2449,10,10,364,Athens Christian School,Athens,Eagles,GIAA-3A,GIAA District 4 (GIAA-3A),Purple,Yellow,#582C83,#FFCD00,TRUE
+2450,10,10,364,Lakeview Academy,Gainesville,Lions,GIAA-3A,GIAA District 4 (GIAA-3A),Navy Blue,Burnt Orange,#002D62,#BF5700,TRUE
+2451,10,10,364,Riverside Preparatory Academy,Gainesville,Eagles,GIAA-3A,GIAA District 4 (GIAA-3A),Blue,White,#003DA5,#FFFFFF,TRUE
+2452,10,10,365,John Milledge Academy,Milledgeville,Trojans,GIAA-3A,GIAA District 6 (GIAA-3A),Blue,Gold,#003DA5,#FFD700,TRUE
+2453,10,11,366,Bulloch Academy,Statesboro,Gators,GIAA-4A,GIAA District 2 (GIAA-4A),Dark Green,Vegas Gold,#006341,#C5B358,TRUE
+2454,10,11,366,Savannah Country Day School,Savannah,Hornets,GIAA-4A,GIAA District 2 (GIAA-4A),Green,Gold,#00843D,#FFD700,TRUE
+2455,10,11,367,Bethlehem Christian Academy,Bethlehem,Knights,GIAA-4A,GIAA District 4 (GIAA-4A),Navy Blue,Gray,#002D62,#808080,TRUE
+2456,10,11,367,George Walton Academy,Monroe,Bulldogs,GIAA-4A,GIAA District 4 (GIAA-4A),Red,Black,#C8102E,#000000,TRUE
+2457,10,11,367,Loganville Christian Academy,Loganville,Lions,GIAA-4A,GIAA District 4 (GIAA-4A),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+2458,10,11,368,Brookstone School,Columbus,Cougars,GIAA-4A,GIAA District 5 (GIAA-4A),Blue,White,#003DA5,#FFFFFF,TRUE
+2459,10,11,368,Calvary Christian School,Columbus,Knights,GIAA-4A,GIAA District 5 (GIAA-4A),Green,Silver,#228B22,#CCCCCC,TRUE
+2460,10,11,368,St. Anne-Pacelli Catholic School,Columbus,Vikings,GIAA-4A,GIAA District 5 (GIAA-4A),Red,Navy Blue,#C8102E,#002D62,TRUE
+2461,10,11,368,Strong Rock Christian School,Locust Grove,Patriots,GIAA-4A,GIAA District 5 (GIAA-4A),Red,White,#C8102E,#FFFFFF,TRUE
+2462,10,11,369,First Presbyterian Day School,Macon,Vikings,GIAA-4A,GIAA District 6 (GIAA-4A),Red,Black,#C8102E,#000000,TRUE
+2463,10,11,369,Mount de Sales Academy,Macon,Cavaliers,GIAA-4A,GIAA District 6 (GIAA-4A),Blue,Gold,#003DA5,#FFD700,TRUE
+2464,10,11,369,Stratford Academy,Macon,Eagles,GIAA-4A,GIAA District 6 (GIAA-4A),Blue,Gray,#003DA5,#808080,TRUE
+2465,10,11,369,Tattnall Square Academy,Macon,Trojans,GIAA-4A,GIAA District 6 (GIAA-4A),Blue,Yellow,#003DA5,#FFCD00,TRUE
+2466,10,12,370,Cherokee Christian School,Woodstock,Warriors,GAPPS-DI,GAPPS Division I (GAPPS-DI),Maroon,Black,#800000,#000000,TRUE
+2467,10,12,370,Creekside Christian Academy,McDonough,Cougars,GAPPS-DI,GAPPS Division I (GAPPS-DI),Blue,White,#003DA5,#FFFFFF,TRUE
+2468,10,12,370,Rock Springs Christian Academy,Milner,Eagles,GAPPS-DI,GAPPS Division I (GAPPS-DI),Green,Gold,#00843D,#FFD700,TRUE
+2469,10,12,370,The King's Academy,Woodstock,Knights,GAPPS-DI,GAPPS Division I (GAPPS-DI),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+2470,10,13,371,Rabun Gap-Nacoochee,Rabun Gap,Eagles,NCISAA-I,NCISAA Western (NCISAA-I),Dark Green,Vegas Gold,#006341,#C5B358,TRUE

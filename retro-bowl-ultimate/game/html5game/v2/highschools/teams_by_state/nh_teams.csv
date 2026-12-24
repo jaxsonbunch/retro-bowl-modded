@@ -1,0 +1,62 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+7288,29,1,1486,Phillips Exeter Academy,Exeter,Lions,NEPSAC Class A,NEPSAC Northeast Prep (NEPSAC Class A),Scarlet,Gray,#CC0022,#808080,TRUE
+7289,29,2,1487,St. Paul's,Concord,Big Red,NEPSAC Class B,NEPSAC NEPSAC - Group B (NEPSAC Class B),Red,White,#C8102E,#FFFFFF,TRUE
+7290,29,3,1488,New Hampton School,New Hampton,Huskies,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Green,White,#00843D,#FFFFFF,TRUE
+7291,29,3,1488,Proctor Academy,Andover,Hornets,NEPSAC Class C,NEPSAC Evergreen (NEPSAC Class C),Green,White,#00843D,#FFFFFF,TRUE
+7292,29,4,1489,Alvirne,Hudson,Broncos,Division I,NHIAA Division I - Central (Division I),Maroon,Gold,#800000,#FFD700,TRUE
+7293,29,4,1489,Concord,Concord,Crimson Tide,Division I,NHIAA Division I - Central (Division I),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7294,29,4,1489,Londonderry,Londonderry,Lancers,Division I,NHIAA Division I - Central (Division I),Blue,Red,#003DA5,#C8102E,TRUE
+7295,29,4,1489,Manchester Central,Manchester,Little Green,Division I,NHIAA Division I - Central (Division I),Green,White,#00843D,#FFFFFF,TRUE
+7296,29,4,1489,Pinkerton,Derry,Astros,Division I,NHIAA Division I - Central (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+7297,29,4,1489,Salem,Salem,Blue Devils,Division I,NHIAA Division I - Central (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+7298,29,4,1489,Windham,Windham,Jaguars,Division I,NHIAA Division I - Central (Division I),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+7299,29,4,1490,Dover,Dover,Green Wave,Division I,NHIAA Division I - East (Division I),Green,White,#00843D,#FFFFFF,TRUE
+7300,29,4,1490,Exeter,Exeter,Blue Hawks,Division I,NHIAA Division I - East (Division I),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7301,29,4,1490,Manchester Memorial,Manchester,Crusaders,Division I,NHIAA Division I - East (Division I),Blue,Red,#003DA5,#C8102E,TRUE
+7302,29,4,1490,Portsmouth/Oyster River,Portsmouth,Clippers,Division I,NHIAA Division I - East (Division I),Maroon,Vegas Gold,#800000,#C5B358,TRUE
+7303,29,4,1490,Spaulding,Rochester,Red Raiders,Division I,NHIAA Division I - East (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+7304,29,4,1490,Timberlane,Plaistow,Owls,Division I,NHIAA Division I - East (Division I),Maroon,White,#800000,#FFFFFF,TRUE
+7305,29,4,1491,Bedford,Bedford,Bulldogs,Division I,NHIAA Division I - West (Division I),Red,Black,#C8102E,#000000,TRUE
+7306,29,4,1491,Bishop Guertin,Nashua,Cardinals,Division I,NHIAA Division I - West (Division I),Green,Gold,#00843D,#FFD700,TRUE
+7307,29,4,1491,Goffstown,Goffstown,Grizzlies,Division I,NHIAA Division I - West (Division I),Maroon,White,#800000,#FFFFFF,TRUE
+7308,29,4,1491,Keene,Keene,Blackbirds,Division I,NHIAA Division I - West (Division I),Orange,Black,#F56600,#000000,TRUE
+7309,29,4,1491,Merrimack,Merrimack,Tomahawks,Division I,NHIAA Division I - West (Division I),Blue,White,#003DA5,#FFFFFF,TRUE
+7310,29,4,1491,Nashua North,Nashua,Panthers,Division I,NHIAA Division I - West (Division I),Light Blue,White,#ADD8E6,#FFFFFF,TRUE
+7311,29,4,1491,Nashua South,Nashua,Purple Panthers,Division I,NHIAA Division I - West (Division I),Purple,White,#582C83,#FFFFFF,TRUE
+7312,29,4,1492,Winnacunnet,Hampton,Warriors,Division I,NHIAA Independent (Division I),Red,White,#C8102E,#FFFFFF,TRUE
+7313,29,5,1493,Bow,Bow,Falcons,Division II,NHIAA Division II - East (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7314,29,5,1493,Kennett,Conway,Eagles,Division II,NHIAA Division II - East (Division II),Black,White,#000000,#FFFFFF,TRUE
+7315,29,5,1493,Kingswood,Wolfeboro,Knights,Division II,NHIAA Division II - East (Division II),Green,White,#00843D,#FFFFFF,TRUE
+7316,29,5,1493,Merrimack Valley,Penacook,Pride,Division II,NHIAA Division II - East (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7317,29,5,1493,Pembroke,Pembroke,Spartans,Division II,NHIAA Division II - East (Division II),Green,White,#00843D,#FFFFFF,TRUE
+7318,29,5,1493,Plymouth,Plymouth,Bobcats,Division II,NHIAA Division II - East (Division II),Navy Blue,White,#002D62,#FFFFFF,TRUE
+7319,29,5,1493,St. Thomas Aquinas,Dover,Saints,Division II,NHIAA Division II - East (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7320,29,5,1493,Trinity,Manchester,Pioneers,Division II,NHIAA Division II - East (Division II),Blue,Red,#003DA5,#C8102E,TRUE
+7321,29,5,1494,ConVal,Peterborough,Cougars,Division II,NHIAA Division II - West (Division II),Blue,Gold,#003DA5,#FFD700,TRUE
+7322,29,5,1494,Hanover,Hanover,Bears,Division II,NHIAA Division II - West (Division II),Maroon,White,#800000,#FFFFFF,TRUE
+7323,29,5,1494,Hollis-Brookline,Hollis,Cavaliers,Division II,NHIAA Division II - West (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7324,29,5,1494,Manchester West,Manchester,Blue Knights,Division II,NHIAA Division II - West (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7325,29,5,1494,Milford,Milford,Spartans,Division II,NHIAA Division II - West (Division II),Blue,White,#003DA5,#FFFFFF,TRUE
+7326,29,5,1494,Pelham,Pelham,Pythons,Division II,NHIAA Division II - West (Division II),Blue,Silver,#003DA5,#C0C0C0,TRUE
+7327,29,5,1494,Souhegan,Amherst,Sabers,Division II,NHIAA Division II - West (Division II),Gold,Black,#FFD700,#000000,TRUE
+7328,29,5,1494,Stark,Weare,Generals,Division II,NHIAA Division II - West (Division II),Blue,Red,#003DA5,#C8102E,TRUE
+7329,29,6,1495,Campbell,Litchfield,Cougars,Division III,NHIAA Division III - East (Division III),Gold,Red,#FFD700,#C8102E,TRUE
+7330,29,6,1495,Epping/Newmarket,Epping,Devils,Division III,NHIAA Division III - East (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+7331,29,6,1495,Gilford,Gilford,Golden Eagles,Division III,NHIAA Division III - East (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+7332,29,6,1495,Inter-Lakes/Moultonborough Academy,Meredith,Lakers,Division III,NHIAA Division III - East (Division III),Purple,White,#582C83,#FFFFFF,TRUE
+7333,29,6,1495,Laconia,Laconia,Sachems,Division III,NHIAA Division III - East (Division III),Red,Silver,#C8102E,#C0C0C0,TRUE
+7334,29,6,1495,Sanborn Regional,Kingston,Indians,Division III,NHIAA Division III - East (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+7335,29,6,1495,Somersworth,Somersworth,Hill Toppers,Division III,NHIAA Division III - East (Division III),Blue,White,#003DA5,#FFFFFF,TRUE
+7336,29,6,1496,Kearsarge,North Sutton,Cougars,Division III,NHIAA Division III - West (Division III),Blue,Gold,#003DA5,#FFD700,TRUE
+7337,29,6,1496,Lebanon,Lebanon,Raiders,Division III,NHIAA Division III - West (Division III),Maroon,Gold,#800000,#FFD700,TRUE
+7338,29,6,1496,Monadnock,East Swanzey,Huskies,Division III,NHIAA Division III - West (Division III),Green,White,#00843D,#FFFFFF,TRUE
+7339,29,6,1496,Stevens,Claremont,Cardinals,Division III,NHIAA Division III - West (Division III),Red,Black,#C8102E,#000000,TRUE
+7340,29,6,1497,Fall Mountain,Langdon,Wildcats,Division III,NHIAA Division IV (Division III),Maroon,White,#800000,#FFFFFF,TRUE
+7341,29,7,1498,Farmington/Nute,Farmington,Tigers,Division IV,NHIAA Division IV (Division IV),Orange,Black,#F56600,#000000,TRUE
+7342,29,7,1498,Hillsboro-Deering,Hillsboro,Hillcats,Division IV,NHIAA Division IV (Division IV),Red,White,#C8102E,#FFFFFF,TRUE
+7343,29,7,1498,Mascoma,Canaan,Royals,Division IV,NHIAA Division IV (Division IV),Purple,Gray,#582C83,#808080,TRUE
+7344,29,7,1498,Newfound Regional,Bristol,Bears,Division IV,NHIAA Division IV (Division IV),Green,White,#00843D,#FFFFFF,TRUE
+7345,29,7,1498,Newport,Newport,Tigers,Division IV,NHIAA Division IV (Division IV),Orange,Black,#F56600,#000000,TRUE
+7346,29,7,1498,Prospect Mountain,Alton,Timberwolves,Division IV,NHIAA Division IV (Division IV),Black,Silver,#000000,#C0C0C0,TRUE
+7347,29,7,1498,Raymond,Raymond,Rams,Division IV,NHIAA Division IV (Division IV),Green,White,#00843D,#FFFFFF,TRUE
+7348,29,7,1499,Bishop Brady,Concord,Giants,Division IV,NHIAA Independent (Division IV),Green,Gold,#00843D,#FFD700,TRUE

@@ -1,0 +1,304 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+9088,25,1,2029,Lighthouse Christian,Springfield,Chargers,11-man,GPCAC Great Plains Christian (11-man),Midnight Blue,Orange,#191970,#F56600,TRUE
+9089,25,2,2030,Missouri Military Academy,Mexico,Colonels,Independent,Independent Freelance (Independent),Maroon,Navy Blue,#800000,#002D62,TRUE
+9090,25,3,2031,Cabool,Cabool,Bulldogs,Class 1,MSHSAA District 1 (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+9091,25,3,2031,Charleston,Charleston,Bluejays,Class 1,MSHSAA District 1 (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+9092,25,3,2031,Hayti,Hayti,Indians,Class 1,MSHSAA District 1 (Class 1),Gold,Black,#FFD700,#000000,TRUE
+9093,25,3,2031,Malden,Malden,Green Wave,Class 1,MSHSAA District 1 (Class 1),Green,Gold,#00843D,#FFD700,TRUE
+9094,25,3,2031,Portageville,Portageville,Bulldogs,Class 1,MSHSAA District 1 (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+9095,25,3,2031,Thayer,Thayer,Bobcats,Class 1,MSHSAA District 1 (Class 1),Green,White,#00843D,#FFFFFF,TRUE
+9096,25,3,2032,Crystal City,Crystal City,Hornets,Class 1,MSHSAA District 2 (Class 1),Scarlet,White,#CC0022,#FFFFFF,TRUE
+9097,25,3,2032,Louisiana,Louisiana,Bulldogs,Class 1,MSHSAA District 2 (Class 1),Scarlet,White,#CC0022,#FFFFFF,TRUE
+9098,25,3,2032,Principia,St. Louis,Panthers,Class 1,MSHSAA District 2 (Class 1),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9099,25,3,2032,Veritas Christian Academy,O'Fallon,Eagles,Class 1,MSHSAA District 2 (Class 1),Teal,Black,#008C95,#000000,TRUE
+9100,25,3,2033,Ash Grove,Ash Grove,Pirates,Class 1,MSHSAA District 3 (Class 1),Red,Black,#C8102E,#000000,TRUE
+9101,25,3,2033,Diamond,Diamond,Wildcats,Class 1,MSHSAA District 3 (Class 1),Gold,Black,#FFD700,#000000,TRUE
+9102,25,3,2033,Marionville,Marionville,Comets,Class 1,MSHSAA District 3 (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+9103,25,3,2033,Miller,Miller,Cardinals,Class 1,MSHSAA District 3 (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+9104,25,3,2033,Pierce City,Pierce City,Eagles,Class 1,MSHSAA District 3 (Class 1),Green,White,#00843D,#FFFFFF,TRUE
+9105,25,3,2034,Linn,Linn,Wildcats,Class 1,MSHSAA District 4 (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+9106,25,3,2034,Russellville,Russellville,Indians,Class 1,MSHSAA District 4 (Class 1),Navy Blue,Black,#3954A4,#0B0C0C,TRUE
+9107,25,3,2034,Skyline,Urbana,Tigers,Class 1,MSHSAA District 4 (Class 1),Black,White,#000000,#FFFFFF,TRUE
+9108,25,3,2034,Tipton,Tipton,Cardinals,Class 1,MSHSAA District 4 (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+9109,25,6,2067,Windsor,Imperial,Owls,Class 4,MSHSAA District 1 (Class 4),Old Gold,Gold,#CC9900,#FFD700,TRUE
+9110,25,3,2034,Windsor,Windsor,Greyhounds,Class 1,MSHSAA District 4 (Class 1),Gold,Black,#FFD700,#000000,TRUE
+9111,25,3,2035,Adrian,Adrian,Blackhawks,Class 1,MSHSAA District 5 (Class 1),Gold,Black,#FFD700,#000000,TRUE
+9112,25,3,2035,Carrollton,Carrollton,Trojans,Class 1,MSHSAA District 5 (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+9113,25,3,2035,North Platte,Dearborn,Panthers,Class 1,MSHSAA District 5 (Class 1),Purple,Gold,#582C83,#FFD700,TRUE
+9114,25,3,2035,Sherwood,Creighton,Marksmen,Class 1,MSHSAA District 5 (Class 1),Black,White,#000000,#FFFFFF,TRUE
+9115,25,3,2036,East Buchanan,Gower,Bulldogs,Class 1,MSHSAA District 6 (Class 1),Blue,Gold,#003DA5,#FFD700,TRUE
+9116,25,3,2036,Maysville,Maysville,Wolverines,Class 1,MSHSAA District 6 (Class 1),Red,Black,#C8102E,#000000,TRUE
+9117,25,3,2036,Penney,Hamilton,Hornets,Class 1,MSHSAA District 6 (Class 1),Blue,Gold,#003DA5,#FFD700,TRUE
+9118,25,3,2036,Plattsburg,Plattsburg,Tigers,Class 1,MSHSAA District 6 (Class 1),Red,Black,#C8102E,#000000,TRUE
+9119,25,3,2036,South Harrison,Bethany,Bulldogs,Class 1,MSHSAA District 6 (Class 1),Purple,White,#582C83,#FFFFFF,TRUE
+9120,25,3,2037,Fayette,Fayette,Falcons,Class 1,MSHSAA District 7 (Class 1),Gold,Black,#FFD700,#000000,TRUE
+9121,25,3,2037,Harrisburg,Harrisburg,Bulldogs,Class 1,MSHSAA District 7 (Class 1),Red,White,#C8102E,#FFFFFF,TRUE
+9122,25,3,2037,Salisbury,Salisbury,Panthers,Class 1,MSHSAA District 7 (Class 1),Purple,Gold,#582C83,#FFD700,TRUE
+9123,25,3,2037,Van-Far,Vandalia,Indians,Class 1,MSHSAA District 7 (Class 1),Gold,Black,#FFD700,#000000,TRUE
+9124,25,3,2037,Westran,Huntsville,Hornets,Class 1,MSHSAA District 7 (Class 1),Green,White,#00843D,#FFFFFF,TRUE
+9125,25,3,2038,Marceline,Marceline,Tigers,Class 1,MSHSAA District 8 (Class 1),Gold,Black,#FFD700,#000000,TRUE
+9126,25,3,2038,Milan,Milan,Wildcats,Class 1,MSHSAA District 8 (Class 1),Green,Gold,#00843D,#FFD700,TRUE
+9127,25,3,2038,Putnam County,Unionville,Midgets,Class 1,MSHSAA District 8 (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+9128,25,3,2038,Scotland County,Memphis,Tigers,Class 1,MSHSAA District 8 (Class 1),Blue,White,#003DA5,#FFFFFF,TRUE
+9129,25,3,2038,South Shelby,Shelbina,Cardinals,Class 1,MSHSAA District 8 (Class 1),Blue,Red,#003DA5,#C8102E,TRUE
+9130,25,3,2036,Gallatin/Tri-County,Gallatin,Bulldogs,Class 1,MSHSAA District 6 (Class 1),Scarlet,Black,#CC0022,#000000,TRUE
+9131,25,3,2035,Crest Ridge/Chilhowee,Centerview,Cougars,Class 1,MSHSAA District 5 (Class 1),Green,White,#00843D,#FFFFFF,TRUE
+9132,25,4,2041,Caruthersville,Caruthersville,Tigers,Class 2,MSHSAA District 1 (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+9133,25,4,2041,East Prairie,East Prairie,Eagles,Class 2,MSHSAA District 1 (Class 2),Red,Black,#C8102E,#000000,TRUE
+9134,25,4,2041,Kelly,Benton,Hawks,Class 2,MSHSAA District 1 (Class 2),Maroon,Gold,#800000,#FFD700,TRUE
+9135,25,4,2041,New Madrid County Central,New Madrid,Eagles,Class 2,MSHSAA District 1 (Class 2),Green,Gold,#00843D,#FFD700,TRUE
+9136,25,4,2041,Saxony Lutheran,Jackson,Crusaders,Class 2,MSHSAA District 1 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9137,25,4,2041,St. Vincent,Perryville,Squaws Indians,Class 2,MSHSAA District 1 (Class 2),Blue,Gold,#003DA5,#FFD700,TRUE
+9138,25,4,2042,Duchesne,St. Charles,Pioneers,Class 2,MSHSAA District 2 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9139,25,4,2042,Hermann,Hermann,Bearcats,Class 2,MSHSAA District 2 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9140,25,4,2042,Jefferson,Festus,Blue Jays,Class 2,MSHSAA District 2 (Class 2),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9141,25,4,2042,Montgomery County,Montgomery City,Wildcats,Class 2,MSHSAA District 2 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9142,25,4,2042,Valle Catholic,Ste. Genevieve,Warriors,Class 2,MSHSAA District 2 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9143,25,4,2043,Ava,Ava,Bears,Class 2,MSHSAA District 3 (Class 2),Blue,Gold,#003DA5,#FFD700,TRUE
+9144,25,4,2043,Fair Grove,Fair Grove,Eagles,Class 2,MSHSAA District 3 (Class 2),Purple,White,#582C83,#FFFFFF,TRUE
+9145,25,4,2043,Forsyth,Forsyth,Panthers,Class 2,MSHSAA District 3 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9146,25,4,2043,Houston,Houston,Tigers,Class 2,MSHSAA District 3 (Class 2),Red,Black,#C8102E,#000000,TRUE
+9147,25,4,2043,Springfield Catholic,Springfield,Fighting Irish,Class 2,MSHSAA District 3 (Class 2),Green,White,#00843D,#FFFFFF,TRUE
+9148,25,4,2043,Willow Springs,Willow Springs,Bears,Class 2,MSHSAA District 3 (Class 2),Maroon,White,#800000,#FFFFFF,TRUE
+9149,25,4,2044,Clever,Clever,Blue Jays,Class 2,MSHSAA District 4 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9150,25,4,2044,East Newton,Granby,Patriots,Class 2,MSHSAA District 4 (Class 2),Blue,Red,#003DA5,#C8102E,TRUE
+9151,25,4,2044,El Dorado Springs,El Dorado Springs,Bulldogs,Class 2,MSHSAA District 4 (Class 2),Red,Black,#C8102E,#000000,TRUE
+9152,25,4,2044,Lamar,Lamar,Tigers,Class 2,MSHSAA District 4 (Class 2),Red,Black,#C8102E,#000000,TRUE
+9153,25,4,2044,Sarcoxie,Sarcoxie,Bears,Class 2,MSHSAA District 4 (Class 2),Purple,Gold,#582C83,#FFD700,TRUE
+9154,25,4,2044,Warsaw,Warsaw,Wildcats,Class 2,MSHSAA District 4 (Class 2),Green,Black,#00843D,#000000,TRUE
+9155,25,4,2045,Blair Oaks,Jefferson City,Falcons,Class 2,MSHSAA District 5 (Class 2),Kelly Green,White,#00843D,#FFFFFF,TRUE
+9156,25,4,2045,California,California,Pintos and Lady Pintos,Class 2,MSHSAA District 5 (Class 2),Blue,Red,#003DA5,#C8102E,TRUE
+9157,25,4,2045,Cole Camp,Cole Camp,Blue Birds,Class 2,MSHSAA District 5 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9158,25,4,2045,Father Tolton,Columbia,Trailblazers,Class 2,MSHSAA District 5 (Class 2),Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+9159,25,4,2045,North Callaway,Kingdom City,Thunderbirds,Class 2,MSHSAA District 5 (Class 2),Green,Black,#00843D,#000000,TRUE
+9160,25,4,2045,South Callaway,Mokane,Bulldogs,Class 2,MSHSAA District 5 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9161,25,4,2045,Versailles,Versailles,Tigers,Class 2,MSHSAA District 5 (Class 2),Gold,Black,#FFD700,#000000,TRUE
+9162,25,4,2046,Butler,Butler,Bears,Class 2,MSHSAA District 6 (Class 2),Red,Black,#C8102E,#000000,TRUE
+9163,25,4,2046,Holden,Holden,Eagles,Class 2,MSHSAA District 6 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9164,25,4,2046,Lafayette County,Higginsville,Huskers,Class 2,MSHSAA District 6 (Class 2),Blue,Gold,#003DA5,#FFD700,TRUE
+9165,25,4,2046,Lexington,Lexington,Minutemen,Class 2,MSHSAA District 6 (Class 2),Blue,Red,#003DA5,#C8102E,TRUE
+9166,25,4,2047,Bowling Green,Bowling Green,Bobcats,Class 2,MSHSAA District 7 (Class 2),Scarlet,Black,#CC0022,#000000,TRUE
+9167,25,4,2047,Centralia,Centralia,Panthers,Class 2,MSHSAA District 7 (Class 2),Black,White,#000000,#FFFFFF,TRUE
+9168,25,4,2047,Clark County,Kahoka,Indians,Class 2,MSHSAA District 7 (Class 2),Scarlet,Gray,#CC0022,#808080,TRUE
+9169,25,4,2047,Highland,Ewing,Cougars,Class 2,MSHSAA District 7 (Class 2),Vegas Gold,Brown,#B49538,#4B2204,TRUE
+9170,25,4,2047,Mark Twain,Center,Tigers,Class 2,MSHSAA District 7 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9171,25,4,2047,Monroe City,Monroe City,Panthers,Class 2,MSHSAA District 7 (Class 2),Gold,Black,#FFD700,#000000,TRUE
+9172,25,4,2047,Palmyra,Palmyra,Panthers,Class 2,MSHSAA District 7 (Class 2),Orange,Black,#F56600,#000000,TRUE
+9173,25,4,2048,Brookfield,Brookfield,Bulldogs,Class 2,MSHSAA District 8 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9174,25,4,2048,Lathrop,Lathrop,Mules,Class 2,MSHSAA District 8 (Class 2),Gold,Black,#FFD700,#000000,TRUE
+9175,25,4,2048,Lawson,Lawson,Cardinals,Class 2,MSHSAA District 8 (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+9176,25,4,2048,Mid-Buchanan,Faucett,Dragons,Class 2,MSHSAA District 8 (Class 2),Green,Red,#00843D,#C8102E,TRUE
+9177,25,4,2048,Trenton,Trenton,Bulldogs,Class 2,MSHSAA District 8 (Class 2),Gold,Black,#FFD700,#000000,TRUE
+9178,25,4,2048,West Platte,Weston,Bluejays,Class 2,MSHSAA District 8 (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9179,25,4,2046,KIPP Legacy,Kansas City,Unconfirmed,Class 2,MSHSAA District 6 (Class 2),Gray,Red,#546376,#D42741,TRUE
+9180,25,4,2042,Confluence Prep Academy,St. Louis,Titans,Class 2,MSHSAA District 2 (Class 2),Navy Blue,White,#002D62,#FFFFFF,TRUE
+9181,25,4,2046,Hogan Prep Charter,Kansas City,Rams,Class 2,MSHSAA District 6 (Class 2),Maroon,White,#800000,#FFFFFF,TRUE
+9182,25,4,2052,Miller Career Academy/Sumner,St. Louis,Phoenix,Class 2,MSHSAA Public High (Class 2),Blue,White,#003DA5,#FFFFFF,TRUE
+9183,25,4,2044,Stockton/Sheldon,Stockton,Tigers,Class 2,MSHSAA District 4 (Class 2),Scarlet,Black,#CC0022,#000000,TRUE
+9184,25,4,2046,Lone Jack/Kingsville,Lone Jack,Mules,Class 2,MSHSAA District 6 (Class 2),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9185,25,5,2058,Lutheran,St. Peters,Cougars,Class 3,MSHSAA District 3 (Class 3),Blue,Silver,#003DA5,#C0C0C0,TRUE
+9186,25,5,2056,Dexter,Dexter,Bearcats,Class 3,MSHSAA District 1 (Class 3),Red,Black,#C8102E,#000000,TRUE
+9187,25,5,2056,Doniphan,Doniphan,Dons and Donettes,Class 3,MSHSAA District 1 (Class 3),Vegas Gold,Black,#C5B358,#000000,TRUE
+9188,25,5,2056,Fredericktown,Fredericktown,Black Cats,Class 3,MSHSAA District 1 (Class 3),Gold,Black,#FFD700,#000000,TRUE
+9189,25,5,2056,Kennett,Kennett,Indians,Class 3,MSHSAA District 1 (Class 3),Gold,Black,#FFD700,#000000,TRUE
+9190,25,5,2056,Perryville,Perryville,Pirates,Class 3,MSHSAA District 1 (Class 3),Green,White,#00843D,#FFFFFF,TRUE
+9191,25,5,2056,Scott City,Scott City,Rams,Class 3,MSHSAA District 1 (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+9192,25,5,2056,Ste. Genevieve,Ste. Genevieve,Hunter Dragons,Class 3,MSHSAA District 1 (Class 3),Green,White,#00843D,#FFFFFF,TRUE
+9193,25,5,2057,Central,Park Hills,Rebels,Class 3,MSHSAA District 2 (Class 3),Blue,Red,#003DA5,#C8102E,TRUE
+9194,25,5,2057,Herculaneum,Herculaneum,Black Cats,Class 3,MSHSAA District 2 (Class 3),Red,Black,#C8102E,#000000,TRUE
+9195,25,5,2057,Lutheran South,St. Louis,Lancers,Class 3,MSHSAA District 2 (Class 3),Gold,Black,#FFD700,#000000,TRUE
+9196,25,5,2057,Potosi,Potosi,Trojans,Class 3,MSHSAA District 2 (Class 3),Purple,Gold,#582C83,#FFD700,TRUE
+9197,25,5,2057,St. Clair,St. Clair,Bulldogs,Class 3,MSHSAA District 2 (Class 3),Red,White,#C8102E,#FFFFFF,TRUE
+9198,25,5,2058,John Burroughs,St. Louis,Bombers,Class 3,MSHSAA District 3 (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+9199,25,5,2058,Lutheran North,St. Louis,Crusaders,Class 3,MSHSAA District 3 (Class 3),Maroon,Gold,#800000,#FFD700,TRUE
+9200,25,5,2058,MICDS,St. Louis,Rams,Class 3,MSHSAA District 3 (Class 3),Cardinal,Forest Green,#9D2235,#006341,TRUE
+9201,25,5,2058,Priory,St. Louis,Ravens,Class 3,MSHSAA District 3 (Class 3),Navy Blue,Red,#002D62,#C8102E,TRUE
+9202,25,5,2058,Winfield,Winfield,Warriors,Class 3,MSHSAA District 3 (Class 3),Red,Black,#C8102E,#000000,TRUE
+9203,25,5,2059,Eldon,Eldon,Mustangs,Class 3,MSHSAA District 4 (Class 3),Maroon,Gold,#800000,#FFD700,TRUE
+9204,25,5,2059,Fulton,Fulton,Hornets,Class 3,MSHSAA District 4 (Class 3),Gold,Black,#FFD700,#000000,TRUE
+9205,25,5,2059,Hallsville,Hallsville,Indians,Class 3,MSHSAA District 4 (Class 3),Purple,Gold,#582C83,#FFD700,TRUE
+9206,25,5,2059,Owensville,Owensville,Dutchmen,Class 3,MSHSAA District 4 (Class 3),Orange,Black,#F56600,#000000,TRUE
+9207,25,5,2059,Southern Boone,Ashland,Eagles,Class 3,MSHSAA District 4 (Class 3),Red,Black,#C8102E,#000000,TRUE
+9208,25,5,2059,St. Francis Borgia,Washington,Knights,Class 3,MSHSAA District 4 (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+9209,25,5,2059,Wright City,Wright City,Wildcats,Class 3,MSHSAA District 4 (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+9210,25,5,2060,Buffalo,Buffalo,Bison,Class 3,MSHSAA District 5 (Class 3),Black,White,#000000,#FFFFFF,TRUE
+9211,25,5,2060,Cuba,Cuba,Wildcats,Class 3,MSHSAA District 5 (Class 3),Gold,Black,#FFD700,#000000,TRUE
+9212,25,5,2060,Mountain Grove,Mountain Grove,Panthers,Class 3,MSHSAA District 5 (Class 3),Maroon,Gray,#800000,#808080,TRUE
+9213,25,5,2060,Salem,Salem,Tigers,Class 3,MSHSAA District 5 (Class 3),Blue,White,#003DA5,#FFFFFF,TRUE
+9214,25,5,2060,St. James,St. James,Tigers,Class 3,MSHSAA District 5 (Class 3),Red,White,#C8102E,#FFFFFF,TRUE
+9215,25,5,2060,Strafford,Strafford,Indians,Class 3,MSHSAA District 5 (Class 3),Maroon,Gray,#800000,#808080,TRUE
+9216,25,5,2061,Aurora,Aurora,Houn Dawgs,Class 3,MSHSAA District 6 (Class 3),Red,Black,#C8102E,#000000,TRUE
+9217,25,5,2061,Cassville,Cassville,Wildcats,Class 3,MSHSAA District 6 (Class 3),Gold,Black,#FFD700,#000000,TRUE
+9218,25,5,2061,Hollister,Hollister,Tigers,Class 3,MSHSAA District 6 (Class 3),Blue,White,#003DA5,#FFFFFF,TRUE
+9219,25,5,2061,Mt. Vernon,Mt. Vernon,Mountaineers,Class 3,MSHSAA District 6 (Class 3),Green,White,#00843D,#FFFFFF,TRUE
+9220,25,5,2061,Nevada,Nevada,Tigers,Class 3,MSHSAA District 6 (Class 3),Scarlet,Gray,#CC0022,#808080,TRUE
+9221,25,5,2061,Reeds Spring,Reeds Spring,Wolves,Class 3,MSHSAA District 6 (Class 3),Red,White,#C8102E,#FFFFFF,TRUE
+9222,25,5,2061,Seneca,Seneca,Indians,Class 3,MSHSAA District 6 (Class 3),Blue,Red,#003DA5,#C8102E,TRUE
+9223,25,5,2062,Boonville,Boonville,Pirates,Class 3,MSHSAA District 7 (Class 3),Blue,White,#003DA5,#FFFFFF,TRUE
+9224,25,5,2062,Center,Kansas City,Yellowjackets,Class 3,MSHSAA District 7 (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+9225,25,5,2062,Clinton,Clinton,Cardinals,Class 3,MSHSAA District 7 (Class 3),Blue,Red,#003DA5,#C8102E,TRUE
+9226,25,5,2062,Oak Grove,Oak Grove,Panthers,Class 3,MSHSAA District 7 (Class 3),Orange,Black,#F56600,#000000,TRUE
+9227,25,5,2062,Pembroke Hill,Kansas City,Raiders,Class 3,MSHSAA District 7 (Class 3),Blue,Scarlet,#003DA5,#CC0022,TRUE
+9228,25,5,2062,St. Michael the Archangel,Lee's Summit,Guardians,Class 3,MSHSAA District 7 (Class 3),Green,Blue,#00843D,#003DA5,TRUE
+9229,25,5,2062,Summit Christian Academy,Lee's Summit,Eagles,Class 3,MSHSAA District 7 (Class 3),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+9230,25,5,2063,Cameron,Cameron,Dragons,Class 3,MSHSAA District 8 (Class 3),Gold,Black,#FFD700,#000000,TRUE
+9231,25,5,2063,Chillicothe,Chillicothe,Hornets,Class 3,MSHSAA District 8 (Class 3),Red,Black,#C8102E,#000000,TRUE
+9232,25,5,2063,Macon,Macon,Tigers,Class 3,MSHSAA District 8 (Class 3),Orange,Black,#F56600,#000000,TRUE
+9233,25,5,2063,Maryville,Maryville,Spoofhounds,Class 3,MSHSAA District 8 (Class 3),Green,White,#00843D,#FFFFFF,TRUE
+9234,25,5,2063,Richmond,Richmond,Spartans,Class 3,MSHSAA District 8 (Class 3),Red,White,#C8102E,#FFFFFF,TRUE
+9235,25,5,2060,Pleasant Hope/Halfway/Early,Pleasant Hope,Pirates,Class 3,MSHSAA District 5 (Class 3),Old Gold,Black,#CFB53B,#000000,TRUE
+9236,25,5,2057,St. Pius X,Festus,Lancers,Class 3,MSHSAA District 2 (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+9237,25,5,2063,St. Pius X,Kansas City,Warriors,Class 3,MSHSAA District 8 (Class 3),Blue,Gold,#003DA5,#FFD700,TRUE
+9238,25,5,2058,Normandy,St. Louis,Vikings,Class 3,MSHSAA District 3 (Class 3),Red,Green,#C8102E,#00843D,TRUE
+9239,25,6,2073,University Academy Charter/Kauffman,Kansas City,Gryphons,Class 4,MSHSAA District 7 (Class 4),Carolina Blue,Gray,#7BAFD4,#808080,TRUE
+9240,25,6,2067,DeSoto,DeSoto,Dragons,Class 4,MSHSAA District 1 (Class 4),Green,White,#00843D,#FFFFFF,TRUE
+9241,25,6,2067,Festus,Festus,Tigers,Class 4,MSHSAA District 1 (Class 4),Gold,Black,#FFD700,#000000,TRUE
+9242,25,6,2067,Hillsboro,Hillsboro,Hawks,Class 4,MSHSAA District 1 (Class 4),Blue,White,#003DA5,#FFFFFF,TRUE
+9243,25,6,2067,North County,Bonne Terre,Raiders,Class 4,MSHSAA District 1 (Class 4),Blue,Gold,#003DA5,#FFD700,TRUE
+9244,25,6,2067,Sikeston,Sikeston,Bulldogs,Class 4,MSHSAA District 1 (Class 4),Red,Black,#C8102E,#000000,TRUE
+9245,25,6,2068,Affton,St. Louis,Cougars,Class 4,MSHSAA District 2 (Class 4),Purple,Gold,#582C83,#FFD700,TRUE
+9246,25,6,2068,Pacific,Pacific,Indians,Class 4,MSHSAA District 2 (Class 4),Purple,White,#582C83,#FFFFFF,TRUE
+9247,25,6,2068,Sullivan,Sullivan,Eagles,Class 4,MSHSAA District 2 (Class 4),Gold,Black,#FFD700,#000000,TRUE
+9248,25,6,2068,Union,Union,Wildcats,Class 4,MSHSAA District 2 (Class 4),Red,Black,#C8102E,#000000,TRUE
+9249,25,6,2068,Vianney,Kirkwood,Golden Griffins,Class 4,MSHSAA District 2 (Class 4),Gold,Black,#FFD700,#000000,TRUE
+9250,25,6,2069,Jennings,Jennings,Warriors,Class 4,MSHSAA District 3 (Class 4),Red,Black,#C8102E,#000000,TRUE
+9251,25,6,2069,Riverview Gardens,St. Louis,Rams,Class 4,MSHSAA District 3 (Class 4),Blue,Gold,#003DA5,#FFD700,TRUE
+9252,25,6,2069,University City,St. Louis,Lions,Class 4,MSHSAA District 3 (Class 4),Gold,Black,#FFD700,#000000,TRUE
+9253,25,6,2070,Hannibal,Hannibal,Pirates,Class 4,MSHSAA District 4 (Class 4),Red,Black,#C8102E,#000000,TRUE
+9254,25,6,2070,Holt,Wentzville,Indians,Class 4,MSHSAA District 4 (Class 4),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+9255,25,6,2070,Orchard Farm,St. Charles,Eagles,Class 4,MSHSAA District 4 (Class 4),Green,White,#00843D,#FFFFFF,TRUE
+9256,25,6,2070,Parkway North,St. Louis,Vikings,Class 4,MSHSAA District 4 (Class 4),Purple,White,#582C83,#FFFFFF,TRUE
+9257,25,6,2070,St. Charles,St. Charles,Pirates,Class 4,MSHSAA District 4 (Class 4),Blue,White,#003DA5,#FFFFFF,TRUE
+9258,25,6,2070,St. Charles West,St. Charles,Warriors,Class 4,MSHSAA District 4 (Class 4),Maroon,White,#800000,#FFFFFF,TRUE
+9259,25,6,2070,Warrenton,Warrenton,Warriors,Class 4,MSHSAA District 4 (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+9260,25,6,2071,Kirksville,Kirksville,Tigers,Class 4,MSHSAA District 5 (Class 4),Orange,Black,#F56600,#000000,TRUE
+9261,25,6,2071,Marshall,Marshall,Owls,Class 4,MSHSAA District 5 (Class 4),Red,Black,#C8102E,#000000,TRUE
+9262,25,6,2071,Mexico,Mexico,Bulldogs,Class 4,MSHSAA District 5 (Class 4),Red,Gray,#C8102E,#808080,TRUE
+9263,25,6,2071,Moberly,Moberly,Spartans,Class 4,MSHSAA District 5 (Class 4),Blue,Red,#003DA5,#C8102E,TRUE
+9264,25,6,2071,Osage,Kaiser,Indians,Class 4,MSHSAA District 5 (Class 4),Maroon,White,#800000,#FFFFFF,TRUE
+9265,25,6,2071,Warrensburg,Warrensburg,Tigers,Class 4,MSHSAA District 5 (Class 4),Cardinal,White,#9D2235,#FFFFFF,TRUE
+9266,25,6,2072,Bolivar,Bolivar,Liberators,Class 4,MSHSAA District 6 (Class 4),Blue,White,#003DA5,#FFFFFF,TRUE
+9267,25,6,2072,Carl Junction,Carl Junction,Bulldogs,Class 4,MSHSAA District 6 (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+9268,25,6,2072,Hillcrest,Springfield,Hornets,Class 4,MSHSAA District 6 (Class 4),Blue,Silver,#003DA5,#C0C0C0,TRUE
+9269,25,6,2072,Logan-Rogersville,Rogersville,Wildcats,Class 4,MSHSAA District 6 (Class 4),Maroon,White,#800000,#FFFFFF,TRUE
+9270,25,6,2072,Marshfield,Marshfield,Bluejays,Class 4,MSHSAA District 6 (Class 4),Blue,White,#003DA5,#FFFFFF,TRUE
+9271,25,6,2072,McDonald County,Anderson,Mustangs,Class 4,MSHSAA District 6 (Class 4),Red,Black,#C8102E,#000000,TRUE
+9272,25,6,2072,Monett,Monett,Cubs,Class 4,MSHSAA District 6 (Class 4),Purple,Gold,#582C83,#FFD700,TRUE
+9273,25,6,2073,Central,Kansas City,Eagles,Class 4,MSHSAA District 7 (Class 4),Blue,White,#003DA5,#FFFFFF,TRUE
+9274,25,6,2073,East,Kansas City,Bears,Class 4,MSHSAA District 7 (Class 4),Green,Silver,#00843D,#C0C0C0,TRUE
+9275,25,6,2073,Harrisonville,Harrisonville,Wildcats,Class 4,MSHSAA District 7 (Class 4),Blue,White,#003DA5,#FFFFFF,TRUE
+9276,25,6,2073,Odessa,Odessa,Bulldogs,Class 4,MSHSAA District 7 (Class 4),Red,Black,#C8102E,#000000,TRUE
+9277,25,6,2073,Pleasant Hill,Pleasant Hill,Roosters,Class 4,MSHSAA District 7 (Class 4),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+9278,25,6,2073,Raytown South,Raytown,Cardinals,Class 4,MSHSAA District 7 (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+9279,25,6,2074,Benton,St. Joseph,Cardinals,Class 4,MSHSAA District 8 (Class 4),Red,White,#C8102E,#FFFFFF,TRUE
+9280,25,6,2074,Excelsior Springs,Excelsior Springs,Tigers,Class 4,MSHSAA District 8 (Class 4),Gold,Black,#FFD700,#000000,TRUE
+9281,25,6,2074,Kearney,Kearney,Bulldogs,Class 4,MSHSAA District 8 (Class 4),Purple,Gold,#582C83,#FFD700,TRUE
+9282,25,6,2074,Northeast,Kansas City,Vikings,Class 4,MSHSAA District 8 (Class 4),Purple,White,#582C83,#FFFFFF,TRUE
+9283,25,6,2074,Savannah,Savannah,Savages,Class 4,MSHSAA District 8 (Class 4),Gold,Black,#FFD700,#000000,TRUE
+9284,25,6,2074,Smithville,Smithville,Warriors,Class 4,MSHSAA District 8 (Class 4),Kelly Green,White,#00843D,#FFFFFF,TRUE
+9285,25,6,2074,Van Horn,Independence,Falcons,Class 4,MSHSAA District 8 (Class 4),Red,Gray,#C8102E,#808080,TRUE
+9286,25,6,2069,Lift for Life Academy,St. Louis,Hawks,Class 4,MSHSAA District 3 (Class 4),Red,Black,#C8102E,#000000,TRUE
+9287,25,6,2076,Southeast,Kansas City,Knights,Class 4,MSHSAA Independent (Class 4),Royal Blue,Scarlet,#0033A0,#CC0022,TRUE
+9288,25,6,2068,Westminster Christian,St. Louis,Wildcats,Class 4,MSHSAA District 2 (Class 4),Blue,White,#003DA5,#FFFFFF,TRUE
+9289,25,6,2071,Knob Noster/Leeton,Knob Noster,Panthers and Bulldogs,Class 4,MSHSAA District 5 (Class 4),Scarlet,White,#E62117,#FFFFFF,TRUE
+9290,25,6,2069,Gateway Tech,St. Louis,Jaguars,Class 4,MSHSAA District 3 (Class 4),Powder Blue,Black,#B0E0E6,#000000,TRUE
+9291,25,6,2068,Bayless/Hancock,St. Louis,Bronchos,Class 4,MSHSAA District 2 (Class 4),Green,Old Gold,#00843D,#CFB53B,TRUE
+9292,25,6,2069,Clayton/Brentwood,St. Louis,Greyhounds,Class 4,MSHSAA District 3 (Class 4),Blue,Orange,#003DA5,#F56600,TRUE
+9293,25,7,2086,Cardinal Ritter College Prep,St. Louis,Lions,Class 5,MSHSAA District 3 (Class 5),Maroon,White,#800000,#FFFFFF,TRUE
+9294,25,7,2088,Helias,Jefferson City,Crusaders,Class 5,MSHSAA District 5 (Class 5),Navy Blue,Vegas Gold,#002D62,#C5B358,TRUE
+9295,25,7,2084,Central,Cape Girardeau,Tigers,Class 5,MSHSAA District 1 (Class 5),Orange,Black,#F56600,#000000,TRUE
+9296,25,7,2084,Farmington,Farmington,Knights,Class 5,MSHSAA District 1 (Class 5),Gold,Black,#FFD700,#000000,TRUE
+9297,25,7,2084,Fox,Arnold,Warriors,Class 5,MSHSAA District 1 (Class 5),Red,White,#C8102E,#FFFFFF,TRUE
+9298,25,7,2084,Mehlville,St. Louis,Panthers,Class 5,MSHSAA District 1 (Class 5),Green,White,#00843D,#FFFFFF,TRUE
+9299,25,7,2084,Poplar Bluff,Poplar Bluff,Mules,Class 5,MSHSAA District 1 (Class 5),Maroon,White,#800000,#FFFFFF,TRUE
+9300,25,7,2084,St. Mary's South Side,St. Louis,Dragons,Class 5,MSHSAA District 1 (Class 5),Green,White,#00843D,#FFFFFF,TRUE
+9301,25,7,2085,Eureka,Eureka,Wildcats,Class 5,MSHSAA District 2 (Class 5),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+9302,25,7,2085,Parkway Central,Chesterfield,Colts,Class 5,MSHSAA District 2 (Class 5),Red,Black,#C8102E,#000000,TRUE
+9303,25,7,2085,Parkway South,Manchester,Patriots,Class 5,MSHSAA District 2 (Class 5),Blue,White,#003DA5,#FFFFFF,TRUE
+9304,25,7,2085,Parkway West,Ballwin,Longhorns,Class 5,MSHSAA District 2 (Class 5),Blue,Red,#003DA5,#C8102E,TRUE
+9305,25,7,2085,Rockwood Summit,Fenton,Falcons,Class 5,MSHSAA District 2 (Class 5),Scarlet,Black,#CC0022,#000000,TRUE
+9306,25,7,2085,Washington,Washington,Bluejays,Class 5,MSHSAA District 2 (Class 5),Blue,White,#003DA5,#FFFFFF,TRUE
+9307,25,7,2085,Webster Groves,Webster Groves,Statesmen,Class 5,MSHSAA District 2 (Class 5),Orange,Black,#F56600,#000000,TRUE
+9308,25,7,2086,Chaminade College Prep,St. Louis,Red Devils,Class 5,MSHSAA District 3 (Class 5),Red,White,#C8102E,#FFFFFF,TRUE
+9309,25,7,2086,Hazelwood Central,Florissant,Hawks,Class 5,MSHSAA District 3 (Class 5),Gold,Black,#FFD700,#000000,TRUE
+9310,25,7,2086,Hazelwood East,St. Louis,Spartans,Class 5,MSHSAA District 3 (Class 5),Maroon,Gold,#800000,#FFD700,TRUE
+9311,25,7,2086,Ladue Horton Watkins,St. Louis,Rams,Class 5,MSHSAA District 3 (Class 5),Blue,White,#003DA5,#FFFFFF,TRUE
+9312,25,7,2086,McCluer,Florissant,Comets,Class 5,MSHSAA District 3 (Class 5),Blue,Red,#003DA5,#C8102E,TRUE
+9313,25,7,2086,McCluer North,Florissant,Stars,Class 5,MSHSAA District 3 (Class 5),Blue,Silver,#003DA5,#C0C0C0,TRUE
+9314,25,7,2087,Fort Zumwalt East,St. Peters,Lions,Class 5,MSHSAA District 4 (Class 5),Old Gold,Black,#CFB53B,#000000,TRUE
+9315,25,7,2087,Fort Zumwalt North,O'Fallon,Panthers,Class 5,MSHSAA District 4 (Class 5),Green,Gold,#00843D,#FFD700,TRUE
+9316,25,7,2087,Fort Zumwalt South,St. Peters,Bulldogs,Class 5,MSHSAA District 4 (Class 5),Red,Black,#C8102E,#000000,TRUE
+9317,25,7,2087,North Point,Wentzville,Grizzlies,Class 5,MSHSAA District 4 (Class 5),Blue,Orange,#003DA5,#F56600,TRUE
+9318,25,7,2087,St. Dominic,O'Fallon,Crusaders,Class 5,MSHSAA District 4 (Class 5),Blue,White,#003DA5,#FFFFFF,TRUE
+9319,25,7,2087,Timberland,Wentzville,Wolves,Class 5,MSHSAA District 4 (Class 5),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+9320,25,7,2088,Camdenton,Camdenton,Lakers,Class 5,MSHSAA District 5 (Class 5),Purple,Gold,#582C83,#FFD700,TRUE
+9321,25,7,2088,Glendale,Springfield,Falcons,Class 5,MSHSAA District 5 (Class 5),Blue,Scarlet,#003DA5,#CC0022,TRUE
+9322,25,7,2088,Jefferson City,Jefferson City,Jays,Class 5,MSHSAA District 5 (Class 5),Red,Black,#C8102E,#000000,TRUE
+9323,25,7,2088,Lebanon,Lebanon,Yellowjackets,Class 5,MSHSAA District 5 (Class 5),Gold,Black,#FFD700,#000000,TRUE
+9324,25,7,2088,Rolla,Rolla,Bulldogs,Class 5,MSHSAA District 5 (Class 5),Maroon,Gray,#800000,#808080,TRUE
+9325,25,7,2088,West Plains,West Plains,Zizzers,Class 5,MSHSAA District 5 (Class 5),Red,White,#C8102E,#FFFFFF,TRUE
+9326,25,7,2089,Branson,Branson,Pirates,Class 5,MSHSAA District 6 (Class 5),Red,Black,#C8102E,#000000,TRUE
+9327,25,7,2089,Carthage,Carthage,Tigers,Class 5,MSHSAA District 6 (Class 5),Blue,White,#003DA5,#FFFFFF,TRUE
+9328,25,7,2089,Neosho,Neosho,Wildcats,Class 5,MSHSAA District 6 (Class 5),Gold,Black,#FFD700,#000000,TRUE
+9329,25,7,2089,Parkview,Springfield,Vikings,Class 5,MSHSAA District 6 (Class 5),Green,Gold,#00843D,#FFD700,TRUE
+9330,25,7,2089,Republic,Republic,Tigers,Class 5,MSHSAA District 6 (Class 5),Orange,Black,#F56600,#000000,TRUE
+9331,25,7,2089,Webb City,Webb City,Cardinals,Class 5,MSHSAA District 6 (Class 5),Blue,Scarlet,#003DA5,#CC0022,TRUE
+9332,25,7,2089,Willard,Willard,Tigers,Class 5,MSHSAA District 6 (Class 5),Black,White,#000000,#FFFFFF,TRUE
+9333,25,7,2090,Battle,Columbia,Spartans,Class 5,MSHSAA District 7 (Class 5),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9334,25,7,2090,Belton,Belton,Pirates,Class 5,MSHSAA District 7 (Class 5),Purple,Gold,#582C83,#FFD700,TRUE
+9335,25,7,2090,Capital City,Jefferson City,Cavaliers,Class 5,MSHSAA District 7 (Class 5),Royal Blue,Silver,#0033A0,#C0C0C0,TRUE
+9336,25,7,2090,Grain Valley,Grain Valley,Eagles,Class 5,MSHSAA District 7 (Class 5),Blue,White,#003DA5,#FFFFFF,TRUE
+9337,25,7,2090,Grandview,Grandview,Bulldogs,Class 5,MSHSAA District 7 (Class 5),Blue,Gold,#003DA5,#FFD700,TRUE
+9338,25,3,2032,Grandview,Hillsboro,Eagles,Class 1,MSHSAA District 2 (Class 1),Gold,Black,#FFD700,#000000,TRUE
+9339,25,7,2090,Ruskin,Kansas City,Golden Eagles,Class 5,MSHSAA District 7 (Class 5),Blue,Gold,#003DA5,#FFD700,TRUE
+9340,25,7,2090,Smith-Cotton,Sedalia,Tigers,Class 5,MSHSAA District 7 (Class 5),Gold,Black,#FFD700,#000000,TRUE
+9341,25,7,2091,Fort Osage,Independence,Indians,Class 5,MSHSAA District 8 (Class 5),Red,White,#C8102E,#FFFFFF,TRUE
+9342,25,7,2091,Lincoln College Prep,Kansas City,Tigers,Class 5,MSHSAA District 8 (Class 5),Blue,Gold,#003DA5,#FFD700,TRUE
+9343,25,7,2091,Platte County,Platte City,Pirates,Class 5,MSHSAA District 8 (Class 5),Orange,Black,#F56600,#000000,TRUE
+9344,25,7,2091,Raytown,Raytown,Bluejays,Class 5,MSHSAA District 8 (Class 5),Blue,White,#003DA5,#FFFFFF,TRUE
+9345,25,7,2091,Truman,Independence,Patriots,Class 5,MSHSAA District 8 (Class 5),Blue,Red,#003DA5,#C8102E,TRUE
+9346,25,7,2091,Winnetonka,Kansas City,Griffins,Class 5,MSHSAA District 8 (Class 5),Scarlet,Gold,#CC0022,#FFD700,TRUE
+9347,25,7,2091,Chrisman,Independence,Bears,Class 5,MSHSAA District 8 (Class 5),Blue,Gold,#003DA5,#FFD700,TRUE
+9348,25,8,2093,Jackson,Jackson,Fighting Indians,Class 6,MSHSAA District 1 (Class 6),Red,Black,#C8102E,#000000,TRUE
+9349,25,8,2093,Lindbergh,St. Louis,Flyers,Class 6,MSHSAA District 1 (Class 6),Green,Gold,#00843D,#FFD700,TRUE
+9350,25,8,2093,Northwest,Cedar Hill,Lions,Class 6,MSHSAA District 1 (Class 6),Blue,White,#003DA5,#FFFFFF,TRUE
+9351,25,8,2093,Oakville,St. Louis,Tigers,Class 6,MSHSAA District 1 (Class 6),Gold,Black,#FFD700,#000000,TRUE
+9352,25,8,2093,Seckman,Imperial,Jaguars,Class 6,MSHSAA District 1 (Class 6),Blue,Gold,#003DA5,#FFD700,TRUE
+9353,25,8,2094,Christian Brothers College,St. Louis,Cadets,Class 6,MSHSAA District 2 (Class 6),Purple,Vegas Gold,#582C83,#C5B358,TRUE
+9354,25,8,2094,De Smet Jesuit,St. Louis,Spartans,Class 6,MSHSAA District 2 (Class 6),Maroon,White,#800000,#FFFFFF,TRUE
+9355,25,8,2094,Kirkwood,Kirkwood,Pioneers,Class 6,MSHSAA District 2 (Class 6),Red,White,#C8102E,#FFFFFF,TRUE
+9356,25,8,2094,Lafayette,Wildwood,Lancers,Class 6,MSHSAA District 2 (Class 6),Gold,Black,#FFD700,#000000,TRUE
+9357,25,8,2094,Marquette,Chesterfield,Mustangs,Class 6,MSHSAA District 2 (Class 6),Kelly Green,Navy Blue,#00843D,#002D62,TRUE
+9358,25,8,2095,Hazelwood West,Hazelwood,Wildcats,Class 6,MSHSAA District 3 (Class 6),Red,Black,#C8102E,#000000,TRUE
+9359,25,8,2095,Pattonville,Maryland Heights,Pirates,Class 6,MSHSAA District 3 (Class 6),Green,White,#00843D,#FFFFFF,TRUE
+9360,25,8,2095,Ritenour,Overland,Huskies,Class 6,MSHSAA District 3 (Class 6),Orange,Black,#F56600,#000000,TRUE
+9361,25,8,2096,Fort Zumwalt West,O'Fallon,Jaguars,Class 6,MSHSAA District 4 (Class 6),Purple,Silver,#582C83,#C0C0C0,TRUE
+9362,25,8,2096,Troy-Buchanan,Troy,Trojans,Class 6,MSHSAA District 4 (Class 6),Purple,Gold,#582C83,#FFD700,TRUE
+9363,25,8,2097,Joplin,Joplin,Eagles,Class 6,MSHSAA District 5 (Class 6),Red,Silver,#C8102E,#C0C0C0,TRUE
+9364,25,8,2097,Kickapoo,Springfield,Chiefs,Class 6,MSHSAA District 5 (Class 6),Old Gold,Crimson,#CC9900,#A52A2A,TRUE
+9365,25,8,2097,Nixa,Nixa,Eagles,Class 6,MSHSAA District 5 (Class 6),Scarlet,Gray,#CC0022,#808080,TRUE
+9366,25,8,2097,Ozark,Ozark,Tigers,Class 6,MSHSAA District 5 (Class 6),Red,White,#C8102E,#FFFFFF,TRUE
+9367,25,8,2097,Waynesville,Waynesville,Tigers,Class 6,MSHSAA District 5 (Class 6),Orange,Black,#F56600,#000000,TRUE
+9368,25,8,2098,Blue Springs,Blue Springs,Wildcats,Class 6,MSHSAA District 6 (Class 6),Purple,Gold,#582C83,#FFD700,TRUE
+9369,25,8,2098,Blue Springs South,Blue Springs,Jaguars,Class 6,MSHSAA District 6 (Class 6),Blue,Silver,#003DA5,#C0C0C0,TRUE
+9370,25,8,2098,Hickman,Columbia,Kewpies,Class 6,MSHSAA District 6 (Class 6),Purple,Gold,#582C83,#FFD700,TRUE
+9371,25,8,2098,Lee's Summit,Lee's Summit,Tigers,Class 6,MSHSAA District 6 (Class 6),Gold,Black,#FFD700,#000000,TRUE
+9372,25,8,2098,Lee's Summit North,Lee's Summit,Broncos,Class 6,MSHSAA District 6 (Class 6),Scarlet,Silver,#CC0022,#C0C0C0,TRUE
+9373,25,8,2098,Rock Bridge,Columbia,Bruins,Class 6,MSHSAA District 6 (Class 6),Green,Gold,#00843D,#FFD700,TRUE
+9374,25,8,2099,Lee's Summit West,Lee's Summit,Titans,Class 6,MSHSAA District 7 (Class 6),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+9375,25,8,2099,North Kansas City,North Kansas City,Hornets,Class 6,MSHSAA District 7 (Class 6),Purple,Gold,#582C83,#FFD700,TRUE
+9376,25,8,2099,Park Hill South,Riverside,Panthers,Class 6,MSHSAA District 7 (Class 6),Purple,Black,#582C83,#000000,TRUE
+9377,25,8,2099,Raymore-Peculiar,Peculiar,Panthers,Class 6,MSHSAA District 7 (Class 6),Black,White,#000000,#FFFFFF,TRUE
+9378,25,8,2099,Rockhurst,Kansas City,Hawklets,Class 6,MSHSAA District 7 (Class 6),Blue,White,#003DA5,#FFFFFF,TRUE
+9379,25,8,2100,Central,St. Joseph,Indians,Class 6,MSHSAA District 8 (Class 6),Blue,White,#003DA5,#FFFFFF,TRUE
+9380,25,8,2100,Liberty,Liberty,Blue Jays,Class 6,MSHSAA District 8 (Class 6),Blue,White,#003DA5,#FFFFFF,TRUE
+9381,25,4,2043,Liberty,Mountain View,Eagles,Class 2,MSHSAA District 3 (Class 2),Red,White,#C8102E,#FFFFFF,TRUE
+9382,25,8,2096,Liberty,Wentzville,Eagles,Class 6,MSHSAA District 4 (Class 6),Crimson,Navy Blue,#9E1B32,#002D62,TRUE
+9383,25,8,2100,Liberty North,Liberty,Eagles,Class 6,MSHSAA District 8 (Class 6),Navy Blue,Gold,#002D62,#FFD700,TRUE
+9384,25,8,2100,Oak Park,Kansas City,Northmen,Class 6,MSHSAA District 8 (Class 6),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+9385,25,8,2100,Park Hill,Kansas City,Trojans,Class 6,MSHSAA District 8 (Class 6),Red,White,#C8102E,#FFFFFF,TRUE
+9386,25,8,2100,Staley,Kansas City,Falcons,Class 6,MSHSAA District 8 (Class 6),Green,Black,#00843D,#000000,TRUE
+9387,25,8,2096,Howell,St. Charles,Vikings,Class 6,MSHSAA District 4 (Class 6),Blue,Gold,#003DA5,#FFD700,TRUE
+9388,25,8,2096,Howell Central,St. Charles,Spartans,Class 6,MSHSAA District 4 (Class 6),Blue,Silver,#003DA5,#C0C0C0,TRUE
+9389,25,8,2095,Howell North,St. Charles,Knights,Class 6,MSHSAA District 3 (Class 6),Gold,Black,#FFD700,#000000,TRUE
+9390,25,8,2095,St. Louis University,St. Louis,Junior Bills,Class 6,MSHSAA District 3 (Class 6),Blue,White,#003DA5,#FFFFFF,TRUE

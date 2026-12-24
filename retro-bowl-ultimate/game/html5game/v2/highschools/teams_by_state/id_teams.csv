@@ -1,0 +1,89 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+12188,12,1,2851,Buhl,Buhl,Indians,3A,IHSAA 3A Canyon (3A),Orange,Black,#F56600,#000000,TRUE
+12189,12,1,2851,Declo,Declo,Hornets,3A,IHSAA 3A Canyon (3A),Orange,Black,#F56600,#000000,TRUE
+12190,12,1,2851,Wendell,Wendell,Trojans,3A,IHSAA 3A Canyon (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12191,12,1,2852,Grangeville,Grangeville,Bulldogs,3A,IHSAA 3A Central Idaho (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12192,12,1,2852,Kellogg,Kellogg,Wildcats,3A,IHSAA 3A Central Idaho (3A),Purple,Gold,#582C83,#FFD700,TRUE
+12193,12,1,2852,Logos,Moscow,Knights,3A,IHSAA 3A Central Idaho (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12194,12,1,2852,Orofino,Orofino,Maniacs,3A,IHSAA 3A Central Idaho (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12195,12,1,2852,Priest River,Priest River,Spartans,3A,IHSAA 3A Central Idaho (3A),Orange,Black,#F56600,#000000,TRUE
+12196,12,1,2852,St. Maries,St. Maries,Lumberjacks,3A,IHSAA 3A Central Idaho (3A),Green,Gold,#00843D,#FFD700,TRUE
+12197,12,1,2853,Firth,Firth,Cougars,3A,IHSAA 3A Nuclear (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+12198,12,1,2853,North Fremont,Ashton,Huskies,3A,IHSAA 3A Nuclear (3A),Purple,Gold,#582C83,#FFD700,TRUE
+12199,12,1,2853,Ririe,Ririe,Bulldogs,3A,IHSAA 3A Nuclear (3A),Royal Blue,Gold,#0033A0,#FFD700,TRUE
+12200,12,1,2853,Salmon,Salmon,Savages,3A,IHSAA 3A Nuclear (3A),Orange,Black,#F56600,#000000,TRUE
+12201,12,1,2853,West Jefferson,Terreton,Panthers,3A,IHSAA 3A Nuclear (3A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+12202,12,1,2854,Aberdeen,Aberdeen,Tigers,3A,IHSAA 3A South East Idaho (3A),Orange,Black,#F56600,#000000,TRUE
+12203,12,1,2854,Malad,Malad,Dragons,3A,IHSAA 3A South East Idaho (3A),Orange,Black,#F56600,#000000,TRUE
+12204,12,1,2854,Marsh Valley,Arimo,Eagles,3A,IHSAA 3A South East Idaho (3A),Scarlet,Columbia Blue,#CC0022,#9BCBEB,TRUE
+12205,12,1,2854,Soda Springs,Soda Springs,Cardinals,3A,IHSAA 3A South East Idaho (3A),Red,Black,#C8102E,#000000,TRUE
+12206,12,1,2854,West Side,Dayton,Pirates,3A,IHSAA 3A South East Idaho (3A),Maroon,White,#800000,#FFFFFF,TRUE
+12207,12,1,2855,Marsing,Marsing,Huskies,3A,IHSAA 3A Western Idaho (3A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12208,12,1,2855,Melba,Melba,Mustangs,3A,IHSAA 3A Western Idaho (3A),Red,White,#C8102E,#FFFFFF,TRUE
+12209,12,1,2855,Nampa Christian,Nampa,Trojans,3A,IHSAA 3A Western Idaho (3A),Maroon,Gold,#800000,#FFD700,TRUE
+12210,12,1,2855,New Plymouth,New Plymouth,Pilgrims,3A,IHSAA 3A Western Idaho (3A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12211,12,1,2855,Parma,Parma,Panthers,3A,IHSAA 3A Western Idaho (3A),Red,Black,#C8102E,#000000,TRUE
+12212,12,1,2855,Payette,Payette,Pirates,3A,IHSAA 3A Western Idaho (3A),Red,Black,#C8102E,#000000,TRUE
+12213,12,2,2856,Bonners Ferry,Bonners Ferry,Badgers,4A,IHSAA 4A Intermountain (4A),Blue,White,#003DA5,#FFFFFF,TRUE
+12214,12,2,2856,Moscow,Moscow,Bears,4A,IHSAA 4A Intermountain (4A),Red,Black,#C8102E,#000000,TRUE
+12215,12,2,2856,Timberlake,Spirit Lake,Tigers,4A,IHSAA 4A Intermountain (4A),Old Gold,Navy Blue,#CFB53B,#002D62,TRUE
+12216,12,2,2857,South Fremont,St. Anthony,Cougars,4A,IHSAA 4A Mountain Rivers (4A),Red,Black,#C8102E,#000000,TRUE
+12217,12,2,2857,Sugar-Salem,Sugar City,Diggers,4A,IHSAA 4A Mountain Rivers (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12218,12,2,2857,Teton,Driggs,Timberwolves,4A,IHSAA 4A Mountain Rivers (4A),Maroon,Orange,#800000,#F56600,TRUE
+12219,12,2,2858,Filer,Filer,Wildcats,4A,IHSAA 4A Sawtooth Central Idaho (4A),Red,White,#C8102E,#FFFFFF,TRUE
+12220,12,2,2858,Gooding,Gooding,Senators,4A,IHSAA 4A Sawtooth Central Idaho (4A),Red,Black,#C8102E,#000000,TRUE
+12221,12,2,2858,Kimberly,Kimberly,Bulldogs,4A,IHSAA 4A Sawtooth Central Idaho (4A),Red,White,#C8102E,#FFFFFF,TRUE
+12222,12,2,2858,Wood River,Hailey,Wolverines,4A,IHSAA 4A Sawtooth Central Idaho (4A),Green,Black,#00843D,#000000,TRUE
+12223,12,2,2859,Cole Valley Christian,Meridian,Chargers,4A,IHSAA 4A Snake River Valley (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12224,12,2,2859,Emmett,Emmett,Huskies,4A,IHSAA 4A Snake River Valley (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12225,12,2,2859,Fruitland,Fruitland,Grizzlies,4A,IHSAA 4A Snake River Valley (4A),Orange,Black,#F56600,#000000,TRUE
+12226,12,2,2859,Homedale,Homedale,Trojans,4A,IHSAA 4A Snake River Valley (4A),Red,White,#C8102E,#FFFFFF,TRUE
+12227,12,2,2859,McCall-Donnelly,McCall,Vandals,4A,IHSAA 4A Snake River Valley (4A),Blue,Red,#003DA5,#C8102E,TRUE
+12228,12,2,2859,Weiser,Weiser,Wolverines,4A,IHSAA 4A Snake River Valley (4A),Red,White,#C8102E,#FFFFFF,TRUE
+12229,12,2,2860,American Falls,American Falls,Beavers,4A,IHSAA 4A South East Idaho (4A),Red,White,#C8102E,#FFFFFF,TRUE
+12230,12,2,2860,Bear Lake,Montpelier,Bears,4A,IHSAA 4A South East Idaho (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12231,12,2,2860,Preston,Preston,Indians,4A,IHSAA 4A South East Idaho (4A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12232,12,2,2860,Snake River,Blackfoot,Panthers,4A,IHSAA 4A South East Idaho (4A),Purple,White,#582C83,#FFFFFF,TRUE
+12233,12,3,2861,Burley,Burley,Bobcats,5A,IHSAA 5A Great Basin (5A),Green,White,#00843D,#FFFFFF,TRUE
+12234,12,3,2861,Canyon Ridge,Twin Falls,Riverhawks,5A,IHSAA 5A Great Basin (5A),Crimson,Silver,#9E1B32,#C0C0C0,TRUE
+12235,12,3,2861,Jerome,Jerome,Tigers,5A,IHSAA 5A Great Basin (5A),Orange,Black,#F56600,#000000,TRUE
+12236,12,3,2861,Minico,Rupert,Spartans,5A,IHSAA 5A Great Basin (5A),Red,Gold,#C8102E,#FFD700,TRUE
+12237,12,3,2861,Mountain Home,Mountain Home,Tigers,5A,IHSAA 5A Great Basin (5A),Orange,Black,#F56600,#000000,TRUE
+12238,12,3,2861,Twin Falls,Twin Falls,Bruins,5A,IHSAA 5A Great Basin (5A),Columbia Blue,Navy Blue,#9BCBEB,#002D62,TRUE
+12239,12,3,2862,Blackfoot,Blackfoot,Broncos,5A,IHSAA 5A High Country (5A),Green,White,#00843D,#FFFFFF,TRUE
+12240,12,3,2862,Bonneville,Idaho Falls,Bees,5A,IHSAA 5A High Country (5A),Green,Gold,#00843D,#FFD700,TRUE
+12241,12,3,2862,Century,Pocatello,Diamondbacks,5A,IHSAA 5A High Country (5A),Purple,Black,#582C83,#000000,TRUE
+12242,12,3,2862,Hillcrest,Idaho Falls,Knights,5A,IHSAA 5A High Country (5A),Red,Black,#C8102E,#000000,TRUE
+12243,12,3,2862,Idaho Falls,Idaho Falls,Tigers,5A,IHSAA 5A High Country (5A),Orange,Black,#F56600,#000000,TRUE
+12244,12,3,2862,Pocatello,Pocatello,Thunder,5A,IHSAA 5A High Country (5A),Navy Blue,White,#002D62,#FFFFFF,TRUE
+12245,12,3,2862,Shelley,Shelley,Russets,5A,IHSAA 5A High Country (5A),Red,Black,#C8102E,#000000,TRUE
+12246,12,3,2862,Skyline,Idaho Falls,Grizzlies,5A,IHSAA 5A High Country (5A),Navy Blue,Columbia Blue,#002D62,#9BCBEB,TRUE
+12247,12,3,2863,Lakeland,Rathdrum,Hawks,5A,IHSAA 5A Inland Empire (5A),Green,Gold,#00843D,#FFD700,TRUE
+12248,12,3,2863,Lewiston,Lewiston,Golden Bengals,5A,IHSAA 5A Inland Empire (5A),Purple,Gold,#582C83,#FFD700,TRUE
+12249,12,3,2863,Sandpoint,Sandpoint,Bulldogs,5A,IHSAA 5A Inland Empire (5A),Red,White,#C8102E,#FFFFFF,TRUE
+12250,12,3,2864,Bishop Kelly,Boise,Knights,5A,IHSAA 5A Southern Idaho (5A),Gold,Black,#FFD700,#000000,TRUE
+12251,12,3,2864,Centennial,Boise,Patriots,5A,IHSAA 5A Southern Idaho (5A),Maroon,Silver,#800000,#C0C0C0,TRUE
+12252,12,3,2864,Columbia,Nampa,Wildcats,5A,IHSAA 5A Southern Idaho (5A),Gold,Cardinal,#FFD700,#9D2235,TRUE
+12253,12,3,2864,Nampa,Nampa,Bulldogs,5A,IHSAA 5A Southern Idaho (5A),Red,White,#C8102E,#FFFFFF,TRUE
+12254,12,3,2864,Ridgevue,Nampa,Warhawks,5A,IHSAA 5A Southern Idaho (5A),Burnt Orange,Black,#BF5700,#000000,TRUE
+12255,12,3,2864,Skyview,Nampa,Hawks,5A,IHSAA 5A Southern Idaho (5A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+12256,12,3,2864,Vallivue,Caldwell,Falcons,5A,IHSAA 5A Southern Idaho (5A),Brown,Gold,#5C4033,#FFD700,TRUE
+12257,12,3,2865,Caldwell,Caldwell,Cougars,5A,IHSAA Independent (5A),Blue,Gold,#003DA5,#FFD700,TRUE
+12258,12,4,2866,Highland,Pocatello,Rams,6A,IHSAA 6A High Country (6A),Red,Black,#C8102E,#000000,TRUE
+12259,12,4,2866,Madison,Rexburg,Bobcats,6A,IHSAA 6A High Country (6A),Red,White,#C8102E,#FFFFFF,TRUE
+12260,12,4,2866,Rigby,Rigby,Trojans,6A,IHSAA 6A High Country (6A),Maroon,White,#800000,#FFFFFF,TRUE
+12261,12,4,2866,Thunder Ridge,Idaho Falls,Titans,6A,IHSAA 6A High Country (6A),Carolina Blue,White,#3778B4,#FFFFFF,TRUE
+12262,12,4,2867,Coeur d'Alene,Coeur d'Alene,Vikings,6A,IHSAA 6A Inland Empire (6A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+12263,12,4,2867,Lake City,Coeur d'Alene,Timberwolves,6A,IHSAA 6A Inland Empire (6A),Navy Blue,Teal,#002D62,#008C95,TRUE
+12264,12,4,2867,Post Falls,Post Falls,Trojans,6A,IHSAA 6A Inland Empire (6A),Orange,Black,#F56600,#000000,TRUE
+12265,12,4,2868,Capital,Boise,Eagles,6A,IHSAA 6A Southern Idaho - Foothills (6A),Old Gold,Black,#CFB53B,#000000,TRUE
+12266,12,4,2868,Kuna,Kuna,Kavemen,6A,IHSAA 6A Southern Idaho - Foothills (6A),Vegas Gold,Black,#C5B358,#000000,TRUE
+12267,12,4,2868,Meridian,Meridian,Warriors,6A,IHSAA 6A Southern Idaho - Foothills (6A),Blue,Gold,#003DA5,#FFD700,TRUE
+12268,12,4,2868,Mountain View,Meridian,Mavericks,6A,IHSAA 6A Southern Idaho - Foothills (6A),Navy Blue,Kelly Green,#002D62,#00843D,TRUE
+12269,12,4,2868,Rocky Mountain,Meridian,Grizzlies,6A,IHSAA 6A Southern Idaho - Foothills (6A),Purple,Black,#582C83,#000000,TRUE
+12270,12,4,2868,Timberline,Boise,Wolves,6A,IHSAA 6A Southern Idaho - Foothills (6A),Royal Blue,Black,#0033A0,#000000,TRUE
+12271,12,4,2869,Boise,Boise,Brave,6A,IHSAA 6A Southern Idaho - River (6A),Red,White,#C8102E,#FFFFFF,TRUE
+12272,12,4,2869,Borah,Boise,Lions,6A,IHSAA 6A Southern Idaho - River (6A),Green,Gold,#00843D,#FFD700,TRUE
+12273,12,4,2869,Eagle,Eagle,Mustangs,6A,IHSAA 6A Southern Idaho - River (6A),Hunter Green,Silver,#154734,#C0C0C0,TRUE
+12274,12,4,2869,Middleton,Middleton,Vikings,6A,IHSAA 6A Southern Idaho - River (6A),Navy Blue,Gold,#002D62,#FFD700,TRUE
+12275,12,4,2869,Owyhee,Meridian,Storm,6A,IHSAA 6A Southern Idaho - River (6A),Scarlet,White,#E62117,#FFFFFF,TRUE

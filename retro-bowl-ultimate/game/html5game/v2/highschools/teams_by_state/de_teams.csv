@@ -1,0 +1,48 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+7817,8,1,1682,Brandywine,Wilmington,Bulldogs,1A,DIAA 1A District 1 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7818,8,1,1682,Concord,Wilmington,Raiders,1A,DIAA 1A District 1 (1A),Maroon,White,#800000,#FFFFFF,TRUE
+7819,8,1,1682,Dickinson,Wilmington,Rams,1A,DIAA 1A District 1 (1A),Carolina Blue,Black,#7BAFD4,#000000,TRUE
+7820,8,1,1682,DuPont,Wilmington,Tigers,1A,DIAA 1A District 1 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7821,8,1,1682,McKean,Wilmington,Highlanders,1A,DIAA 1A District 1 (1A),Green,White,#00843D,#FFFFFF,TRUE
+7822,8,1,1682,St. Elizabeth,Wilmington,Vikings,1A,DIAA 1A District 1 (1A),Maroon,Gold,#800000,#FFD700,TRUE
+7823,8,1,1683,Christiana,Newark,Vikings,1A,DIAA 1A District 2 (1A),Royal Blue,Red,#0033A0,#C8102E,TRUE
+7824,8,1,1683,Conrad Science,Wilmington,Red Wolves,1A,DIAA 1A District 2 (1A),Gray,Scarlet,#808080,#CC0022,TRUE
+7825,8,1,1683,Delcastle Technical,Wilmington,Cougars,1A,DIAA 1A District 2 (1A),Navy Blue,Silver,#002D62,#C0C0C0,TRUE
+7826,8,1,1683,Glasgow,Newark,Dragons,1A,DIAA 1A District 2 (1A),Red,Gold,#C8102E,#FFD700,TRUE
+7827,8,1,1683,Newark,Newark,Yellowjackets,1A,DIAA 1A District 2 (1A),Gold,Black,#FFD700,#000000,TRUE
+7828,8,1,1683,Wilmington Charter,Wilmington,Force,1A,DIAA 1A District 2 (1A),Blue,White,#003DA5,#FFFFFF,TRUE
+7829,8,1,1684,Early College,Dover,Hornets,1A,DIAA 1A District 3 (1A),Scarlet,Carolina Blue,#E81A26,#267FAF,TRUE
+7830,8,1,1684,First State Military Academy,Clayton,Bulldogs,1A,DIAA 1A District 3 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7831,8,1,1684,Newark Charter School,Newark,Newark Charter,1A,DIAA 1A District 3 (1A),Red,White,#C8102E,#FFFFFF,TRUE
+7832,8,1,1684,Seaford,Seaford,Bluejays,1A,DIAA 1A District 3 (1A),Blue,Gold,#003DA5,#FFD700,TRUE
+7833,8,1,1684,St. Andrew's,Middletown,Cardinals,1A,DIAA 1A District 3 (1A),Scarlet,White,#CC0022,#FFFFFF,TRUE
+7834,8,2,1685,Archmere Academy,Claymont,Auks,2A,DIAA 2A District 1 (2A),Green,White,#00843D,#FFFFFF,TRUE
+7835,8,2,1685,Howard,Wilmington,Wildcats,2A,DIAA 2A District 1 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+7836,8,2,1685,Mount Pleasant,Wilmington,Green Knights,2A,DIAA 2A District 1 (2A),Green,White,#00843D,#FFFFFF,TRUE
+7837,8,2,1685,Tatnall,Wilmington,Hornets,2A,DIAA 2A District 1 (2A),Gold,Black,#FFD700,#000000,TRUE
+7838,8,2,1685,Tower Hill,Wilmington,Hillers,2A,DIAA 2A District 1 (2A),Green,White,#00843D,#FFFFFF,TRUE
+7839,8,2,1685,Wilmington Friends,Wilmington,Quakers,2A,DIAA 2A District 1 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+7840,8,2,1686,Delaware Military Academy,Wilmington,Seahawks,2A,DIAA 2A District 2 (2A),Navy Blue,Yellow,#002D62,#FFCD00,TRUE
+7841,8,2,1686,Milford,Milford,Buccaneers,2A,DIAA 2A District 2 (2A),Maroon,Gold,#800000,#FFD700,TRUE
+7842,8,2,1686,Odessa,Townsend,Ducks,2A,DIAA 2A District 2 (2A),Green,Yellow,#00843D,#FFCD00,TRUE
+7843,8,2,1686,Polytech,Woodside,Panthers,2A,DIAA 2A District 2 (2A),Red,Black,#C8102E,#000000,TRUE
+7844,8,2,1686,Red Lion Christian Academy,Bear,Lions,2A,DIAA 2A District 2 (2A),Red,Black,#C8102E,#000000,TRUE
+7845,8,2,1686,St. Mark's,Wilmington,Spartans,2A,DIAA 2A District 2 (2A),Green,Gold,#00843D,#FFD700,TRUE
+7846,8,2,1687,Delmar,Delmar,Wildcats,2A,DIAA 2A District 3 (2A),Blue,Orange,#003DA5,#F56600,TRUE
+7847,8,2,1687,Indian River,Dagsboro,Indians,2A,DIAA 2A District 3 (2A),Green,Gold,#00843D,#FFD700,TRUE
+7848,8,2,1687,Lake Forest,Felton,Spartans,2A,DIAA 2A District 3 (2A),Navy Blue,Light Blue,#002D62,#ADD8E6,TRUE
+7849,8,2,1687,Laurel,Laurel,Bulldogs,2A,DIAA 2A District 3 (2A),Red,White,#C8102E,#FFFFFF,TRUE
+7850,8,2,1687,Sussex Tech,Georgetown,Ravens,2A,DIAA 2A District 3 (2A),Black,White,#000000,#FFFFFF,TRUE
+7851,8,2,1687,Woodbridge,Bridgeville,Raiders,2A,DIAA 2A District 3 (2A),Blue,White,#003DA5,#FFFFFF,TRUE
+7852,8,3,1688,Appoquinimink,West Middletown,Jaguars,3A,DIAA 3A District 1 (3A),Maroon,Silver,#800000,#C0C0C0,TRUE
+7853,8,3,1688,Hodgson Vo-Tech,Newark,Eagles,3A,DIAA 3A District 1 (3A),Maroon,Silver,#800000,#C0C0C0,TRUE
+7854,8,3,1688,Middletown,Middletown,Cavaliers,3A,DIAA 3A District 1 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+7855,8,3,1688,Salesianum,Wilmington,Sallies,3A,DIAA 3A District 1 (3A),Gold,White,#FFD700,#FFFFFF,TRUE
+7856,8,3,1688,William Penn,New Castle,Colonials,3A,DIAA 3A District 1 (3A),Scarlet,Black,#CC0022,#000000,TRUE
+7857,8,3,1689,Caesar Rodney,Camden,Riders,3A,DIAA 3A District 2 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+7858,8,3,1689,Cape Henlopen,Lewes,Cape Henlopen,3A,DIAA 3A District 2 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+7859,8,3,1689,Dover,Dover,Senators,3A,DIAA 3A District 2 (3A),Blue,White,#003DA5,#FFFFFF,TRUE
+7860,8,3,1689,Smyrna,Smyrna,Eagles,3A,DIAA 3A District 2 (3A),Red,White,#C8102E,#FFFFFF,TRUE
+7861,8,3,1689,St. Georges Tech,Middletown,Hawks,3A,DIAA 3A District 2 (3A),Royal Blue,White,#0033A0,#FFFFFF,TRUE
+7862,8,3,1689,Sussex Central,Georgetown,Golden Knights,3A,DIAA 3A District 2 (3A),Blue,Gold,#003DA5,#FFD700,TRUE
+7863,8,4,1690,FCA Bucks,Georgetown,Bucks,Independent,Independent Eastern Christian (Independent),Gold,Black,#FFD700,#000000,TRUE

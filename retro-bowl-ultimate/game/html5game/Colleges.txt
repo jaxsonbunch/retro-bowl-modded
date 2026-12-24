@@ -1,0 +1,31 @@
+name
+Houston State
+Dallas State
+Austin State
+Miami State
+Tampa State
+Orlando State
+Jacksonville State
+Atlanta State
+Savannah State
+Birmingham State
+Mobile State
+New Orleans State
+Baton Rouge State
+Jackson State
+Memphis State
+Nashville State
+Charlotte State
+Raleigh State
+Columbia State
+Richmond State
+Baltimore State
+Philadelphia State
+Pittsburgh State
+Newark State
+Buffalo State
+Boston State
+Cleveland State
+Columbus State
+Cincinnati State
+Detroit State
