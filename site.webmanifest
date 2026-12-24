@@ -1,16 +1,15 @@
 {
-  "name": "Retro Bowl Modded",
-  "short_name": "Retro Bowl",
-  "description": "Play Retro Bowl Modded free in your browser with a built in mod menu.",
+  "name": "Retro Bowl Ultimate",
+  "short_name": "RB Ultimate",
+  "description": "my career from high school to the pros, coach mode dynasties and exhibition. free in your browser.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
   "display_override": ["fullscreen", "standalone"],
   "orientation": "any",
   "background_color": "#05182c",
-  "theme_color": "#142f4d",
+  "theme_color": "#0b3069",
   "icons": [
-    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    { "src": "assets/icons/rbu-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }

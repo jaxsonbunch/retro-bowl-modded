@@ -4,7 +4,7 @@
   /* name, game button, caption, full layout [x, y, w, h] */
   const rows = [
     ["CONTINUE", "#rbh-backups", "YOUR SAVES", [164, 172, 147, 40]],
-    ["COACH MODE", "#rbh-play-dynasty", "BUILD A COLLEGE DYNASTY", [164, 52, 147, 112]],
+    ["COACH MODE", "#rbh-play-dynasty", "HIGH SCHOOL, COLLEGE OR NFL", [164, 52, 147, 112]],
     ["MY CAREER", "#rbh-play-career", "HIGH SCHOOL TO THE PROS", [319, 52, 147, 112]],
     ["EXHIBITION", "#rbh-play-exhibition", "PICK TWO TEAMS AND PLAY", [319, 172, 147, 40]],
     ["HOW TO PLAY", '#rbh-howto', "", [164, 220, 95, 34]],
@@ -35,7 +35,13 @@
     css.textContent = "#rbc-home #rbh-toast{z-index:9;top:" + UI.gp(50) + "!important;bottom:auto!important}#rbm{position:absolute;inset:0}" +
       "#rbm h1,#rbm p,#rbm .rbc-ui-btn,#rbm .rbc-ui-frame,#rbm-logo{position:absolute;box-sizing:border-box}" +
       "#rbc-home:not(.rbh-show-slots) .rbc-ui-stage>:not(#rbm):not(#rbh-toast){display:none!important}" +
-      "#rbc-home.rbh-show-slots #rbm{display:none}#rbm-logo{object-fit:contain;image-rendering:pixelated}" +
+      "#rbc-home.rbh-show-slots #rbm{pointer-events:none}#rbc-home.rbh-show-slots #rbm>:not(h1){display:none}" +
+      /* the save screen wears the same header as this menu */
+      "#rbc-home.rbh-show-slots :is(.rbh-band,.rbh-title){display:none}" +
+      /* save cards start level with the menu panels, clear of the subtitle */
+      "#rbc-home.rbh-show-slots #rbh-slots{transform:translateY(" + UI.gp(6) + ")}" +
+      "#rbc-home #rbh-heading{left:0!important;top:" + UI.gp(31) + "!important;width:100%;text-align:center;color:" + gold + ";font-size:" + UI.gp(7) + "}" +
+      "#rbm-logo{object-fit:contain;image-rendering:pixelated}" +
       "#rbm h1,#rbm p{margin:0;text-align:center;font-weight:400}#rbm h1{font-size:" + UI.gp(17) + "}#rbm p{color:" + gold + ";font-size:" + UI.gp(7) + "}" +
       "#rbm p.rbm-note{line-height:1.6}" +
       "#rbm .rbc-ui-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:" + UI.gp(4) + ";padding:0;font-size:" + UI.gp(9) + "}" +

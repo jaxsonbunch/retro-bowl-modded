@@ -100,61 +100,25 @@ button:focus-visible {
 
 .nav-links {
   display: flex;
-  align-items: center;
-  gap: 16px;
+  gap: 8px;
 }
 
 .nav-links a {
-  font-size: 13px;
-  font-weight: 500;
+  padding: 10px 12px;
+  border-radius: 10px;
   color: #fff;
+  font-size: 15px;
   text-decoration: none;
-  opacity: 0.88;
 }
 
-.nav-links a[aria-current="page"] {
-  opacity: 1;
+.nav-links a:focus-visible {
+  background: rgba(255, 255, 255, 0.1);
 }
 
 @media (hover: hover) {
   .nav-links a:hover {
-    opacity: 1;
+    background: rgba(255, 255, 255, 0.1);
   }
-}
-
-.nav-toggle {
-  display: none;
-  width: 44px;
-  height: 44px;
-  margin-right: -10px;
-  padding: 0;
-  border: 0;
-  border-radius: 10px;
-  color: #fff;
-  background: transparent;
-  cursor: pointer;
-}
-
-.nav-toggle span {
-  display: block;
-  width: 20px;
-  height: 2px;
-  margin: 5px auto;
-  border-radius: 2px;
-  background: currentColor;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-
-.nav.open .nav-toggle span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-
-.nav.open .nav-toggle span:nth-child(2) {
-  opacity: 0;
-}
-
-.nav.open .nav-toggle span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
 }
 
 .page {
@@ -394,86 +358,6 @@ button:focus-visible {
   color: #7f95ab;
 }
 
-.more {
-  margin-top: 30px;
-}
-
-.more h2 {
-  margin: 0 0 14px;
-  font-size: 17px;
-  font-weight: 600;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, 156px);
-  gap: 20px;
-}
-
-.tile {
-  display: block;
-  color: #fff;
-  text-decoration: none;
-}
-
-.tile .thumb {
-  position: relative;
-  overflow: hidden;
-  border-radius: 14px;
-  background: var(--card);
-}
-
-.tile img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
-  transition: transform 0.3s ease;
-}
-
-.tile .thumb::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.6);
-  opacity: 0;
-  transition: opacity 0.25s ease;
-}
-
-.tile-name {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 10px;
-  text-align: center;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.25;
-  color: #fff;
-  opacity: 0;
-  transition: opacity 0.25s ease;
-}
-
-.tile:focus-visible .thumb::after,
-.tile:focus-visible .tile-name {
-  opacity: 1;
-}
-
-@media (hover: hover) {
-  .tile:hover img {
-    transform: scale(1.12);
-  }
-
-  .tile:hover .thumb::after,
-  .tile:hover .tile-name {
-    opacity: 1;
-  }
-}
-
 .site-footer {
   padding: 20px var(--gutter) max(24px, env(safe-area-inset-bottom));
   text-align: center;
@@ -575,49 +459,9 @@ button:focus-visible {
     --nav-height: 56px;
   }
 
-  .nav-toggle {
-    display: block;
-  }
-
-  .nav-links {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    display: none;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
-    padding: 6px var(--gutter) 10px;
-    background: var(--nav-bottom);
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.4);
-  }
-
-  .nav.open .nav-links {
-    display: flex;
-  }
-
-  .nav-links a {
-    display: flex;
-    align-items: center;
-    min-height: 48px;
-    font-size: 15px;
-    opacity: 1;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-  }
-
-  .nav-links a:last-child {
-    border-bottom: 0;
-  }
-
   .page {
     padding-top: 12px;
     padding-bottom: 40px;
-  }
-
-  .nav-links a {
-    font-size: 15px;
   }
 
   .player {
@@ -635,10 +479,6 @@ button:focus-visible {
     font-size: 18px;
   }
 
-  .more h2 {
-    font-size: 16px;
-  }
-
   .bar-actions .pill {
     flex: 1 1 0;
     min-width: 0;
@@ -649,15 +489,6 @@ button:focus-visible {
 
   .slot-row {
     margin-top: 20px;
-  }
-
-  .more {
-    margin-top: 26px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
-    gap: 12px;
   }
 
   .site-footer,

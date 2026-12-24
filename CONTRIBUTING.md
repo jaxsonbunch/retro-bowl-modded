@@ -1,13 +1,14 @@
 # Contributing
 
-Plain ES modules and static files, no build step. Run `npm start` and open the page.
+Static files, no build step. Run `npm start` and open the page.
 
-- `game/src/core`: the save file and ds_map codecs, plus validation
-- `game/src/save`: reading and writing careers, slots, backups, import and export
-- `game/src/game`: the only code that touches the game's own globals. The game is minified, so `game/src/game/symbols.js` maps readable names to its short ids
-- `game/src/ui`: the menu. Every screen is a function in `game/src/ui/views` that returns an element
-- `game/assets/css/mod-menu.css`: menu styling, sized in game pixels (1rem is one pixel of the 480x270 canvas)
+- `index.html`, `assets`, `src/site`: the website around the game
+- `retro-bowl-ultimate/game/js`: the engine and the mod scripts
+- `retro-bowl-ultimate/game/js/menu.js`: the main menu
+- `retro-bowl-ultimate/game/html5game`: art, rosters, uniforms and other game data
 
-If you change how the menu looks, match the game: white 2 pixel borders, `#2c68ff` fill, notched corners, `#363636` shadow.
+Mod scripts change the game through `RBC27.hook` and `RBC27.modifiers`, never by editing the engine file.
 
-Edits to a career write the save then reload the game, because the game keeps its save in memory.
+Match the game's look for anything new: use the `RBC27UI` kit, white 2 pixel borders, notched corners.
+
+Test on a phone sized screen before opening a pull request.

@@ -1,7 +1,7 @@
 {
   "name": "retro-bowl-modded",
   "version": "1.0.0",
-  "description": "Modded version of retro bowl",
+  "description": "Retro Bowl Ultimate in the browser",
   "scripts": {
     "start": "npx serve .",
     "dev": "npx serve ."
