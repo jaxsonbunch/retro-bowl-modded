@@ -1,16 +1,28 @@
-/* Main menu: one list of folders. Each row presses the game's own hidden button. */
+/* Main menu: the logo panel and a grid of folders. Each one presses the game's own hidden button. */
 (function () {
-  const root = document.getElementById("rbc-home") , UI = window.RBC27UI;
-  const rows = [["CONTINUE", '#rbh-backups'], ["COACH MODE", '#rbh-play-dynasty'], ["MY CAREER", '#rbh-play-career'], ["EXHIBITION", '#rbh-play-exhibition'], ["HOW TO PLAY", '#rbh-howto'],
-    ["SETTINGS", '[data-act="options"]'], ["CREDITS", '#rbh-credits-tile']];
+  const UI = window.RBC27UI;
+  /* name, game button, caption, full layout [x, y, w, h] */
+  const rows = [
+    ["CONTINUE", "#rbh-backups", "YOUR SAVES", [164, 172, 147, 40]],
+    ["COACH MODE", "#rbh-play-dynasty", "BUILD A COLLEGE DYNASTY", [164, 52, 147, 112]],
+    ["MY CAREER", "#rbh-play-career", "HIGH SCHOOL TO THE PROS", [319, 52, 147, 112]],
+    ["EXHIBITION", "#rbh-play-exhibition", "PICK TWO TEAMS AND PLAY", [319, 172, 147, 40]],
+    ["HOW TO PLAY", '#rbh-howto', "", [164, 220, 95, 34]],
+    ["SETTINGS", '[data-act="options"]', "", [267, 220, 96, 34]],
+    ["CREDITS", "#rbh-credits-tile", "", [371, 220, 95, 34]]
+  ];
+  const place = (box) => UI.at(box[0], box[1], box[2], box[3]);
   function mount() {
     const home = document.getElementById("rbc-home");
     if (!home) return requestAnimationFrame(mount);
     const menu = document.createElement("div");
     menu.id = "rbm";
-    menu.innerHTML = '<h1 style="' + UI.at(0, 14, 480) + '">RETRO BOWL ULTIMATE</h1><p style="' + UI.at(0, 36, 480) + '">BY JAXSON BUNCH</p>' +
-      '<img id="rbm-logo" src="icons/menu-logo.png" alt="" style="' + UI.at(48, 96, 160, 96) + '">' +
-      rows.map(([name], i) => UI.button(name, { attrs: { "data-row": String(i), style: UI.at(232, 54 + i * 26, 190, 21) } })).join("");
+    menu.innerHTML = '<h1 style="' + UI.at(0, 10, 480) + '">RETRO BOWL ULTIMATE</h1><p style="' + UI.at(0, 31, 480) + '">BY JAXSON BUNCH</p>' +
+      '<div class="rbc-ui-frame" style="' + UI.at(14, 52, 140, 202) + '"><div class="rbc-ui-ft"><span>TAZ NETWORK</span></div></div>' +
+      '<img id="rbm-logo" src="icons/menu-logo.png" alt="" style="' + UI.at(24, 72, 120, 120) + '">' +
+      '<p class="rbm-note" style="' + UI.at(14, 214, 140) + '">ORIGINAL MOD<br>BY TFM</p>' +
+      rows.map(([name, , caption, box], i) => UI.button("<b>" + name + "</b>" + (caption ? "<small>" + caption + "</small>" : ""),
+        { cls: box[3] > 60 ? "rbm-big" : box[3] < 36 ? "rbm-small" : "", attrs: { "data-row": String(i), style: place(box) } })).join("");
     home.querySelector(".rbc-ui-stage").appendChild(menu);
     menu.addEventListener("click", (e) => {
       const b = e.target.closest("[data-row]");
@@ -18,12 +30,17 @@
       e.stopPropagation();
       home.querySelector(rows[b.dataset.row][1])?.click();
     });
+    const gold = "var(--rbu-gold,#b59b5f)";
     const css = document.createElement("style");
-    css.textContent = "#rbc-home #rbh-toast{z-index:9;top:" + UI.gp(50) + "!important;bottom:auto!important}#rbm{position:absolute;inset:0}#rbm h1,#rbm p,#rbm .rbc-ui-btn{position:absolute}" +
+    css.textContent = "#rbc-home #rbh-toast{z-index:9;top:" + UI.gp(50) + "!important;bottom:auto!important}#rbm{position:absolute;inset:0}" +
+      "#rbm h1,#rbm p,#rbm .rbc-ui-btn,#rbm .rbc-ui-frame,#rbm-logo{position:absolute;box-sizing:border-box}" +
       "#rbc-home:not(.rbh-show-slots) .rbc-ui-stage>:not(#rbm):not(#rbh-toast){display:none!important}" +
-      "#rbc-home.rbh-show-slots #rbm{display:none}#rbm-logo{position:absolute;object-fit:contain;image-rendering:pixelated}" +
-      "#rbm h1,#rbm p{margin:0;text-align:center;font-weight:400}#rbm h1{font-size:" + UI.gp(16) + "}#rbm p{color:var(--rbu-gold,#b59b5f);font-size:" + UI.gp(7) + "}" +
-      "#rbm .rbc-ui-btn{text-align:left;justify-content:flex-start;padding-left:" + UI.gp(10) + ";font-size:" + UI.gp(9) + "}";
+      "#rbc-home.rbh-show-slots #rbm{display:none}#rbm-logo{object-fit:contain;image-rendering:pixelated}" +
+      "#rbm h1,#rbm p{margin:0;text-align:center;font-weight:400}#rbm h1{font-size:" + UI.gp(17) + "}#rbm p{color:" + gold + ";font-size:" + UI.gp(7) + "}" +
+      "#rbm p.rbm-note{line-height:1.6}" +
+      "#rbm .rbc-ui-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:" + UI.gp(4) + ";padding:0;font-size:" + UI.gp(9) + "}" +
+      "#rbm .rbc-ui-btn b{font-weight:400}#rbm .rbc-ui-btn small{color:" + gold + ";font-size:" + UI.gp(5.5) + "}" +
+      "#rbm .rbm-big{gap:" + UI.gp(9) + ";font-size:" + UI.gp(13) + "}#rbm .rbm-small{white-space:nowrap;font-size:" + UI.gp(7.5) + "}";
     document.head.appendChild(css);
     const btns = menu.querySelectorAll("[data-row]");
     let shown;
@@ -33,8 +50,9 @@
       if (saved !== shown) {
         shown = saved;
         btns[0].style.display = saved ? "" : "none";
-        /* close the gap when Continue is hidden */
-        btns.forEach((b, i) => { b.style.top = UI.gp(saved ? 54 + i * 26 : 67 + (i - 1) * 26); });
+        /* Exhibition takes the whole row while there is nothing to continue */
+        btns[3].style.left = UI.gp(saved ? 319 : 164);
+        btns[3].style.width = UI.gp(saved ? 147 : 302);
       }
       setTimeout(sync, 500);
     })();

@@ -14,6 +14,29 @@
 <head>
     <!-- Splash art and font are fetched first, so the splash appears whole. -->
     <link rel="preload" href="taz-network.png" as="image">
+    <link rel="preload" href="icons/menu-logo.png" as="image">
+    <script>
+    // Phones and browsers drop a background tab's graphics context, and the
+    // engine cannot rebuild it, which leaves a black screen. Start again instead.
+    window.addEventListener("webglcontextlost", function (event) {
+        event.preventDefault();
+        function recover() {
+            if (document.visibilityState !== "visible") return;
+            document.removeEventListener("visibilitychange", recover);
+            var last = 0;
+            try { last = Number(sessionStorage.getItem("rbu-recovered")) || 0; sessionStorage.setItem("rbu-recovered", Date.now()); } catch (e) {}
+            if (Date.now() - last > 30000) return location.reload();
+            // Lost again straight away: let the player choose, rather than loop.
+            var button = document.createElement("button");
+            button.textContent = "Graphics stopped. Tap to reload.";
+            button.style.cssText = "position:fixed;inset:0;z-index:2147483647;width:100%;border:0;background:#3b2850;color:#fff;font:700 20px system-ui,sans-serif";
+            button.onclick = function () { location.reload(); };
+            document.body.appendChild(button);
+        }
+        document.addEventListener("visibilitychange", recover);
+        setTimeout(recover, 1500);
+    }, true);
+    </script>
     <link rel="preload" href="beta/PixelOperator8-Bold.woff2" as="font" type="font/woff2" crossorigin>
     <style>html{background:#3b2850}</style>
     <!-- Shared HTML button look (the game's own squircle buttons). Before every HTML screen. -->
@@ -233,6 +256,9 @@
         var logo = boot.querySelector("img");
         var waits = [logo.decode ? logo.decode() : Promise.resolve()];
         if (document.fonts && document.fonts.load) waits.push(document.fonts.load("16px RBUBoot"));
+        // The main menu logo is decoded behind the splash, so it never pops in late.
+        var menuLogo = new Image(); menuLogo.src = "icons/menu-logo.png";
+        if (menuLogo.decode) waits.push(menuLogo.decode());
         Promise.all(waits).then(reveal, reveal);
         setTimeout(reveal, 4000);
         function finish() {
@@ -507,7 +533,7 @@ if(mobile){
   style.textContent="#rbc27-landscape-only{display:none;position:fixed;inset:0;z-index:2147483644;background:var(--rbu-fill,#392751);color:white;place-items:center;text-align:center;padding:24px;font:700 18px system-ui,sans-serif;touch-action:none}@media(orientation:portrait){#rbc27-landscape-only{display:grid}#canvas{visibility:hidden!important}}";
   document.head.appendChild(style);
   var cover=document.createElement("div");
-  cover.id="rbc27-landscape-only";cover.textContent="Rotate your phone to landscape to play Retro Bowl Ultimate.";
+  cover.id="rbc27-landscape-only";cover.textContent="Turn your phone sideways to play. If the screen will not turn, switch off Rotation Lock in Control Center.";
   document.body.appendChild(cover);
   ["pointerdown","pointerup","pointermove","touchstart","touchend","touchmove","mousedown","mouseup","click"].forEach(function(type){
     document.addEventListener(type,function(e){if(e.target===cover)e.stopImmediatePropagation();},true);

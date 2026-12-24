@@ -231,8 +231,7 @@ button:focus-visible {
   display: none;
 }
 
-.stage-exit,
-.rotate-hint {
+.stage-exit {
   display: none;
 }
 
@@ -261,22 +260,6 @@ button:focus-visible {
   width: 16px;
   height: 16px;
   fill: currentColor;
-}
-
-@media (orientation: portrait) and (pointer: coarse) {
-  .stage.is-fullscreen .rotate-hint,
-  .stage:fullscreen .rotate-hint {
-    position: absolute;
-    left: 16px;
-    right: 16px;
-    bottom: max(24px, env(safe-area-inset-bottom));
-    display: block;
-    margin: 0;
-    text-align: center;
-    font-size: 15px;
-    color: #fff;
-    pointer-events: none;
-  }
 }
 
 .bar {

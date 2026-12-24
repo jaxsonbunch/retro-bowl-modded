@@ -139,7 +139,7 @@ uid	name	tla	conference	division	active	starting	colhelmet	colshirt	colpants	col
 169	Cal Poly	CalP	21	0	1	0	$003831	$ffe395	$003831	$003831	5	5	0	0	0	0	8	0	0	179	1	0	CA	y:1:0000
 170	Eastern Washington	EWU	21	0	1	0	$a10022	$6d6e71	$a10022	$ffffff	2	4	0	0	0	0	28	3	0	177	0	0	WA	y:1:0000
 171	Idaho	ID	21	0	1	0	$b3a369	$eaab00	$b3a369	$b3a369	6	5	0	0	0	2	28	5	0	172	0	0	ID	y:1:1100
-172	Idaho State	IDSt	21	0	1	0	$ff671f	$f9a81a	$ff671f	$ff671f	8	4	0	0	0	2	28	5	0	171	0	0	ID	y:1:0000
+172	Idaho State	IDSt	21	0	1	0	$f47920	$000000	$f47920	$f47920	8	4	0	0	0	2	28	5	0	171	0	0	ID	y:1:0000
 173	Montana	Mont	21	0	1	0	$660033	$999999	$660033	$660033	8	5	0	0	0	0	30	20	0	174	0	0	MT	y:1:0101
 174	Montana State	MTSt	21	0	1	0	$00205b	$b9975b	$00205b	$00205b	9	9	0	0	0	0	30	20	0	173	0	0	MT	y:1:1011
 175	Northern Arizona	NAU	21	0	1	0	$003466	$ffd200	$003466	$003466	6	4	0	0	0	2	13	0	0	-1	0	0	AZ	y:1:0000
@@ -256,7 +256,7 @@ uid	name	tla	conference	division	active	starting	colhelmet	colshirt	colpants	col
 286	Abilene Christian	ACU	37	0	1	0	$4f2170	$c5c5c5	$4f2170	$ffffff	6	6	0	0	0	0	23	0	0	-1	0	Religious	TX	y:1:0000
 287	Sam Houston	SamH	6	0	1	0	$fe5100	$ffffff	$fe5100	$fe5100	4	1	0	0	0	0	24	0	0	-1	0	0	TX	y:1:0001
 288	Southern Utah	SUU	21	0	1	0	$c41425	$ffa800	$c41425	$c41425	7	4	0	0	0	0	7	1	0	291	0	0	UT	y:1:0000
-289	Stephen F. Austin	SFA	32	0	1	0	$613393	$ffffff	$613393	$613393	5	10	0	0	0	0	23	0	0	-1	0	0	TX	y:1:0000
+289	Stephen F. Austin	SFA	32	0	1	0	$5f259f	$ffffff	$5f259f	$5f259f	5	10	0	0	0	0	23	0	0	-1	0	0	TX	y:1:0000
 290	Tarleton State	TarS	37	0	1	0	$5a2b81	$ffffff	$5a2b81	$5a2b81	8	7	0	0	0	0	18	0	0	-1	0	0	TX	y:1:0000
 291	Utah Tech	UTec	21	0	1	0	$ba1c21	$003058	$ba1c21	$ba1c21	2	6	0	0	0	0	7	1	0	288	0	0	UT	y:1:0000
 292	Monmouth	Monm	35	0	1	0	$051844	$53565a	$051844	$ffffff	10	6	0	0	0	0	33	0	0	-1	0	0	NJ	y:1:0000

@@ -139,7 +139,7 @@ uid	name	tla	home_helmet	home_logo	home_shirt	home_sleeve	home_pants	home_stripe
 169	Cal Poly	CalP	$003831	$ffe395	$1e4d2b	$1e4d2b	$003831	$ffe395	$1e4d2b	$1e4d2b	$003831	$ffe395	$ffffff	$1e4d2b	$003831	$1e4d2b	$1e4d2b	$ffffff	0	8	0	$1e4d2b
 170	Eastern Washington	EWU	$a10022	$6d6e71	$a10022	$a10022	$a10022	$6d6e71	$a10022	$a10022	$a10022	$6d6e71	$ffffff	$a10022	$a10022	$a10022	$a10022	$ffffff	0	28	3	$a10022
 171	Idaho	ID	$b3a369	$eaab00	$b3995d	$b3995d	$b3a369	$eaab00	$b3995d	$b3995d	$b3a369	$eaab00	$ffffff	$b3995d	$b3a369	$b3995d	$b3995d	$ffffff	2	28	5	$b3995d
-172	Idaho State	IDSt	$ff671f	$f9a81a	$ff671f	$ff671f	$ff671f	$f9a81a	$ff671f	$ff671f	$ff671f	$f9a81a	$ffffff	$ff671f	$ff671f	$ff671f	$ff671f	$ffffff	2	28	5	$ff671f
+172	Idaho State	IDSt	$f47920	$000000	$f47920	$f47920	$f47920	$000000	$f47920	$f47920	$f47920	$000000	$ffffff	$f47920	$f47920	$f47920	$f47920	$ffffff	2	28	5	$f47920
 173	Montana	Mont	$660033	$ffffff	$660033	$660033	$660033	$ffffff	$660033	$660033	$660033	$ffffff	$ffffff	$660033	$660033	$660033	$660033	$ffffff	0	30	20	$660033
 174	Montana State	MTSt	$00205b	$b9975b	$00205b	$00205b	$00205b	$b9975b	$00205b	$00205b	$00205b	$b9975b	$ffffff	$00205b	$00205b	$00205b	$00205b	$ffffff	0	30	20	$00205b
 175	Northern Arizona	NAU	$003466	$ffd200	$003466	$003466	$003466	$ffd200	$003466	$003466	$003466	$ffd200	$ffffff	$003466	$003466	$003466	$003466	$ffffff	2	13	0	$003466
@@ -256,7 +256,7 @@ uid	name	tla	home_helmet	home_logo	home_shirt	home_sleeve	home_pants	home_stripe
 286	Abilene Christian	ACU	$4f2170	$c5c5c5	$4f2170	$4f2170	$4f2170	$c5c5c5	$4f2170	$4f2170	$4f2170	$c5c5c5	$ffffff	$4f2170	$4f2170	$4f2170	$4f2170	$ffffff	0	23	0	$4f2170
 287	Sam Houston	SamH	$fe5100	$ffffff	$e35205	$e35205	$fe5100	$ffffff	$e35205	$e35205	$fe5100	$ffffff	$ffffff	$e35205	$fe5100	$e35205	$e35205	$ffffff	0	24	0	$e35205
 288	Southern Utah	SUU	$c41425	$ffa800	$c41425	$c41425	$c41425	$ffa800	$c41425	$c41425	$c41425	$ffa800	$ffffff	$c41425	$c41425	$c41425	$c41425	$ffffff	0	7	1	$c41425
-289	Stephen F. Austin	SFA	$613393	$ffffff	$393996	$393996	$613393	$ffffff	$393996	$393996	$613393	$ffffff	$ffffff	$393996	$613393	$393996	$393996	$ffffff	0	23	0	$393996
+289	Stephen F. Austin	SFA	$5f259f	$ffffff	$5f259f	$5f259f	$5f259f	$ffffff	$5f259f	$5f259f	$5f259f	$ffffff	$ffffff	$5f259f	$5f259f	$5f259f	$5f259f	$ffffff	0	23	0	$5f259f
 290	Tarleton State	TarS	$5a2b81	$ffffff	$472783	$472783	$5a2b81	$ffffff	$472783	$472783	$5a2b81	$ffffff	$ffffff	$472783	$5a2b81	$472783	$472783	$ffffff	0	18	0	$472783
 291	Utah Tech	UTec	$ba1c21	$003058	$ba1c21	$ba1c21	$ba1c21	$003058	$ba1c21	$ba1c21	$ba1c21	$003058	$ffffff	$ba1c21	$ba1c21	$ba1c21	$ba1c21	$ffffff	0	7	1	$ba1c21
 292	Monmouth	Monm	$051844	$53565a	$051844	$051844	$051844	$53565a	$051844	$051844	$051844	$53565a	$ffffff	$051844	$051844	$051844	$051844	$ffffff	0	33	0	$051844

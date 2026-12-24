@@ -41,7 +41,14 @@ Join the Discord: https://discord.gg/yh7SQ77Snf
 
 ## Retro Bowl Ultimate
 
-NFL, college, and high school football all in one mod. Play with your favorite teams and experience football at every level.
+every level of football in one mod. heres what you get:
+
+- my career: make a player at any position and go from high school to the pros
+- coach mode: build a college dynasty, or run a high school one
+- exhibition: pick any two teams and play
+- FBS, FCS, D2, high school and NFL teams
+- save slots with import and export
+- works on phone and pc, nothing to download
 
 Play it at [rbmod.tech/retro-bowl-ultimate](https://rbmod.tech/retro-bowl-ultimate/). It's a fork of the original Retro Bowl Ultimate by TFM, continued by Jaxson Bunch. Base game by New Star Games.
 

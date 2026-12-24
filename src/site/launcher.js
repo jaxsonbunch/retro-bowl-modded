@@ -17,17 +17,29 @@ function exitNativeFullscreen() {
   return exit.call(document);
 }
 
+function fillsScreen(host) {
+  return host.classList.contains("is-fullscreen") || host.ownerDocument.fullscreenElement === host || !host.id;
+}
+
+// iPhones cannot lock or force an orientation, and many players keep rotation
+// lock on. A full screen game on an upright phone is turned here instead, so it
+// is always playable sideways. Touches inside a rotated frame still line up.
 function keepGameLegible(frame, host) {
   const view = host.ownerDocument.defaultView;
+  const upright = view.matchMedia("(orientation: portrait) and (pointer: coarse)");
   const fit = () => {
-    const { width, height } = host.getBoundingClientRect();
+    let { width, height } = host.getBoundingClientRect();
+    const turned = upright.matches && fillsScreen(host);
+    const across = width;
+    if (turned) [width, height] = [height, width];
     const scale = Math.min(1, width / MINIMUM_GAME_SIZE.width, height / MINIMUM_GAME_SIZE.height);
-    const scaled = scale < 1;
-    frame.style.width = scaled ? `${width / scale}px` : "100%";
-    frame.style.height = scaled ? `${height / scale}px` : "100%";
-    frame.style.transform = scaled ? `scale(${scale})` : "";
+    frame.style.width = `${width / scale}px`;
+    frame.style.height = `${height / scale}px`;
+    const turn = turned ? `translateX(${across}px) rotate(90deg) ` : "";
+    frame.style.transform = turned || scale < 1 ? `${turn}scale(${scale})` : "";
   };
   new view.ResizeObserver(fit).observe(host);
+  upright.addEventListener("change", fit);
   fit();
 }
 
