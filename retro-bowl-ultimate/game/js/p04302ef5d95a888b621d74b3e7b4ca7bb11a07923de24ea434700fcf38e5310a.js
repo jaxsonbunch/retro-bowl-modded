@@ -371,9 +371,24 @@
     return Array.isArray(teams) && teams.length>=2 &&
       !!proTeam(mapGet(teams[0],'uid')) && !!proTeam(mapGet(teams[1],'uid'));
   }
+  /* Exhibition has no schedule, so the matchup picks the network the way the
+     real packages lean: the road team's conference (FOX NFC, CBS AFC), with
+     some games in prime time. Kept for the whole game. */
+  const exhibitionNetworks = new Map();
+  function exhibitionNetwork(away, home) {
+    const key = away.uid + '@' + home.uid;
+    if (!exhibitionNetworks.has(key)) {
+      const primetime = ['nflnbc', 'nflespn', 'nfltnf', 'nflnetflix'];
+      const roll = Math.floor(Math.random() * 16);
+      exhibitionNetworks.clear();
+      exhibitionNetworks.set(key, primetime[roll] || (away.uid - 900000 >= 16 ? 'nflfox' : 'cbs') /* clubs 16 and up are NFC */);
+    }
+    return exhibitionNetworks.get(key);
+  }
   function proScorebug(controller) {
     if (!proMatch(controller)) return '';
-    return window.RBC27FranchiseMatch?.scorebug?.() || 'nflespn';
+    const [away, home] = controller.gmlteam.map((team) => proTeam(mapGet(team, 'uid')));
+    return window.RBC27FranchiseMatch?.scorebug?.() || exhibitionNetwork(away, home);
   }
   function possessionStripStyle(style) { return style==='nbc' || style==='nflespn' || style==='nflfox' || style==='nflnbc' || style==='usa'; }
   function hdNFL(style) { return style==='nflespn' || style==='nflnbc' || style==='nfltnf' || style==='nflnetflix'; }

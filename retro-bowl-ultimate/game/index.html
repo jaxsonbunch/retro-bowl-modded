@@ -98,13 +98,7 @@
     <!-- Set the title bar of the page -->
     <title>Retro Bowl Ultimate</title>
 <meta name="description" content="NFL, college, and high school football all in one mod. Play with your favorite teams and experience football at every level.">
-<link rel="canonical" href="https://rbcollege27.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Retro Bowl Ultimate">
-<meta property="og:title" content="Retro Bowl Ultimate">
-<meta property="og:description" content="NFL, college, and high school football all in one mod. Play with your favorite teams and experience football at every level.">
-<meta property="og:url" content="https://rbcollege27.com/">
-<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://rbmod.tech/">
 
 
     <!-- Custom PreStyle code is injected here -->
@@ -232,10 +226,12 @@
         #rbu-boot .rbu-sub{font-size:2.6vmin;color:#b59b5f}
         #rbu-boot .rbu-by{font-size:2.8vmin;color:#b59b5f}
         #rbu-boot .rbu-bar{width:34vmin;height:2.2vmin;border:.4vmin solid #fff;border-radius:1vmin;padding:.4vmin;box-sizing:border-box}
-        #rbu-boot .rbu-bar i{display:block;height:100%;width:8%;background:#b59b5f;border-radius:.5vmin;animation:rbu-load 3s ease-out forwards}
+        #rbu-boot .rbu-bar i{display:block;height:100%;background:#b59b5f;border-radius:.5vmin;transform-origin:left;transform:scaleX(.04);transition:transform .4s linear}
+        /* transform runs off the main thread, so it keeps moving while the engine starts */
+        #rbu-boot .rbu-bar i.rbu-starting{transition:transform 9s cubic-bezier(.15,.6,.4,1)}
+        #rbu-boot button{font:inherit;font-size:2.8vmin;color:#fff;background:none;border:.4vmin solid #fff;border-radius:1vmin;padding:1.6vmin 3vmin;cursor:pointer}
         #rbu-boot .rbu-msg{font-size:2.2vmin;opacity:.8}
         @keyframes rbu-in{from{opacity:0;transform:translateY(1.5vmin)}to{opacity:1;transform:none}}
-        @keyframes rbu-load{to{width:92%}}
     </style>
     <script>
     (function () {
@@ -263,14 +259,46 @@
         setTimeout(reveal, 4000);
         function finish() {
             if (done) return; done = true;
-            boot.classList.add("rbu-out");
-            setTimeout(function () { boot.remove(); }, 500);
+            progress(1);
+            setTimeout(function () { boot.classList.add("rbu-out"); }, 150);
+            setTimeout(function () { boot.remove(); }, 650);
         }
         window.RBUBootMessage = function (m) { var e = document.getElementById("rbu-msg"); if (e) e.textContent = m; };
+
+        // The bar follows real steps: files fetched, scripts run, engine up.
+        var bar = boot.querySelector(".rbu-bar i"), level = 0.04, files = 0, expected = 250, started = false;
+        try { expected = Number(localStorage.getItem("rbu-boot-files")) || expected; } catch (e) {}
+        function progress(v) {
+            if (v <= level) return;
+            level = v; bar.style.transform = "scaleX(" + v + ")";
+        }
+        try { new PerformanceObserver(function (list) { files += list.getEntries().length; }).observe({ type: "resource", buffered: true }); } catch (e) {}
+        var slow = false;
+        function offerReload() {
+            slow = true;
+            window.RBUBootMessage("STILL LOADING. SLOW CONNECTION?");
+            var button = document.createElement("button");
+            button.textContent = "RELOAD";
+            button.onclick = function () { location.reload(); };
+            boot.appendChild(button);
+        }
         (function poll() {
+            if (done) return;
             var st = window.RBC27Home && window.RBC27Home.state;
-            var left = Date.now() - t0;
-            if ((shown && st && st.ready && left > min) || left > 25000) return finish();
+            // Never uncover the menu before the engine is up: its buttons would do nothing.
+            if (shown && st && st.ready && Date.now() - t0 > min) {
+                try { localStorage.setItem("rbu-boot-files", String(files)); } catch (e) {}
+                return finish();
+            }
+            if (!started) {
+                progress(Math.min(0.6, 0.6 * files / expected));
+                if (window.g_pBuiltIn && document.readyState !== "loading" && files > expected * 0.8) {
+                    started = true;
+                    bar.classList.add("rbu-starting");
+                    progress(0.95);
+                }
+            }
+            if (!slow && Date.now() - t0 > 30000) offerReload();
             setTimeout(poll, 150);
         })();
     })();

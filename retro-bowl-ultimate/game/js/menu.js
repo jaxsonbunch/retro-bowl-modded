@@ -28,8 +28,21 @@
       const b = e.target.closest("[data-row]");
       if (!b) return;
       e.stopPropagation();
-      home.querySelector(rows[b.dataset.row][1])?.click();
+      press(b.dataset.row);
     });
+    /* These need the engine. The game's own buttons stay disabled until it is up
+       and would swallow the click, so remember it and run it when ready. */
+    const needsEngine = [0, 1, 2, 3, 5];
+    const ready = () => !!window.RBC27Home?.state?.ready;
+    let waiting = null;
+    function press(row) {
+      if (needsEngine.includes(Number(row)) && !ready()) {
+        waiting = row;
+        menu.querySelector('[data-row="' + row + '"]').classList.add("rbm-wait");
+        return;
+      }
+      home.querySelector(rows[row][1])?.click();
+    }
     const gold = "var(--rbu-gold,#b59b5f)";
     const css = document.createElement("style");
     css.textContent = "#rbc-home #rbh-toast{z-index:9;top:" + UI.gp(50) + "!important;bottom:auto!important}#rbm{position:absolute;inset:0}" +
@@ -45,12 +58,19 @@
       "#rbm h1,#rbm p{margin:0;text-align:center;font-weight:400}#rbm h1{font-size:" + UI.gp(17) + "}#rbm p{color:" + gold + ";font-size:" + UI.gp(7) + "}" +
       "#rbm p.rbm-note{line-height:1.6}" +
       "#rbm .rbc-ui-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:" + UI.gp(4) + ";padding:0;font-size:" + UI.gp(9) + "}" +
+      "#rbm .rbm-wait{opacity:.6;cursor:progress}#rbm .rbm-wait b::after{content:' ...'}" +
       "#rbm .rbc-ui-btn b{font-weight:400}#rbm .rbc-ui-btn small{color:" + gold + ";font-size:" + UI.gp(5.5) + "}" +
       "#rbm .rbm-big{gap:" + UI.gp(9) + ";font-size:" + UI.gp(13) + "}#rbm .rbm-small{white-space:nowrap;font-size:" + UI.gp(7.5) + "}";
     document.head.appendChild(css);
     const btns = menu.querySelectorAll("[data-row]");
     let shown;
     (function sync() {
+      if (waiting !== null && ready()) {
+        const row = waiting;
+        waiting = null;
+        menu.querySelector(".rbm-wait")?.classList.remove("rbm-wait");
+        press(row);
+      }
       let saved = false;
       try { const S = window.RBC27Saves; saved = ["dynasty", "career"].some((m) => S.list(m).some((r) => !r.empty)); } catch (_) {}
       if (saved !== shown) {
@@ -60,7 +80,7 @@
         btns[3].style.left = UI.gp(saved ? 319 : 164);
         btns[3].style.width = UI.gp(saved ? 147 : 302);
       }
-      setTimeout(sync, 500);
+      setTimeout(sync, waiting === null ? 500 : 100);
     })();
   }
   mount();
