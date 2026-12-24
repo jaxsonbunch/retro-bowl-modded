@@ -223,6 +223,18 @@
   // must not be mistaken for a missing asset. Retry transient network failures.
   // The wide end-zone tiles are not shipped, but each team's small field image
   // is. Paint that team's color and name onto the generic turf.
+  // Schools known for turf that isn't green.
+  const TURF_COLORS = {'Boise State': '#0046ad', 'Eastern Washington': '#b10f2e', 'Eastern Michigan': '#7d8287'};
+  let teamRows;
+  // lookup.csv names each field's logo and second color.
+  function teamArt(file) {
+    teamRows ||= fetch('html5game/v2/lookup.csv').then(r => r.text()).then(text => new Map(
+      text.split(/\r?\n/).map(line => line.split('\t')).filter(c => c[2])
+        .map(c => [c[2], {logo: c[4], color2: /^[0-9a-f]{6}$/i.test(c[8] || '') ? '#' + c[8] : '#fff'}])));
+    teamRows.catch(() => { teamRows = undefined; });
+    return teamRows.then(rows => rows.get(file), () => undefined);
+  }
+
   async function paintTeamTile(base, file) {
     const preview = new Image();
     await loadFieldImage(preview, imageUrl(file));
@@ -236,10 +248,37 @@
     const ctx = tile.getContext('2d');
     ctx.imageSmoothingEnabled = false;
     ctx.drawImage(base, FIELD_TILE_X, FIRST_FIELD_ROW, tile.width, tile.height, 0, 0, tile.width, tile.height);
+    const art = await teamArt(file);
+    const school = STANDALONE_FIELDS[file].split('/').pop().replace('.png', '');
+    const fieldY = LEFT_ENDZONE.y - FIRST_FIELD_ROW;
+    const fieldX = LEFT_ENDZONE.x + LEFT_ENDZONE.w - FIELD_TILE_X;
+    const fieldW = RIGHT_ENDZONE.x - FIELD_TILE_X - fieldX;
+    if (TURF_COLORS[school]) {
+      // "color" keeps the turf texture and the white lines, changing only hue.
+      ctx.save();
+      ctx.globalCompositeOperation = 'color';
+      ctx.fillStyle = TURF_COLORS[school];
+      ctx.fillRect(fieldX, fieldY, fieldW, LEFT_ENDZONE.h);
+      ctx.restore();
+    }
+    if (art && art.logo) {
+      try {
+        const logo = new Image();
+        await loadFieldImage(logo, 'html5game/logos/' + art.logo.split('/').map(encodeURIComponent).join('/'));
+        const scale = Math.min(120 / logo.naturalWidth, 96 / logo.naturalHeight);
+        const w = Math.round(logo.naturalWidth * scale), h = Math.round(logo.naturalHeight * scale);
+        ctx.drawImage(logo, Math.round(fieldX + (fieldW - w) / 2), Math.round(fieldY + (LEFT_ENDZONE.h - h) / 2), w, h);
+      } catch (error) {
+        console.warn('[Field] Midfield logo unavailable for ' + school, error);
+      }
+    }
     for (const [zone, turn] of [[LEFT_ENDZONE, -1], [RIGHT_ENDZONE, 1]]) {
       const x = zone.x - FIELD_TILE_X, y = zone.y - FIRST_FIELD_ROW;
       ctx.fillStyle = `rgb(${r},${g},${b})`;
       ctx.fillRect(x, y, zone.w, zone.h);
+      ctx.strokeStyle = art ? art.color2 : '#fff';
+      ctx.lineWidth = 6;
+      ctx.strokeRect(x + 5, y + 5, zone.w - 10, zone.h - 10);
       ctx.save();
       ctx.translate(x + zone.w / 2, y + zone.h / 2);
       ctx.rotate(turn * Math.PI / 2);

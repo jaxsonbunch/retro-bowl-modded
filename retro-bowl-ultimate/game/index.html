@@ -12,6 +12,10 @@
 
 
 <head>
+    <!-- Splash art and font are fetched first, so the splash appears whole. -->
+    <link rel="preload" href="taz-network.png" as="image">
+    <link rel="preload" href="beta/PixelOperator8-Bold.woff2" as="font" type="font/woff2" crossorigin>
+    <style>html{background:#3b2850}</style>
     <!-- Shared HTML button look (the game's own squircle buttons). Before every HTML screen. -->
     <script src="js/p6a00f5a457e7850fe83187b01caccc26f7b09b008211f94d63a4e4e3c810194d.js" onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
     <!-- Shared school picker (Exhibition-style grid) for HTML screens. -->
@@ -196,8 +200,9 @@
         @font-face{font-family:RBUBoot;src:url(beta/PixelOperator8-Bold.woff2) format("woff2");font-display:block}
         #rbu-boot{position:fixed;inset:0;z-index:2147483646;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4vmin;background:#3b2850;color:#fff;font-family:RBUBoot,monospace;text-align:center;transition:opacity .45s ease}
         #rbu-boot.rbu-out{opacity:0;pointer-events:none}
-        #rbu-boot .rbu-card{display:flex;flex-direction:column;align-items:center;gap:1.6vmin;animation:rbu-in .6s ease both}
-        #rbu-boot img{width:22vmin;height:22vmin;object-fit:cover;border-radius:3.2vmin;border:.5vmin solid #fff;box-shadow:-.8vmin .8vmin #5c5c5c;margin-bottom:1.4vmin}
+        #rbu-boot .rbu-card{display:flex;flex-direction:column;align-items:center;gap:1.6vmin;visibility:hidden}
+        #rbu-boot.rbu-ready .rbu-card{visibility:visible;animation:rbu-in .6s ease both}
+        #rbu-boot img{width:22vmin;height:22vmin;object-fit:cover;border-radius:3.2vmin;margin-bottom:1.4vmin}
         #rbu-boot h2{margin:0;font-size:5vmin;letter-spacing:.12em;font-weight:400}
         #rbu-boot h1{margin:1vmin 0 0;font-size:7.4vmin;letter-spacing:.08em;font-weight:400}
         #rbu-boot p{margin:0;letter-spacing:.14em}
@@ -218,6 +223,18 @@
             boot.querySelector(".rbu-msg").textContent = "LOADING SAVE";
         }
         var min = seen ? 300 : 2200;
+        // Reveal the card only once its logo and font are in, then time it from there.
+        var shown = false;
+        function reveal() {
+            if (shown) return; shown = true;
+            t0 = Date.now();
+            boot.classList.add("rbu-ready");
+        }
+        var logo = boot.querySelector("img");
+        var waits = [logo.decode ? logo.decode() : Promise.resolve()];
+        if (document.fonts && document.fonts.load) waits.push(document.fonts.load("16px RBUBoot"));
+        Promise.all(waits).then(reveal, reveal);
+        setTimeout(reveal, 4000);
         function finish() {
             if (done) return; done = true;
             boot.classList.add("rbu-out");
@@ -227,7 +244,7 @@
         (function poll() {
             var st = window.RBC27Home && window.RBC27Home.state;
             var left = Date.now() - t0;
-            if ((st && st.ready && left > min) || left > 25000) return finish();
+            if ((shown && st && st.ready && left > min) || left > 25000) return finish();
             setTimeout(poll, 150);
         })();
     })();

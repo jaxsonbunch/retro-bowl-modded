@@ -30,6 +30,7 @@
   if (window.RBC27Credits) return;
 
   const DISCORD_URL = "https://discord.gg/yh7SQ77Snf";
+  const GITHUB_URL = "https://github.com/jaxsonbunch/retro-bowl-modded";
 
   // [role, names]. Edit here to change the page.
   const TEAM = [
@@ -109,6 +110,7 @@
         '<button type="button" class="rbc-ui-tri rbc-ui-r" data-act="next" aria-label="Next page" style="' + at(466, 122) + '"' + (page < pages.length - 1 ? "" : " disabled") + "></button>" +
         UI.icon("back", { label: "Back", attrs: { "data-act": "back", style: at(5, 230, 32, 31) } }) +
         UI.button("DISCORD", { attrs: { "data-act": "discord", style: at(362, 232, 100, 30) } }) +
+        UI.button("GITHUB", { attrs: { "data-act": "github", style: at(254, 232, 100, 30) } }) +
       "</div>";
   }
 
@@ -130,18 +132,19 @@
   }
 
   function link(name) {
-    if (name !== "discord") return;
+    const url = name === "discord" ? DISCORD_URL : name === "github" ? GITHUB_URL : null;
+    if (!url) return;
     // url_open_ext is the runner's own opener (handles the Android wrapper);
     // fall back to a plain new tab.
-    try { if (typeof window.url_open_ext === "function") return window.url_open_ext(DISCORD_URL, "_blank"); } catch (_) {}
-    window.open(DISCORD_URL, "_blank", "noopener");
+    try { if (typeof window.url_open_ext === "function") return window.url_open_ext(url, "_blank"); } catch (_) {}
+    window.open(url, "_blank", "noopener");
   }
 
   root.addEventListener("click", (e) => {
     const b = e.target.closest && e.target.closest("[data-act]");
     if (!b) return;
     if (b.dataset.act === "prev" || b.dataset.act === "next") { page += b.dataset.act === "next" ? 1 : -1; render(); return; }
-    if (b.dataset.act === "discord") link(b.dataset.act);
+    if (b.dataset.act === "discord" || b.dataset.act === "github") link(b.dataset.act);
     else close();
   });
 
