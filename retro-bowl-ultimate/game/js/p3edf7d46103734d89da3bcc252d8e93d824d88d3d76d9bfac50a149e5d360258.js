@@ -137,7 +137,12 @@
     catch (_) { return null; }
   }
   function gamepad() { try { return !!(root.global && root.global.gmlgamepad); } catch (_) { return false; } }
-  function enabled() { return root.RBC27.on('touchStick') && !gamepad(); }
+  // DRAG TO RUN is a setting, but a career RB, WR or TE already moves by
+  // dragging before the catch, so his carry always steers that way too. With
+  // the native swipes, letting go of a forward drag made him dive.
+  function enabled(p, c) {
+    return !gamepad() && (root.RBC27.on('touchStick') || !!(p && c && receiver(p, c)));
+  }
   function onlineHost() { return root.RBC27.onlineHost(); }
   function pointer() {
     var mx = root.g_pBuiltIn.get_mouse_x(), my = root.g_pBuiltIn.get_mouse_y();
@@ -173,7 +178,15 @@
   var local = makeStick(), localKey = null, swallowUntil = 0;
   function readLocal(p) {
     var key = carryKey(p);
-    if (key !== localKey) { localKey = key; local.newCarry(); }
+    if (key !== localKey) {
+      localKey = key; local.newCarry();
+      // A career receiver's finger is often still down from running his
+      // route: let it keep steering after the catch or handoff.
+      if (receiver(p, root.RBC27.controller())) {
+        if (down() && receiverStick.press && receiverStick.press.steered) local.heading = receiverStick.heading;
+        local.press = null;
+      }
+    }
     var q = pointer(), t = now();
     var ev = local.feed(down(), q.x, q.y, t);
     if (!ev) return;
@@ -197,7 +210,7 @@
         root.global.gmlflickVelX=0;root.global.gmlflickVelY=0;return;
       }
       var who = steerer(p);
-      if (who === 'local' && enabled()) {
+      if (who === 'local' && enabled(p, c)) {
         try { readLocal(p); } catch (_) { local.press = null; }
         var g = root.global;
         if (swallowUntil && now() < swallowUntil && (g.gmlflickVelX || g.gmlflickVelY)) {
@@ -237,8 +250,12 @@
     return null;
   }
   var receiverStick=makeStick(),receiverKey=null;
+  function carrying(p,b){
+    var s=Number(b.gmlstate);
+    return (s===5||s===9)&&!b.gmlis_dead&&b.gmlholder==p.id;
+  }
   function steerRoute(p,c,b){
-    if(!receiver(p,c)||!p.gmloffense||p.gmldead||Number(c.gmlstate)!==2||Number(c.gmlkicking)!==0||c.rbLivePunt||![2,3,5,9,13,19].includes(Number(b.gmlstate)))return false;
+    if(!receiver(p,c)||carrying(p,b)||!p.gmloffense||p.gmldead||Number(c.gmlstate)!==2||Number(c.gmlkicking)!==0||c.rbLivePunt||![2,3,5,9,13,19].includes(Number(b.gmlstate)))return false;
     var key=carryKey(p);
     if(receiverKey!==key){receiverKey=key;receiverStick=makeStick();}
     var keys=keyHeading(),held=down();
@@ -297,7 +314,7 @@
       if (who === 'local') {
         var keys = keyHeading();
         if (keys != null) apply(p, keys);
-        else if (enabled() && carryKey(p) === localKey) apply(p, local.heading);
+        else if (enabled(p, c) && carryKey(p) === localKey) apply(p, local.heading);
       } else if (who === 'remote') { var r = remoteFor(p); if (r) apply(p, r.heading); }
       return result;
     };

@@ -91,12 +91,19 @@
       (typeof first==='string'&&first.length>0&&typeof last==='string'&&last.length>0&&
        C.get(map,'fname')===first&&C.get(map,'lname')===last));
   }
+  function carrying(p){
+    var id=root.global&&root.global.gmlmaster_ball;
+    var b=id!=null&&id!==-4?(root.GetWithArray(id)||[])[0]:null;
+    return !!(b&&!b.gmlis_dead&&b.gmlholder==p.id&&(Number(b.gmlstate)===5||Number(b.gmlstate)===9));
+  }
   // Manual movement only; collisions, catches, tackling and animations
   // still belong to the normal engine.
   RBC27.modifiers('control.manualMovement').add(OWNER,function(manual,ctx){
     var pos=position(),p=ctx.player,c=ctx.cont,D=root.RBDefense;
     if(!pos||!c||Number(c.gmlstate)!==2||Number(c.gmlkicking)!==0||!mine(p,c))return manual;
-    if(['RB','WR','TE','OL'].includes(pos))return true;
+    // Once he has the ball he is an ordinary ball carrier: he runs on his
+    // own, and offense-touch steers him. Manual movement is for before that.
+    if(['RB','WR','TE','OL'].includes(pos))return carrying(p)?manual:true;
     return !!(isDefense(pos)&&D&&D.liveSnap&&D.selected===p);
   });
   // Career defenders use direct stick input for the whole snap. The
@@ -444,7 +451,9 @@
       // A fresh press is the only way to snap. Never auto-start because a
       // roster instance is missing or because a previous touch is held.
       var x=root.device_mouse_x_to_gui(0),y=root.device_mouse_y_to_gui(0);
-      var pressed=root.mouse_check_button_pressed(1)&&y>=0&&y<230&&x>=0&&x<=480;
+      // The screen is wider than 480 on most phones; all of it snaps.
+      var wide=Number(root.display_get_gui_width?.())||480;
+      var pressed=root.mouse_check_button_pressed(1)&&y>=0&&y<230&&x>=0&&x<=wide;
       if(root.global.gmlgamepad){
         var pad=root.GetWithArray(root.global.gmlgp)[0],held=!!(pad&&Number(pad.gmlaxisl_force)>.2);
         pressed=pressed||(held&&!padHeld);padHeld=held;

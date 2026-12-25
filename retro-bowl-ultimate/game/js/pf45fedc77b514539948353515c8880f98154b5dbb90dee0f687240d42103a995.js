@@ -13,7 +13,10 @@
     var at = row.keys.indexOf(key);
     return at < 0 ? '' : String(row.values[at] == null ? '' : row.values[at]).trim().toLowerCase();
   }
-  root.RBC27.hook('window.rb_uni_find_team', 'uniformRefresh', function (find) {
+  // menus/high-school-exhibition owns these lookups' script, so this is
+  // registered as a layer. It loads after that file.
+  var find = root.rb_uni_find_team;
+  root.rb_uni_find_team = (function () {
     return function (inst, other, fileName, uid) {
       var saved = find.apply(this, arguments);
       if (!saved || String(fileName).indexOf('uniforms_custom_') !== 0) return saved;
@@ -38,7 +41,8 @@
       });
       return row;
     };
-  });
+  })();
+  root.RBC27.layer('window.rb_uni_find_team', 'uniformRefresh', find);
 
   // A few teams wear white at home. The visitor's road kit is white too, so
   // start the visitor in its own home kit. The player can still switch it.
