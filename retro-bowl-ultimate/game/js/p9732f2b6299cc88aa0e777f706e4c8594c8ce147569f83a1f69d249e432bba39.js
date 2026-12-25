@@ -57,7 +57,14 @@ var RBC27Schedule = (function buildScheduleModule() {
     n=n>>>0;
     return function() {n+=0x6d2b79f5;var t=n;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296;};
   }
-  function normalize(s){return String(s||"").toLowerCase().replace(/[^a-z0-9]/g,"");}
+  // Pure, and asked millions of times about a few hundred names while a
+  // season is built, so remember each answer.
+  var normalized=new Map();
+  function normalize(s){
+    var key=String(s||""),out=normalized.get(key);
+    if(out===undefined){out=key.toLowerCase().replace(/[^a-z0-9]/g,"");normalized.set(key,out);}
+    return out;
+  }
   function isLongFCSYear(year) {
     var d=new Date(Date.UTC(year,8,1)),labor=1+((8-d.getUTCDay())%7);
     var nov=new Date(Date.UTC(year,10,1)),thu=1+((4-nov.getUTCDay()+7)%7)+21;
@@ -98,6 +105,8 @@ var RBC27Schedule = (function buildScheduleModule() {
       // The separate active Army–Navy game competition (ID 8000) already
       // supplies the twelfth game in Week 16; do not generate it twice.
       if(t.tier===1 && (normalize(t.name)==="army"||normalize(t.name)==="navy"))t.target=11;
+      var key=normalize(t.name);
+      t.academy=key==="army"?1:key==="navy"?2:0;
       return t;
     });
     var byId=new Map(),byName=new Map(),confs=new Map();
@@ -142,20 +151,20 @@ var RBC27Schedule = (function buildScheduleModule() {
       return a && b && a.conference===b.conference && a.conference!==7 && a.conference!==38 && a.conference!==56;
     }
     function isArmyNavy(a,b) {
-      return (normalize(a.name)==="army"&&normalize(b.name)==="navy") ||
-        (normalize(a.name)==="navy"&&normalize(b.name)==="army");
+      return a.academy!==0 && b.academy!==0 && a.academy!==b.academy;
     }
     function permitted(a,b,mode) {
       if(!a||!b||a.id===b.id||a.games>=a.target||b.games>=b.target||a.played.has(b.id)||isArmyNavy(a,b))return false;
-      if(mode!=="contract" && reservedContracts.has(pairKey(a,b)))return false;
+      // Cheapest rejection first: most pairs fail on the conference rule.
+      var conf=protectedPair(a,b);
+      if(mode==="conf"&&!conf)return false;
+      if((mode==="ooc"||mode==="repair")&&conf)return false;
+      if(mode!=="contract" && reservedContracts.size && reservedContracts.has(pairKey(a,b)))return false;
       if(a.tier===1&&b.tier===1&&isP4(a)!==isP4(b)){
         var lower=isG6(a)?a:isG6(b)?b:null;
         // Existing annual rivalries/contracts take precedence over this cap.
         if(lower&&lower.p4Visitors>=g6P4Max&&mode!=="annual"&&mode!=="contract"&&mode!=="repair")return false;
       }
-      var conf=protectedPair(a,b);
-      if(mode==="conf"&&!conf)return false;
-      if((mode==="ooc"||mode==="repair")&&conf)return false;
       if(a.tier!==b.tier) {
         // NCAA does not allow FBS-D2 fixtures. FCS-D2 games only occur in
         // explicitly chosen regional showcases, never in random OOC repairs.
