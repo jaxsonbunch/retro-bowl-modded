@@ -2150,6 +2150,32 @@
       return;
     refreshSelectionPlayers(defense);
   }
+  // On defense nothing happens until you pick a defender, which looks like a
+  // frozen game unless the screen says so.
+  var hint = null, hintSeen = 0;
+  function snapHint(cont) {
+    var doc = root.document;
+    if (!doc || !defense.waitingForSelection || defense.selected ||
+        !cont || Number(cont.gmlstate) !== 2 ||
+        !defense.playing || !defense.playing(cont)) return;
+    if (!hint) {
+      hint = doc.createElement('div');
+      hint.id = 'rbc-snap-hint';
+      hint.style.cssText = 'position:fixed;left:50%;top:14%;transform:translateX(-50%);z-index:900;' +
+        'pointer-events:none;white-space:nowrap;padding:6px 12px;border:2px solid #fff;border-radius:6px;' +
+        'background:rgba(20,20,28,.88);color:#fff;font:clamp(11px,2.6vmin,18px) RBCOperator8,monospace';
+      doc.body.appendChild(hint);
+      root.setInterval(function () {
+        if (Date.now() - hintSeen > 250) hint.style.display = 'none';
+      }, 200);
+    }
+    var pad = defense.gamepad && defense.gamepad();
+    var touch = root.matchMedia && root.matchMedia('(pointer: coarse)').matches;
+    hint.textContent = pad ? 'PICK A DEFENDER AND PRESS A TO SNAP'
+      : (touch ? 'TAP' : 'CLICK') + ' A CIRCLED DEFENDER TO SNAP';
+    hint.style.display = 'block';
+    hintSeen = Date.now();
+  }
   var originalPrepare = defense.prepare;
   if (typeof originalPrepare === 'function') {
     defense.prepare = function (cont) {
@@ -2169,6 +2195,7 @@
         recoverSelection(inst);
         var result = originalControllerSelectionStep.apply(this,arguments);
         recoverSelection(inst);
+        snapHint(inst);
         return result;
       };
       // Later special-teams hooks wrap this event again.

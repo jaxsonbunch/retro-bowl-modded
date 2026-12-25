@@ -294,7 +294,7 @@
     var last = s.seasons[s.seasons.length - 1];
     if (last && last.benched >= 4) return 'benched';
     if (last && last.g >= 8 && last.rating / last.g >= 9 && num(ctx.teamStars, 3) < 2.5) return 'outgrown';
-    return null;
+    return 'open';
   }
 
   var api = {normalize: normalize, apply: apply, coachAfter: coachAfter, week: week, game: game, benchedWeek: benchedWeek,

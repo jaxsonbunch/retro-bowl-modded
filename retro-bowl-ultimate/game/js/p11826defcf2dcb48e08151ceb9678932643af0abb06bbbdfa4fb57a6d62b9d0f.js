@@ -91,9 +91,15 @@
     doc.body.appendChild(page);
     root.requestAnimationFrame(function watch() {
       if (displayedNews !== page) return;
-      if (!stillOpen()) remove();
-      else root.requestAnimationFrame(watch);
+      if (!stillOpen()) return remove();
+      // A save's queued news waits until you leave the main menu.
+      var home = doc.getElementById('rbc-home');
+      var covering = home && home.getClientRects().length && root.getComputedStyle(home).visibility !== 'hidden';
+      page.style.display = covering ? 'none' : 'flex';
+      root.requestAnimationFrame(watch);
     });
+    var menu = doc.getElementById('rbc-home');
+    if (menu && menu.getClientRects().length && root.getComputedStyle(menu).visibility !== 'hidden') page.style.display = 'none';
   }
 
   RBC27.hook('s_create_message', OWNER, function (native) {

@@ -12,9 +12,17 @@
   // Shipped feature: ignore stale device-local debug overrides.
   const enabled=()=>!R.online();
   let pending=null, college=null;
+  // The welcome popup is built at boot, before this mode is picked, and a slot
+  // already in play opens without a reload, so reword the popup where it is.
+  function rewordWelcome() {
+    if(!choosing())return;
+    for(const inst of Object.values(root.GetWithArray(-3)||{}))
+      if(typeof inst.gmltext==='string' && /^Welcome to Retro Bowl/.test(inst.gmltext))
+        inst.gmltext=R.modifiers('message.text').apply(inst.gmltext,{inst});
+  }
   function begin(slot,hs) {
     pending=null;
-    if(hs)root.sessionStorage.setItem(KEY,String(slot));
+    if(hs){root.sessionStorage.setItem(KEY,String(slot));root.setTimeout(rewordWelcome,300);}
     else root.sessionStorage.removeItem(KEY);
   }
   function choosing() {
@@ -314,7 +322,7 @@
     return root.gml_Script_s_play(m,m,1);
   });
   R.modifiers('message.text').add(OWNER,text=>{
-    if(choosing() && /Welcome to Retro Bowl College/i.test(text))
+    if(choosing() && /^Welcome to (Retro Bowl( College| Ultimate)?|Coach mode)!/i.test(text))
       return 'Welcome to High School Dynasty!\n\nChoose a state and a school, then lead your team to a state championship.\n\nEach offseason your seniors graduate and a new class of freshmen joins the team.';
     if(!live())return text;
     if(/time (?:for|to).*pro draft|professional draft|time for the draft/i.test(text))

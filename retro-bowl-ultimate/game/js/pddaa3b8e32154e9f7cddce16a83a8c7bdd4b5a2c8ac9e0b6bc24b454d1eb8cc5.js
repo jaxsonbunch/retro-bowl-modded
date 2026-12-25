@@ -8,91 +8,11 @@
 (function (root) {
   'use strict';
   if (!root || root.RBC27FightSongs) return;
+  /* Only the schools whose recordings ship with the game. */
   const tracks = {
-    32: ["Boston College - 8-Bit"],
-    33: ["Clemson_Tiger_Rag_8Bit"],
-    34: ["Duke - 8-Bit"],
-    35: ["Florida State - FSU Fight Song - 8-Bit", "Florida State - War Chant - 8-Bit"],
-    36: ["Georgia Tech - 8-Bit"],
-    37: ["Louisville - All Hail, U of L - 8-Bit", "Louisville - Fight, U of L - 8-Bit"],
-    38: ["Miami (FL) - Hail to the Spirit - 8-Bit", "Miami (FL) - Miami U - 8-Bit"],
-    41: ["Pittsburgh - Hail to Pitt - 8-Bit", "Pittsburgh - Pitt Victory Song - 8-Bit", "Pittsburgh - The Panther Song - 8-Bit"],
-    42: ["Syracuse - 8-Bit"],
-    43: ["Virginia - 8-Bit"],
-    44: ["Virginia Tech - 8-Bit"],
-    46: ["Cincinnati - 8-Bit"],
-    47: ["East Carolina - 8-Bit"],
-    48: ["Houston - 8-Bit"],
-    49: ["Memphis - 8-Bit"],
-    52: ["USF - 8-Bit"],
-    54: ["Tulane - 8-Bit"],
-    56: ["UCF - 8-Bit"],
-    57: ["Baylor - 8-Bit"],
-    59: ["Kansas - Fighting Jayhawk - 8-Bit", "Kansas - I'm a Jayhawk - 8-Bit"],
-    60: ["Kansas State - 8-Bit"],
-    61: ["Boomer_Sooner_8Bit"],
-    62: ["Oklahoma State - Ride Cowboys - 8-Bit", "Oklahoma State - Waving Song - 8-Bit"],
-    63: ["Texas Christian - 8-Bit"],
-    64: ["Texas - 8-Bit"],
-    67: ["Illinois - Illinois Loyalty - 8-Bit", "Illinois - Oskee Wow-Wow - 8-Bit"],
-    68: ["Indiana - 8-Bit"],
-    69: ["Iowa - Fight for Iowa - 8-Bit", "Iowa - On Iowa - 8-Bit"],
-    70: ["Maryland - Fight Song - 8-Bit", "Maryland - Victory Song - 8-Bit"],
-    71: ["Michigan - 8-Bit"],
-    72: ["Michigan State - 8-Bit"],
-    73: ["Minnesota - 8-Bit"],
-    74: ["Nebraska - Hail Varsity - 8-Bit", "Nebraska - No Place Like Nebraska - 8-Bit"],
-    75: ["Northwestern - 8-Bit"],
-    76: ["Ohio State - Across the Field - 8-Bit", "Ohio State - Buckeye Battle Cry - 8-Bit"],
-    77: ["Penn State - 8-Bit"],
-    78: ["Purdue - 8-Bit"],
-    79: ["Rutgers - 8-Bit"],
-    80: ["Wisconsin - 8-Bit"],
-    81: ["Charlotte - 8-Bit"],
-    82: ["FIU - 8-Bit"],
-    84: ["Louisiana Tech - 8-Bit"],
-    85: ["Marshall - New Ver. - 8-Bit", "Marshall - Old Ver. - 8-Bit"],
-    90: ["Southern Mississippi - 8-Bit"],
-    94: ["Western Kentucky - 8-Bit"],
-    95: ["Liberty - 8-Bit"],
-    99: ["Notre Dame - 8-Bit"],
-    100: ["Connecticut - 8-Bit"],
-    101: ["Massachusetts - 8-Bit"],
-    102: ["Akron - 8-Bit"],
-    104: ["Bowling Green State - 8-Bit"],
-    107: ["Eastern Michigan - 8-Bit"],
-    109: ["Miami (OH) - 8-Bit"],
-    110: ["Northern Illinois - Hail to the Huskies - 8-Bit", "Northern Illinois - Huskie Fight Song - 8-Bit"],
-    111: ["Ohio - 8-Bit"],
-    112: ["Toledo - 8-Bit"],
-    113: ["Western Michigan - 8-Bit"],
-    116: ["Colorado State - 8-Bit"],
-    119: ["Nevada_Fight_Song_8Bit"],
-    121: ["San Diego State - 8-Bit"],
-    128: ["California - Big C - 8-Bit", "California - Fight For California - 8-Bit", "California - Sons of California - 8-Bit"],
-    129: ["Colorado - 8-Bit"],
-    130: ["Oregon - 8-Bit"],
-    131: ["Oregon State - 8-Bit"],
-    133: ["UCLA - 8-Bit"],
-    134: ["USC - 8-Bit"],
-    135: ["Utah - U of Utah - 8-Bit", "Utah - U-Pep - 8-Bit", "Utah - Utah Man - 8-Bit"],
-    136: ["Washington - Bow - 8-Bit", "Washington - Bow II - 8-Bit", "Washington - Vict'ry - 8-Bit"],
-    137: ["Washington State - 8-Bit"],
-    138: ["Yea_Alabama_8Bit"],
-    139: ["Arkansas - 8-Bit"],
-    140: ["Auburn - 8-Bit"],
     141: ["Florida Orange_and_Blue_8Bit"],
-    142: ["Georgia - Glory - 8-Bit", "Georgia - Hail to Georgia - 8-Bit", "Georgia_Glory_Glory_8Bit"],
-    143: ["Kentucky - 8-Bit"],
-    146: ["Missouri - 8-Bit"],
     148: ["South Carolina - 8-Bit"],
-    149: ["Tennessee - Down the Field - 8-Bit", "Tennessee - Rocky Top - 8-Bit"],
-    151: ["Vanderbilt - 8-Bit"],
-    160: ["Texas State - 8-Bit"],
-    162: ["James Madison - 8-Bit"],
-    166: ["Jacksonville State - 8-Bit"],
-    188: ["Delaware - 8-Bit"],
-    287: ["Sam Houston State - 8-Bit"]
+    149: ["Tennessee - Down the Field - 8-Bit", "Tennessee - Rocky Top - 8-Bit"]
   };
 
   // A pair of distant stands, with different returns at each ear. A short
@@ -242,10 +162,10 @@
     const venue = root.RBC27ExhibitionVenue?.();
     const stadiumUid = Number(venue?.uid ?? uids[1]);
     const pennState = stadiumUid === 77;
-    const allowPA = stadiumUid > 0 && stadiumUid !== 35 && uids[1] !== 35 && !venue?.neutral;
+    const allowPA = false; // stadium chant recordings do not ship
     if (!teams.some(Boolean) && !allowPA) return null;
     const fsu = teams.find(team => team?.uid === 35);
-    const chant = (fsu || allowPA) ? stadiumChants() : null;
+    const chant = null;
     // The longest tracks run over two minutes. Decode at 24 kHz to keep
     // mobile memory bounded without changing pitch, tempo or stereo width.
     let decoder = ctx;

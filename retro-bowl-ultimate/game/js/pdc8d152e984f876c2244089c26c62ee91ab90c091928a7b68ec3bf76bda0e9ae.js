@@ -4,7 +4,7 @@
  * Options pages after this file:
  *   1 OPTIONS   the stock game's settings, laid out by the room as before
  *               (which buttons show depends on platform and controller),
- *               with ANNOUNCERS replacing RESET GAME, plus CREDITS and MAIN MENU (one tap back to the
+ *               plus CREDITS and MAIN MENU (one tap back to the
  *               home screen). WEATHER moves to page 3.
  *   2 GAMEPLAY  who plays what (punt return, punt, defense, user offense)
  *               and passing style (html5game/mod/gameplay/phases.js), plus
@@ -401,9 +401,6 @@
   }
 
   var ROWS = [
-    // Allow six more pixels than Cam Zoom so ANNOUNCERS fits at native size.
-    {slot: "Announcers", name: "ANNOUNCERS", value: function () { return get("announcers") ? "ON" : "OFF"; },
-      click: toggle("announcers"), x: 85, y: 48, page: 0},
     {slot: "Lighting", name: "LIGHTING", value: function () { return get("lighting") ? "ON" : "OFF"; }, click: toggle("lighting"), x: LEFT_X, y: DAY_Y[1]},
     {slot: "Pulse", name: "STADIUM\nPULSE", value: function () { return get("pulse") ? "ON" : "OFF"; }, click: toggle("pulse"), x: LEFT_X, y: DAY_Y[2]},
     {slot: "Colors", name: "TEAM\nCOLORS", value: function () { return get("teamColors") ? "ON" : "OFF"; }, click: toggle("teamColors"), x: LEFT_X, y: DAY_Y[3]},
@@ -423,10 +420,10 @@
     // GAME DAY page, under SCOREBUG: how big the broadcast scorebug draws.
     {slot: "ScoreSize", name: "SCOREBUG\nSIZE", value: function () { return levelLabel("scorebugSize"); }, click: cycleLevel("scorebugSize"),
       x: RIGHT_X, y: DAY_Y[1], when: broadcastScorebug},
-    {slot: "Perf", name: "PERFORMANCE\nMODE", value: function () { var p = root.RBC27PerfMode; return p && p.on() ? "ON" : "OFF"; },
-      click: perfToggle, x: RIGHT_X, y: DAY_Y[2], when: function () { return !!root.RBC27PerfMode; }},
+    {slot: "Perf", name: "SPEED\nMODE", value: function () { var p = root.RBC27PerfMode; return p && p.on() ? "ON" : "OFF"; },
+      click: perfToggle, x: 85, y: 48, page: 0, when: function () { return !!root.RBC27PerfMode; }},
     {slot: "DynamicCrowd", name: "DYNAMIC\nCROWD", value: function () { return get("dynamicCrowd") ? "ON" : "OFF"; },
-      click: toggle("dynamicCrowd"), x: RIGHT_X, y: DAY_Y[3]}
+      click: toggle("dynamicCrowd"), x: RIGHT_X, y: DAY_Y[2]}
   ];
   var WEATHER_TEXT = ["OFF", "CLASSIC", "DYNAMIC"];
 

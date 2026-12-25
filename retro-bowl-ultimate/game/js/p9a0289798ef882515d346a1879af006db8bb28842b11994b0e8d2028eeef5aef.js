@@ -128,7 +128,7 @@
   // The welcome message on the setup screen.
   R.modifiers('message.text').add(ID, function (text) {
     var p = pending();
-    if (!p || !/Welcome to Retro Bowl College/i.test(String(text))) return text;
+    if (!p || !/Welcome to Retro Bowl( College| Ultimate)?!/i.test(String(text))) return text;
     if (p.side === 'nfl' && p.role) return 'Welcome to Coach mode!\n\nYou are about to start your first season as the ' + (p.role === 'OC' ? 'offensive' : 'defensive') +
       ' coordinator of an NFL team. Pick your team under STARTING and where you graduated under ALUMNI.\n\nRank near the top and head coaching jobs call. Rank near the bottom and you are out.';
     if (p.side === 'nfl') return 'Welcome to Coach mode!\n\nYou are about to start your first season as head coach of an NFL team. Pick your team under STARTING and where you graduated under ALUMNI.\n\n' +
@@ -148,7 +148,7 @@
         var inst = Object.prototype.hasOwnProperty.call(all, k) && all[k];
         if (!inst) continue;
         for (var f in inst) {
-          if (typeof inst[f] === 'string' && /^Welcome to Retro Bowl College/.test(inst[f])) inst[f] = R.modifiers('message.text').apply(inst[f], {inst: inst});
+          if (typeof inst[f] === 'string' && /^Welcome to Retro Bowl( College| Ultimate)?!/.test(inst[f])) inst[f] = R.modifiers('message.text').apply(inst[f], {inst: inst});
         }
         if (inst.gmltext === 'New Career') inst.gmltext = 'Coach Mode';
         // The FAVORITE column (s_str_u('ui_Favorite')) is where you graduated.

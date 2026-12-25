@@ -131,12 +131,13 @@
     s.portalYear = Number(m.gmlyear); C.save(s, m);
     var why = reason === 'newcoach' ? 'Coach ' + W.vars(m, s).coach + ' didn\'t recruit you.' :
       reason === 'coach' ? 'You and Coach ' + W.vars(m, s).coach + ' aren\'t seeing eye to eye.' :
-      reason === 'benched' ? 'You spent too much of last season on the bench.' : 'You\'ve outgrown ' + W.vars(m, s).school + '.';
+      reason === 'benched' ? 'You spent too much of last season on the bench.' :
+      reason === 'outgrown' ? 'You\'ve outgrown ' + W.vars(m, s).school + '.' : 'Want a change of scenery?';
     W.custom(m, {title: 'Transfer Portal', text: why + ' The transfer portal is open. Your coach trust, your NIL deals and your spot on the depth chart all start over somewhere new.',
-      a: {label: 'Enter', fx: {}}, b: {label: 'Stay', fx: {coach: 5}},
+      a: {label: 'Enter', fx: {}}, b: {label: 'Stay', fx: {coach: reason === 'open' ? 0 : 5}},
       onPick: function (btn) {
         if (btn !== 1) {
-          W.applyNative(m, {coach: 5});
+          if (reason !== 'open') W.applyNative(m, {coach: 5});
           return message(m, 'You stay. Coach appreciates the loyalty. For now.');
         }
         var offers = portalOffers(m, p);
@@ -230,6 +231,32 @@
   }
   // The head coach signs the class: the player doesn't recruit.
   function roleOf(p) { return String(C.get(p, 'rb_depth_pos') || C.get(p, 'position')); }
+  function isQb(p) { return Number(C.get(p, 'position')) === 1; }
+  function qbCount(m) {
+    var n = 0;
+    for (var i = 0; i < root.ds_list_size(m.gmlroster); i++) {
+      var p = root.ds_list_find_value(m.gmlroster, i);
+      if (C.exists(p) && isQb(p)) n++;
+    }
+    return n;
+  }
+  // No affordable QB recruit (or no room for one): a walk-on at the school's level.
+  function ensureQbs(m) {
+    for (var n = qbCount(m); n < 2; n++) {
+      var q = root.gml_Script_s_create_player(m, m, 1, 19, 1, 2);
+      if (!C.exists(q)) return;
+      C.set(q, 'position', 1); C.set(q, 'rb_depth_pos', 'QB'); C.set(q, 'age', 19);
+      C.set(q, 'teamid', m.gmlmyteam_id); C.set(q, 'signed_year', m.gmlyear);
+      C.set(q, 'condition', 100); C.set(q, 'rc_cost', 0);
+      try { root.gml_Script_s_college_correct_new_player(m, m, q); } catch (_) {}
+      var level = teamStars(m, m.gmlmyteam) * 1.6 - n;
+      ['skill', 'speed', 'strength', 'stamina'].forEach(function (k) {
+        var v = Math.max(1, Math.min(10, Math.round(level + Math.random())));
+        C.set(q, k, v); C.set(q, 'max_' + k, Math.min(10, v + 2));
+      });
+      root.ds_list_add(m.gmlroster, q);
+    }
+  }
   function coachSignsClass(m) {
     if (!(Number(m.gmlcollege_admissions_draft_round) > 0)) return;
     if (Number(m.gmlcollege_admissions_draft_round) === 1 || !(m.gmldraftlist >= 0 && root.ds_exists(m.gmldraftlist, 2)))
@@ -249,6 +276,7 @@
         var have = counts[roleOf(q)] || 0;
         if (Number(C.get(q, 'position')) === 1 && have >= 2) continue;
         var score = Number(root.gml_Script_s_get_player_rating(m, m, q)) + 3 * Math.max(0, 2 - have) + Math.random();
+        if (isQb(q) && qbCount(m) < 2) score += 1000;
         if (score > bestScore) { bestScore = score; best = j; }
       }
       if (best < 0) break;
@@ -275,6 +303,7 @@
     var s = C.state(m);
     root.RBC27ProLeague?.careerDraft(m, null);
     try { coachSignsClass(m); } catch (e) { C.warn('class', e); }
+    try { ensureQbs(m); if (typeof root.rb_dynasty_sync_rosters === 'function') root.rb_dynasty_sync_rosters(m); } catch (e) { C.warn('qb', e); }
     if (Number(m.gmldraft_round) < 4) m.gmldraft_round = 4; // no NFL draft rounds
     s.offYear = Number(m.gmlyear);
     C.save(s, m);

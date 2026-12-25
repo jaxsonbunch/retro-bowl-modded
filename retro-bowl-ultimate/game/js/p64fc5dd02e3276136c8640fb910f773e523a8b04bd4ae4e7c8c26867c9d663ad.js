@@ -936,7 +936,7 @@
   RBC27.modifiers('message.text').add(OWNER, function (text) {
     try {
       if (newCareer() && text === root.gml_Script_s_str(C.master(), C.master(), 'msg_Welcome_CO')) {
-        return 'Welcome to Retro Bowl College!\n\nChoose your starting high school and your initial prospect rating. You start with no interested colleges.\n\n' +
+        return 'Welcome to Retro Bowl Ultimate!\n\nChoose your starting high school and your initial prospect rating. You start with no interested colleges.\n\n' +
           'Play your games, take your official visits and commit before Signing Day. Play well and the big schools come calling. Play badly and you\'ll be walking on.';
       }
     } catch (_) {}
