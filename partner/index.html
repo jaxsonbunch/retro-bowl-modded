@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!--
+  Retro Bowl Ultimate - partner loader.
+  Upload this one file. It always runs the latest release, so you never need to
+  re-upload. The game runs on your own domain, so player saves stay on your site.
+  Official source: https://rbmod.tech
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Retro Bowl Ultimate</title>
+<style>
+  html,body{margin:0;height:100%;background:#3b2850;color:#fff;font:700 16px system-ui,sans-serif}
+  body{display:flex;align-items:center;justify-content:center;text-align:center}
+  button{margin-top:12px;padding:10px 24px;border:3px solid #fff;background:none;color:#fff;font:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="status">Loading Retro Bowl Ultimate...</div>
+<script>
+(function () {
+  "use strict";
+  var REPO = "jaxsonbunch/retro-bowl-modded";
+  var GAME = "retro-bowl-ultimate/game/";
+  var SITE = "https://rbmod.tech/" + GAME;
+  var LATEST = "https://api.github.com/repos/" + REPO + "/commits/main";
+  var KEY = "rbu-release";
+  var FRESH_MS = 10 * 60 * 1000;
+  var status = document.getElementById("status");
+
+  function cdn(ref) { return "https://cdn.jsdelivr.net/gh/" + REPO + "@" + ref + "/" + GAME; }
+  function stored() {
+    try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
+  }
+  function store(sha) {
+    try { localStorage.setItem(KEY, JSON.stringify({ sha: sha, at: Date.now() })); } catch (e) {}
+  }
+  function get(url, options) {
+    var abort = new AbortController();
+    var timer = setTimeout(function () { abort.abort(); }, 8000);
+    options = options || {};
+    options.signal = abort.signal;
+    return fetch(url, options).then(function (response) {
+      if (!response.ok) throw new Error(response.status + " " + url);
+      return response.text();
+    }).finally(function () { clearTimeout(timer); });
+  }
+  function latest() {
+    var last = stored();
+    if (last.sha && Date.now() - last.at < FRESH_MS) return Promise.resolve(last.sha);
+    return get(LATEST, { headers: { Accept: "application/vnd.github.sha" } }).then(function (sha) {
+      if (!/^[0-9a-f]{40}$/.test(sha)) throw new Error("unexpected release id");
+      store(sha);
+      return sha;
+    });
+  }
+  // Newest release from the CDN, then the official site, then whatever last worked.
+  function sources(sha) {
+    var last = stored().sha;
+    var list = sha ? [cdn(sha), SITE] : [SITE];
+    if (last && last !== sha) list.push(cdn(last));
+    list.push(cdn("main"));
+    return list;
+  }
+  function run(base, page) {
+    // Relative files load from the release; this page, and so the saves, stay
+    // on the partner's domain. Cross-origin images must be CORS requests or
+    // WebGL refuses them.
+    var head = '<base href="' + base + '">' +
+      "<script>(function(){var d=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'src');" +
+      "Object.defineProperty(HTMLImageElement.prototype,'src',{configurable:true,enumerable:true,get:d.get," +
+      "set:function(v){if(this.crossOrigin===null&&!/^(data|blob):/i.test(v))this.crossOrigin='anonymous';" +
+      "d.set.call(this,v);}});})();<\/script>";
+    document.open();
+    // Right after <html>: the page has scripts above its <head>.
+    document.write(page.replace(/<html[^>]*>/i, function (tag) { return tag + head; }));
+    document.close();
+  }
+  function load(list, i) {
+    if (i >= list.length) {
+      status.innerHTML = "Could not load the game. Check your connection.<br><button>Try again</button>";
+      status.querySelector("button").onclick = function () { location.reload(); };
+      return;
+    }
+    get(list[i] + "index.html", { cache: "no-cache" }).then(
+      function (page) { run(list[i], page); },
+      function () { load(list, i + 1); });
+  }
+  latest().then(
+    function (sha) { load(sources(sha), 0); },
+    function () { load(sources(null), 0); });
+})();
+</script>
+</body>
+</html>

@@ -750,12 +750,27 @@
     return '<img hidden alt="" data-ui-logo="' + level + '" data-ui-team="' + Number(id) + '"' +
       (style ? ' style="' + esc(style) + '"' : '') + '>';
   }
+  // No NFL logo art ships with the game: show the club code on its colours,
+  // as the save slots do.
+  function clubBadge(id) {
+    var club = window.RBC27Franchise?.club(id);
+    if (!club?.code) return null;
+    var canvas = document.createElement('canvas'), g = canvas.getContext('2d');
+    canvas.width = canvas.height = 48;
+    g.fillStyle = '#' + club.primary; g.fillRect(0, 8, 48, 32);
+    g.fillStyle = '#' + club.secondary; g.fillRect(0, 36, 48, 4);
+    g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.font = '12px RBCOperator8, PixelOperator8Bold, monospace';
+    g.fillText(club.code, 24, 23, 44);
+    return canvas.toDataURL();
+  }
   function loadTeamLogos(container) {
     container.querySelectorAll('[data-ui-logo]').forEach(function (img) {
       var id = Number(img.dataset.uiTeam);
       var url = img.dataset.uiLogo === 'nfl' ? window.RBC27FranchiseMatch?.logoUrlReady(900000 + id) :
         window.RBC27Home?.collegeLogo(id);
-      Promise.resolve(url).then(function (src) {
+      Promise.resolve(url).then(function (art) {
+        var src = art || (img.dataset.uiLogo === 'nfl' && clubBadge(id));
         if (!src || !container.contains(img)) return;
         img.addEventListener('error', function () { img.hidden = true; }, {once: true});
         img.src = src;

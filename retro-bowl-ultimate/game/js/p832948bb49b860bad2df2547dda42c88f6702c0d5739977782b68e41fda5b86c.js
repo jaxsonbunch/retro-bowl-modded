@@ -923,6 +923,8 @@
         start: lineup.some(function (q) { return q.id === p.id; })} : null,
       opponent: fixture ? fixture.home === club ? fixture.away : fixture.home : -1,
       offers: club < 0 && p && state.phase === 'season' && state.week <= 18 ? careerOffers(p) : [],
+      trades: club >= 0 && p && !p.retired && tradeOpen(entry) ? tradeOffers(p, club) : [],
+      tradeOpen: club >= 0 && !!p && !p.retired && tradeOpen(entry),
       award: state.rbAwards?.[state.year] || null};
   }
   function careerOffers(p) {
@@ -931,6 +933,47 @@
       return {club: club, fits: C.fits(roster.concat(p), C.ceiling(state, club)),
         gap: peers.length ? p.ovr - Math.min.apply(null, peers.map(function (q) { return q.ovr; })) : 99};
     }).filter(function (offer) { return offer.fits; }).sort(function (a, b) { return b.gap - a.gap || a.club - b.club; }).slice(0, 3);
+  }
+  // A signed player may ask to be traded once a season, up to the deadline.
+  var TRADE_DEADLINE = 9;
+  function tradeOpen(entry) { return state.phase === 'season' && state.week <= TRADE_DEADLINE && entry.tradedYear !== state.year; }
+  // A trade is a swap: the new club sends back its lowest rated player at your
+  // position, so both rosters keep their size. Both must still fit the cap.
+  function swapFor(p, from, to) {
+    var back = state.teams[to].filter(function (q) { return q.pos === p.pos && !q.rbCareerProspect; })
+      .sort(function (a, b) { return a.ovr - b.ovr; })[0] || null;
+    var next = state.teams[to].filter(function (q) { return q !== back; }).concat(p);
+    var old = state.teams[from].filter(function (q) { return q !== p; });
+    if (back) old.push(back);
+    var fits = C.fits(next, C.ceiling(state, to)) && C.fits(old, C.ceiling(state, from));
+    return fits ? {back: back, next: next, old: old} : null;
+  }
+  function tradeOffers(p, from) {
+    return state.teams.map(function (roster, club) {
+      if (club === from || !swapFor(p, from, club)) return null;
+      var peers = C.lineup(state, club).filter(function (q) { return q.pos === p.pos; });
+      return {club: club, gap: peers.length ? p.ovr - Math.min.apply(null, peers.map(function (q) { return q.ovr; })) : 99};
+    }).filter(Boolean).sort(function (a, b) { return b.gap - a.gap || a.club - b.club; }).slice(0, 3);
+  }
+  // Your contract, stats and awards travel with the player; only the club changes.
+  function careerTrade(m, club) {
+    var info = careerStatus(m);
+    if (!info || !info.trades.some(function (offer) { return offer.club === club; })) return false;
+    var prior = state;
+    try {
+      state = JSON.parse(JSON.stringify(state));
+      var from = info.club, p = careerPlayer(info.entry.ref).player, swap = swapFor(p, from, club);
+      state.teams[club] = swap.next;
+      state.teams[from] = swap.old;
+      state.rbPlayerCareer.tradedYear = state.year;
+      delete state.rbPlayerCareer.order;
+      C.validate(state);
+      if (!writeDynasty()) throw Error('Could not save the trade');
+      return true;
+    } catch (error) {
+      state = prior;
+      throw error;
+    }
   }
   function careerSign(m, club) {
     var info = careerStatus(m);
@@ -2164,6 +2207,6 @@
     franchise: openFranchise, you: function () { return state && state.rbYou || null; }, pickClub: pickClub,
     headlines: function () { return collegeHeadlines(RBC27.master()); },
     carouselMoves: carouselMoves,
-    careerDraft: careerDraft, careerStatus: careerStatus, careerWeek: careerWeek, careerSign: careerSign, careerRenew:careerRenew, careerPractice:careerPractice,
+    careerDraft: careerDraft, careerStatus: careerStatus, careerWeek: careerWeek, careerSign: careerSign, careerTrade: careerTrade, careerRenew:careerRenew, careerPractice:careerPractice,
     offseason: function (candidates) { var m = RBC27.master(); return dynasty(m) && state ? offseason(m, num(m.gmlyear, 1), candidates || []) : null; }};
 })(typeof window !== 'undefined' ? window : null);

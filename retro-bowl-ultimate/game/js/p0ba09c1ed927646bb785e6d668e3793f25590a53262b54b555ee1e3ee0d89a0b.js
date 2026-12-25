@@ -32,7 +32,7 @@
   var SLOTS = 10, CAREER_FIRST = 6;
   var KEY = 'rbc27-save-slot';
   var PREVIEW_KEY = 'rbc27-ultimate-save-slot';
-  var FORMAT = 'rbc27-save';
+  var FORMAT = 'rbc27-save', BACKUP = 'rbc27-backup';
   var PRO = /^\uFEFF?\[savegame\]\r?\n[ \t]*rb_pro_version[ \t]*=/i;
   var bootSlot;
 
@@ -296,12 +296,16 @@
       format: FORMAT, version: 1, exported: new Date().toISOString(),
       build: (root.RBC27BuildInfo && root.RBC27BuildInfo.commit) || null,
       slot: slot, year: info.year, week: info.week, teamId: info.teamId, team: teamName || null,
-      ini: text
+      ini: text, hs: highSchool(slot)
     });
+    return download(envelope, fileName({slot: label(slot), year: info.year, week: info.week, teamName: teamName}));
+  }
+  // A high-school career lives in localStorage beside its save file.
+  function highSchool(slot) { return root.RBC27Career?.hsSaved?.(fileFor(slot)) || null; }
+  async function download(envelope, name) {
     var blob = await gzip(envelope);
     var type = blob ? 'application/gzip' : 'application/json';
     blob = blob || new Blob([envelope], {type: type});
-    var name = fileName({slot: label(slot), year: info.year, week: info.week, teamName: teamName});
     var file = new File([blob], name, {type: type});
     // Home-screen apps on iPhone can't save a download; the share sheet can
     // (Save to Files, AirDrop, Messages).
@@ -317,12 +321,58 @@
     return {ok: true, name: name};
   }
 
-  async function parseImport(file) {
+  async function exportAll() {
+    var saves = [];
+    for (var slot = 1; slot <= SLOTS; slot++) {
+      var ini = read(slot), hs = highSchool(slot);
+      if (summarize(ini) || hs) saves.push({slot: slot, ini: summarize(ini) ? ini : null, hs: hs});
+    }
+    if (!saves.length) return {ok: false, reason: 'There are no saves yet.'};
+    var envelope = JSON.stringify({format: BACKUP, version: 1, exported: new Date().toISOString(), saves: saves});
+    return download(envelope, 'rbu-all-saves-' + new Date().toISOString().slice(0, 10) + '.rbc');
+  }
+  async function readText(file) {
     var head = new Uint8Array(await file.slice(0, 2).arrayBuffer());
-    var text = head[0] === 0x1f && head[1] === 0x8b ? await gunzip(file) : await file.text();
-    var ini = text;
+    return head[0] === 0x1f && head[1] === 0x8b ? gunzip(file) : file.text();
+  }
+  function isEmpty(slot) { return read(slot) == null && !highSchool(slot); }
+  async function store(slot, ini, hs) {
+    var s = storage(), name = fileFor(slot);
+    if (ini) {
+      if (!s.write(name, ini)) return s.error(name) || 'The save could not be written.';
+      if (!await s.confirmed(name, s.revision(name))) return s.error(name) || 'The save could not be verified.';
+    }
+    if (hs && hs.h) root.RBC27Career?.hsKeep?.(hs.h, hs.st, name);
+    return null;
+  }
+  // Restores a backup of every slot. Saves already here are never replaced:
+  // each goes to its own slot if free, else another free slot of its kind.
+  async function restore(saves) {
+    var added = 0, skipped = 0;
+    for (var i = 0; i < saves.length; i++) {
+      var entry = saves[i] || {}, info = summarize(entry.ini);
+      if (!valid(entry.slot) || info?.franchise || (!info && !entry.hs)) { skipped++; continue; }
+      var first = entry.slot >= CAREER_FIRST ? CAREER_FIRST : 1;
+      var options = [entry.slot, first, first + 1, first + 2, first + 3, first + 4];
+      var same = options.some(function (slot) {
+        return entry.ini ? read(slot) === entry.ini : JSON.stringify(highSchool(slot)?.h) === JSON.stringify(entry.hs.h);
+      });
+      var target = !same && options.find(isEmpty);
+      if (!target || await store(target, entry.ini, entry.hs)) { skipped++; continue; }
+      added++;
+    }
+    if (!added) return {ok: false, reason: 'Nothing new to restore.'};
+    setTimeout(function () { root.location.reload(); }, 900);
+    return {ok: true, restored: added, skipped: skipped, reloading: true};
+  }
+
+  async function parseImport(file) {
+    var text = await readText(file);
+    var ini = text, hs = null;
     if (/^\s*\{/.test(text)) {
       var data = JSON.parse(text);
+      if (data.format === BACKUP && Array.isArray(data.saves)) return {saves: data.saves};
+      hs = data.hs || null;
       if (data.format !== FORMAT || typeof data.ini !== 'string')
         throw new Error(root.RBC27Ultimate?.enabled('brand') ? 'Not an RB Ultimate save file.' : 'Not an RBC27 save file.');
       ini = data.ini;
@@ -334,7 +384,7 @@
       decodePro(ini);
     }
     else if (!(info.roster > 0)) throw new Error('This save has an empty roster, so it was not imported.');
-    return {ini: ini, info: info};
+    return {ini: ini, info: info, hs: hs};
   }
   async function importInto(slot, file) {
     var s = storage();
@@ -342,16 +392,15 @@
     if (reservedForPlayer(slot)) return {ok:false,reason:'This slot is unavailable.'};
     var parsed;
     try { parsed = await parseImport(file); } catch (e) { return {ok: false, reason: e.message || String(e)}; }
+    if (parsed.saves) return restore(parsed.saves);
     var C=root.RBC27Career;
     if (parsed.info.franchise && (slot>=CAREER_FIRST || !root.RBC27Franchise?.enabled()))
       return {ok:false,reason:'Import Franchise saves into an empty dynasty slot while offline.'};
     if ((isPro(slot) || parsed.info.franchise) && read(slot)!=null)
       return {ok:false,reason:'Choose an empty slot to protect the existing save.'};
     if(parsed.info.career&&(!C||!C.fullAllowed()))return {ok:false,reason:'This save type is unavailable. Your backup was not changed.'};
-    var name = fileFor(slot);
-    if (!s.write(name, parsed.ini)) return {ok: false, reason: s.error(name) || 'The save could not be written.'};
-    var ok = await s.confirmed(name, s.revision(name));
-    if (!ok) return {ok: false, reason: s.error(name) || 'The save could not be verified.'};
+    var failed = await store(slot, parsed.ini, parsed.hs);
+    if (failed) return {ok: false, reason: failed};
     // The slot in play is held in memory by the game; reload so it can't be
     // saved over with the old dynasty.
     if (slot === active()) setTimeout(function () { root.location.reload(); }, 300);
@@ -362,6 +411,6 @@
     franchise:franchise, saveFranchise:saveFranchise, isPro:isPro,
     SLOTS:SLOTS, CAREER_FIRST: CAREER_FIRST, label:label,
     enabled: enabled, active: active, list: list, select: select, safeDynastySlot:safeDynastySlot,
-    remove: remove, exportSlot: exportSlot, importInto: importInto, summarize: summarize
+    remove: remove, exportSlot: exportSlot, exportAll: exportAll, importInto: importInto, summarize: summarize
   };
 })(typeof window !== 'undefined' ? window : this);

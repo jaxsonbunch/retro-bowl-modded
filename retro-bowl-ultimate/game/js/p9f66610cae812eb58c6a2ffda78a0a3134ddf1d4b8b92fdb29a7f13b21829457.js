@@ -263,6 +263,8 @@
         UI.icon("back", { label: "Back", attrs: { id: "rbh-back", style: at(5, 230, 32, 31) } }) +
         UI.button(ultimateModes ? "COACH MODE" : "DYNASTY", { attrs: { "data-kind": "dynasty", style: ultimateModes ? at(132, 232, 104, 30) : at(150, 232, 86, 30) } }) +
         careerBackupTile() +
+        // Every save in one file, for moving to another site. IMPORT on any slot restores it.
+        UI.button("BACKUP ALL", { attrs: { id: "rbh-backup-all", style: at(363, 230, 103, 31) } }) +
       "</div>" +
       '<div class="rbh-toast" id="rbh-toast" role="status" style="' + at(40, 224, 400) + '"></div>' +
     "</div>";
@@ -703,6 +705,7 @@
     toast("IMPORTING...");
     const r = await window.RBC27Saves.importInto(importSlot, file);
     if (!r.ok) { toast(String(r.reason || "IMPORT FAILED").toUpperCase()); return; }
+    if (r.restored) { toast("RESTORED " + r.restored + " SAVE" + (r.restored > 1 ? "S" : "") + (r.skipped ? ", " + r.skipped + " SKIPPED" : "") + ". RELOADING..."); return; }
     const into = window.RBC27Saves.list()[importSlot - 1];
     toast(r.reloading ? "IMPORTED. RELOADING..." : "IMPORTED INTO SLOT " + (into && into.label || importSlot));
     renderSlots();
@@ -1111,6 +1114,10 @@
     const sb = near("[data-slot-act]");
     if (sb) { slotAction(sb.dataset.slotAct, Number(sb.dataset.slot)); return; }
     if (near("#rbh-back")) { hideSlots(); return; }
+    if (near("#rbh-backup-all")) {
+      window.RBC27Saves.exportAll().then((r) => toast(r.ok ? (r.shared ? "SHARED " : "SAVED ") + r.name.toUpperCase() : String(r.reason).toUpperCase()));
+      return;
+    }
     const pg = near("[data-slot-page]");
     if (pg) { slotPage += Number(pg.dataset.slotPage); renderSlots(); return; }
     const kind = near("[data-kind]");

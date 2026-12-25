@@ -219,7 +219,7 @@
   }
   function clubPanel(x){
     const {box:b,text:t,logo,portrait}=H.ui,q=x.pro;
-    return b(9,35,193,195,ink)+logo(q.club,19,45,54,true)+portrait(x,104,42,76)+
+    return b(9,35,193,195,ink)+logo(q.club,19,45,54,true)+portrait(x,67,42,76)+
       t(team(q.club),15,119,181,18,10,gold,'center')+t(title(x),15,140,181,17,9,'#fff','center')+
       t(x.pos+'   '+(q.rating??root.RBC27CareerBuilder.grade(x.s))+' OVR   AGE '+(q.age??'--'),15,163,181,16,8,muted,'center')+
       t(q.retired||x.j.retired?'RETIRED':q.finished?'OFFSEASON':q.club<0?'UNSIGNED':q.player?.start?'STARTER':'RESERVE',15,193,181,22,11,mint,'center');
@@ -279,6 +279,34 @@
       btn('RETIRE','retire',357,238,112,28,'j-flat');
     return {title:year===1?'ROOKIE YEAR':'NFL YEAR '+year,extra:out,footer};
   });
+  function trade(x,o){
+    try{
+      if(x.preview){x.pro.club=o.club;x.pro.tradeOpen=false;x.pro.trades=[];}
+      else if(!L().careerTrade(x.m,o.club))return H.toast('Trade no longer available');
+      H.news(x,'TRADED',team(o.club)+' trades for '+(x.pro.player?.name||'your '+x.pos)+'.');H.home('pros');
+    }catch(e){C.warn('trade',e);H.toast('Could not save that trade');}
+  }
+  H.page('tradeRequest',x=>{
+    const q=x.pro;
+    if(!q?.tradeOpen)return notYet('TRADE REQUEST');
+    const {box:b,text:t,logo}=H.ui,frame=H.frame(),o=q.trades.find(a=>a.club===frame.offer);
+    function reset(){delete frame.offer;H.refresh();}
+    if(o)return {title:'ACCEPT TRADE?',back:reset,extra:b(9,35,462,139,ink)+logo(o.club,27,57,91,true)+
+      t(team(o.club),139,47,314,25,14,gold)+t(term(q)+'    '+salary(q)+' / YEAR',139,81,310,19,10)+
+      t(o.gap>=0?'Projected starter':'Compete for a roster spot',139,108,310,18,9,mint)+
+      t('Your contract moves with you. One trade a season.',139,136,310,19,8,muted)+
+      btn('CANCEL',reset,80,187,154,38)+btn('ACCEPT TRADE',()=>trade(x,o),244,187,158,38,'j-primary')};
+    let out=t(q.trades.length?'Clubs that can make the deal work':'No club can make a deal work right now.',12,36,452,19,9,gold)+
+      t('CLUB',16,60,91,16,8,muted)+t('ROLE',169,60,94,16,8,muted)+t('OVR EDGE',294,60,76,16,8,muted);
+    q.trades.forEach((a,i)=>{
+      const y=79+i*42;
+      out+=b(9,y,462,39,ink)+logo(a.club,13,y+3,33,true)+t(team(a.club),51,y,112,39,9)+
+        t(a.gap>=0?'STARTER':'COMPETE',169,y,112,39,9,a.gap>=0?mint:gold)+
+        t(a.gap===99?'OPEN':(a.gap>=0?'+':'')+a.gap,294,y,66,39,9)+
+        btn('SELECT',()=>{frame.offer=a.club;H.refresh();},377,y+4,87,31,i===0?'j-primary':'j-tab');
+    });
+    return {title:'TRADE REQUEST',extra:out+t('Open through week 9, once a season.',13,207,451,20,8,muted)};
+  });
   H.page('contractInfo',x=>{
     const q=x.pro;
     if(!q)return notYet('CONTRACT');
@@ -291,8 +319,12 @@
       t(free?'Compare teams before signing.':'When your deal expires you can',214,151,252,16)+
       t(free?'': 'return or test free agency.',214,168,252,16)+
       t('PRO PAY   '+fmt(x.j.proEarnings),214,198,251,19,9,gold);
-    return {title:'CONTRACT',extra:out,footer:btn('ENDORSEMENTS','nil',151,238,127,28)+
-      btn('LEGACY','legacy',283,238,87,28,'j-flat')+btn(free?'OFFERS':'TEAM','pros',375,238,94,28,'j-tab')};
+    const footer=q.tradeOpen?
+      btn('ENDORSEMENTS','nil',151,238,112,28)+btn('TRADE','tradeRequest',265,238,66,28,'j-flat')+
+      btn('LEGACY','legacy',333,238,72,28,'j-flat')+btn('TEAM','pros',407,238,62,28,'j-tab'):
+      btn('ENDORSEMENTS','nil',151,238,127,28)+btn('LEGACY','legacy',283,238,87,28,'j-flat')+
+      btn(free?'OFFERS':'TEAM','pros',375,238,94,28,'j-tab');
+    return {title:'CONTRACT',extra:out,footer};
   });
   H.page('proStats',x=>{
     const q=x.pro;
