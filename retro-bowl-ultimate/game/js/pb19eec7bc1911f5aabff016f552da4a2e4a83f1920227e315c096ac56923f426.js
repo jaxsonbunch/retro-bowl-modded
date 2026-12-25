@@ -375,7 +375,7 @@
             x = Math.max(5, Math.min(w - drawW - 5, x));
             var y = h * 0.024;
             root.draw_sprite_ext(inst, logo.sprite, 0,
-              x, y, scale, scale, 0, 0xFFFFFF, 0.70);
+              x, y, scale, scale, 0, 0xFFFFFF, 1);
           }
         }
       } catch (error) {

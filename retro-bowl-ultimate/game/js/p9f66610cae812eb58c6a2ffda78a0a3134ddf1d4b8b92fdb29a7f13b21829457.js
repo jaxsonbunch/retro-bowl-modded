@@ -1038,6 +1038,73 @@
     return true;
   }
 
+  // A save's home screen gets MENU beside the wrench, a copy of VIEW. The
+  // four wide buttons narrow so the bottom row keeps its edges and spacing.
+  let homeButton = null;
+  function addHomeButton() {
+    const holder = master();
+    if (!holder || (homeButton && window.instance_exists(homeButton.id))) return;
+    const row = Object.values(window.GetWithArray(-3) || {}).filter((b) => b.visible && b.y > 200);
+    const named = (name) => row.filter((b) => window.object_get_name(b.object_index) === name);
+    const [wrench] = named("obj_button_sqr");
+    const [view] = named("obj_button_9s");
+    // Some slots hold two stacked buttons, so lay out by column, not by button.
+    const wide = named("obj_button");
+    const columns = [...new Set(wide.map((b) => b.x))].sort((a, b) => a - b);
+    if (!wrench || !view || columns.length !== 4) return;
+    const width = wide[0].sprite_width;
+    const gap = view.x - (wrench.x + wrench.sprite_width);
+    const wideGap = columns[1] - (columns[0] + width);
+    const right = columns[3] + width;
+    const id = window.instance_create_layer(view.x, view.y, "Instances", view.object_index);
+    homeButton = window.yyInst(holder, null, id);
+    homeButton.gmltext = "Menu";
+    homeButton.gmlcolour = view.gmlcolour;
+    homeButton.image_xscale = view.image_xscale;
+    homeButton.image_yscale = view.image_yscale;
+    homeButton.gmlonClickAction = () => show();
+    view.x += view.sprite_width + gap;
+    const left = view.x + view.sprite_width + wideGap;
+    // CONTINUE stays widest so its label clears the arrow.
+    const last = 88;
+    const narrowed = (right - left - wideGap * 3 - last) / 3;
+    // obj_button art is a fixed 90px, so the narrowed ones draw with VIEW's
+    // stretchable frame.
+    wide.forEach((b) => {
+      const column = columns.indexOf(b.x);
+      b.x = left + column * (narrowed + wideGap);
+      b.sprite_index = view.sprite_index;
+      b.image_xscale = (column < 3 ? narrowed : last) / window.sprite_get_width(view.sprite_index);
+      b.gmlcustom_draw_gui = b.gmlcontinue_icon > 0 ? drawArrowButton : window.gml_Object_obj_button_9s_Draw_64;
+      // The stretchable button treats \r and \n as two separate line breaks.
+      b.gmltext = b.gmltext.replace("\r", "");
+    });
+  }
+  // Centers the label and its arrow together; the stock draw centers the
+  // label alone and pins the arrow to the right edge.
+  function drawArrowButton(inst, other) {
+    const { gmltext: label, gmlcontinue_icon: arrow } = inst;
+    inst.gmltext = "";
+    inst.gmlcontinue_icon = 0;
+    window.gml_Object_obj_button_9s_Draw_64(inst, other);
+    inst.gmltext = label;
+    inst.gmlcontinue_icon = arrow;
+    const pressed = inst.gmlclicked && inst.gmlhover;
+    const text = label.toUpperCase(), gap = 3, arrowWidth = window.sprite_get_width(arrow);
+    window.draw_set_font(window.global.gmlfnt_small_flex);
+    window.draw_set_halign(1);
+    const textWidth = window.string_width(text);
+    const x = inst.x + inst.sprite_width / 2 - (pressed ? 2 : 0) - (gap + arrowWidth) / 2;
+    const y = inst.y + inst.sprite_height / 2 + (pressed ? 2 : 0);
+    window.gml_Script_draw_hd_text(inst, other, x, y, text);
+    window.draw_sprite(inst, arrow, 0, x + textWidth / 2 + gap + arrowWidth / 2, y);
+  }
+  function watchHome() {
+    if (state.ready && !state.visible && currentRoom() === RM_HOME) addHomeButton();
+    window.requestAnimationFrame(watchHome);
+  }
+  window.requestAnimationFrame(watchHome);
+
   // ------------------------------------------------------------- input
   root.addEventListener("click", (e) => {
     const near = (sel) => e.target.closest && e.target.closest(sel);
