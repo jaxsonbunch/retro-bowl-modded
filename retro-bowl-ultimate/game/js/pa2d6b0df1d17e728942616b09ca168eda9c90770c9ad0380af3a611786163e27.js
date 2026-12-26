@@ -300,32 +300,66 @@
       ctx.restore();
     }
     await paintConferenceMarks(ctx, art, !!(art && art.logo));
+    let logo = null;
     if (art && art.logo) {
       try {
-        const logo = new Image();
+        logo = new Image();
         await loadFieldImage(logo, 'html5game/logos/' + art.logo.split('/').map(encodeURIComponent).join('/'));
-        const scale = Math.min(120 / logo.naturalWidth, 96 / logo.naturalHeight);
-        const w = Math.round(logo.naturalWidth * scale), h = Math.round(logo.naturalHeight * scale);
-        ctx.drawImage(logo, Math.round(fieldX + (fieldW - w) / 2), Math.round(fieldY + (LEFT_ENDZONE.h - h) / 2), w, h);
       } catch (error) {
-        console.warn('[Field] Midfield logo unavailable for ' + school, error);
+        console.warn('[Field] Logo unavailable for ' + school, error);
+        logo = null;
       }
     }
+    function mark(x, y, maxW, maxH) {
+      const scale = Math.min(maxW / logo.naturalWidth, maxH / logo.naturalHeight);
+      const w = Math.round(logo.naturalWidth * scale), h = Math.round(logo.naturalHeight * scale);
+      ctx.drawImage(logo, Math.round(x - w / 2), Math.round(y - h / 2), w, h);
+    }
+    if (logo) mark(fieldX + fieldW / 2, fieldY + LEFT_ENDZONE.h / 2, 120, 96);
+    const trim = art ? art.color2 : '#fff';
+    const light = r * 0.3 + g * 0.6 + b * 0.1 > 160;
     for (const [zone, turn] of [[LEFT_ENDZONE, -1], [RIGHT_ENDZONE, 1]]) {
       const x = zone.x - FIELD_TILE_X, y = zone.y - FIRST_FIELD_ROW;
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(x, y, zone.w, zone.h);
+      ctx.clip();
       ctx.fillStyle = `rgb(${r},${g},${b})`;
       ctx.fillRect(x, y, zone.w, zone.h);
-      ctx.strokeStyle = art ? art.color2 : '#fff';
+      // Tonal diagonal stripes and a two-colour border.
+      ctx.strokeStyle = light ? 'rgba(0,0,0,.08)' : 'rgba(255,255,255,.09)';
+      ctx.lineWidth = 9;
+      for (let d = -zone.w; d < zone.h + zone.w; d += 26) {
+        ctx.beginPath();
+        ctx.moveTo(x, y + d);
+        ctx.lineTo(x + zone.w, y + d - zone.w);
+        ctx.stroke();
+      }
+      ctx.strokeStyle = trim;
       ctx.lineWidth = 6;
-      ctx.strokeRect(x + 5, y + 5, zone.w - 10, zone.h - 10);
-      ctx.save();
+      ctx.strokeRect(x + 4, y + 4, zone.w - 8, zone.h - 8);
       ctx.translate(x + zone.w / 2, y + zone.h / 2);
       ctx.rotate(turn * Math.PI / 2);
-      ctx.fillStyle = r * 0.3 + g * 0.6 + b * 0.1 > 160 ? '#111' : '#fff';
-      ctx.font = 'bold 40px "Arial Narrow", Arial, sans-serif';
+      // Rotated: the zone is now zone.h long and zone.w deep.
+      if (logo) for (const end of [-1, 1]) mark(end * (zone.h / 2 - 23), 0, 28, 38);
+      const room = logo ? zone.h - 78 : zone.h - 22;
+      ctx.font = 'bold 34px "Arial Narrow", Arial, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText(name, 0, 0, zone.h - 14);
+      // Long names take two lines rather than being squeezed flat.
+      const words = name.split(' ');
+      const lines = words.length > 1 && ctx.measureText(name).width > room
+        ? [words.slice(0, Math.ceil(words.length / 2)).join(' '), words.slice(Math.ceil(words.length / 2)).join(' ')]
+        : [name];
+      ctx.lineJoin = 'round';
+      ctx.lineWidth = 5;
+      ctx.strokeStyle = light ? '#fff' : '#111';
+      ctx.fillStyle = light ? '#111' : '#fff';
+      lines.forEach((line, i) => {
+        const ly = (i - (lines.length - 1) / 2) * 32;
+        ctx.strokeText(line, 0, ly, room);
+        ctx.fillText(line, 0, ly, room);
+      });
       ctx.restore();
     }
     return tile;
