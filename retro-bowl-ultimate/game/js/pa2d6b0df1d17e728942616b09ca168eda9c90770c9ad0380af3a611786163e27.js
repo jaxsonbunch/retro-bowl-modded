@@ -219,60 +219,12 @@
     return ROOT + parts.map(encodeURIComponent).join('/');
   }
 
-  // Start each request without a fixed time limit: slow mobile downloads
-  // must not be mistaken for a missing asset. Retry transient network failures.
-  // The wide end-zone tiles are not shipped, but each team's small field image
-  // is. Paint that team's color and name onto the generic turf.
-  // Schools known for turf that isn't green.
-  const TURF_COLORS = {'Boise State': '#0046ad', 'Eastern Washington': '#b10f2e', 'Eastern Michigan': '#7d8287'};
-  let teamRows;
-  // lookup.csv names each field's logo and second color.
-  function teamArt(file) {
-    teamRows ||= fetch('html5game/v2/lookup.csv').then(r => r.text()).then(text => new Map(
-      text.split(/\r?\n/).map(line => line.split('\t')).filter(c => c[2])
-        .map(c => [c[2], {uid: Number(c[0]), logo: c[4], color2: /^[0-9a-f]{6}$/i.test(c[8] || '') ? '#' + c[8] : '#fff'}])));
-    teamRows.catch(() => { teamRows = undefined; });
-    return teamRows.then(rows => rows.get(file), () => undefined);
+  // Each school has its own field tile. If it cannot be fetched, paint the
+  // school's colour, logo and name onto the generic turf instead.
+  function teamTile(base, file) {
+    return downloadFieldAtlas('tiles/' + STANDALONE_FIELDS[file])
+      .catch(() => paintTeamTile(base, file));
   }
-
-  // Team UID to conference UID, from the game's own college team table.
-  let conferenceRows;
-  function conferenceOf(uid) {
-    conferenceRows ||= fetch('html5game/v2/Teams_CO.txt').then(r => r.text()).then(text => new Map(
-      text.split(/\r?\n/).map(line => line.split('\t')).map(c => [Number(c[0]), Number(c[3])])));
-    conferenceRows.catch(() => { conferenceRows = undefined; });
-    return conferenceRows.then(rows => rows.get(uid));
-  }
-
-  // The stock field carries the game's own marks at both 30 yard lines and at
-  // midfield. College fields show the home conference there instead.
-  const STOCK_MARKS = [[401, 49], [401, 184], [901, 49], [901, 184]];
-  async function paintConferenceMarks(ctx, art, hasTeamLogo) {
-    let logo = null;
-    try {
-      await window.RBC27TeamCards?.conferenceReady;
-      const path = art && window.RBC27TeamCards?.conferenceLogoPath(await conferenceOf(art.uid));
-      if (path) {
-        logo = new Image();
-        await loadFieldImage(logo, 'html5game/logos/' + path);
-      }
-    } catch (error) {
-      logo = null;
-      console.warn('[Field] Conference logo unavailable', error);
-    }
-    // Cover a mark with the same columns of clear turf, which keeps the
-    // stripes and yard lines continuous.
-    const clear = (x, y, w, h) => ctx.drawImage(ctx.canvas, x - w / 2, y < 118 ? 66 : 140, w, h, x - w / 2, y - h / 2, w, h);
-    if (hasTeamLogo) clear(651, 116, 72, 28);
-    for (const [x, y] of STOCK_MARKS) {
-      clear(x, y, 30, 26);
-      if (!logo) continue;
-      const scale = Math.min(34 / logo.naturalWidth, 24 / logo.naturalHeight);
-      const w = Math.round(logo.naturalWidth * scale), h = Math.round(logo.naturalHeight * scale);
-      ctx.drawImage(logo, Math.round(x - w / 2), Math.round(y - h / 2), w, h);
-    }
-  }
-
   async function paintTeamTile(base, file) {
     const preview = new Image();
     await loadFieldImage(preview, imageUrl(file));
@@ -365,6 +317,8 @@
     return tile;
   }
 
+  // Start each request without a fixed time limit: slow mobile downloads
+  // must not be mistaken for a missing asset. Retry transient network failures.
   async function downloadFieldAtlas(file) {
     const url = imageUrl(file);
     let lastError;
@@ -443,7 +397,7 @@
       pending = sharedGenericAtlas()
         .then(async base => ({base, tile: directTile
           ? await downloadFieldAtlas(file)
-          : await paintTeamTile(base, file)}))
+          : await teamTile(base, file)}))
         .catch(error => {
           // The individual legacy atlases no longer ship. Let the match's
           // venue fallback choose the shared generic field; don't request a
