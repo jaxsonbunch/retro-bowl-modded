@@ -13,6 +13,9 @@
  *   native key returns: fn(value, io) -> new value (Realism keeps its level
  *   next to op_difficulty this way). Only while a save loads.
  *
+ *   loaded: function () {...}   optional: the whole save has finished loading
+ *   (every list is built), for repairs that need more than one value.
+ *
  *   fresh: function () {...}   optional, next to save/load: a brand-new
  *   save is starting (s_create_new_save, which this file owns). Runs before
  *   the game builds the new league, so values set here are what the new
@@ -40,7 +43,7 @@
 
   function add(id, def) {
     if (typeof id !== 'string' || !def) return false;
-    var entry = {id: id, save: def.save, load: def.load, fresh: def.fresh};
+    var entry = {id: id, save: def.save, load: def.load, loaded: def.loaded, fresh: def.fresh};
     for (var i = 0; i < fields.length; i++) if (fields[i].id === id) { fields[i] = entry; return true; }
     fields.push(entry);
     return true;
@@ -86,7 +89,10 @@
   RBC27.hook('s_loadgame', OWNER, function (previous) {
     return function () {
       loading++;
-      try { return previous.apply(this, arguments); } finally { loading--; }
+      var result;
+      try { result = previous.apply(this, arguments); } finally { loading--; }
+      if (!loading) run('loaded');
+      return result;
     };
   });
 

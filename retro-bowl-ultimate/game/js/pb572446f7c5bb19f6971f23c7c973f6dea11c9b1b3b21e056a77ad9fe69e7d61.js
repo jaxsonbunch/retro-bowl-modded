@@ -218,6 +218,7 @@
     root.ds_list_insert(m.gmlroster, 0, p);
     C.set(p, 'teamid', uid);
     C.set(p, 'attitude', 50);
+    syncSchedule(m);
     m.gmlrelationship_boss = 50;
     s.transfers += 1; s.schools.push(uid); s.deals = [];
     if (s.journey) {
@@ -229,6 +230,31 @@
     try { root.gml_Script_s_refresh_strings(m, m); root.gml_Script_s_update_ui_colours(m, m); } catch (_) {}
     W.news(m, E.line('transferred', W.vars(m, s)) + ' (from ' + old + ')');
   }
+  // The game keeps your own schedule as a separate saved list, so a transfer
+  // has to rebuild it from the league schedule or you play the old school's games.
+  function syncSchedule(m) {
+    var old = m.gmlfixturelist, mine = Number(m.gmlmyteam_id), stale = false;
+    if (!root.ds_exists(old, 2)) return false;
+    for (var i = 0; i < root.ds_list_size(old); i++) {
+      var f = root.ds_list_find_value(old, i);
+      if (C.exists(f) && Number(C.get(f, 'away_team')) !== mine && Number(C.get(f, 'home_team')) !== mine) stale = true;
+    }
+    if (!stale) return false;
+    var list = root.gml_Script_s_create_my_fixture_list(m, m);
+    // Weeks already behind you are never played again.
+    for (var j = root.ds_list_size(list) - 1; j >= 0; j--) {
+      var g = root.ds_list_find_value(list, j);
+      if (Number(C.get(g, 'week')) < Number(m.gmlweek) && C.get(g, 'human_win') === 'unplayed') root.ds_list_delete(list, j);
+    }
+    m.gmlfixturelist = list;
+    root.gml_Script_s_destroy_map_file(m, m, old);
+    return true;
+  }
+  // Saves made by an earlier transfer still hold the old school's list.
+  RBC27.saveFields?.add('career/transfer-schedule', {loaded: function () {
+    var m = C.master();
+    if (m && C.state(m)?.transfers > 0) syncSchedule(m);
+  }});
   // The head coach signs the class: the player doesn't recruit.
   function roleOf(p) { return String(C.get(p, 'rb_depth_pos') || C.get(p, 'position')); }
   function isQb(p) { return Number(C.get(p, 'position')) === 1; }
@@ -359,7 +385,7 @@
       return native.apply(this, arguments);
     };
   });
-  root.RBC27CareerOffseason = {owner: OWNER, running: function () { return !!chain; }, transfer: transfer, portalOffers: portalOffers, positionDepth: positionDepth,
+  root.RBC27CareerOffseason = {owner: OWNER, running: function () { return !!chain; }, transfer: transfer, syncSchedule: syncSchedule, portalOffers: portalOffers, positionDepth: positionDepth,
     // Console/testing: run the offseason chain now.
     run: function () { var m = C.master(); if (!m) return false; var s = C.state(m); s.offYear = 0; s.closedYear = 0; C.save(s, m); root.gml_Script_s_check_draft(m, m); return true; }};
 })(typeof window !== 'undefined' ? window : globalThis);
