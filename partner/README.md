@@ -6,18 +6,24 @@ latest release each time the game starts, so you never re-upload for updates.
 **Already hosting a full copy?** Replace your game's `index.html` with this one,
 on the same domain. Player saves are kept, because they belong to your domain.
 
-## What your site must allow
+## School and filtered networks
 
-- Loading from `cdn.jsdelivr.net` (game files)
-- `api.github.com` (which release is newest) and `rbmod.tech` (backup source).
-  If one is blocked, the loader tries the others.
-- Inline JavaScript in the page
+The loader tries the newest release on three jsDelivr addresses, then
+rbmod.tech, then Statically. If your players are on networks that may block all
+of those, also upload the game files:
+
+1. Download the repository ZIP from GitHub (Code, then Download ZIP).
+2. Copy the folder `retro-bowl-ultimate/game` next to this `index.html`, so you
+   have `index.html` and `game/` side by side.
+
+That copy runs from your own domain, so anyone who can open your site can play.
+It is only used when nothing else is reachable, so update it now and then.
 
 ## Where automatic updates cannot work
 
 - Portals that only accept games with no outside requests, or whose security
-  policy (CSP) blocks the addresses above. Host the full game folder instead and
-  replace it for each update.
+  policy (CSP) blocks those addresses. The bundled copy above still works there.
+- Pages must allow inline JavaScript.
 - Sandboxed embeds that block storage or downloads: the game may run, but saves
   or backup files will not be kept.
 

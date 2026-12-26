@@ -3,6 +3,8 @@
   Retro Bowl Ultimate - partner loader.
   Upload this one file. It always runs the latest release, so you never need to
   re-upload. The game runs on your own domain, so player saves stay on your site.
+  Optional: put a copy of the "game" folder next to this file. It is used only
+  when a network blocks every download server.
   Official source: https://rbmod.tech
 -->
 <html lang="en">
@@ -29,7 +31,15 @@
   var FRESH_MS = 10 * 60 * 1000;
   var status = document.getElementById("status");
 
-  function cdn(ref) { return "https://cdn.jsdelivr.net/gh/" + REPO + "@" + ref + "/" + GAME; }
+  var LOCAL = new URL("game/", location.href).href;
+  // Several addresses for the same files: a filter that blocks one often
+  // leaves another open.
+  var MIRRORS = [
+    "https://cdn.jsdelivr.net/gh/" + REPO + "@",
+    "https://fastly.jsdelivr.net/gh/" + REPO + "@",
+    "https://gcore.jsdelivr.net/gh/" + REPO + "@"
+  ];
+  function cdn(ref) { return MIRRORS.map(function (m) { return m + ref + "/" + GAME; }); }
   function stored() {
     try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
   }
@@ -38,7 +48,7 @@
   }
   function get(url, options) {
     var abort = new AbortController();
-    var timer = setTimeout(function () { abort.abort(); }, 8000);
+    var timer = setTimeout(function () { abort.abort(); }, 6000);
     options = options || {};
     options.signal = abort.signal;
     return fetch(url, options).then(function (response) {
@@ -55,13 +65,14 @@
       return sha;
     });
   }
-  // Newest release from the CDN, then the official site, then whatever last worked.
+  // Newest release first, then the official site, then whatever last worked,
+  // and last the copy uploaded next to this file, if there is one.
   function sources(sha) {
     var last = stored().sha;
-    var list = sha ? [cdn(sha), SITE] : [SITE];
-    if (last && last !== sha) list.push(cdn(last));
-    list.push(cdn("main"));
-    return list;
+    var list = sha ? cdn(sha).concat(SITE) : [SITE];
+    if (last && last !== sha) list = list.concat(cdn(last));
+    return list.concat(cdn("main"),
+      "https://cdn.statically.io/gh/" + REPO + "/" + (sha || "main") + "/" + GAME, LOCAL);
   }
   function run(base, page) {
     // Relative files load from the release; this page, and so the saves, stay
@@ -83,9 +94,11 @@
       status.querySelector("button").onclick = function () { location.reload(); };
       return;
     }
-    get(list[i] + "index.html", { cache: "no-cache" }).then(
-      function (page) { run(list[i], page); },
-      function () { load(list, i + 1); });
+    get(list[i] + "index.html", { cache: "no-cache" }).then(function (page) {
+      // A filter's "blocked" page can answer as if it were the file.
+      if (page.indexOf("rbu-boot") < 0) throw new Error("not the game");
+      run(list[i], page);
+    }).catch(function () { load(list, i + 1); });
   }
   latest().then(
     function (sha) { load(sources(sha), 0); },
