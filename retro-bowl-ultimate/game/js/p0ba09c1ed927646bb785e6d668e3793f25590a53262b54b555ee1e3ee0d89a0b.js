@@ -272,6 +272,18 @@
     return true;
   }
 
+  // The save in play is still held by the game, so erasing it restarts the
+  // page. Resolves false (and changes nothing) while a write is in flight.
+  async function removeActive(slot) {
+    var s = storage();
+    if (!s || slot !== active() || s.unsavedWrites()) return false;
+    s.deleteFile(fileFor(slot));
+    s.deleteFile('backup_' + fileFor(slot));
+    for (var i = 0; i < 50 && s.unsavedWrites(); i++) await new Promise(function (done) { setTimeout(done, 100); });
+    root.location.reload();
+    return true;
+  }
+
   // ---- export / import
   async function gzip(text) {
     if (typeof CompressionStream !== 'function') return null;
@@ -411,6 +423,6 @@
     franchise:franchise, saveFranchise:saveFranchise, isPro:isPro,
     SLOTS:SLOTS, CAREER_FIRST: CAREER_FIRST, label:label,
     enabled: enabled, active: active, list: list, select: select, safeDynastySlot:safeDynastySlot,
-    remove: remove, exportSlot: exportSlot, exportAll: exportAll, importInto: importInto, summarize: summarize
+    remove: remove, removeActive: removeActive, exportSlot: exportSlot, exportAll: exportAll, importInto: importInto, summarize: summarize
   };
 })(typeof window !== 'undefined' ? window : this);

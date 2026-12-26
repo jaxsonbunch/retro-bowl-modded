@@ -790,8 +790,7 @@
         ultimateModes ? '<br><span class="rbc-ui-gold">COACH MODE &middot; COLLEGE</span>' : "") + "</div>" +
       // Six-letter labels need ~60 game px, so a slot never puts three buttons
       // in one row: an inactive slot's DELETE shares the top row with LOAD.
-      (info.active ? btn("CONTINUE", "play", 168, 8, 132, 24)
-        : btn("LOAD", "play", 168, 8, 63, 24) + btn("DELETE", "delete", 168, 77, 63, 24)) +
+      btn(info.active ? "PLAY" : "LOAD", "play", 168, 8, 63, 24) + btn("DELETE", "delete", 168, 77, 63, 24) +
       btn("EXPORT", "export", 198, 8, 63, 18) + btn("IMPORT", "import", 198, 77, 63, 18);
     return h;
   }
@@ -905,6 +904,10 @@
       if (file && window.RBC27Career && window.RBC27Career.hsSaved && window.RBC27Career.hsSaved(file)) {
         window.RBC27Career.hsKeep(null, null, file); // the high school season (no save file yet)
         toast("SLOT " + n + " ERASED"); renderSlots(); return;
+      }
+      if (slot === saves.active?.()) {
+        if (!(await saves.removeActive(slot))) toast("STILL SAVING. TRY AGAIN");
+        return;
       }
       if (await saves.remove(slot)) { toast("SLOT " + n + " ERASED"); renderSlots(); }
       else toast("COULD NOT DELETE SLOT " + n);
