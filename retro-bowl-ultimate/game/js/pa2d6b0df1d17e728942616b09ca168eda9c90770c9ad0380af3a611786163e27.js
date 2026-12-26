@@ -220,7 +220,8 @@
   }
 
   // Each school has its own field tile. If it cannot be fetched, paint the
-  // school's colour, logo and name onto the generic turf instead.
+  // school's colour and logo onto the generic turf instead. No lettering: only the
+  // field art carries the team's own font.
   function teamTile(base, file) {
     return downloadFieldAtlas('tiles/' + STANDALONE_FIELDS[file])
       .catch(() => paintTeamTile(base, file));
@@ -231,7 +232,6 @@
     const probe = document.createElement('canvas').getContext('2d');
     probe.drawImage(preview, 0, 0);
     const [r, g, b] = probe.getImageData(60, 4, 1, 1).data;
-    const name = STANDALONE_FIELDS[file].split('/').pop().replace('.png', '').toUpperCase();
     const tile = document.createElement('canvas');
     tile.width = FIELD_TILE_WIDTH;
     tile.height = FIELD_TILE_HEIGHT;
@@ -294,24 +294,6 @@
       ctx.rotate(turn * Math.PI / 2);
       // Rotated: the zone is now zone.h long and zone.w deep.
       if (logo) for (const end of [-1, 1]) mark(end * (zone.h / 2 - 23), 0, 28, 38);
-      const room = logo ? zone.h - 78 : zone.h - 22;
-      ctx.font = 'bold 34px "Arial Narrow", Arial, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      // Long names take two lines rather than being squeezed flat.
-      const words = name.split(' ');
-      const lines = words.length > 1 && ctx.measureText(name).width > room
-        ? [words.slice(0, Math.ceil(words.length / 2)).join(' '), words.slice(Math.ceil(words.length / 2)).join(' ')]
-        : [name];
-      ctx.lineJoin = 'round';
-      ctx.lineWidth = 5;
-      ctx.strokeStyle = light ? '#fff' : '#111';
-      ctx.fillStyle = light ? '#111' : '#fff';
-      lines.forEach((line, i) => {
-        const ly = (i - (lines.length - 1) / 2) * 32;
-        ctx.strokeText(line, 0, ly, room);
-        ctx.fillText(line, 0, ly, room);
-      });
       ctx.restore();
     }
     return tile;
