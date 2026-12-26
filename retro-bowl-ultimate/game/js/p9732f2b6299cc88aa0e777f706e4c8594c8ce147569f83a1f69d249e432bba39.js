@@ -754,7 +754,11 @@ var RBC27Schedule = (function buildScheduleModule() {
     }
     var fixed=games.filter(function(g){return g.locked;});
     fixed.forEach(function(g){if(g.week===0){assign(g,0);} else if(g.requestedWeek!==null){
-      if(!occupied.get(g.home).has(g.requestedWeek)&&!occupied.get(g.away).has(g.requestedWeek))
+      // Weeks reserved by another file's games (the FCS-D2 series) are
+      // taken too, or that school plays twice and the season is thrown out.
+      var kept=options.reservedWeeks||{},wk=g.requestedWeek;
+      if(!occupied.get(g.home).has(wk)&&!occupied.get(g.away).has(wk)&&
+         (kept[g.home]||[]).indexOf(wk)<0&&(kept[g.away]||[]).indexOf(wk)<0)
         assign(g,g.requestedWeek);
       else{g.locked=false;g.week=null;warnings.push("Conflicting fixed rivalry week for "+g.name);}
     }});
