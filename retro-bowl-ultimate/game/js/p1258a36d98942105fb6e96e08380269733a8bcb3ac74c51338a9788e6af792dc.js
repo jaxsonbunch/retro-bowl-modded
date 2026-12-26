@@ -46,7 +46,9 @@
   RBC27.hook('s_team_interested', OWNER, function (native) {
     return function () {
       if (open) return open.offers.indexOf(Number(C.get(arguments[2], 'uid'))) >= 0;
-      if (C.active()) return false; // a player gets no coaching offers
+      // A player gets no coaching offers. active() is only the QB career; every
+      // other position is a signed player, and taking a job ended his career.
+      if (C.active() || C.signedPlayer(C.master())) return false;
       return native.apply(this, arguments);
     };
   });
