@@ -31,7 +31,10 @@
   var FRESH_MS = 10 * 60 * 1000;
   var status = document.getElementById("status");
 
-  var LOCAL = new URL("game/", location.href).href;
+  // In an about:blank or blob tab the address cannot anchor a relative path, so
+  // there is no bundled copy to fall back to there.
+  var LOCAL = null;
+  try { LOCAL = new URL("game/", document.baseURI).href; } catch (e) {}
   // Several addresses for the same files: a filter that blocks one often
   // leaves another open.
   var MIRRORS = [
@@ -72,7 +75,7 @@
     var list = sha ? cdn(sha).concat(SITE) : [SITE];
     if (last && last !== sha) list = list.concat(cdn(last));
     return list.concat(cdn("main"),
-      "https://cdn.statically.io/gh/" + REPO + "/" + (sha || "main") + "/" + GAME, LOCAL);
+      "https://cdn.statically.io/gh/" + REPO + "/" + (sha || "main") + "/" + GAME, LOCAL || []);
   }
   function run(base, page) {
     // Relative files load from the release; this page, and so the saves, stay
