@@ -20,10 +20,37 @@ var RBSaveStorage = (function () {
   var lastBackupAt = Object.create(null);
   // Records that exist but could not be unpacked. Never overwrite them.
   var unreadable = Object.create(null);
+  // Which tab last wrote each save. A tab left open from earlier still holds
+  // the old season, and its next autosave would replace everything since.
+  var tabId = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  var seenWriter = Object.create(null);
+  function writer(name) {
+    try { return window.localStorage.getItem('rbc27-writer:' + name + ':tab') || ''; } catch (_) { return ''; }
+  }
+  function changedElsewhere(name) {
+    var now = writer(name);
+    return now !== (seenWriter[name] || '') && now.indexOf(tabId + ':') !== 0;
+  }
+  function claim(name) {
+    var mark = tabId + ':' + (revision(name) + 1);
+    try { window.localStorage.setItem('rbc27-writer:' + name + ':tab', mark); seenWriter[name] = mark; } catch (_) {}
+  }
+  var askedToKeep = false;
+  function askToKeepStorage() {
+    // Without this a browser may clear saves when the device runs low on
+    // space. Firefox shows a permission popup for it, so it is skipped there.
+    if (askedToKeep) return;
+    askedToKeep = true;
+    try {
+      if (navigator.storage && navigator.storage.persist && !/Firefox/.test(navigator.userAgent)) {
+        navigator.storage.persist().catch(function () {});
+      }
+    } catch (_) {}
+  }
   var DB_NAME = 'RBC27_DynastySaves';
   var STORE = 'game_files';
   function isSaveFile(name) { return saveFile.test(String(name)); }
-  function report(name, error) {
+  function report(name, error, message) {
     errors[name] = String(error && (error.message || error) || 'unknown storage error');
     console.error('[Dynasty save] ' + name + ': ' + errors[name]);
     try {
@@ -35,7 +62,7 @@ var RBSaveStorage = (function () {
           banner.style.cssText = 'position:fixed;top:8px;left:8px;right:8px;z-index:2147483647;background:#7d1919;color:white;font:14px sans-serif;text-align:center;padding:8px;pointer-events:none';
           document.body.appendChild(banner);
         }
-        banner.textContent = 'DYNASTY SAVE ERROR — Progress may not be stored. Check browser console.';
+        banner.textContent = message || 'DYNASTY SAVE ERROR — Progress may not be stored. Check browser console.';
       }
     } catch (_) { /* errors must not interrupt gameplay */ }
   }
@@ -147,13 +174,27 @@ var RBSaveStorage = (function () {
           var loads = [];
           for (var i = 0; i < keys.result.length; i++) {
             if (!isSaveFile(keys.result[i])) continue;
+            seenWriter[keys.result[i]] = writer(keys.result[i]);
             loads.push((function (key, value) {
               return unpack(value).then(function (text) {
                 if (typeof text === 'string') cache[key] = text;
               }, function (e) { unreadable[key] = true; report(key, e); });
             })(keys.result[i], values.result[i]));
           }
-          Promise.all(loads).then(function () { resolve(); });
+          Promise.all(loads).then(function () {
+            // A main save that cannot be unpacked falls back to its rolling
+            // backup. The damaged record is kept until the game next saves.
+            Object.keys(unreadable).forEach(function (name) {
+              var spare = cache['backup_' + name];
+              if (/^backup_/i.test(name) || !spare) return;
+              cache[name] = spare;
+              delete unreadable[name];
+              report(name, new Error('Save was damaged; loaded the backup copy.'),
+                'This save was damaged. Its most recent backup has been loaded.');
+              setTimeout(function () { clearError(name); }, 8000);
+            });
+            resolve();
+          });
         };
         tx.onerror = function () { reject(tx.error || new Error('cannot preload saves')); };
       });
@@ -211,6 +252,11 @@ var RBSaveStorage = (function () {
       report(name, new Error('IndexedDB unavailable. Dynasty was NOT saved; check browser storage permissions.'));
       return false;
     }
+    if (changedElsewhere(name)) {
+      report(name, new Error('Save changed in another tab; this older copy was NOT written over it.'),
+        'This save was played in another tab. Reload this page before you keep playing.');
+      return false;
+    }
     var oldContents = Object.prototype.hasOwnProperty.call(cache, name) ? cache[name] : null;
     if (oldContents !== null && oldContents === contents && !errors[name]) {
       // Identical to the last accepted write (the game often saves twice in a
@@ -232,6 +278,7 @@ var RBSaveStorage = (function () {
       report(name, new Error('BLOCKED roster regression (' + oldCount + ' players -> ' + newCount + '). Last good save preserved.'));
       return false;
     }
+    claim(name);
     cache[name] = contents;
     var rev = revisions[name] = revision(name) + 1;
     var previous = queues[name] || Promise.resolve();
@@ -251,6 +298,7 @@ var RBSaveStorage = (function () {
     }).then(function () {
       completed[name] = Math.max(completed[name] || 0, rev);
       clearError(name);
+      askToKeepStorage();
       console.info('[Dynasty save] Verified ' + name + ' rev ' + rev + ' (' + contents.length + ' chars)');
       return true;
     }).catch(function (e) {
@@ -268,6 +316,7 @@ var RBSaveStorage = (function () {
     });
   }
   function deleteFile(name) {
+    claim(name);
     delete cache[name];
     revisions[name] = revision(name) + 1;
     if (fallback || !db) return true;
