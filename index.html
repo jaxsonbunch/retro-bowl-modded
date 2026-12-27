@@ -42,11 +42,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Retro Bowl Ultimate">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/rbu-favicon-32.png">
-<link rel="apple-touch-icon" href="/assets/icons/rbu-apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/rbu-favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/rbu-apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
 
 <script type="application/ld+json">
 {
@@ -145,7 +145,7 @@
       <div class="col">
         <section class="player">
           <div class="stage" id="stage">
-            <iframe id="game-frame" src="/retro-bowl-ultimate/game/" title="Retro Bowl Ultimate" allow="fullscreen; autoplay; gamepad"></iframe>
+            <iframe id="game-frame" src="retro-bowl-ultimate/game/" title="Retro Bowl Ultimate" allow="fullscreen; autoplay; gamepad"></iframe>
             <button class="stage-exit" id="exit-fullscreen" type="button" aria-label="Exit fullscreen">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
             </button>
@@ -198,9 +198,9 @@
     <a href="https://discord.gg/yh7SQ77Snf">discord</a>
   </div>
 </footer>
-<script type="module" src="/src/site/launcher.js"></script>
+<script type="module" src="src/site/launcher.js"></script>
 <script type="module">
-  import { startAds } from "/src/site/ads.js";
+  import { startAds } from "./src/site/ads.js";
   if (!document.documentElement.classList.contains("is-app")) startAds();
 </script>
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b709982455c34b3d87c7cad8bc6c6081"}'></script></body>
