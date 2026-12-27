@@ -163,15 +163,16 @@
     ready = true;
     console.info("[RBC27 native team buttons] lookup.csv loaded:", teams.size);
   }
-  // Mobile startup needs only the team metadata. Decoding every school
-  // here can fill the browser's image cache before the first game starts.
-  // The native buttons and prematch screen request their own visible art.
+  // Startup needs only the team metadata: the native buttons and prematch
+  // screen request their own visible art. Desktop warms the rest afterwards,
+  // a few at a time, so the game never waits on hundreds of downloads.
   var resolveLogoPreload;
   root.RBC27LogoPreload = new Promise(function (resolve) {
     resolveLogoPreload = resolve;
   });
   function preloadAllLogos() {
-    if (mobile) { resolveLogoPreload(); return; }
+    resolveLogoPreload();
+    if (mobile) return;
     var paths = Array.from(new Set(Array.from(teams.values())
       .map(function (team) { return team.logo; })
       .filter(function (name) {
@@ -179,8 +180,8 @@
           !name.includes("..");
       })));
     var next = 0, finished = 0, active = 0;
-    var limit = 18;
-    if (!paths.length) { resolveLogoPreload(); return; }
+    var limit = 3;
+    if (!paths.length) return;
     function pump() {
       while (active < limit && next < paths.length) {
         var name = paths[next++];
@@ -196,7 +197,6 @@
             finished++;
             if (finished === paths.length) {
               console.info("[RBC27 logos] Preloaded", finished, "logos");
-              resolveLogoPreload();
             } else pump();
           }
           img.onload = function () {
@@ -209,7 +209,10 @@
         })(name);
       }
     }
-    pump();
+    (function afterStartup() {
+      if (root.document.getElementById("rbu-boot")) return void root.setTimeout(afterStartup, 1000);
+      root.setTimeout(pump, 4000);
+    })();
   }
   fetch(LOOKUP).then(function (response) {
     if (!response.ok) throw new Error(LOOKUP + " HTTP " + response.status);
