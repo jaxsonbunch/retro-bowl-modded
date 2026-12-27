@@ -69551,7 +69551,11 @@ function gml_Script_s_get_skin_colour_by_index(_inst, _other, argument0) {
         break;
       }
     }
-    return choose(2, 1, 0);
+    // Players with no skin tone yet (the game stores -1) used to get an index
+    // back here instead of a colour, which drew them pitch black.
+    var rbTone = Math.floor(Number(argument0));
+    rbTone = Number.isFinite(rbTone) ? ((rbTone % 3) + 3) % 3 : 2;
+    return [make_color_rgb(93, 51, 36), make_color_rgb(186, 136, 87), make_color_rgb(238, 195, 154)][rbTone];
   }
 }
 function gml_GlobalScript_s_point_to_path(_inst, _other) {

@@ -103,7 +103,17 @@
   // Short names: the HIGH SCHOOL page's schedule strip fits about 8 letters.
   var HS_RIVALS = ['Central HS', 'Weston HS', 'Lakeview HS', 'St. Paul', 'Valley HS', 'Eastside HS', 'Jackson HS', 'Oak Ridge HS'];
 
-  function hs() { return !C.onlineBusy() && root.global && root.global.rbCareerHS || null; }
+  function hs() { return !C.onlineBusy() && root.global && fixLook(root.global.rbCareerHS) || null; }
+  // A player who never opens Appearance has skin and face -1. Store the look
+  // the creator previews for that, so the field and portraits match it.
+  function fixLook(h) {
+    if (h) {
+      if (!(h.skin >= 0 && h.skin <= 2)) h.skin = 2;
+      if (!(h.faceX >= 0)) h.faceX = 7;
+      if (!(h.faceY >= 0)) h.faceY = 2;
+    }
+    return h;
+  }
   function hsStage(name) { var h = hs(); return !!(h && h.stage === name); }
   // Friday night football: only the senior-season exhibition scratch match,
   // including legacy careers. Never change the player's exhibition preference.
