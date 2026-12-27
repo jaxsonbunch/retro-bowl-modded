@@ -54,6 +54,7 @@
     <script src="js/p9f66610cae812eb58c6a2ffda78a0a3134ddf1d4b8b92fdb29a7f13b21829457.js" defer onload="window.URL.revokeObjectURL(this.src)" onerror="window.URL.revokeObjectURL(this.src)"></script>
 <script src="js/menu.js"></script>
 <script src="host.js"></script>
+<script src="texture-guard.js"></script>
     <meta name="apple-mobile-web-app-title" content="RB ULTIMATE" />
     
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -951,7 +952,7 @@ if(mobile){
                     scorebugMod.onerror = () => { URL.revokeObjectURL(scorebugMod.src); console.error("[Scorebug] Failed."); };
                     document.body.appendChild(scorebugMod);
                 };
-                Promise.all([safeWarmup, window.RBC27SupportReady]).then(initialize);
+                Promise.all([safeWarmup, window.RBC27SupportReady, window.RBUTextures]).then(initialize);
             };
 
 			// Install the field matchup listener before GameMaker can log the
