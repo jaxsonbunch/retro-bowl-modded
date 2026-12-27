@@ -75,11 +75,12 @@
     realism: "rb_set_realism",
     autoRecruit: "rb_set_auto_recruit",
     touchStick: "rb_set_touch_stick",
-    dynamicCrowd: "rb_set_dynamic_crowd"
+    dynamicCrowd: "rb_set_dynamic_crowd",
+    commentary: "rb_set_commentary"
   };
   // realism: legacy, read only (see the header). autoRecruit starts off so
   // recruiting stays yours until you hand it over.
-  var DEFAULTS = {announcers: true, weather: true, lighting: true, pulse: true, teamColors: true, realism: false, autoRecruit: false, touchStick: false, dynamicCrowd: true};
+  var DEFAULTS = {announcers: true, weather: true, lighting: true, pulse: true, teamColors: true, realism: false, autoRecruit: false, touchStick: false, dynamicCrowd: true, commentary: true};
   // Settings that follow the save file (see the header).
   var PER_SAVE = ["autoRecruit", "teamColors"];
 
@@ -423,7 +424,9 @@
     {slot: "Perf", name: "SPEED\nMODE", value: function () { var p = root.RBC27PerfMode; return p && p.on() ? "ON" : "OFF"; },
       click: perfToggle, x: 85, y: 48, page: 0, when: function () { return !!root.RBC27PerfMode; }},
     {slot: "DynamicCrowd", name: "DYNAMIC\nCROWD", value: function () { return get("dynamicCrowd") ? "ON" : "OFF"; },
-      click: toggle("dynamicCrowd"), x: RIGHT_X, y: DAY_Y[2]}
+      click: toggle("dynamicCrowd"), x: RIGHT_X, y: DAY_Y[2]},
+    {slot: "Commentary", name: "COMMENTARY", value: function () { return get("commentary") ? "ON" : "OFF"; },
+      click: toggle("commentary"), x: RIGHT_X, y: DAY_Y[3]}
   ];
   var WEATHER_TEXT = ["OFF", "CLASSIC", "DYNAMIC"];
 
