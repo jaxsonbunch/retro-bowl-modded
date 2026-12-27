@@ -386,6 +386,15 @@
     };
   });
   root.RBC27CareerOffseason = {owner: OWNER, running: function () { return !!chain; }, transfer: transfer, syncSchedule: syncSchedule, portalOffers: portalOffers, positionDepth: positionDepth,
+    // The player already chose to declare, but the step waiting on Draft Prep
+    // is only held in memory, so a reload loses it. Run draft night again.
+    resumeDraft: function () {
+      var m = C.master();
+      if (!m || chain || draftPending || !C.playerSeason(m)) return false;
+      chain = {steps: [draftNight], at: 0};
+      next();
+      return true;
+    },
     // Console/testing: run the offseason chain now.
     run: function () { var m = C.master(); if (!m) return false; var s = C.state(m); s.offYear = 0; s.closedYear = 0; C.save(s, m); root.gml_Script_s_check_draft(m, m); return true; }};
 })(typeof window !== 'undefined' ? window : globalThis);

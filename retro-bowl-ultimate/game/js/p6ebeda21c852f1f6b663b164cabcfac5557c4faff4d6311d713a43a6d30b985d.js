@@ -35,7 +35,7 @@
     if(!p||!C.fullAllowed())return p;
     const s=C.state(ctx.master);
     if(!s)return p;
-    const b=board({s,pos:s.position,j:s.journey||{}});
+    const b=board({s,pos:s.position||'QB',j:s.journey||{}});
     const adjust=Math.round((b.score-65)*.5);
     p.ovr=Math.max(50,Math.min(96,p.ovr+adjust));
     p.nflPotential=Math.min(99,Math.max(p.ovr,p.nflPotential||p.ovr));
@@ -99,9 +99,13 @@
   });
   function declare(x){
     if(x.preview){H.mockPro(x,board(x).score<55?'FREE AGENT':'DRAFT NIGHT');H.home('draftNight');return;}
-    if(!draft)return H.toast('Declare at your end-of-season review.');
-    x.j.declaring=false;x.j.filed=true;
-    const done=draft;draft=null;H.close();done();
+    if(!draft&&!x.j.declaring)return H.toast('From junior year, Continue into a new season to declare.');
+    x.j.declaring=false;x.j.filed=true;H.save();
+    const done=draft;draft=null;H.close();
+    if(done)return done();
+    if(!root.RBC27CareerOffseason?.resumeDraft()){
+      x.j.declaring=true;x.j.filed=false;H.save();H.home('draftPrep');H.toast('Could not enter the draft. Try again.');
+    }
   }
   H.page('enterDraft',x=>{
     const {text:t}=H.ui,count=Object.keys(x.j.combine||{}).length;

@@ -156,7 +156,12 @@
     if (pendingWrite) { clearTimeout(pendingWrite); pendingWrite = null; }
     try {
       var cur = RBC27.master(), before = written;
-      if (!cur || root.gml_Script_s_savegame(cur, cur) === false) return false;
+      if (!cur) return false;
+      // The engine swallows the first save after a load. Ask again, or a
+      // draft picked straight after reloading reports that it was not saved.
+      var swallowed = !!cur.gmlfirst_load;
+      if (root.gml_Script_s_savegame(cur, cur) === false) return false;
+      if (swallowed && written === before && root.gml_Script_s_savegame(cur, cur) === false) return false;
       // The native save can early-return without writing any fields.
       return !RBC27.saveFields.writeNow || written !== before;
     } catch (e) { console.warn('[NFL league] Save failed', e); return false; }
