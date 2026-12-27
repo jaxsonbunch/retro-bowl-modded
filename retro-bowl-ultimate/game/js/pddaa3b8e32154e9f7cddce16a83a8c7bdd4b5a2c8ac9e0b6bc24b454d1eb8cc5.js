@@ -8,7 +8,7 @@
 (function (root) {
   'use strict';
   if (!root || root.RBC27FightSongs) return;
-  /* Only the schools whose recordings ship with the game. */
+  /* Recordings that ship with the game. */
   const tracks = {
     141: ["Florida Orange_and_Blue_8Bit"],
     148: ["South Carolina - 8-Bit"],
@@ -145,6 +145,150 @@
     142: {td: 0, pat: 1, fg: 1, turnover: 2, first: 1, entry: [0]},      // Georgia, alternate Glory on takeaways
     149: {td: 0, pat: 1, fg: 1, big: 1, entry: [1]}            // Tennessee
   };
+
+  // FBS fight songs, numbered per school: the first plays on a touchdown and
+  // entrance, the second (when there is one) on the kick after it.
+  const fbs = {
+    32: ["boston-college1"],
+    33: ["clemson1"],
+    34: ["duke1"],
+    35: ["florida-state1"],
+    36: ["georgia-tech1"],
+    37: ["louisville1"],
+    38: ["miami1"],
+    39: ["nc-state1"],
+    40: ["north-carolina1", "north-carolina2"],
+    41: ["pitt1"],
+    42: ["syracuse1"],
+    43: ["virginia1"],
+    44: ["virginia-tech1"],
+    45: ["wake-forest1"],
+    46: ["cincinnati1"],
+    47: ["east-carolina1"],
+    48: ["houston1"],
+    49: ["memphis1"],
+    50: ["navy1"],
+    51: ["smu1"],
+    52: ["south-florida1"],
+    53: ["temple1"],
+    54: ["tulane1"],
+    55: ["tulsa1"],
+    56: ["ucf1"],
+    57: ["baylor1"],
+    58: ["iowa-state1"],
+    59: ["kansas1"],
+    60: ["kansas-state1"],
+    61: ["oklahoma1"],
+    62: ["oklahoma-state1"],
+    63: ["tcu1"],
+    64: ["texas1"],
+    65: ["texas-tech1"],
+    66: ["west-virginia1"],
+    67: ["illinois1"],
+    68: ["indiana1"],
+    69: ["iowa1", "iowa2"],
+    70: ["maryland1"],
+    71: ["michigan1"],
+    72: ["michigan-state1"],
+    73: ["minnesota1"],
+    74: ["nebraska1"],
+    75: ["northwestern1"],
+    76: ["ohio-state1"],
+    77: ["penn-state1"],
+    78: ["purdue1"],
+    79: ["rutgers1"],
+    80: ["wisconsin1"],
+    81: ["charlotte1"],
+    82: ["fiu1"],
+    83: ["florida-atlantic1"],
+    84: ["louisiana-tech1"],
+    85: ["marshall1"],
+    86: ["middle-tennessee1"],
+    87: ["north-texas1"],
+    88: ["old-dominion1"],
+    89: ["rice1"],
+    90: ["southern-miss1"],
+    91: ["uab1"],
+    92: ["utep1"],
+    93: ["utsa1"],
+    94: ["western-kentucky1"],
+    95: ["liberty1"],
+    96: ["army1"],
+    97: ["byu1"],
+    98: ["new-mexico-state1"],
+    99: ["notre-dame1"],
+    100: ["uconn1"],
+    101: ["umass1"],
+    102: ["akron1"],
+    103: ["ball-state1"],
+    104: ["bowling-green1"],
+    105: ["buffalo1"],
+    106: ["central-michigan1"],
+    107: ["eastern-michigan1"],
+    108: ["kent-state1"],
+    109: ["miami-oh1"],
+    110: ["northern-illinois1"],
+    111: ["ohio1"],
+    112: ["toledo1"],
+    113: ["western-michigan1"],
+    114: ["air-force1"],
+    115: ["boise-state1"],
+    116: ["colorado-state1"],
+    117: ["fresno-state1"],
+    118: ["hawaii1"],
+    119: ["nevada1"],
+    120: ["new-mexico1", "new-mexico2"],
+    121: ["san-diego-state1"],
+    122: ["san-jose-state1"],
+    123: ["unlv1"],
+    124: ["utah-state1"],
+    125: ["wyoming1"],
+    126: ["arizona1"],
+    127: ["arizona-state1"],
+    128: ["california1"],
+    129: ["colorado1"],
+    130: ["oregon1"],
+    131: ["oregon-state1"],
+    132: ["stanford1"],
+    133: ["ucla1"],
+    134: ["usc1"],
+    135: ["utah1"],
+    136: ["washington1"],
+    137: ["washington-state1"],
+    138: ["alabama1", "alabama2"],
+    139: ["arkansas1"],
+    140: ["auburn1", "auburn2"],
+    142: ["georgia1", "georgia2"],
+    143: ["kentucky1"],
+    144: ["lsu1", "lsu2", "lsu3", "lsu4"],
+    145: ["mississippi-state1", "mississippi-state2"],
+    146: ["missouri1"],
+    147: ["ole-miss1"],
+    150: ["texas-am1", "texas-am2"],
+    151: ["vanderbilt1"],
+    152: ["app-state1"],
+    153: ["arkansas-state1"],
+    154: ["coastal-carolina1"],
+    155: ["georgia-southern1"],
+    156: ["georgia-state1"],
+    157: ["louisiana1", "louisiana2"],
+    158: ["ul-monroe1"],
+    159: ["south-alabama1"],
+    160: ["texas-state1"],
+    161: ["troy1"],
+    162: ["james-madison1"],
+    166: ["jacksonville-state1"],
+    167: ["kennesaw-state1"],
+    178: ["sacramento-state1"],
+    188: ["delaware1"],
+    215: ["missouri-state1"],
+    217: ["north-dakota-state1"],
+    287: ["sam-houston1"]
+  };
+  for (const uid in fbs) {
+    tracks[uid] = fbs[uid];
+    programs[uid] = fbs[uid].length > 1 ? {td: 0, pat: 1, fg: 0, entry: [0]} : {td: 0, entry: [0]};
+  }
 
   function open(c, random, output, active, homeField) {
     const ctx = root.g_WebAudioContext;
@@ -443,7 +587,7 @@
     function cue(side, event, volume, fallback, home = false) {
       const team = teams[side], part = team?.program[event] ?? team?.program[fallback];
       if (closed || part == null) return;
-      if (team.uid === 35 && event !== 'td') return chant.play(side, event);
+      if (chant && team.uid === 35 && event !== 'td') return chant.play(side, event);
       fade(0.08);
       const sequence = [part].flat().map(i => team.takes[i]);
       request = {event, volume, home, sequence};
