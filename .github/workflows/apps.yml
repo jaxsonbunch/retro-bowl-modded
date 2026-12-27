@@ -1,0 +1,61 @@
+# Builds the desktop apps and attaches them to the "apps" release. The apps
+# update their own game files, so this only needs to run when apps/ changes.
+name: Desktop apps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["apps/**", ".github/workflows/apps.yml"]
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { os: ubuntu-latest, platform: linux, arch: x64, name: Linux }
+          - { os: ubuntu-latest, platform: win32, arch: x64, name: Windows }
+          - { os: macos-latest, platform: darwin, arch: arm64, name: Mac-Apple-Silicon }
+          - { os: macos-latest, platform: darwin, arch: x64, name: Mac-Intel }
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: apps/desktop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: npm run package -- --platform=${{ matrix.platform }} --arch=${{ matrix.arch }}
+      # Apple Silicon refuses to open an app with no signature at all.
+      - if: matrix.platform == 'darwin'
+        run: codesign --force --deep --sign - out/*/*.app
+      - name: Zip
+        run: |
+          cd out/*
+          if [ "${{ matrix.platform }}" = "win32" ]; then
+            zip -qr ../../Retro-Bowl-Ultimate-${{ matrix.name }}.zip .
+          else
+            zip -qry ../../Retro-Bowl-Ultimate-${{ matrix.name }}.zip .
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: apps/desktop/Retro-Bowl-Ultimate-${{ matrix.name }}.zip
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view apps >/dev/null 2>&1 || gh release create apps --title "Retro Bowl Ultimate apps" \
+            --notes "Unzip and open Retro Bowl Ultimate. Plays offline and updates itself."
+          gh release upload apps *.zip --clobber

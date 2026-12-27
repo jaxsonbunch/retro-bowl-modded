@@ -1,0 +1,17 @@
+{
+  "name": "retro-bowl-ultimate",
+  "productName": "Retro Bowl Ultimate",
+  "version": "1.0.0",
+  "description": "Retro Bowl Ultimate for Windows, Mac and Linux. Plays offline.",
+  "author": "Jaxson Bunch",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "package": "electron-packager . \"Retro Bowl Ultimate\" --out=out --overwrite --asar --icon=icon --extra-resource=../../retro-bowl-ultimate/game --ignore=updater.test.js"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "@electron/packager": "^18.3.6"
+  }
+}
