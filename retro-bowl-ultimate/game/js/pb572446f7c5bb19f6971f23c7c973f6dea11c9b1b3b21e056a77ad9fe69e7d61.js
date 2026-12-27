@@ -62,6 +62,13 @@
     try { step(m); } catch (e) { C.warn('offseason step', e); next(); }
   }
 
+  // Back in school: drop the draft flags, or the week screen stays on Draft Prep.
+  function stayInSchool() {
+    var H = root.RBC27Journey, x = H?.context?.();
+    if (!x || x.preview || !(x.j.declaring || x.j.filed)) return;
+    x.j.declaring = false; x.j.filed = false; H.save();
+  }
+
   // ---- Steps -------------------------------------------------------------------
   function review(m) {
     var s = C.state(m), year = Number(m.gmlyear) - 1;
@@ -77,10 +84,16 @@
   }
   function draftNight(m) {
     if (draftPending || !chain) return;
-    if (root.RBC27Journey?.preDraft?.(m, function(){draftNight(m);})) return;
+    // Draft Prep can outlive the chain that opened it, so restart it if needed.
+    if (root.RBC27Journey?.preDraft?.(m, function(){
+      if (chain) draftNight(C.master()); else root.RBC27CareerOffseason.resumeDraft();
+    })) return;
     var league = root.RBC27ProLeague, p = C.qb(m), flow = chain;
     draftPending = Promise.resolve(league?.ensure()).then(function () {
-      if (!C.playerSeason(m) || C.master() !== m || C.qb(m) !== p || chain !== flow) return;
+      if (!C.playerSeason(m) || C.master() !== m || C.qb(m) !== p || chain !== flow) {
+        if (chain === flow) chain = null; // never leave a dead chain behind
+        return;
+      }
       var result = league?.careerDraft(m, p);
       if (!result) throw Error('NFL league or draft class unavailable');
       chain = null;
@@ -118,6 +131,7 @@
       onPick: function (btn) {
         if (btn === 1) return draftNight(m);
         s.declinedYear = Number(m.gmlyear); C.save(s, m);
+        stayInSchool();
         W.applyNative(m, {team: 5});
         message(m, 'You\'re coming back for another year. The locker room erupts. Big Tony calls it "the right move, probably".');
       }});
@@ -333,6 +347,7 @@
     if (Number(m.gmldraft_round) < 4) m.gmldraft_round = 4; // no NFL draft rounds
     s.offYear = Number(m.gmlyear);
     C.save(s, m);
+    stayInSchool();
     chain = null;
   }
 

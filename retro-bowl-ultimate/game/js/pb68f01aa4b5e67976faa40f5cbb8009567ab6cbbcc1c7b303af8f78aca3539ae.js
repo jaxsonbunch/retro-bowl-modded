@@ -22,6 +22,8 @@
   function desk(x){
     if(x.j.retired||x.pro?.retired)return 'retired';
     if(x.j.phase!=null)return 'offseason';
+    // Saves already stuck: the offseason finished (back in school) with the flag still on.
+    if(x.j.declaring&&!x.j.testSlot&&C.state(x.m)?.offYear===Number(x.m.gmlyear)){x.j.declaring=false;x.j.filed=false;}
     if(x.j.declaring)return 'draftPrep';
     if(x.pro)return 'pros';
     return Number(x.m.gmlweek)===0?'preseason':'week';
