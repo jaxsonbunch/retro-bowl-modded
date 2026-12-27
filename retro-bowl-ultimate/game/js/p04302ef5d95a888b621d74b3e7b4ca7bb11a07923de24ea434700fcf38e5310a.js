@@ -497,12 +497,22 @@
     } catch (err) { warn('Cannot read lookup.csv:', err); }
   }
 
-  function loadImage(url) {
+  // School networks and weak Wi-Fi drop or stall the odd request. Without a
+  // time limit one stuck image kept the TV scorebug hidden for the whole game.
+  function loadImage(url, attempt = 0) {
     return new Promise((resolve, reject) => {
       const img = new Image();
-      img.onload = () => resolve(img);
-      img.onerror = () => reject(new Error('Image load failed: ' + url));
-      img.src = url;
+      let timer = 0;
+      const failed = () => {
+        clearTimeout(timer);
+        img.onload = img.onerror = null;
+        if (attempt >= 2) return reject(new Error('Image load failed: ' + url));
+        setTimeout(() => loadImage(url, attempt + 1).then(resolve, reject), 600);
+      };
+      timer = setTimeout(failed, 8000);
+      img.onload = () => { clearTimeout(timer); resolve(img); };
+      img.onerror = failed;
+      img.src = attempt ? url + (url.includes('?') ? '&' : '?') + 'retry=' + attempt : url;
     });
   }
 
@@ -3759,13 +3769,20 @@
   // selects that broadcast. One-time guards prevent duplicate requests.
   let scorebugCoreStarted = false;
   let scorebugLookupPromise = null;
+  let lookupTried = 0;
   let scorebugFontsPromise = null;
   const scorebugStylePromises = new Map();
   function startAssetsFor(style) {
     if (!scorebugCoreStarted) {
       scorebugCoreStarted = true;
+      lookupTried = performance.now();
       scorebugLookupPromise = loadLookup();
       scorebugFontsPromise = loadFonts();
+    }
+    // A team table that failed to download gets another go, not never.
+    if (!state.rows.size && performance.now() - lookupTried > 5000) {
+      lookupTried = performance.now();
+      scorebugLookupPromise = loadLookup();
     }
     if (scorebugStylePromises.has(style)) return;
     const loaders = {
@@ -3831,6 +3848,14 @@
       throw new Error('Online scoreboard team logo has no decoded pixels');
     return {network:selected,teams:ids,logos:true};
   }
+  // Fetch the TV artwork (well under 1 MB) once the menu is up, so it is
+  // already there at kickoff and does not compete with the game's own start.
+  const warmUp = setInterval(() => {
+    if (document.getElementById('rbu-boot')) return;
+    clearInterval(warmUp);
+    ['espn', 'abc', 'fox', 'cbs', 'cw', 'nflespn'].forEach((style, i) =>
+      setTimeout(() => startAssetsFor(style), 2500 + i * 700));
+  }, 1000);
   state.timer = setInterval(tick, UPDATE_MS);
   window.addEventListener('resize', tick);
   window.addEventListener('scroll', tick, { passive: true });
