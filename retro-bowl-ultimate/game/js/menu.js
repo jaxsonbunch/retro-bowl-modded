@@ -12,6 +12,44 @@
     ["CREDITS", "#rbh-credits-tile", "", [371, 220, 95, 34]]
   ];
   const place = (box) => UI.at(box[0], box[1], box[2], box[3]);
+  /* The desktop app already is the app, and so is a home screen icon. */
+  const inApp = /Electron/.test(navigator.userAgent) || navigator.standalone === true ||
+    window.matchMedia?.("(display-mode: standalone)").matches;
+
+  /* GET THE APP: downloads come from the repo's "apps" release. */
+  const RELEASE = "https://github.com/jaxsonbunch/retro-bowl-modded/releases/download/apps/Retro-Bowl-Ultimate-";
+  const text = (y, body, cls, x, w) => '<p class="rbm-t ' + (cls || "") + '" style="' + UI.at(x, y, w || 204) + '">' + body + "</p>";
+  const btn = (label, box, attrs) => UI.button("<b>" + label + "</b>", { cls: "rbm-small", attrs: Object.assign({ style: place(box) }, attrs) });
+  const file = (label, name, box) => '<a class="rbc-ui-btn rbm-small" href="' + RELEASE + name + '.zip" target="_blank" rel="noopener" data-app="got-' +
+    (name.startsWith("Mac") ? "mac" : name.toLowerCase()) + '" style="' + place(box) + '"><b>' + label + "</b></a>";
+  const devices = {
+    list: () => btn("ANDROID", [256, 70, 96, 34], { "data-app": "android" }) + file("WINDOWS", "Windows", [360, 70, 96, 34]) +
+      btn("MAC", [256, 112, 96, 34], { "data-app": "mac" }) + file("LINUX", "Linux", [360, 112, 96, 34]) +
+      text(160, "THE SAME GAME AS THE SITE.<br>THE COMPUTER APPS PLAY OFFLINE<br>AND UPDATE THEMSELVES.", "", 254) +
+      text(196, "NEED HELP? ASK IN OUR DISCORD", "rbm-gold", 254),
+    android: () => text(74, "ADD TO HOME SCREEN", "rbm-gold", 254) +
+      text(94, "1. OPEN RBMOD.TECH/<br>RETRO-BOWL-ULTIMATE IN CHROME<br><br>2. TAP THE MENU (THREE DOTS)<br><br>3. TAP ADD TO HOME SCREEN", "rbm-steps", 254) +
+      btn("OTHER DEVICES", [294, 178, 124, 30], { "data-app": "list" }),
+    mac: () => text(74, "WHICH MAC?", "rbm-gold", 254) + file("APPLE CHIP", "Mac-Apple-Silicon", [256, 90, 96, 34]) +
+      file("INTEL CHIP", "Mac-Intel", [360, 90, 96, 34]) +
+      text(136, "APPLE MENU > ABOUT THIS MAC<br>SHOWS WHICH ONE YOU HAVE", "", 254) +
+      btn("OTHER DEVICES", [294, 178, 124, 30], { "data-app": "list" }),
+    "got-windows": () => got("UNZIP THE FILE, THEN OPEN<br>RETRO BOWL ULTIMATE.<br><br>IF WINDOWS WARNS YOU, PRESS<br>MORE INFO, THEN RUN ANYWAY."),
+    "got-mac": () => got("UNZIP THE FILE, THEN OPEN<br>RETRO BOWL ULTIMATE.<br><br>IF THE MAC BLOCKS IT: SYSTEM<br>SETTINGS > PRIVACY AND SECURITY ><br>OPEN ANYWAY."),
+    "got-linux": () => got("UNZIP THE FILE, THEN RUN<br>THE RETRO BOWL ULTIMATE FILE<br>INSIDE THE FOLDER.")
+  };
+  const got = (how) => text(74, "DOWNLOAD STARTED", "rbm-gold", 254) + text(94, how, "rbm-steps", 254) +
+    btn("OTHER DEVICES", [294, 178, 124, 30], { "data-app": "list" });
+  function appScreen(view) {
+    const frame = (x, title) => '<div class="rbc-ui-frame" style="' + UI.at(x, 52, 220, 164) + '"><div class="rbc-ui-ft"><span>' + title + "</span></div></div>";
+    return "<h1 style=\"" + UI.at(0, 10, 480) + "\">GET THE APP</h1>" + frame(14, "IPHONE AND IPAD") + frame(246, "OTHER DEVICES") +
+      text(70, "ADD TO HOME SCREEN", "rbm-gold", 22) +
+      text(90, "1. OPEN RBMOD.TECH/<br>RETRO-BOWL-ULTIMATE IN SAFARI<br><br>2. TAP SHARE<br><br>3. ADD TO HOME SCREEN<br><br>4. PLAY FROM THE NEW ICON", "rbm-steps", 22) +
+      text(188, "FULL SCREEN, ALWAYS UP TO DATE", "", 22) +
+      devices[view]() +
+      btn("BACK", [14, 226, 70, 28], { "data-app": "close" }) + btn("PLAY IN BROWSER", [336, 226, 130, 28], { "data-app": "close" });
+  }
+
   function mount() {
     const home = document.getElementById("rbc-home");
     if (!home) return requestAnimationFrame(mount);
@@ -20,11 +58,26 @@
     menu.innerHTML = '<h1 style="' + UI.at(0, 10, 480) + '">RETRO BOWL ULTIMATE</h1><p style="' + UI.at(0, 31, 480) + '">BY JAXSON BUNCH</p>' +
       '<div class="rbc-ui-frame" style="' + UI.at(14, 52, 140, 202) + '"><div class="rbc-ui-ft"><span>TAZ NETWORK</span></div></div>' +
       '<img id="rbm-logo" src="icons/menu-logo.png" alt="" style="' + UI.at(24, 72, 120, 120) + '">' +
-      '<p class="rbm-note" style="' + UI.at(14, 214, 140) + '">ORIGINAL MOD<br>BY TFM</p>' +
+      '<p class="rbm-note" style="' + UI.at(14, inApp ? 214 : 191, 140) + '">ORIGINAL MOD<br>BY TFM</p>' +
+      (inApp ? "" : UI.button("<b>GET THE APP</b>", { cls: "rbm-small", attrs: { "data-app": "open", style: place([22, 218, 124, 28]) } })) +
       rows.map(([name, , caption, box], i) => UI.button("<b>" + name + "</b>" + (caption ? "<small>" + caption + "</small>" : ""),
         { cls: box[3] > 60 ? "rbm-big" : box[3] < 36 ? "rbm-small" : "", attrs: { "data-row": String(i), style: place(box) } })).join("");
     home.querySelector(".rbc-ui-stage").appendChild(menu);
+    const app = document.createElement("div");
+    app.id = "rbm-app";
+    menu.appendChild(app);
     menu.addEventListener("click", (e) => {
+      const a = e.target.closest("[data-app]");
+      if (a) {
+        e.stopPropagation();
+        const to = a.dataset.app;
+        /* Let a download link be followed before the screen changes under it. */
+        setTimeout(() => {
+          menu.classList.toggle("rbm-app-open", to !== "close");
+          app.innerHTML = to === "close" ? "" : appScreen(to === "open" ? "list" : to);
+        });
+        return;
+      }
       const b = e.target.closest("[data-row]");
       if (!b) return;
       e.stopPropagation();
@@ -60,6 +113,9 @@
       "#rbm .rbc-ui-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:" + UI.gp(4) + ";padding:0;font-size:" + UI.gp(9) + "}" +
       "#rbm .rbm-wait{opacity:.6;cursor:progress}#rbm .rbm-wait b::after{content:' ...'}" +
       "#rbm .rbc-ui-btn b{font-weight:400}#rbm .rbc-ui-btn small{color:" + gold + ";font-size:" + UI.gp(5.5) + "}" +
+      "#rbm.rbm-app-open>:not(#rbm-app){display:none!important}#rbm-app{position:absolute;inset:0;pointer-events:none}#rbm-app>*{pointer-events:auto}" +
+      "#rbm a.rbc-ui-btn{text-decoration:none;color:inherit}" +
+      "#rbm p.rbm-t{font-size:" + UI.gp(6) + ";line-height:1.6;color:inherit}#rbm p.rbm-gold{color:" + gold + ";font-size:" + UI.gp(7) + "}" +
       "#rbm .rbm-big{gap:" + UI.gp(9) + ";font-size:" + UI.gp(13) + "}#rbm .rbm-small{white-space:nowrap;font-size:" + UI.gp(7.5) + "}";
     document.head.appendChild(css);
     const btns = menu.querySelectorAll("[data-row]");
