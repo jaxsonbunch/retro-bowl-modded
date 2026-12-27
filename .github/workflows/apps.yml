@@ -49,6 +49,11 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     steps:
+      # The Android app is small, rarely changes and is committed ready signed
+      # (apps/android/build.sh), so phones always accept the next one.
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: apps/android
       - uses: actions/download-artifact@v4
         with:
           merge-multiple: true
@@ -58,4 +63,4 @@ jobs:
         run: |
           gh release view apps >/dev/null 2>&1 || gh release create apps --title "Retro Bowl Ultimate apps" \
             --notes "Unzip and open Retro Bowl Ultimate. Plays offline and updates itself."
-          gh release upload apps *.zip --clobber
+          gh release upload apps *.zip apps/android/Retro-Bowl-Ultimate-Android.apk --clobber

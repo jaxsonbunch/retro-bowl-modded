@@ -319,6 +319,16 @@
     var type = blob ? 'application/gzip' : 'application/json';
     blob = blob || new Blob([envelope], {type: type});
     var file = new File([blob], name, {type: type});
+    // The Android app saves through the phone's own file picker.
+    if (root.RBUApp) {
+      var data = await new Promise(function (done) {
+        var reader = new FileReader();
+        reader.onload = function () { done(String(reader.result).split(',')[1] || ''); };
+        reader.readAsDataURL(blob);
+      });
+      root.RBUApp.save(name, data);
+      return {ok: true, name: name};
+    }
     // Home-screen apps on iPhone can't save a download; the share sheet can
     // (Save to Files, AirDrop, Messages).
     if (navigator.canShare && navigator.canShare({files: [file]})) {
