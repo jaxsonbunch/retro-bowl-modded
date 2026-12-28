@@ -215,13 +215,45 @@
       }
     }
     return function () {
-      if (from >= 0 && to > from) {
+      // The game re-orders this list while it works (it moves your player back
+      // to the front). Writing to the old slots then would copy one player over
+      // another, so only undo the swap if both are still where it left them.
+      if (from >= 0 && to > from && root.ds_list_find_value(list, from) === replacement &&
+          root.ds_list_find_value(list, to) === player) {
         root.ds_list_set(list, from, player);
         root.ds_list_set(list, to, replacement);
       }
       saved.forEach(function (entry) { C.set(entry[0], entry[1], entry[2]); });
     };
   }
+  // Saves hit by the old bug hold the same player several times in place of
+  // teammates. Keep one of each and sign new players for the empty spots.
+  function repairRoster() {
+    var m = C.master();
+    if (!m || RBC27.controller() || !(C.active() || C.signedPlayer(m))) return;
+    var list = m.gmlroster;
+    if (list == null || !root.ds_exists(list, 2)) return;
+    var groups = new Map(), extra = [];
+    for (var i = 0; i < root.ds_list_size(list); i++) {
+      var map = root.ds_list_find_value(list, i);
+      if (!C.exists(map)) continue;
+      var key = ['fname','lname','position','randnum'].map(function (k) { return C.get(map, k); }).join('|');
+      var first = groups.get(key);
+      if (first === undefined) { groups.set(key, i); continue; }
+      // Of two copies, the one with more games behind it is the real one.
+      if (Number(C.get(map,'career_games')) > Number(C.get(root.ds_list_find_value(list, first),'career_games')))
+        root.ds_list_set(list, first, map);
+      extra.push(i);
+    }
+    if (!extra.length) return;
+    for (var e = extra.length - 1; e >= 0; e--) root.ds_list_delete(list, extra[e]);
+    extra.forEach(function () {
+      var pos = root.gml_Script_s_get_required_position(m, m, false);
+      root.ds_list_add(list, root.gml_Script_s_create_player(m, m, pos,
+        root.gml_Script_s_rookie_age_internal(m, m), 1, 4));
+    });
+  }
+  setInterval(function () { try { repairRoster(); } catch (e) { C.warn('roster repair', e); } }, 3000);
   function taggedLineup(c,pos){
     if(!c.gmlteam_roster)return null;
     var player=statMap(c,pos);
