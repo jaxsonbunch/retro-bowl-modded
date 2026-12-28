@@ -26,7 +26,10 @@
   };
   const shared=s=>s.rbSim==='shared';
   const scaled=s=>shared(s)&&s.rbSalaryCap===1;
-  const ceiling=(s,id=s.user)=>scaled(s)?proPay.cap:cap+(!shared(s)&&id===s.user?(s.office?.boost||0):0);
+  // Coach mode sells cap room too (100 CC a step). It is kept per club, so it
+  // stays with the team you bought it for.
+  const bought=(s,id)=>id!==s.user?0:shared(s)?(s.rbCapBought?.[id]||0):(s.office?.boost||0);
+  const ceiling=(s,id=s.user)=>(scaled(s)?proPay.cap:cap)+bought(s,id);
   const rating=p=>Math.max(1,Math.min(10,Math.round((p.ovr-35)/6)));
   const starText=ovr=>rating({ovr})/2+' STARS';
   const staffNames=['Hayes','Martin','Reed','Carter','Mills','Ward','Jones','Hill'];
@@ -38,8 +41,7 @@
     const o=office(s);
     let price;
     if(kind==='cap'){
-      check(!shared(s),'The league sets the salary cap');
-      price=20;
+      price=shared(s)?100:20;
     }else if(kind==='facility' && [0,1,2].includes(i)){
       check(o.facilities[i]<10,'Facility already at maximum');
       price=o.facilities[i]+1;
@@ -49,7 +51,8 @@
     }
     check(o.credits>=price,'Not enough coaching credits');
     o.credits-=price;
-    if(kind==='cap')o.boost+=25;
+    if(kind==='cap'&&shared(s))(s.rbCapBought||={})[s.user]=(s.rbCapBought[s.user]||0)+25;
+    else if(kind==='cap')o.boost+=25;
     else if(kind==='facility')o.facilities[i]++;
     else o.staff[i]=candidate(s,i);
   }

@@ -567,14 +567,20 @@
       if(extra)btn(extra.label,396,8,78,()=>extra.go(),28);
       if(gm){label('YOUR GM RUNS THE FRONT OFFICE',88,245,282,8,gold);return;}
       if(!host)btn('INCREASE SALARY CAP',88,232,90,()=>go('increase'),32);
-      else if(tradesOn())btn('TRADES',88,232,90,()=>tradeCenter(null),32);
-      btn('FREE AGENTS',184,232,90,()=>{
+      // Coach mode has TRADES too, so its bottom row holds four narrower buttons.
+      const slot=i=>host?[88+i*70,232,66]:[88+i*96,232,90];
+      if(!host)btn('INCREASE SALARY CAP',...slot(0),()=>go('increase'),32);
+      else{
+        if(tradesOn())btn('TRADES',...slot(0),()=>tradeCenter(null),32);
+        btn('RAISE CAP',...slot(3),()=>go('increase'),32);
+      }
+      btn('FREE AGENTS',...slot(1),()=>{
         if(s.phase!=='season'||s.week>18)return UI.warn('Free agency opens in week 1');
         rosterSource='office';selected=null;
         if(R.on(MARKET)||s.market.some(p=>!p.retired&&p.years>0&&C.fits(roster.concat(p),cap)))go('market');
         else go('roster','Choose a player to replace');
       },32);
-      btn('STAFF HIRES',280,232,90,()=>{staffIndex=0;go('staff');},32);
+      btn('STAFF HIRES',...slot(2),()=>{staffIndex=0;go('staff');},32);
       frame('DRAFT PICKS',376,232,96,32);
       const picks=tradesOn()&&root.RBC27ProTrades.picks?.(s,user);
       if(picks){
@@ -1061,10 +1067,10 @@
         label('RELEASE ALL REMAINING EXPIRED CONTRACTS?',0,92,480);
         btn(R.on(MARKET)?'RELEASE & OPEN MARKET':'RELEASE & START DRAFT',112,139,256,finishContractReview,32);break;
       case 'increase':
-        if(host)return frontOffice();
+        if(host&&!manage())return frontOffice();
         top('SALARY CAP',()=>go('office'));badge(32,office.credits,true);
         label('INCREASE CAP FROM $'+C.ceiling(s)+'M TO $'+(C.ceiling(s)+25)+'M?',0,92,480);
-        btn('INCREASE FOR 20 CC',112,139,256,()=>change(n=>C.upgrade(n,'cap'),'office','Salary cap increased'),32);break;
+        btn('INCREASE FOR '+(host?100:20)+' CC',112,139,256,()=>change(n=>C.upgrade(n,'cap'),'office','Salary cap increased'),32);break;
       case 'release':
         top('RELEASE PLAYER',()=>go('profile'));
         label('RELEASE '+detail.p.name.toUpperCase()+'?',0,92,480);
