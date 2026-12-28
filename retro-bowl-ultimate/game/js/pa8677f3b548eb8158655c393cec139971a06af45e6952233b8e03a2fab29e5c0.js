@@ -99,6 +99,8 @@
   }
   function simulate() {
     var m = RBC27.master(), c = RBC27.controller();
+    // Kept so a failed finish can put the game back exactly as it was.
+    var before = [c.gmlteam_score[0], c.gmlteam_score[1], c.gmlquarter, c.gmlcomm_stage, m.gmlqtr_scores0, m.gmlqtr_scores1];
     var away = m.gmlteam[0], home = m.gmlteam[1];
     var ar = rating(m, away), hr = rating(m, home);
     var homeId = Number(field(home, 'uid')), me = Number(m.gmlmyteam_id);
@@ -145,7 +147,27 @@
     m.gmlqtr_scores0 = root.__yy_gml_array_create(out.quarters[0]);
     m.gmlqtr_scores1 = root.__yy_gml_array_create(out.quarters[1]);
     var human = Number(c.gmlhuman_team) ? 1 : 0, mine = out.score[human], theirs = out.score[1 - human];
-    root.gml_Script_s_end_match(c, c, mine > theirs ? 1 : mine < theirs ? -1 : 0);
+    try {
+      root.gml_Script_s_end_match(c, c, mine > theirs ? 1 : mine < theirs ? -1 : 0);
+    } catch (e) {
+      // Without this the simmed points stayed on a game that never ended, and
+      // each new try stacked more on top.
+      c.gmlteam_score[0] = before[0]; c.gmlteam_score[1] = before[1];
+      c.gmlquarter = before[2]; c.gmlcomm_stage = before[3];
+      m.gmlqtr_scores0 = before[4]; m.gmlqtr_scores1 = before[5];
+      c.rbSimRestFailed = true;
+      console.warn('[RBC27 sim rest] the game could not be finished', e);
+      tell(c, 'Sim rest could not finish this game, so play it out. Please screenshot this: ' +
+        String(e && e.message || e).slice(0, 90));
+    }
+  }
+  function tell(inst, text) {
+    var close = function (i, o) { try { root.gml_Script_s_msg_clear(i, o); } catch (_) {} };
+    try {
+      root.gml_Script_s_create_message(inst, inst, 'SIM REST FAILED', text,
+        root.gml_Script_s_str(inst, inst, 'ui_Cancel'), 'OK', close, close,
+        root.global.gmlc_background, 1, undefined, 3);
+    } catch (_) {}
   }
 
   function confirm(inst, other) {
@@ -163,7 +185,7 @@
   }
 
   RBC27.modifiers('pause.buttons').add('gameplay/sim-rest', function (_, ctx) {
-    if (!allowed()) return;
+    if (!allowed() || RBC27.controller().rbSimRestFailed) return;
     // Same place and size as the exhibition QUIT button.
     var tall = Number(root.display_get_gui_width()) < 480;
     var w = tall ? 45 : 90, x = tall ? 4 : 10;
