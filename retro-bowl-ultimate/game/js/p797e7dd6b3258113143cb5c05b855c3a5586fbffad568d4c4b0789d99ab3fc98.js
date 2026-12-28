@@ -27,6 +27,16 @@ var RBSaveStorage = (function () {
   function writer(name) {
     try { return window.localStorage.getItem('rbc27-writer:' + name + ':tab') || ''; } catch (_) { return ''; }
   }
+  // Marks already there when this tab opened are old news. That includes ones
+  // left by deleted or never-finished saves, which have no record to load and
+  // used to block every new save in that slot.
+  try {
+    for (var m = 0; m < window.localStorage.length; m++) {
+      var key = String(window.localStorage.key(m));
+      var found = /^rbc27-writer:(.*):tab$/.exec(key);
+      if (found) seenWriter[found[1]] = window.localStorage.getItem(key) || '';
+    }
+  } catch (_) {}
   function changedElsewhere(name) {
     var now = writer(name);
     return now !== (seenWriter[name] || '') && now.indexOf(tabId + ':') !== 0;
