@@ -178,7 +178,10 @@
       if(y.pro?.finished){
         H.news(y,'SEASON COMPLETE',team(q.club)+'   /   Pro year '+(x.j.proYear||1));
       }
-      H.save();H.home('hub');
+      H.save();
+      // Show the box score straight after any week the player appeared in.
+      const played=!x.preview&&y.pro?.entry?.pointsWeek&&y.pro.entry.pointsWeek!==q.entry?.pointsWeek;
+      if(played)H.open('proGame');else H.home('hub');
     }catch(e){C.warn('pro week',e);H.open('pros');H.toast('Game could not be saved. Retry the week.');}
   }
   function play(x){
@@ -330,6 +333,27 @@
       btn(free?'OFFERS':'TEAM','pros',375,238,94,28,'j-tab');
     return {title:'CONTRACT',extra:out,footer};
   });
+  H.page('proGame',x=>{
+    const q=x.pro;
+    if(!q)return notYet('GAME REPORT');
+    const {text:t,box:b}=H.ui,points=q.entry?.points||0,rating=q.rating??root.RBC27CareerBuilder.grade(x.s);
+    const stats=Object.entries(q.player?.last||{}).filter(([k,v])=>k!=='games'&&Number.isFinite(v));
+    let out=clubPanel(x)+t('LAST GAME',214,37,160,16,9,gold);
+    if(!stats.length)out+=t('No stats yet.',214,94,251,36,9,muted,'center');
+    stats.slice(0,9).forEach(([key,value],i)=>{
+      const y=56+i*13;
+      out+=b(211,y,259,13,i%2?ink:strip)+t(key.replace(/_/g,' ').toUpperCase(),216,y,170,13,8)+t(value,409,y,55,13,8,mint,'right');
+    });
+    out+=t('DEVELOPMENT POINTS: '+points,214,180,253,14,8,gold)+
+      btn('+1 OVERALL  /  3 POINTS',()=>{
+        if(x.preview)return H.toast('Not available in the test career');
+        try{
+          if(!L().careerUpgrade(x.m))return H.toast(rating>=99?'Already at 99 overall':'Earn 3 points by playing games');
+          H.open('proGame');
+        }catch(e){C.warn('pro upgrade',e);H.toast('Upgrade could not be saved. Try again.');}
+      },213,196,256,30,points>=3&&rating<99?'j-primary':'j-flat');
+    return {title:'GAME REPORT',extra:out,footer:btn('SEASON STATS','proStats',229,238,126,28)+btn('CONTINUE','pros',360,238,109,28,'j-primary')};
+  });
   H.page('proStats',x=>{
     const q=x.pro;
     if(!q)return notYet('PRODUCTION');
@@ -341,7 +365,7 @@
       out+=b(211,y,259,12,i%2?ink:strip)+t(key.replace(/_/g,' ').toUpperCase(),216,y,135,12,8)+
         t(q.player.last?.[key]||0,354,y,49,12,8,muted,'right')+t(value,409,y,55,12,8,mint,'right');
     });
-    return {title:'PRODUCTION',extra:out,footer:btn('CAREER STATS','stats',229,238,126,28)+btn('LEGACY','legacy',360,238,109,28)};
+    return {title:'PRODUCTION',extra:out,footer:btn('GAME REPORT','proGame',151,238,116,28)+btn('CAREER STATS','stats',270,238,114,28)+btn('LEGACY','legacy',387,238,82,28)};
   });
   function legacy(x){ // also H.legacy for the Legacy page
     const games=(x.s.seasons||[]).concat(x.s.season||[]).reduce((n,a)=>n+(a.g||0),0);

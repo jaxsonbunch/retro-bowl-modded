@@ -1011,6 +1011,37 @@
     }
     writeSoon();
   }
+  // NFL development: a point for every game you appear in, two for a win.
+  // Three points buy one overall rating point.
+  var UPGRADE_COST = 3;
+  function earnPoints(week) {
+    var entry = state.rbPlayerCareer, found = careerPlayer(entry.ref), p = found?.player;
+    if (!p || found.club < 0) return;
+    // info.year/week is the game just played; advance() has already moved on.
+    var key = p.lastGameWeek;
+    if (!key || key % 100 !== week || entry.pointsWeek === key) return;
+    var game = (state.weeks[week - 1] || []).find(function (g) { return g.away === found.club || g.home === found.club; });
+    var won = !!game && (game.away === found.club ? game.a > game.h : game.h > game.a);
+    entry.points = (entry.points || 0) + (won ? 2 : 1);
+    entry.pointsWeek = key;
+  }
+  function careerUpgrade(m) {
+    var info = careerStatus(m);
+    if (!info?.player || info.retired || (info.entry.points || 0) < UPGRADE_COST || !(info.rating < 99)) return false;
+    var prior = state;
+    try {
+      state = JSON.parse(JSON.stringify(state));
+      var p = careerPlayer(info.entry.ref).player;
+      state.rbPlayerCareer.points -= UPGRADE_COST;
+      p.ovr = Math.min(99, p.ovr + 1);
+      p.nflPotential = Math.max(p.ovr, p.nflPotential || 0);
+      if (!writeDynasty()) throw Error('Could not save the upgrade');
+      return true;
+    } catch (error) {
+      state = prior;
+      throw error;
+    }
+  }
   function careerWeek(m, week, match) {
     var info = careerStatus(m);
     if (!info || info.finished || info.week !== week || (info.club < 0 && info.offers.length)) return false;
@@ -1024,6 +1055,7 @@
         state.user=info.club;
         try{C.advance(state,match?.score,match?.lines);}finally{state.user=C.SPECTATOR;state.rbDepthChart=depth;}
       }else C.advance(state);
+      earnPoints(week);
       advanced('playerCareer');
       if (!writeDynasty()) throw Error('Could not save this NFL week');
       return true;
@@ -2212,6 +2244,6 @@
     franchise: openFranchise, you: function () { return state && state.rbYou || null; }, pickClub: pickClub,
     headlines: function () { return collegeHeadlines(RBC27.master()); },
     carouselMoves: carouselMoves,
-    careerDraft: careerDraft, careerStatus: careerStatus, careerWeek: careerWeek, careerSign: careerSign, careerTrade: careerTrade, careerRenew:careerRenew, careerPractice:careerPractice,
+    careerDraft: careerDraft, careerStatus: careerStatus, careerWeek: careerWeek, careerSign: careerSign, careerTrade: careerTrade, careerRenew:careerRenew, careerPractice:careerPractice, careerUpgrade:careerUpgrade,
     offseason: function (candidates) { var m = RBC27.master(); return dynasty(m) && state ? offseason(m, num(m.gmlyear, 1), candidates || []) : null; }};
 })(typeof window !== 'undefined' ? window : null);

@@ -581,7 +581,7 @@
     'FOOTBALL':'preseason work practice drills film depth depthscore promises battle spring camp worklog',
     'SOCIAL LIFE':'social socialLab storyLab socialEvents family messages snapgram romance textFirst dateIdeas gestures contacts coaches calendar mood',
     'LIFESTYLE':'lifestyle nil marketplace inventory banking media memories',
-    'THE LEAGUE':'league schedule offseason scouting mock combine draftPrep draftNight pros contractInfo proStats',
+    'THE LEAGUE':'league schedule offseason scouting mock combine draftPrep draftNight pros contractInfo proStats proGame',
     'LEGACY':'legacy stats awards honors news cover retire retired'
   };
   H.page('teleport',x=>({title:'CAREER TELEPORT',note:'Disposable player   /   '+x.pos+'    '+when(x)+'    No slot writes',items:[
