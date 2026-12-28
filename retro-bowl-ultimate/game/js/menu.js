@@ -13,27 +13,26 @@
   ];
   const place = (box) => UI.at(box[0], box[1], box[2], box[3]);
   /* The desktop app already is the app, and so is a home screen icon. */
-  const inApp = /Electron/.test(navigator.userAgent) || navigator.standalone === true ||
+  const inApp = /Electron|RBUApp/.test(navigator.userAgent) || navigator.standalone === true ||
     window.matchMedia?.("(display-mode: standalone)").matches;
 
   /* GET THE APP: downloads come from the repo's "apps" release. */
   const RELEASE = "https://github.com/jaxsonbunch/retro-bowl-modded/releases/download/apps/Retro-Bowl-Ultimate-";
   const text = (y, body, cls, x, w) => '<p class="rbm-t ' + (cls || "") + '" style="' + UI.at(x, y, w || 204) + '">' + body + "</p>";
   const btn = (label, box, attrs) => UI.button("<b>" + label + "</b>", { cls: "rbm-small", attrs: Object.assign({ style: place(box) }, attrs) });
-  const file = (label, name, box) => '<a class="rbc-ui-btn rbm-small" href="' + RELEASE + name + '.zip" target="_blank" rel="noopener" data-app="got-' +
-    (name.startsWith("Mac") ? "mac" : name.toLowerCase()) + '" style="' + place(box) + '"><b>' + label + "</b></a>";
+  const file = (label, name, box) => '<a class="rbc-ui-btn rbm-small" href="' + RELEASE + name + (name === "Android" ? ".apk" : ".zip") +
+    '" target="_blank" rel="noopener" data-app="got-' + (name.startsWith("Mac") ? "mac" : name.toLowerCase()) + '" style="' + place(box) +
+    '"><b>' + label + "</b></a>";
   const devices = {
-    list: () => btn("ANDROID", [256, 70, 96, 34], { "data-app": "android" }) + file("WINDOWS", "Windows", [360, 70, 96, 34]) +
+    list: () => file("ANDROID", "Android", [256, 70, 96, 34]) + file("WINDOWS", "Windows", [360, 70, 96, 34]) +
       btn("MAC", [256, 112, 96, 34], { "data-app": "mac" }) + file("LINUX", "Linux", [360, 112, 96, 34]) +
-      text(160, "THE SAME GAME AS THE SITE.<br>THE COMPUTER APPS PLAY OFFLINE<br>AND UPDATE THEMSELVES.", "", 254) +
+      text(160, "THE SAME GAME AS THE SITE.<br>THE APPS PLAY OFFLINE AND<br>UPDATE THEMSELVES.", "", 254) +
       text(196, "NEED HELP? ASK IN OUR DISCORD", "rbm-gold", 254),
-    android: () => text(74, "ADD TO HOME SCREEN", "rbm-gold", 254) +
-      text(94, "1. OPEN RBMOD.TECH/<br>RETRO-BOWL-ULTIMATE IN CHROME<br><br>2. TAP THE MENU (THREE DOTS)<br><br>3. TAP ADD TO HOME SCREEN", "rbm-steps", 254) +
-      btn("OTHER DEVICES", [294, 178, 124, 30], { "data-app": "list" }),
     mac: () => text(74, "WHICH MAC?", "rbm-gold", 254) + file("APPLE CHIP", "Mac-Apple-Silicon", [256, 90, 96, 34]) +
       file("INTEL CHIP", "Mac-Intel", [360, 90, 96, 34]) +
       text(136, "APPLE MENU > ABOUT THIS MAC<br>SHOWS WHICH ONE YOU HAVE", "", 254) +
       btn("OTHER DEVICES", [294, 178, 124, 30], { "data-app": "list" }),
+    "got-android": () => got("OPEN THE FILE AND ALLOW YOUR<br>BROWSER TO INSTALL IT.<br><br>THE FIRST OPEN DOWNLOADS THE<br>GAME (ABOUT 110 MB). AFTER<br>THAT IT PLAYS OFFLINE."),
     "got-windows": () => got("UNZIP THE FILE, THEN OPEN<br>RETRO BOWL ULTIMATE.<br><br>IF WINDOWS WARNS YOU, PRESS<br>MORE INFO, THEN RUN ANYWAY."),
     "got-mac": () => got("UNZIP THE FILE, THEN OPEN<br>RETRO BOWL ULTIMATE.<br><br>IF THE MAC BLOCKS IT: SYSTEM<br>SETTINGS > PRIVACY AND SECURITY ><br>OPEN ANYWAY."),
     "got-linux": () => got("UNZIP THE FILE, THEN RUN<br>THE RETRO BOWL ULTIMATE FILE<br>INSIDE THE FOLDER.")
