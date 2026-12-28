@@ -528,20 +528,21 @@
     const rows=(x.s.seasons||[]).slice();
     if(x.s.season&&(x.s.season.g||x.s.season.benched))rows.push(x.s.season);
     const yds=rows.map(r=>r.yds||0),best=Math.max(1,...yds),top=yds.indexOf(Math.max(...yds));
-    let out=box(10,34,460,140)+t('SEASON',18,37,60,12,7,muted)+t('YARDS',90,37,60,12,7,muted)+
+    const back=x.pos==='RB';
+    let out=box(10,34,460,140)+t('SEASON',18,37,60,12,7,muted)+t(back?'TOTAL YARDS':'YARDS',90,37,90,12,7,muted)+
       t('GP',300,37,30,12,7,muted,'right')+t('W',330,37,26,12,7,muted,'right')+t('TD',360,37,30,12,7,muted,'right')+
-      t('INT',392,37,30,12,7,muted,'right')+t('RTG',426,37,38,12,7,muted,'right');
+      t(back?'REC':'INT',392,37,30,12,7,muted,'right')+t('RTG',426,37,38,12,7,muted,'right');
     if(!rows.length)out+=t('College stats appear after your first game.',18,92,444,24,9,muted,'center');
     rows.slice(0,5).forEach((r,i)=>{
       const y=54+i*24,me=i===top&&rows.length>1;
       out+=t('YEAR '+(i+1),18,y,66,20,8,me?gold:'#fff')+box(90,y+6,200,8,'var(--j-well,#160e28)')+box(90,y+6,200*(r.yds||0)/best,8,me?gold:green)+
-        t(r.yds||0,90,y+16,200,8,6,muted)+t(r.g||0,300,y,30,20,8,'#fff','right')+t(r.w||0,330,y,26,20,8,'#fff','right')+
-        t(r.td||0,360,y,30,20,8,'#fff','right')+t(r.int||0,392,y,30,20,8,'#fff','right')+
+        t(back?(r.yds||0)+' = '+(r.rushYds||0)+' RUSH + '+(r.recYds||0)+' CATCH':r.yds||0,90,y+16,200,8,6,muted)+t(r.g||0,300,y,30,20,8,'#fff','right')+t(r.w||0,330,y,26,20,8,'#fff','right')+
+        t(r.td||0,360,y,30,20,8,'#fff','right')+t(back?r.rec||0:r.int||0,392,y,30,20,8,'#fff','right')+
         t(((r.rating||0)/Math.max(1,r.g||0)).toFixed(1),426,y,38,20,8,me?gold:'#fff','right');
       if(me)out+=H.ui.sprite('star_b',72,y+4,12);
     });
     const total=k=>rows.reduce((n,r)=>n+Number(r[k]||0),0);
-    [['GAMES',total('g')],['WINS',total('w')],['YARDS',total('yds')],['TD',total('td')],['INT',total('int')],
+    [['GAMES',total('g')],['WINS',total('w')],['YARDS',total('yds')],['TD',total('td')],back?['RUSH YDS',total('rushYds')]:['INT',total('int')],
       ['RATING',(total('rating')/Math.max(1,total('g'))).toFixed(1)]].forEach(([k,v],i)=>{
       out+=box(10+i*77.5,180,73,51)+t(v,10+i*77.5,186,73,22,13,i===2?gold:'#fff','center')+t(k,10+i*77.5,212,73,12,7,muted,'center');
     });

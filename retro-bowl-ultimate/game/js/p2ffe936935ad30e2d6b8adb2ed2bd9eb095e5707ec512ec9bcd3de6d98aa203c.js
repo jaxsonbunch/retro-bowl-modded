@@ -377,6 +377,17 @@
   }
 
   // ---- After a game ------------------------------------------------------------
+  function backfillRushing(m,s,line){
+    var season=s.season;
+    if(line.position!=='RB'||!season||!season.g||season.recYds!==undefined)return;
+    var p=C.player(m);
+    if(!C.exists(p))return;
+    var yds=Math.max(0,(Number(C.get(p,'season_rush_yards'))||0)-(line.rushYds||0));
+    var td=Math.max(0,(Number(C.get(p,'season_rush_touchdowns'))||0)-(line.rushTd||0));
+    season.recYds=season.yds||0;season.rushYds=yds;season.rushTd=td;
+    season.yds=season.recYds+yds;season.td=(season.td||0)+td;
+  }
+
   RBC27.matchEnd.listen(OWNER, {
     before: function () {
       try {
@@ -409,6 +420,7 @@
         }
         if (kickoff.key !== weekKey(m)) kickoff = {key: weekKey(m), benched: false, counted: true};
         else kickoff.counted = true;
+        backfillRushing(m,s,before.line);
         L.game(s,k,before.line);
         developPlayer(m,s,before.line,weekKey(m));
         if (B) B.afterGame(s, k, before.line.rating);
@@ -453,7 +465,7 @@
         var s = C.state(m), k = C.knobs();
         if (!s) return;
         if (before.benched) { L.benchedWeek(s); news(m, E.line('radioBenched', vars(m, s))); }
-        else if(before.line&&s.lastDevelopmentWeek!==before.key){L.game(s,k,before.line);developPlayer(m,s,before.line,before.key);}
+        else if(before.line&&s.lastDevelopmentWeek!==before.key){backfillRushing(m,s,before.line);L.game(s,k,before.line);developPlayer(m,s,before.line,before.key);}
         var out = L.week(s, k, {year: ctx.year, week: ctx.week, played: before.played});
         if (B) B.week(s, k);
         C.save(s, m);

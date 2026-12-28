@@ -139,7 +139,15 @@
   function game(s, k, g) {
     var season = s.season;
     season.g += 1; if (g.win) season.w += 1;
-    season.yds += num(g.yds, 0); season.td += num(g.td, 0); season.int += num(g.int, 0); season.rush += num(g.rush, 0);
+    var pos = g.position || s.position || 'QB', rushYds = num(g.rushYds, num(g.rush, 0)), rushTd = num(g.rushTd, 0);
+    // A running back's headline yards and TDs are from scrimmage: carries
+    // plus catches. A quarterback's stay passing.
+    var back = pos === 'RB';
+    season.yds += num(g.yds, 0) + (back ? rushYds : 0); season.td += num(g.td, 0) + (back ? rushTd : 0);
+    season.int += num(g.int, 0); season.rush += rushYds;
+    season.rushYds = num(season.rushYds, 0) + rushYds; season.rushTd = num(season.rushTd, 0) + rushTd;
+    season.carries = num(season.carries, 0) + num(g.carries, 0);
+    if (back) season.recYds = num(season.recYds, 0) + num(g.yds, 0);
     ['rec','targets','yac','tackles','sacks','fumbles','returnYds','returnTd','pbu','tdAllowed','comp','att'].forEach(function(k){season[k]=num(season[k],0)+num(g[k],0);});
     season.compPct=season.att?100*season.comp/season.att:0;
     season.position=g.position||s.position||'QB';

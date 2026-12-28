@@ -62,7 +62,7 @@
     var g = null;
     if (ctx.opp && !bye(m, wk)) {
       g = F.goal({rival: ctx.rival, opp: teamName(ctx.opp), gap: stars(m, myTeam(m)) - stars(m, ctx.opp), year: ctx.year,
-        games: s.season ? s.season.g : 0, yds: s.season ? s.season.yds : 0, td: s.season ? s.season.td : 0, last: old.goal && old.goal.id});
+        games: s.season ? s.season.g : 0, pos: s.position, yds: s.season ? s.season.yds : 0, td: s.season ? s.season.td : 0, last: old.goal && old.goal.id});
     }
     var d = draftNow(m, s);
     s.stakes = {key: key, goal: g, draft: d, before: old.key ? old.draft : null, clout0: s.clout};
@@ -89,7 +89,7 @@
         if (!line || !m || !C.active()) return;
         var s = C.state(m);
         if (!s) return;
-        var key=W.weekKey(m),played=(line.att||0)>0||(line.yds||0)!==0||(line.rush||0)!==0||(line.rec||0)>0||(line.tackles||0)>0||(line.int||0)>0||(line.sacks||0)>0;
+        var key=W.weekKey(m),played=(line.att||0)>0||(line.yds||0)!==0||(line.rushYds||0)!==0||(line.carries||0)>0||(line.rec||0)>0||(line.tackles||0)>0||(line.int||0)>0||(line.sacks||0)>0;
         s.line = Object.assign({key: key, played: played}, line);
         var st = s.stakes && s.stakes.key === key ? s.stakes : null;
         if (st && st.goal && played && !st.result) {

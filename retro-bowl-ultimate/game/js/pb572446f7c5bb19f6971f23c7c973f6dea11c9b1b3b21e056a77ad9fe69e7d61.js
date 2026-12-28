@@ -77,7 +77,8 @@
     s.closedYear = year;
     C.save(s, m);
     var v = W.vars(m, s, {yds: season.yds, td: season.td});
-    var text = 'YEAR ' + year + ' IN REVIEW\n\n' + season.g + ' games, ' + season.w + ' wins. ' + season.yds + ' passing yds, ' +
+    var text = 'YEAR ' + year + ' IN REVIEW\n\n' + season.g + ' games, ' + season.w + ' wins. ' + season.yds + (s.position === 'RB' ? ' scrimmage yds (' + (season.rushYds || 0) + ' rushing)' :
+        s.position === 'WR' || s.position === 'TE' ? ' receiving yds' : ' passing yds') + ', ' +
       season.td + ' TD, ' + season.int + ' INT' + (season.benched ? ', ' + season.benched + ' games on the bench' : '') + '.\n' +
       'GPA ' + s.gpa.toFixed(1) + '   CLOUT ' + Math.round(s.clout) + '   NIL $' + s.money + '\n\n' + E.line('seasonEnd', v);
     message(m, text);

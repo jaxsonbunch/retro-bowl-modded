@@ -38,7 +38,7 @@
   function round25(v) { return Math.max(150, Math.round(v / 25) * 25); }
   function goal(ctx, rnd) {
     rnd = rnd || Math.random;
-    var c = ctx || {}, gap = num(c.gap, 0), games = num(c.games, 0);
+    var c = ctx || {}, gap = num(c.gap, 0), games = num(c.games, 0), pos = c.pos || 'QB';
     var avgYds = games ? num(c.yds, 0) / games : 0, avgTd = games ? num(c.td, 0) / games : 0;
     var yds = round25(Math.max(200, avgYds * 1.15)), td = Math.max(2, Math.min(4, Math.round(avgTd + 0.6)));
     var all = {
@@ -47,24 +47,32 @@
       close: {id: 'close', label: 'KEEP IT WITHIN 10', n: 10},
       noto: {id: 'noto', label: 'NO TURNOVERS'},
       comp: {id: 'comp', label: '65% COMPLETIONS', n: 0.65},
-      yds: {id: 'yds', label: yds + ' PASS YARDS', n: yds},
+      yds: {id: 'yds', label: yds + (pos === 'QB' ? ' PASS YARDS' : pos === 'RB' ? ' TOTAL YARDS' : ' REC YARDS'), n: yds},
       td: {id: 'td', label: td + ' TOUCHDOWNS', n: td}
     };
     if (c.rival) return all.rival;
     if (gap <= -1.5) return all.close;
     if (num(c.year, 1) === 1 && games < 3) return all.noto;
     var pool = gap >= 1.5 ? ['yds', 'td', 'comp'] : ['noto', 'comp', 'yds', 'td', 'win'];
-    pool = pool.filter(function (id) { return id !== c.last; });
+    // Only a quarterback throws; only ball handlers can be asked for yards.
+    var skill = pos === 'QB' || pos === 'RB' || pos === 'WR' || pos === 'TE';
+    pool = pool.filter(function (id) { return id !== c.last && (pos === 'QB' || id !== 'comp') && (skill || (id !== 'yds' && id !== 'td' && id !== 'noto')); });
+    if (!pool.length) pool = ['win'];
     return all[pick(pool, rnd)];
+  }
+  // A back is judged on everything from scrimmage, not just his catches.
+  function headline(line) {
+    if (!line || line.position !== 'RB') return line;
+    return Object.assign({}, line, {yds: num(line.yds, 0) + num(line.rushYds, 0), td: num(line.td, 0) + num(line.rushTd, 0)});
   }
   // line = {yds, td, int, comp, att, win, us, them}
   function goalMet(g, line) {
     if (!g || !line) return false;
-    var l = line;
+    var l = headline(line);
     switch (g.id) {
       case 'win': case 'rival': return !!l.win;
       case 'close': return num(l.us, 0) - num(l.them, 0) >= -num(g.n, 10);
-      case 'noto': return num(l.int, 0) === 0;
+      case 'noto': return num(l.int, 0) === 0 && (l.position === 'QB' || !l.position || num(l.fumbles, 0) === 0);
       case 'comp': return num(l.att, 0) >= 10 && num(l.comp, 0) / num(l.att, 1) >= num(g.n, 0.65);
       case 'yds': return num(l.yds, 0) >= num(g.n, 250);
       case 'td': return num(l.td, 0) >= num(g.n, 3);
@@ -99,7 +107,7 @@
       '$LAST CARVES UP $OPP IN A $score ROUT. THE $SCHOOL SIDELINE STARTED DANCING IN THE THIRD QUARTER.'],
     win: ['$SCHOOL BEATS $OPP $score. $LAST WAS "FINE," PER COACH $COACH, WHICH IS HIGH PRAISE FROM COACH $COACH.',
       '$SCHOOL HOLDS OFF $OPP, $score. $LAST: $yds YARDS, $td TD.'],
-    loss: ['$OPP TOPS $SCHOOL $score. $LAST: $yds YDS, $int INT. COACH $COACH: "WE\'LL WATCH THE TAPE. ALL OF IT."',
+    loss: ['$OPP TOPS $SCHOOL $score. $LAST: $yds YDS, $td TD. COACH $COACH: "WE\'LL WATCH THE TAPE. ALL OF IT."',
       '$SCHOOL FALLS TO $OPP, $score. THE BUS RIDE HOME WAS DESCRIBED AS "QUIET, EXCEPT FOR THE KICKER."'],
     lossBad: ['$OPP BURIES $SCHOOL $score. $LAST THREW $int PICKS AND NOW HAS A PUBLIC RELATIONS PROBLEM.',
       'UGLY ONE: $OPP $score OVER $SCHOOL. SOMEONE BOOED THE BAND. THE BAND DID NOTHING WRONG.'],
@@ -135,7 +143,7 @@
     var out = [], l = w.line || {}, v = {
       LAST: String(w.last || 'YOU').toUpperCase(), SCHOOL: String(w.school || '').toUpperCase(), OPP: String(w.opp || '').toUpperCase(),
       COACH: String(w.coach || 'THE COACH').toUpperCase(), score: Math.max(num(l.us, 0), num(l.them, 0)) + '-' + Math.min(num(l.us, 0), num(l.them, 0)),
-      yds: num(l.yds, 0), td: num(l.td, 0), int: num(l.int, 0), goal: w.goal ? String(w.goal.label) : '', gf: String(w.gf || '').toUpperCase(),
+      yds: num(headline(l).yds, 0), td: num(headline(l).td, 0), int: num(l.int, 0), goal: w.goal ? String(w.goal.label) : '', gf: String(w.gf || '').toUpperCase(),
       draft: draftLabel(w.draft && w.draft.now)
     };
     function post(k, who, c, list) { out.push({k: k, who: who, c: c, t: fill(pick(list, rnd), v)}); }
