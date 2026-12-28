@@ -1,0 +1,5 @@
+Retro Bowl Ultimate for Linux (64-bit Intel/AMD PCs)
+
+1. Unzip the folder.
+2. Open a terminal in it.
+3. Run:  ./"Retro Bowl Ultimate"

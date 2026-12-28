@@ -5,10 +5,12 @@ import android.content.Intent;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.util.Base64;
 import android.view.Gravity;
 import android.view.View;
+import android.view.WindowInsets;
 import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
@@ -19,6 +21,7 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Button;
+import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -141,7 +144,11 @@ public class MainActivity extends Activity {
                 return true;
             }
         });
-        setContentView(web);
+        FrameLayout screen = new FrameLayout(this);
+        screen.setBackgroundColor(Color.BLACK);
+        screen.addView(web);
+        clearOfCutout(screen);
+        setContentView(screen);
         hideBars();
         web.loadUrl("https://localhost/index.html");
         new Thread() {
@@ -150,6 +157,24 @@ public class MainActivity extends Activity {
                 catch (Exception ignored) { /* offline: keep what is installed */ }
             }
         }.start();
+    }
+
+    /** Android 15 draws apps under the camera cutout; keep the game beside it. */
+    private void clearOfCutout(View screen) {
+        if (Build.VERSION.SDK_INT < 28) return;
+        screen.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
+            public WindowInsets onApplyWindowInsets(View view, WindowInsets insets) {
+                // Looked up by name so the app still builds against an old SDK.
+                try {
+                    Object cutout = WindowInsets.class.getMethod("getDisplayCutout").invoke(insets);
+                    view.setPadding(edge(cutout, "Left"), edge(cutout, "Top"), edge(cutout, "Right"), edge(cutout, "Bottom"));
+                } catch (Exception ignored) { }
+                return insets;
+            }
+        });
+    }
+    private static int edge(Object cutout, String side) throws Exception {
+        return cutout == null ? 0 : (Integer) cutout.getClass().getMethod("getSafeInset" + side).invoke(cutout);
     }
 
     private WebResourceResponse serve(String path) {

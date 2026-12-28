@@ -33,6 +33,13 @@ jobs:
       # Apple Silicon refuses to open an app with no signature at all.
       - if: matrix.platform == 'darwin'
         run: codesign --force --deep --sign - out/*/*.app
+      # The launcher gets the game open on distros that block the sandbox.
+      - if: matrix.platform == 'linux'
+        run: |
+          app=$(echo out/*)
+          mv "$app/Retro Bowl Ultimate" "$app/retro-bowl-ultimate.bin"
+          install -m 755 linux/launch.sh "$app/Retro Bowl Ultimate"
+          cp linux/LINUX.txt "$app/"
       - name: Zip
         run: |
           cd out/*
