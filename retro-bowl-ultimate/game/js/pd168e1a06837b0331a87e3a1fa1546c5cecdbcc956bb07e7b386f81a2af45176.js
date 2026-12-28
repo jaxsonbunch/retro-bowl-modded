@@ -168,7 +168,7 @@
     market:'freeagents',market_offer:'frontoffice',trade:'freeagents',draft:'draft',renew:'roster',office:'frontoffice',
     pregame:'pre_match',results:'post_match',schedule:'league',standings:'league',playoffs:'playoffs2',
     history:'halloffame',restore:'details',confirm:'frontoffice',release:'frontoffice',negotiate:'frontoffice',decision:'frontoffice',
-    staff:'viewhires',profile:'profile_player',stats:'stats_player',edit:'profile_player',faces:'choose_face',increase:'frontoffice'};
+    staff:'viewhires',profile:'profile_player',stats:'stats_player',edit:'profile_player',faces:'choose_face',increase:'frontoffice',simahead:'frontoffice'};
   // Keep the original room instance placements, including the FM layer
   // hidden in the college build. Drop the QB layer and college controllers.
   function nativeType(view,p){

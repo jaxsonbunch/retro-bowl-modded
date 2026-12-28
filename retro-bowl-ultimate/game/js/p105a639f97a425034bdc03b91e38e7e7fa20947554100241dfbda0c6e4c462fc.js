@@ -350,6 +350,30 @@
         gmlimage_num:Math.max(0,Math.ceil(office.morale/15)-1)});
     }
     function sim(){return completeWeek();}
+    // Several weeks in one go. Every week saves exactly like a single SIM WEEK,
+    // and it stops at the playoffs or when the coach has a decision waiting.
+    async function simAhead(weeks){
+      if(busy)return;
+      const before={...C.table(s)[user]};let done=0;
+      for(;done<weeks&&s&&s.phase==='season'&&s.week<=18&&!host?.decision?.(s);done++){
+        const next=JSON.parse(JSON.stringify(s));
+        C.advance(next,undefined,undefined,host?.developmentRole?.());
+        if(!await commit(next,()=>{}))return;
+      }
+      if(!s)return;
+      const after=C.table(s)[user];
+      // A decision that came up takes over the screen; a notice would cover it.
+      go('hub',host?.decision?.(s)?'':'Simmed '+done+(done===1?' week: ':' weeks: ')+record({w:after.w-before.w,l:after.l-before.l,t:after.t-before.t}));
+    }
+    function simMenu(){
+      top('SIM AHEAD',()=>go('pregame'));
+      label(stage(s.week)+'.  SIMMING STOPS AT THE PLAYOFFS.',0,52,480);
+      const left=19-s.week;let y=84;
+      const option=(text,weeks)=>{btn(text,112,y,256,()=>simAhead(weeks),32);y+=40;};
+      if(left>3)option('SIM 3 WEEKS',3);
+      if(s.week<10)option('SIM TO WEEK 10',10-s.week);
+      option('SIM TO THE PLAYOFFS',left);
+    }
     function decision(){
       const d=host?.decision?.(s);
       if(!d){
@@ -621,6 +645,7 @@
       },s);
       UI.previewBadge(venue,widget);
       btn('QUICK SIM',280,232,90,sim,32).rbLabel='SIM WEEK';
+      if(s.week<18)btn('SIM AHEAD',176,232,90,()=>go('simahead'),32);
       const next=btn('PLAY',384,232,90,play,32);
       next.gmlcontinue_icon=sprite(147);
     }
@@ -1082,6 +1107,7 @@
       case 'office':return frontOffice();
       case 'staff':return hire();
       case 'pregame':return pregame();
+      case 'simahead':return simMenu();
       case 'results':return results();
       case 'decision':return decision();
       case 'schedule':case 'standings':return league();
