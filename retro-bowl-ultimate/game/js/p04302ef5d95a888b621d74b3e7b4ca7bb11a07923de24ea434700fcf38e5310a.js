@@ -2847,8 +2847,23 @@
     advanceScoreRolls(now);
     ctx.setTransform(1,0,0,1,0,0);
     ctx.clearRect(0,0,NFL_FOX_W,NFL_FOX_H);
+    // A solid bar behind the whole bug, with each club's colour under its
+    // crest, so scores and clock never read as loose text on the grass.
+    ctx.fillStyle='rgba(9,13,26,0.86)';
+    ctx.fillRect(8,42,560,78);
+    for (let i=0;i<2;i++) {
+      const team=i?curr.home:curr.away, x=i?418:8;
+      ctx.fillStyle=team.color;
+      ctx.fillRect(x,42,150,78);
+      ctx.fillStyle='rgba(0,0,0,0.28)';
+      ctx.fillRect(x,82,150,38);
+    }
+    ctx.fillStyle='rgba(255,255,255,0.75)';
+    ctx.fillRect(8,42,560,3);
+    ctx.fillStyle='rgba(0,0,0,0.55)';
+    ctx.fillRect(8,117,560,3);
     ctx.fillStyle='rgba(0,0,0,0.5)';
-    ctx.fillRect(242,46,92,52);
+    ctx.fillRect(242,49,92,49);
     const center=[242,334];
     if (curr.clock) drawText(curr.clock,center,62,'#FFFFFF','RBCPixelPurl',45,{maxHeight:27,fitWidth:true});
     drawText(curr.quarterText,center,curr.clock?88:74,'#FFFFFF','RBCPixelPurl',curr.clock?30:38,
