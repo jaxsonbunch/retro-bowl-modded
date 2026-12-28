@@ -1,0 +1,18 @@
+name = "rbu-online"
+main = "worker.js"
+compatibility_date = "2026-09-01"
+# A redeploy from GitHub must not wipe what was added in the dashboard.
+keep_vars = true
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+# Secrets (set in the Cloudflare dashboard, never here): TURN_KEY_ID,
+# TURN_KEY_TOKEN, ANALYTICS_TOKEN, ACCOUNT_ID.
+[vars]
+CAP_GB = "800"

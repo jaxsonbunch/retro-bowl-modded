@@ -3,10 +3,10 @@
   const UI = window.RBC27UI;
   /* name, game button, caption, full layout [x, y, w, h] */
   const rows = [
-    ["CONTINUE", "#rbh-backups", "YOUR SAVES", [164, 172, 147, 40]],
+    ["CONTINUE", "#rbh-backups", "", [22, 218, 124, 28]],
     ["COACH MODE", "#rbh-play-dynasty", "HIGH SCHOOL, COLLEGE OR NFL", [164, 52, 147, 112]],
     ["MY CAREER", "#rbh-play-career", "HIGH SCHOOL TO THE PROS", [319, 52, 147, 112]],
-    ["EXHIBITION", "#rbh-play-exhibition", "PICK TWO TEAMS AND PLAY", [319, 172, 147, 40]],
+    ["EXHIBITION", "#rbh-play-exhibition", "", [164, 172, 95, 40]],
     ["HOW TO PLAY", '#rbh-howto', "", [164, 220, 95, 34]],
     ["SETTINGS", '[data-act="options"]', "", [267, 220, 96, 34]],
     ["CREDITS", "#rbh-credits-tile", "", [371, 220, 95, 34]]
@@ -57,10 +57,10 @@
     menu.innerHTML = '<h1 style="' + UI.at(0, 10, 480) + '">RETRO BOWL ULTIMATE</h1><p style="' + UI.at(0, 31, 480) + '">BY JAXSON BUNCH</p>' +
       '<div class="rbc-ui-frame" style="' + UI.at(14, 52, 140, 202) + '"><div class="rbc-ui-ft"><span>TAZ NETWORK</span></div></div>' +
       '<img id="rbm-logo" src="icons/menu-logo.png" alt="" style="' + UI.at(24, 72, 120, 120) + '">' +
-      '<p class="rbm-note" style="' + UI.at(14, inApp ? 214 : 191, 140) + '">ORIGINAL MOD<br>BY TFM</p>' +
-      (inApp ? "" : UI.button("<b>GET THE APP</b>", { cls: "rbm-small", attrs: { "data-app": "open", style: place([22, 218, 124, 28]) } })) +
+      '<p class="rbm-note" style="' + UI.at(14, 191, 140) + '">ORIGINAL MOD<br>BY TFM</p>' +
+      (inApp ? "" : UI.button("<b>GET THE APP</b>", { cls: "rbm-small", attrs: { "data-app": "open", style: place([371, 172, 95, 40]) } })) +
       rows.map(([name, , caption, box], i) => UI.button("<b>" + name + "</b>" + (caption ? "<small>" + caption + "</small>" : ""),
-        { cls: box[3] > 60 ? "rbm-big" : box[3] < 36 ? "rbm-small" : "", attrs: { "data-row": String(i), style: place(box) } })).join("");
+        { cls: box[3] > 60 ? "rbm-big" : "rbm-small", attrs: { "data-row": String(i), style: place(box) } })).join("");
     home.querySelector(".rbc-ui-stage").appendChild(menu);
     const app = document.createElement("div");
     app.id = "rbm-app";
@@ -131,9 +131,6 @@
       if (saved !== shown) {
         shown = saved;
         btns[0].style.display = saved ? "" : "none";
-        /* Exhibition takes the whole row while there is nothing to continue */
-        btns[3].style.left = UI.gp(saved ? 319 : 164);
-        btns[3].style.width = UI.gp(saved ? 147 : 302);
       }
       setTimeout(sync, waiting === null ? 500 : 100);
     })();
