@@ -37,10 +37,13 @@
   // A ready vote belongs to the exact pair displayed, even if someone changes
   // away and back to the same team. The peer can only write its own slot.
   function lineup(teams, mine, send, changed, start) {
-    const picks = [null, null], revisions = [0, 0], ready = [false, false];
+    const picks = [null, null], revisions = [0, 0], ready = [false, false], votes = [0, 0];
     const other = 1 - mine;
     let started = false;
     const key = () => picks.join("/") + ":" + revisions.join("/");
+    // Ready messages may cross in flight. Confirm only the exact votes
+    // seen by both players, even after Ready → Unready → Ready on one team.
+    const confirmation = () => key() + ":" + votes.join("/");
     function problem() {
       if (!picks[mine]) return "CHOOSE YOUR TEAM";
       if (!picks[other]) return "WAITING FOR YOUR OPPONENT TO PICK";
@@ -53,16 +56,18 @@
       picks[side] = uid;
       revisions[side]++;
       ready.fill(false);
+      votes.fill(0);
       if (side === mine) send({ type: "team", uid });
       changed();
     }
     function vote(side, value) {
       if (started || problem() || typeof value !== "boolean" || ready[side] === value) return;
       ready[side] = value;
+      votes[side]++;
       if (side === mine) send({ type: "ready", value, key: key() });
       changed();
       // Confirm from the guest so an UNREADY in flight cannot start a game.
-      if (mine === 1 && ready.every(Boolean)) send({ type: "confirmed", key: key() });
+      if (mine === 1 && ready.every(Boolean)) send({ type: "confirmed", key: confirmation() });
     }
     return {
       picks, ready, problem,
@@ -71,11 +76,11 @@
       receive(msg) {
         if (started || !msg) return;
         if (msg.type === "team") return pick(other, msg.uid);
-        if (msg.key !== key()) return;
-        if (msg.type === "ready") return vote(other, msg.value);
-        if (msg.type !== (mine === 0 ? "confirmed" : "start") || !ready.every(Boolean) || problem()) return;
+        if (msg.type === "ready" && msg.key === key()) return vote(other, msg.value);
+        if (msg.type !== (mine === 0 ? "confirmed" : "start") || msg.key !== confirmation() ||
+            !ready.every(Boolean) || problem()) return;
         started = true;
-        if (mine === 0) send({ type: "start", key: key() });
+        if (mine === 0) send({ type: "start", key: confirmation() });
         start(picks.slice());
       },
     };

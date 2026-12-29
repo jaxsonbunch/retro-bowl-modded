@@ -103,6 +103,25 @@ test("unready crossing the last vote cancels kickoff on both sides", () => {
   }
 });
 
+test("a confirmation from a previous ready cycle cannot start only the host", () => {
+  const { host, guest, flush, deliver, starts } = room();
+  host.select(32); guest.select(33); flush();
+  host.toggle(); host.toggle(); // Ready and Unready are both in transit.
+  guest.toggle();
+  deliver(0); // The guest confirms the first ready cycle.
+  deliver(0);
+  guest.toggle();
+  deliver(1); // The guest's first vote arrives.
+  host.toggle();
+  deliver(1); // The old confirmation arrives before the guest's Unready.
+  flush();
+  assert.deepEqual(starts, [[], []]);
+  assert.deepEqual(Array.from(host.ready), [true, false]);
+  assert.deepEqual(Array.from(guest.ready), [true, false]);
+  guest.toggle(); flush();
+  assert.deepEqual(starts, [[[32, 33]], [[32, 33]]]);
+});
+
 test("defense stays locked on the line, in the aim dead zone, while paused and on dead balls", () => {
   const live = (state, ball, dead = false) => !!RBUMatch.liveBall({ gmlstate: state }, { gmlstate: ball, gmlis_dead: dead });
   for (const b of [0, 1, 4, 7, undefined]) assert.equal(live(2, b), false);
