@@ -8,7 +8,7 @@ if(!root||!root.RBC27||root.__rbc27Commentary) return;
 root.__rbc27Commentary=true;
 root.RBC27.feature({id:'commentary',area:'audio',name:'Play-by-play commentary',setting:'commentary',online:'both'});
 var CLIPS=new Set(["alltheway","at10","at10_r","at20","at20_r","away","backtothrow","ballgame","ballgame_r","ballis","bandfired","battling","biggain","biggain_r","bigone","booming","booming_r","breaking","bringing","brought","caught","caught_r","chains","champions","champline","cheer","control","couldnthang","crowdloving","cutout","cutout_r","deep","deep_r","defcomes","defcomes_r","dialup","digging","dominant","doneit","doneit_r","down","downmid","downmid_r","dragged","endquarter","energy","enough","everyplay","falls","fields","finish","finish2","fires","fires_r","firstdown","firstgoal","firstten","fourth","fourth_r","fridaynight","ften","fumble","givesback","goingfortwo","goingfortwo_r","good","good_r","goodnight","gotit","gotit_r","gotroom","gotto","gotto_r","greatreturn","halftime","handsoff","handsoff_r","hauls","hauls_r","heartbreaker","held","herekick","herekick_r","herekickoff","heresthrow","heresthrow_r","herewego","hit","hit_r","huddle","inches","incomplete","incomplete_r","intercepted","justshort","justwide","justwide_r","keeping","kickunit","kickup","kickup_r","kidding","knocking","knocking_r","lane","lead","lead_r","letsfly","letsfly_r","lineup","lineupfg","listen","listen_r","long2","long3","longone","lookgo","lookgo_r","lookout","loose","makes","makes_r","minute","minute_r","missed","missed_r","money","money_r","movingon","n1","n10","n11","n12","n13","n14","n15","n16","n17","n18","n19","n2","n20","n21","n22","n23","n24","n25","n26","n27","n28","n29","n3","n30","n31","n32","n33","n34","n35","n36","n37","n38","n39","n4","n40","n41","n42","n43","n44","n45","n46","n47","n48","n49","n5","n50","n6","n7","n8","n9","needfast","needplay","night","nobody","nobody_r","nobodyleaving","nobodythere","nogood","nogood_r","notmuch","notmuchreturn","nowhere","nowhere_r","offenseline","oh","ohno","ohwow","omg","ondowns","outbounds","overthrown","overtime","overtime_r","packed","pickeddef","pickeddef_r","pickedoff","punt","q2","q4","qbtrouble","qbtrouble_r","quick","quick_r","redzone","rkidding","sacked","safety","safety_r","seasonends","seconddown","secondhalf","setkick","short2","short3","startat","stillfeet","stillfeet_r","stopped","student","stuffed","stuffed_r","survive","t_a","t_a_r","t_end","t_end_r","t_house","t_house_r","t_in","t_in_r","t_scores","t_scores_r","t_six","t_six_r","t_what","t_what_r","takeover","td1","td1_r","third","tie","tie_r","timeout","touchback","tough","unbelievable","underway","underway_r","upmiddle","welcome","whatagame","whatagame_r","whatagrab","whatagrab_r","whatathrow","whatathrow_r","whatawin","whoa","wingohome","wire","wrapped","xpgood","xpmiss","y1","y10","y11","y12","y13","y14","y15","y16","y17","y18","y19","y2","y20","y21","y22","y23","y24","y25","y26","y27","y28","y29","y3","y30","y31","y32","y33","y34","y35","y36","y37","y38","y39","y4","y40","y41","y42","y43","y44","y45","y46","y47","y48","y49","y5","y50","y6","y7","y8","y9","zips","zips_r"]);
-var S={log:[],buf:{},cur:null,next:null,err:null,snap:null,over:true,last:'',state:-1,passed:false,done:false,run:0,catchX:null,rv:0};
+var S={log:[],buf:{},size:{},order:[],cur:null,next:null,err:null,snap:null,over:true,last:'',state:-1,passed:false,done:false,run:0,catchX:null,rv:0};
 root.rbuCommentary=S; S.played=[]; S.recent=[];
 /* everyday calls he sometimes lets go by, so he is not talking over every snap */
 var QUIET={heresthrow:.35,letsfly:.35,fires:.35,handsoff:.3,upmiddle:.3,givesback:.3,brought:.2,hit:.2,down:.2,wrapped:.2,dragged:.2,herekick:.2};
@@ -77,6 +77,21 @@ function hype(keys){
   else if(m&&num(m.gmlquarter)>=4&&m.gmlteam_score&&Math.abs(num(m.gmlteam_score[0])-num(m.gmlteam_score[1]))<=8) chance=0.4;
   return Math.random()<chance;
 }
+/* Decoded speech is far bigger than its mp3. Keeping every clip ever played
+   runs a phone out of memory, so only the most recently used ones stay. */
+var KEEP=(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||navigator.maxTouchPoints>1?12:48)*1048576;
+function touch(k){
+  var i=S.order.indexOf(k); if(i>=0) S.order.splice(i,1); S.order.push(k);
+}
+function trim(k,b){
+  S.size[k]=b.length*b.numberOfChannels*4;
+  var total=S.order.reduce(function(n,x){ return n+(S.size[x]||0); },0);
+  for(var i=0;total>KEEP&&i<S.order.length;){
+    var old=S.order[i];
+    if(old===k||!S.size[old]){ i++; continue; }
+    total-=S.size[old]; delete S.size[old]; delete S.buf[old]; S.order.splice(i,1);
+  }
+}
 function load(k,loud){
   var a=ctx(); if(!a) return Promise.reject(new Error('no audio'));
   if(!has(k)) k='td1';
@@ -84,9 +99,11 @@ function load(k,loud){
   S.played.push(k); if(S.played.length>300) S.played.shift();
   if(!S.buf[k]){
     S.buf[k]=fetch('commentary/'+k+'.mp3').then(function(r){ if(!r.ok) throw new Error(r.status+' '+k); return r.arrayBuffer(); })
-      .then(function(data){ return new Promise(function(res,rej){ a.decodeAudioData(data,res,rej); }); });
+      .then(function(data){ return new Promise(function(res,rej){ a.decodeAudioData(data,res,rej); }); })
+      .then(function(b){ trim(k,b); return b; });
     S.buf[k].catch(function(){ delete S.buf[k]; });
   }
+  touch(k);
   return S.buf[k];
 }
 function stop(){
