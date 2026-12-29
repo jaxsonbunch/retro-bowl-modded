@@ -34,6 +34,9 @@
     stage.innerHTML = UI.header(title) + body;
     panel.style.display = "flex";
   }
+  // Career, Coach Mode and the auto-updater stand aside while this is true.
+  // It covers the lobby and both sides of a match, not just the host's game.
+  window.RBC27Online = { get busy() { return !!session; } };
   const waiting = (message) => show("HEAD TO HEAD", text(113, message) + cancel());
 
   function leave() {
