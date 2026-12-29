@@ -261,7 +261,8 @@
       '<div class="rbh-slots" id="rbh-slots"></div>' +
       '<div class="rbh-slotbar">' +
         UI.icon("back", { label: "Back", attrs: { id: "rbh-back", style: at(5, 230, 32, 31) } }) +
-        UI.button(ultimateModes ? "COACH MODE" : "DYNASTY", { attrs: { "data-kind": "dynasty", style: ultimateModes ? at(132, 232, 104, 30) : at(150, 232, 86, 30) } }) +
+        // Ultimate has its own Coach Mode and My Career buttons on the main menu.
+        (ultimateModes ? "" : UI.button("DYNASTY", { attrs: { "data-kind": "dynasty", style: at(150, 232, 86, 30) } })) +
         careerBackupTile() +
         // Every save in one file, for moving to another site. IMPORT on any slot restores it.
         UI.button("BACKUP ALL", { attrs: { id: "rbh-backup-all", style: at(363, 230, 103, 31) } }) +
