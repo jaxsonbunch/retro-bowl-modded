@@ -54003,6 +54003,16 @@ function gml_Script_s_do_playoff_schedule(_inst, _other, argument0) {
             {
               ds_map_set(gmlscoredataAway, "points", yyInst(_inst, _other, YYASSET_REF(0x00000062)).gmltscore[__yy_gml_array_check_index(0, yyInst(_inst, _other, YYASSET_REF(0x00000062)).gmltscore)]);
               ds_map_set(gmlscoredataHome, "points", yyInst(_inst, _other, YYASSET_REF(0x00000062)).gmltscore[__yy_gml_array_check_index(1, yyInst(_inst, _other, YYASSET_REF(0x00000062)).gmltscore)]);
+              // The score above is in the order of the game that was played.
+              // A neutral-site or bowl game can list the two teams the other
+              // way round here, which filed a win as a loss.
+              var rbPlayed = gml_Script_s_get_human_fixture_by_week(__yy__v840, _inst, __yy__v840.gmlweek);
+              if (yyGetBool(rbPlayed) && yyfequal(ds_map_find_value(rbPlayed, "away_team"), gmlteam_idHome) &&
+                  yyfequal(ds_map_find_value(rbPlayed, "home_team"), gmlteam_idAway)) {
+                var rbAwayPoints = ds_map_find_value(gmlscoredataAway, "points");
+                ds_map_set(gmlscoredataAway, "points", ds_map_find_value(gmlscoredataHome, "points"));
+                ds_map_set(gmlscoredataHome, "points", rbAwayPoints);
+              }
             }
           }
           ds_map_set(gmlfix, "away_score", ds_map_find_value(gmlscoredataAway, "points"));
