@@ -73,11 +73,17 @@ export default {
     const room = url.pathname.match(/^\/room\/([A-Z]{4})$/);
     if (room && request.headers.get("Upgrade") === "websocket")
       return env.ROOMS.get(env.ROOMS.idFromName(room[1])).fetch(request);
+    // The game times an upload to here to see which player has the faster line.
+    if (request.method === "POST" && url.pathname === "/speed") {
+      if (Number(request.headers.get("Content-Length")) > 300000) return json({ error: "Too large" }, 413);
+      await request.arrayBuffer();
+      return json({ ok: true });
+    }
     if (url.pathname === "/ice") return json({ iceServers: (await relay(env)).iceServers });
     // Says what is wrong with the setup, never the keys themselves.
     if (url.pathname === "/status") {
       const { problem } = await relay(env);
-      return json({ relay: !problem, problem: problem || null, quickMatch: true });
+      return json({ relay: !problem, problem: problem || null, quickMatch: true, speed: true });
     }
     return json({ error: "Not found" }, 404);
   },

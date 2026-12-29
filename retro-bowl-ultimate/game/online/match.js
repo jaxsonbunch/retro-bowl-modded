@@ -28,7 +28,8 @@
     ".rbo-stick{left:4vw;bottom:24vh;width:26vh;height:26vh;border-radius:50%}" +
     ".rbo-knob{position:absolute;left:32%;top:32%;width:36%;height:36%;border-radius:50%;background:#fff;pointer-events:none}" +
     ".rbo-switch{right:4vw;bottom:28vh;width:18vh;height:18vh;border-radius:50%;font-size:2.6vh;display:flex;align-items:center;justify-content:center}" +
-    ".rbo-paused .rbo-stick,.rbo-paused .rbo-switch{display:none}" +
+    ".rbo-hint{right:1vw;top:1vh;padding:6px 10px;font-size:1.9vh;pointer-events:none;white-space:nowrap}" +
+    ".rbo-paused .rbo-stick,.rbo-paused .rbo-switch,.rbo-paused .rbo-hint{display:none}" +
     ".rbo-pause{left:1vw;top:42vh;padding:1.6vh 2.4vh;font-size:2.6vh}" +
     ".rbo-pad.rbo-screen{display:flex;left:0;top:0;right:0;bottom:0;border:0;z-index:2147483005;background:#05326e;--rbc-ui-fill:#05326e}" +
     ".rbo-quit{left:1vw;top:33vh;padding:1.6vh 2.4vh;font-size:2.6vh}" +
@@ -46,7 +47,39 @@
     document.body.appendChild(d);
     return d;
   }
+  // A finger gets a joystick. A computer uses the keyboard.
+  const finger = () => !!root.matchMedia?.("(pointer: coarse)").matches;
+  const MOVES = { KeyW: [0, -1], ArrowUp: [0, -1], KeyS: [0, 1], ArrowDown: [0, 1], KeyA: [-1, 0], ArrowLeft: [-1, 0],
+    KeyD: [1, 0], ArrowRight: [1, 0] };
+  function keys(onStick, onSwitch) {
+    const held = new Set();
+    const hint = el("rbo-hint", "WASD MOVE - CLICK PICK - SPACE SWITCH");
+    const key = (e) => {
+      const down = e.type === "keydown";
+      if (e.code !== "Space" && !MOVES[e.code]) return;
+      e.stopImmediatePropagation();
+      e.preventDefault();
+      if (e.code === "Space") return void (down && !e.repeat && onSwitch());
+      held[down ? "add" : "delete"](e.code);
+      let x = 0, y = 0;
+      for (const code of held) { x += MOVES[code][0]; y += MOVES[code][1]; }
+      const m = Math.hypot(x, y) || 1;
+      onStick(x / m, y / m);
+    };
+    const drop = () => { held.clear(); onStick(0, 0); };
+    root.addEventListener("keydown", key, true);
+    root.addEventListener("keyup", key, true);
+    root.addEventListener("blur", drop);
+    return { remove() {
+      root.removeEventListener("keydown", key, true);
+      root.removeEventListener("keyup", key, true);
+      root.removeEventListener("blur", drop);
+      hint.remove();
+      onStick(0, 0);
+    } };
+  }
   function controls(onStick, onSwitch) {
+    if (!finger()) return keys(onStick, onSwitch);
     const base = el("rbo-stick", '<div class="rbo-knob"></div>'), button = el("rbo-switch", "SWITCH");
     const knob = base.firstChild;
     let id = null;
@@ -145,11 +178,13 @@
       }
     }
   }
+  const POPUP = 0x0000004f;            // the backing of the game's message boxes
   // Once per screen refresh: show it here, or send it to the friend.
   function flushArt() {
     if (art.length) { shown_art = art; art = []; artAt = Date.now(); }
     else if (Date.now() - artAt > 100) shown_art = [];
-    const now = secret() && !paused() ? shown_art : [];
+    const boxed = secret() && root.instance_number(root.YYASSET_REF(POPUP)) > 0;
+    const now = secret() && !paused() && !boxed ? shown_art : [];
     drawArt(role === "offense" ? now : [], canvas().getBoundingClientRect());
     const theirs = JSON.stringify(role === "defense" ? now : []);
     if (theirs !== artSent && link) { artSent = theirs; link.send({ type: "art", d: role === "defense" ? now : [] }); }
@@ -175,6 +210,26 @@
     if (!list.length) return null;
     return next ? list[(list.indexOf(defender) + 1) % list.length] : list[0];
   }
+  // Before the snap nobody is being steered, so switch right away.
+  function swap() {
+    if (defender) defender = pick(true) || defender;
+    else wantSwitch = true;
+  }
+  // Tap or click a defender to take him over. x and y are parts of the picture.
+  // The camera is only the game's own while it is drawing, so it is noted there.
+  let view = null;
+  function choose(x, y) {
+    if (!view) return;
+    const px = view.x + x * view.w;
+    const py = view.y + y * view.h;
+    let best = null, reach = 60;
+    for (const p of defenders) {
+      if (!root.instance_exists(p.id) || p.gmloffense || p.gmldead) continue;
+      const d = Math.hypot(p.x - px, p.y - py);
+      if (d < reach) { reach = d; best = p; }
+    }
+    if (best) defender = best;
+  }
   function steer(p) {
     if (!link || !hosting || !inMatch() || p.gmloffense) return;
     defenders.add(p);
@@ -195,26 +250,37 @@
     D.steer = function (p) { steerOwn.call(this, p); steer(p); };
     D.drawIndicators = function () {
       draw.call(this);
+      const cam = root.camera_get_active();
+      view = { x: root.camera_get_view_x(cam), y: root.camera_get_view_y(cam),
+        w: root.camera_get_view_width(cam), h: root.camera_get_view_height(cam) };
       if (link && hosting && inMatch() && defender && root.instance_exists(defender.id))
         root.draw_sprite_ext(defender, root.YYASSET_REF(0x01000050), 0, defender.x, defender.y, 3.05, 3.05, 0,
           root.make_color_rgb(255, 64, 64), 0.6);
     };
-    // While the friend has the ball, the host's own taps on the field are ignored.
-    // The top strip stays live so the host can still pause.
+    // While the friend has the ball, nothing the host does may reach the game:
+    // the game reads presses, moves and releases, so all of them stop here.
+    // A press picks the defender instead.
     const guard = (e) => {
       if (!link || !hosting || !e.isTrusted || e.target !== canvas()) return;
-      const box = canvas().getBoundingClientRect(), p = e.touches ? e.touches[0] : e;
+      const box = canvas().getBoundingClientRect(), p = e.touches?.[0] || e.changedTouches?.[0] || e;
+      const fx = (p.clientX - box.left) / box.width, fy = (p.clientY - box.top) / box.height;
+      const block = () => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
       // On the team screen, CPU SIM would hand a friend's match to the computer.
-      const fx = (p?.clientX - box.left) / box.width, fy = (p?.clientY - box.top) / box.height;
-      const sim = root.global.gmlexhibition && !controller() && fx > 0.19 && fx < 0.375 && fy > 0.855 && fy < 0.98;
-      if (sim) { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); return say("CPU SIM IS OFF ONLINE"); }
-      if (role !== "defense" || paused()) return;
-      const y = e.touches ? e.touches[0]?.clientY : e.clientY;
-      if (y < canvas().getBoundingClientRect().height * 0.15) return;
-      e.stopImmediatePropagation();
-      if (e.cancelable) e.preventDefault();
+      if (root.global.gmlexhibition && !controller() && fx > 0.19 && fx < 0.375 && fy > 0.855 && fy < 0.98) {
+        block();
+        return say("CPU SIM IS OFF ONLINE");
+      }
+      if (role !== "defense" || stopped() || Number(controller()?.gmlcomm_stage) === 31) return;
+      block();
+      if (e.type === "pointerdown") choose(fx, fy);
     };
-    for (const t of ["pointerdown", "mousedown", "touchstart"]) root.addEventListener(t, guard, { capture: true, passive: false });
+    for (const kind of ["pointer", "mouse", "touch"])
+      for (const part of kind === "touch" ? ["start", "move", "end"] : ["down", "move", "up", "over"])
+        root.addEventListener(kind + part, guard, { capture: true, passive: false });
+    root.addEventListener("keydown", (e) => {
+      if (link && hosting && e.isTrusted && role === "defense" && !stopped() && e.code !== "Space" && !MOVES[e.code])
+        e.stopImmediatePropagation();
+    }, true);
   }
 
   // ---- Pause screen (both sides) ----------------------------------------------
@@ -355,11 +421,11 @@
 
   // The friend's own pause button.
   let pauseKey = null;
-  function pauseButton(count) {
+  function pauseButton(count, press) {
     if (count === null) { pauseKey?.remove(); pauseKey = null; return; }
     if (!pauseKey) {
       pauseKey = el("rbo-pause", "");
-      pauseKey.addEventListener("pointerdown", () => link?.send({ type: "act", a: "pause" }));
+      pauseKey.addEventListener("pointerdown", press || (() => link?.send({ type: "act", a: "pause" })));
     }
     pauseKey.textContent = "PAUSE " + count;
   }
@@ -389,7 +455,7 @@
       defender = null;
       defenders.clear();
       // The host's stick is defense, so it does not count against the ball carrier.
-      if (role === "defense") pad = controls((x, y) => { stick.x = x; stick.y = y; }, () => { wantSwitch = true; });
+      if (role === "defense") pad = controls((x, y) => { stick.x = x; stick.y = y; }, swap);
       activeAt = Date.now();
       shown = "";
       sent = 0;
@@ -397,6 +463,8 @@
     // Repeated now and then, in case the friend's screen was not ready.
     if (--sent < 0) { link.send({ type: "role", role: role === "menu" ? "menu" : role === "offense" ? "defense" : "offense" }); sent = 60; shown = null; held = ""; }
     quitButton(role !== "menu");
+    // On defense the game's pause button is out of reach with everything else.
+    pauseButton(role === "defense" && !stopped() ? pauses[0] : null, () => ask(1, "pause"));
     rules();
     if (link) flushArt();
   }
@@ -474,7 +542,9 @@
           stick.x = Math.max(-1, Math.min(1, Number(msg.x) || 0));
           stick.y = Math.max(-1, Math.min(1, Number(msg.y) || 0));
         } else if (msg?.type === "switch") {
-          if (role === "offense") wantSwitch = true;
+          if (role === "offense") swap();
+        } else if (msg?.type === "pick") {
+          if (role === "offense") choose(Number(msg.x), Number(msg.y));
         } else if (msg?.type === "act") {
           if (["pause", "resume", "claim", "quit"].includes(msg.a)) ask(2, msg.a);
         } else if (role === "defense" && !paused()) {
@@ -492,7 +562,14 @@
       css.id = "rbo-match-css"; css.textContent = CSS;
       document.head.appendChild(css);
       const off = root.RBURemote.send(video, link);
-      this.unsend = off;
+      // On defense, a press picks which defender to control.
+      const aim = (e) => {
+        const box = videoBox(video);
+        if (role === "defense" && box)
+          link?.send({ type: "pick", x: (e.clientX - box.left) / box.width, y: (e.clientY - box.top) / box.height });
+      };
+      video.addEventListener("pointerdown", aim);
+      this.unsend = () => { off(); video.removeEventListener("pointerdown", aim); };
       let count = 5;
       const pick = (a) => {
         // Quitting is leaving: the host sees the line drop and takes the win.
@@ -521,7 +598,7 @@
           let last = 0;
           pad = controls((x, y) => {
             const now = Date.now();
-            if ((x || y) && now - last < 16) return;
+            if ((x || y) && now - last < 33) return;
             last = now;
             link?.send({ type: "pad", x, y });
           }, () => link?.send({ type: "switch" }));

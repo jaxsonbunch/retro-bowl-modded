@@ -79,9 +79,11 @@
     });
     RBUMatch.guest(mine, video);
   }
+  // Only the side picked to run the game ever calls this.
+  const makePicture = () => (picture = RBUMatch.picture());
   async function host() {
     connecting();
-    const mine = link = Object.assign(await RBUNet.host(server, picture = RBUMatch.picture()), { hosting: true });
+    const mine = link = await RBUNet.host(server, makePicture);
     show(text(70, "TELL YOUR FRIEND THIS CODE") + text(100, mine.code, 30) +
       text(160, "WAITING FOR THEM TO JOIN...") + button("CANCEL", 190, 190, 100, "home"));
     await play(mine);
@@ -96,13 +98,13 @@
   async function join() {
     const code = panel.querySelector("#rbo-code").value;
     connecting();
-    const mine = link = await RBUNet.join(server, code);
+    const mine = link = await RBUNet.join(server, code, makePicture);
     await play(mine);
   }
   async function quick() {
     connecting();
-    const mine = link = await RBUNet.quick(server, () => (picture = RBUMatch.picture()));
-    if (mine.hosting) show(text(100, "LOOKING FOR AN OPPONENT...") + button("CANCEL", 190, 190, 100, "home"));
+    const mine = link = await RBUNet.quick(server, makePicture);
+    if (mine.creator) show(text(100, "LOOKING FOR AN OPPONENT...") + button("CANCEL", 190, 190, 100, "home"));
     await play(mine);
   }
 
