@@ -35,6 +35,7 @@
   // [role, names]. Edit here to change the page.
   const TEAM = [
     ["CREATOR", ["JAXSON BUNCH"]],
+    ["DEVELOPER", ["NEPETA"]],
     ["ORIGINAL MOD", ["TFM"]],
     ["FIELDS", ["TFM", "OSCAR", "BINZERS", "THOMAS EDWARD BRADY JR.", "VUBBZ", "KLUKE", "VONNODUNNO", "WEISHARRK", "LSUONTOP", "MMKEY0", "DOMINICGUYZ"]],
     ["SCOREBUGS", ["TFM", "JJ"]],
