@@ -22,15 +22,16 @@
     "box-sizing:border-box;color:#fff;" +
     "font-family:var(--rbo-font,monospace);text-transform:uppercase}" +
     ".rbo-pad:where(:not(.rbc-ui-btn)){border:3px solid #fff;background:rgba(15,12,30,.55)}" +
-    ".rbo-stick{left:4vw;bottom:24vh;width:26vh;height:26vh;border-radius:50%}" +
+    ".rbo-stick{left:4vw;bottom:16vh;width:26vh;height:26vh;border-radius:50%}" +
     ".rbo-knob{position:absolute;left:32%;top:32%;width:36%;height:36%;border-radius:50%;background:#fff;pointer-events:none}" +
-    ".rbo-switch{right:4vw;bottom:28vh;width:18vh;height:18vh;border-radius:50%;font-size:2.6vh;display:flex;align-items:center;justify-content:center}" +
+    ".rbo-switch{right:4vw;bottom:20vh;width:18vh;height:18vh;border-radius:50%;font-size:2.6vh;display:flex;align-items:center;justify-content:center}" +
     ".rbo-hint{right:1vw;top:1vh;padding:6px 10px;font-size:1.9vh;pointer-events:none;white-space:nowrap}" +
     ".rbo-paused .rbo-stick,.rbo-paused .rbo-switch,.rbo-paused .rbo-hint{display:none}" +
     ".rbo-quit,.rbo-pause{--rbc-ui-fill:var(--rbu-fill,#392751);left:1vw;font-size:2.4vh;width:21vh;height:9vh;padding:0;display:grid;place-items:center;border:0;cursor:pointer}" +
-    ".rbo-pause{top:38vh}" +
+    // Keep the native Change Play target clear, including on a letterboxed stream.
+    ".rbo-pause{top:47vh}" +
     ".rbo-pad.rbo-screen{display:flex;left:0;top:0;right:0;bottom:0;border:0;z-index:2147483005;background:var(--rbu-fill,#392751);--rbc-ui-fill:var(--rbu-fill,#392751)}" +
-    ".rbo-quit{top:27vh}" +
+    ".rbo-quit{top:36vh}" +
     ".rbo-note{left:50%;top:1vh;transform:translateX(-50%);padding:6px 12px;font-size:2.6vh;pointer-events:none;white-space:nowrap}";
   function el(cls, html) {
     const d = document.createElement(cls.includes("rbc-ui-btn") ? "button" : "div");

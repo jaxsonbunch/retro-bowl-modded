@@ -52,10 +52,11 @@ node online/tests/browser.cjs
 node online/tests/browser.cjs --full
 ```
 
-Both runs check room codes, cancellations, independent picks, invalid matchups, ready
-resets, real WebRTC video, pauses and switching possession. They hold the
-defensive stick through the snap and compare all 11 positions, then check
-the final score, Quick Match, a second game and a closed tab. The short
+Both runs check room codes, cancellations, independent picks, invalid matchups,
+ready resets, real WebRTC video, pauses and switching possession. Each quarterback
+uses Change Play and spends only their own audible. The checks hold the defensive
+stick through the snap and compare all 11 positions, then check the final score,
+Quick Match, a second game and a closed tab. The short
 run sets up a 7–3 lead with one second left after both sides play.
 `--full` plays all four quarters with passes and handoffs and leaves
 the score and clock to the game. In the second game it also sets up

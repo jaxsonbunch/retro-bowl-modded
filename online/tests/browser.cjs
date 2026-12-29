@@ -91,6 +91,29 @@ async function state(p) {
   });
 }
 
+async function checkAudible(host, qb, defense) {
+  const counts = () => host.evaluate(() => {
+    const c = RBC27.controller();
+    return [c.gmlaudibles, c.gmlaudibles_p2];
+  });
+  const before = await counts(), side = qb === host ? 0 : 1;
+  assert.ok(before[side] > 0, "missing Change Play allowance for P" + (side + 1));
+  // The bottom left of the native Change Play button used to overlap Quit.
+  const target = await host.evaluate(() => {
+    const btn = GetWithArray(YYASSET_REF(0x7a))[0];
+    return [(btn.x + 8) / display_get_gui_width(), (btn.y + btn.sprite_height - 4) / display_get_gui_height()];
+  });
+  await tap(defense, ...target);
+  await tick(host, 300);
+  assert.deepEqual(await counts(), before);
+  await tap(qb, ...target);
+  await tick(host, 600);
+  before[side]--;
+  assert.deepEqual(await counts(), before);
+  assert.equal(await qb.locator(".rbo-quit").innerText(), "QUIT");
+  assert.equal((await state(host)).ball, 0);
+}
+
 async function checkDefense(host, qb, defense) {
   for (const player of [qb, defense]) {
     await player.locator(".rbo-pause").tap();
@@ -103,6 +126,7 @@ async function checkDefense(host, qb, defense) {
   }
   await qb.locator("#rbo-art").waitFor();
   assert.equal(await defense.locator("#rbo-art").count(), 0);
+  await checkAudible(host, qb, defense);
   const positions = () => host.evaluate(() => GetWithArray(YYASSET_REF(0x6d)).map((p) => [p.x, p.y]));
   const atLine = await positions();
   assert.equal(atLine.length, 11);
