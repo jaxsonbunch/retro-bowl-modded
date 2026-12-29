@@ -2659,7 +2659,17 @@
     root.gml_Script_s_count_audibles = function (inst, other) {
       var cont = controllers()[0];
       if (cont && defense.opponent(cont)) return 0;
-      return originalCountAudibles.apply(this, arguments);
+      var count = originalCountAudibles.apply(this, arguments);
+      // The native QB setup reads the current side's count but always writes
+      // to P1 (or both players for a backup). Initialize just this offense
+      // on its first snap after each reset, using the normal QB allowance.
+      if (count < 0 && cont && !cont.gmlkicking && inst && inst.gmlposition === 1 &&
+          inst.gmlpmap != null && root.RBC27.onlineHost()) {
+        count = inst.gmlpmap === -4 ? 3 : root.gml_Script_s_get_num_audibles(inst, other, inst.gmlpmap);
+        if (cont.gmlpossession) cont.gmlaudibles_p2 = count;
+        else cont.gmlaudibles = count;
+      }
+      return count;
     };
   }
   var originalDoAudible = root.gml_Script_s_do_audible;

@@ -136,8 +136,13 @@ export class Room extends DurableObject {
     if (typeof data !== "string" || data.length > 20000) return from.close(1009, "Too large");
     for (const p of this.ctx.getWebSockets()) if (p !== from) p.send(data);
   }
-  webSocketClose(from) {
-    for (const p of this.ctx.getWebSockets()) if (p !== from) p.send(JSON.stringify({ type: "left" }));
+  async webSocketClose(from) {
+    // A cancelled lobby is no longer joinable, even during the grace period
+    // for Quick Match to open its first socket. Keep started rooms reserved.
+    const others = this.ctx.getWebSockets().filter((p) => p !== from);
+    if (!others.length && !(await this.ctx.storage.get("started")))
+      await this.ctx.storage.delete("open");
+    for (const p of others) p.send(JSON.stringify({ type: "left" }));
   }
   async alarm() {
     for (const p of this.ctx.getWebSockets()) p.close(1000, "Room expired");

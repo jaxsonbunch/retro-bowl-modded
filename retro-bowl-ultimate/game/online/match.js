@@ -4,38 +4,37 @@
 (function (root) {
   "use strict";
   const UI = root.RBC27UI;
-  let link = null, hosting = false, role = "menu", pad = null, frame = 0, sent = 0;
+  let link = null, hosting = false, role = "menu", pad = null, frame = 0;
+  let turn = 0, input = null, finish = null, match = null, lastPad = 0, lastScore = null;
+  const OWNER = "online/match";
   const stick = { x: 0, y: 0 };           // the defense, whoever it is
   let wantSwitch = false, defender = null;
   const defenders = new Set();
 
-  const canvas = () => document.getElementById("canvas") || document.querySelector("canvas");
+  const canvas = () => document.getElementById("canvas");
   const controller = () => root.RBC27.controller();
-  const twoHumans = () => Number(root.RBC27.master()?.gmlplayerteamindex) === -1;
-  const inMatch = () => !!(root.global.gmlexhibition && twoHumans() && controller()?.gmlpossession !== undefined &&
-    root.instance_exists(controller().id));
-
-  // The pause menu belongs to the host, whoever has the ball.
-  const paused = () => {
-    const m = root.RBC27.master();
-    try { return !!(m && root.gml_Script_s_is_paused_or_just_unpaused(m, m)); } catch (_) { return false; }
-  };
+  const inMatch = () => !!(root.global.gmlexhibition && root.RBC27.bothHuman() &&
+    controller()?.gmlpossession !== undefined && root.instance_exists(controller().id));
+  const paused = () => !!(controller() && (stopped() || Number(controller().gmlpause_state_previous) === 10));
 
   // ---- On-screen defense controls -------------------------------------------
   const CSS = ".rbo-pad{position:fixed;z-index:2147483000;touch-action:none;user-select:none;-webkit-user-select:none;" +
-    "border:3px solid #fff;box-sizing:border-box;background:rgba(15,12,30,.55);color:#fff;" +
+    "box-sizing:border-box;color:#fff;" +
     "font-family:var(--rbo-font,monospace);text-transform:uppercase}" +
-    ".rbo-stick{left:4vw;bottom:24vh;width:26vh;height:26vh;border-radius:50%}" +
+    ".rbo-pad:where(:not(.rbc-ui-btn)){border:3px solid #fff;background:rgba(15,12,30,.55)}" +
+    ".rbo-stick{left:4vw;bottom:16vh;width:26vh;height:26vh;border-radius:50%}" +
     ".rbo-knob{position:absolute;left:32%;top:32%;width:36%;height:36%;border-radius:50%;background:#fff;pointer-events:none}" +
-    ".rbo-switch{right:4vw;bottom:28vh;width:18vh;height:18vh;border-radius:50%;font-size:2.6vh;display:flex;align-items:center;justify-content:center}" +
+    ".rbo-switch{right:4vw;bottom:20vh;width:18vh;height:18vh;border-radius:50%;font-size:2.6vh;display:flex;align-items:center;justify-content:center}" +
     ".rbo-hint{right:1vw;top:1vh;padding:6px 10px;font-size:1.9vh;pointer-events:none;white-space:nowrap}" +
     ".rbo-paused .rbo-stick,.rbo-paused .rbo-switch,.rbo-paused .rbo-hint{display:none}" +
-    ".rbo-pause{left:1vw;top:42vh;padding:1.6vh 2.4vh;font-size:2.6vh}" +
-    ".rbo-pad.rbo-screen{display:flex;left:0;top:0;right:0;bottom:0;border:0;z-index:2147483005;background:#05326e;--rbc-ui-fill:#05326e}" +
-    ".rbo-quit{left:1vw;top:33vh;padding:1.6vh 2.4vh;font-size:2.6vh}" +
+    ".rbo-quit,.rbo-pause{--rbc-ui-fill:var(--rbu-fill,#392751);left:1vw;font-size:2.4vh;width:21vh;height:9vh;padding:0;display:grid;place-items:center;border:0;cursor:pointer}" +
+    // Keep the native Change Play target clear, including on a letterboxed stream.
+    ".rbo-pause{top:47vh}" +
+    ".rbo-pad.rbo-screen{display:flex;left:0;top:0;right:0;bottom:0;border:0;z-index:2147483005;background:var(--rbu-fill,#392751);--rbc-ui-fill:var(--rbu-fill,#392751)}" +
+    ".rbo-quit{top:36vh}" +
     ".rbo-note{left:50%;top:1vh;transform:translateX(-50%);padding:6px 12px;font-size:2.6vh;pointer-events:none;white-space:nowrap}";
   function el(cls, html) {
-    const d = document.createElement("div");
+    const d = document.createElement(cls.includes("rbc-ui-btn") ? "button" : "div");
     d.className = "rbo-pad " + cls;
     d.innerHTML = html || "";
     // Touches on the controls must never reach the game underneath.
@@ -69,13 +68,10 @@
     const drop = () => { held.clear(); onStick(0, 0); };
     root.addEventListener("keydown", key, true);
     root.addEventListener("keyup", key, true);
-    root.addEventListener("blur", drop);
-    return { remove() {
+    return { reset: drop, remove() {
       root.removeEventListener("keydown", key, true);
       root.removeEventListener("keyup", key, true);
-      root.removeEventListener("blur", drop);
       hint.remove();
-      onStick(0, 0);
     } };
   }
   function controls(onStick, onSwitch) {
@@ -92,13 +88,20 @@
       knob.style.transform = "translate(" + x * 90 + "%," + y * 90 + "%)";
       onStick(x, y);
     };
-    const up = (e) => { if (e.pointerId !== id) return; id = null; knob.style.transform = ""; onStick(0, 0); };
-    base.addEventListener("pointerdown", (e) => { id = e.pointerId; base.setPointerCapture?.(id); move(e); });
+    const reset = () => { id = null; knob.style.transform = ""; onStick(0, 0); };
+    const up = (e) => { if (e.pointerId === id) reset(); };
+    base.addEventListener("pointerdown", (e) => {
+      if (id !== null) return;
+      id = e.pointerId;
+      base.setPointerCapture?.(id);
+      move(e);
+    });
     base.addEventListener("pointermove", move);
     base.addEventListener("pointerup", up);
     base.addEventListener("pointercancel", up);
+    base.addEventListener("lostpointercapture", up);
     button.addEventListener("pointerdown", onSwitch);
-    return { remove() { base.remove(); button.remove(); onStick(0, 0); } };
+    return { reset, remove() { base.remove(); button.remove(); } };
   }
   let note = null;
   function say(words) {
@@ -139,6 +142,7 @@
         [root.draw_set_colour, root.draw_set_alpha, root.draw_line_width, root.draw_circle, root.draw_sprite_ext] = real;
       }
     };
+    root.RBC27.layer("s_draw_my_route", OWNER, route);
     let dot = null;
     root.draw_sprite_ext = function (inst, image, index, x, y) {
       if (link && hosting && String(image) === (dot ??= String(root.YYASSET_REF(DOT))) && secret())
@@ -179,24 +183,26 @@
     }
   }
   const POPUP = 0x0000004f;            // the backing of the game's message boxes
-  // Once per screen refresh: show it here, or send it to the friend.
+  let artSequence = 0, sentAt = 0;
   function flushArt() {
-    if (art.length) { shown_art = art; art = []; artAt = Date.now(); }
-    else if (Date.now() - artAt > 100) shown_art = [];
-    const boxed = secret() && root.instance_number(root.YYASSET_REF(POPUP)) > 0;
-    const now = secret() && !paused() && !boxed ? shown_art : [];
+    const time = performance.now();
+    if (art.length) { shown_art = art; art = []; artAt = time; }
+    else if (time - artAt > 100) shown_art = [];
+    const now = secret() && !paused() && !root.instance_number(root.YYASSET_REF(POPUP)) ? shown_art : [];
     drawArt(role === "offense" ? now : [], canvas().getBoundingClientRect());
-    const theirs = JSON.stringify(role === "defense" ? now : []);
-    if (theirs !== artSent && link) { artSent = theirs; link.send({ type: "art", d: role === "defense" ? now : [] }); }
+    const items = role === "defense" ? now : [];
+    if (!items.length && artSent === "[]") return;
+    if (items.length && time - sentAt < 32) return;
+    const data = JSON.stringify(items);
+    if (data === artSent && time - sentAt < 400) return;
+    // The first route and the clear are reliable. A new aiming arc replaces
+    // the previous frame, so loss on this channel never queues up stale arcs.
+    link.send({ type: "art", turn, seq: ++artSequence, d: items }, items.length && artSent !== "[]");
+    artSent = data;
+    sentAt = time;
   }
-  function clearArt() { art = []; shown_art = []; artSent = "[]"; drawArt([]); }
-  // Where the picture sits inside the friend's video element.
-  function videoBox(video) {
-    if (!video.videoWidth) return null;
-    const box = video.getBoundingClientRect();
-    const k = Math.min(box.width / video.videoWidth, box.height / video.videoHeight);
-    const w = video.videoWidth * k, h = video.videoHeight * k;
-    return { left: box.left + (box.width - w) / 2, top: box.top + (box.height - h) / 2, width: w, height: h };
+  function clearArt() {
+    art = []; shown_art = []; artSent = "[]"; sentAt = 0; drawArt([]);
   }
 
   // ---- The defender the second player steers (host side) --------------------
@@ -230,55 +236,104 @@
     }
     if (best) defender = best;
   }
+  // The controller enters state 2 *before* the snap. Ball 0 is lined up
+  // and 1 is still the aim dead zone. A tap can return from 1 to 0.
+  function liveBall(c, b) {
+    if (Number(c?.gmlstate) !== 2 || !b || b.gmlis_dead) return false;
+    // On a kick, state 2 is still selecting the direction.
+    if (Number(b.gmlstate) === 2) return !c.gmlkicking;
+    return [3, 5, 9, 13, 19, 21].includes(Number(b.gmlstate));
+  }
   function steer(p) {
-    if (!link || !hosting || !inMatch() || p.gmloffense) return;
+    if (!link || !hosting || !match || p.gmloffense) return;
     defenders.add(p);
     if (!defender || !root.instance_exists(defender.id) || defender.gmloffense || defender.gmldead) defender = pick();
     if (wantSwitch) { wantSwitch = false; defender = pick(true); }
-    if (p !== defender || (p.gmltackling && p.gmltackling !== -4)) return;   // blocked players stay blocked
+    if (p !== defender || (p.gmltackling && p.gmltackling !== -4)) return;
+    if (!liveBall(controller(), root.RBDefense.ball())) return;
     const force = Math.min(1, Math.hypot(stick.x, stick.y));
     if (force < 0.2) return;
     p.gmljdir = root.point_direction(0, 0, stick.x, stick.y);
     p.gmljforce = force;
+  }
+
+  // Never let a press outlive its possession. The engine assigns device 0 to
+  // the first pointer down, so a missed release would block the next QB.
+  let localPointer = null, localSeq = 0, gesture = 0;
+  function release() {
+    input?.reset();
+    pad?.reset();
+    stick.x = stick.y = 0;
+    localPointer = null;
+  }
+  function guard(e) {
+    if (!link || !hosting || !e.isTrusted || e.target !== canvas()) return;
+    // Use the same single-pointer sampler on both sides. Otherwise a short
+    // local tap can begin and end between game steps, especially on phones.
+    e.stopImmediatePropagation();
+    if (e.cancelable) e.preventDefault();
+    if (hold || paused() || !input || !["pointerdown", "pointermove", "pointerup", "pointercancel", "lostpointercapture"].includes(e.type)) return;
+    if (e.type !== "pointerdown" && e.pointerId !== localPointer) return;
+    const box = canvas().getBoundingClientRect();
+    const x = (e.clientX - box.left) / box.width, y = (e.clientY - box.top) / box.height;
+    if (role === "defense") {
+      if (e.type === "pointerdown") choose(x, y);
+      return;
+    }
+    if (role !== "offense" || Number(controller()?.gmlpossession) !== 0) return;
+    if (e.type === "pointerdown") {
+      if (localPointer !== null || e.button !== 0) return;
+      localPointer = e.pointerId;
+      canvas().setPointerCapture?.(e.pointerId);
+      gesture++;
+    }
+    const type = e.type === "lostpointercapture" ? "pointercancel" : e.type;
+    if (type === "pointerup" || type === "pointercancel") localPointer = null;
+    if (input.play({ type, x, y, gesture, seq: ++localSeq })) touched("offense");
   }
   let installed = false;
   function install() {
     if (installed) return;
     installed = true;
     hookArt();
-    const D = root.RBDefense, steerOwn = D.steer, draw = D.drawIndicators;
-    D.steer = function (p) { steerOwn.call(this, p); steer(p); };
-    D.drawIndicators = function () {
-      draw.call(this);
+    const R = root.RBC27;
+    // Exhibition changes rooms in the same step as the final whistle.
+    // Capture the result here, before the controller disappears, and let
+    // the native post-match cleanup finish before closing the online game.
+    R.matchEnd.listen(OWNER, {
+      after() {
+        if (match && hosting) match.final = score();
+      },
+    });
+    R.hook("RBDefense.steer", OWNER, (native) => function (p) {
+      native.call(this, p);
+      steer(p);
+    });
+    R.hook("RBDefense.drawIndicators", OWNER, (native) => function () {
+      native.call(this);
+      if (!match || !defender || !root.instance_exists(defender.id)) return;
       const cam = root.camera_get_active();
       view = { x: root.camera_get_view_x(cam), y: root.camera_get_view_y(cam),
         w: root.camera_get_view_width(cam), h: root.camera_get_view_height(cam) };
-      if (link && hosting && inMatch() && defender && root.instance_exists(defender.id))
-        root.draw_sprite_ext(defender, root.YYASSET_REF(0x01000050), 0, defender.x, defender.y, 3.05, 3.05, 0,
-          root.make_color_rgb(255, 64, 64), 0.6);
-    };
-    // While the friend has the ball, nothing the host does may reach the game:
-    // the game reads presses, moves and releases, so all of them stop here.
-    // A press picks the defender instead.
-    const guard = (e) => {
-      if (!link || !hosting || !e.isTrusted || e.target !== canvas()) return;
-      const box = canvas().getBoundingClientRect(), p = e.touches?.[0] || e.changedTouches?.[0] || e;
-      const fx = (p.clientX - box.left) / box.width, fy = (p.clientY - box.top) / box.height;
-      const block = () => { e.stopImmediatePropagation(); if (e.cancelable) e.preventDefault(); };
-      // On the team screen, CPU SIM would hand a friend's match to the computer.
-      if (root.global.gmlexhibition && !controller() && fx > 0.19 && fx < 0.375 && fy > 0.855 && fy < 0.98) {
-        block();
-        return say("CPU SIM IS OFF ONLINE");
-      }
-      if (role !== "defense" || stopped() || Number(controller()?.gmlcomm_stage) === 31) return;
-      block();
-      if (e.type === "pointerdown") choose(fx, fy);
-    };
+      root.draw_sprite_ext(defender, root.YYASSET_REF(0x01000050), 0, defender.x, defender.y, 3.05, 3.05, 0,
+        root.make_color_rgb(255, 64, 64), 0.6);
+    });
+    // Let the native replay boundary finish the play without a recording.
+    R.modifiers("replay.record").add(OWNER, () => { if (match) return false; });
+    R.modifiers("match.step").add(OWNER, (_, c) => {
+      if (!match || !link) return;
+      // Two-human exhibitions normally do this in exhibition-sides. Online
+      // has to follow possession itself so neither side gets CPU modifiers.
+      const side = Number(c.gmlpossession);
+      if (side === 0 || side === 1) c.gmlhuman_team = side;
+      if (role === (side === 1 ? "defense" : "offense") && !paused()) input?.step();
+    });
+    root.addEventListener("lostpointercapture", guard, true);
     for (const kind of ["pointer", "mouse", "touch"])
-      for (const part of kind === "touch" ? ["start", "move", "end"] : ["down", "move", "up", "over"])
+      for (const part of kind === "touch" ? ["start", "move", "end", "cancel"] : ["down", "move", "up", "over", "out", "cancel"])
         root.addEventListener(kind + part, guard, { capture: true, passive: false });
     root.addEventListener("keydown", (e) => {
-      if (link && hosting && e.isTrusted && role === "defense" && !stopped() && e.code !== "Space" && !MOVES[e.code])
+      if (link && hosting && role === "defense" && e.code !== "Space" && !MOVES[e.code])
         e.stopImmediatePropagation();
     }, true);
   }
@@ -296,7 +351,7 @@
     screen = null;
     if (title === null) return;
     const line = (y, body, size) => '<p style="position:absolute;margin:0;text-align:center;' + UI.at(0, y, 480) +
-      ";font-size:" + UI.gp(size) + '">' + body + "</p>";
+      ";font-size:" + UI.gp(size) + '">' + UI.esc(body) + "</p>";
     const width = 140, gap = 14, left = 240 - (choices.length * width + (choices.length - 1) * gap) / 2;
     screen = el("rbo-screen rbc-ui-screen", '<div class="rbc-ui-stage">' + line(58, title, 14) +
       lines.map((t, i) => line(108 + i * 22, t, 8)).join("") +
@@ -321,56 +376,54 @@
   const PAUSES = 5, PAUSE_MS = 30000, WARN_MS = 45000, FORFEIT_MS = 60000;
   let pauses = [PAUSES, PAUSES], hold = null, activeAt = 0, shown = "", held = "";
   const touched = (side) => { if (role === side) activeAt = Date.now(); };
-  const own = (e) => { if (e.isTrusted && link && hosting) touched("offense"); };
   const stopped = () => Number(controller()?.gmlstate) === 10;
-  // The game's own pause, without its menu when we are the ones pausing.
+  // Keep all of the game's normal pause guards (dead ball, popups, kicking).
+  // Its browser flag only allows the offline Exhibition pause button.
   function toggle() {
-    const c = controller();
-    try { root.gml_Script_s_pause_toggle(c, c, false); } catch (_) {}
+    const c = controller(), browser = root.global.gmlbrowser;
+    try {
+      root.global.gmlbrowser = false;
+      root.gml_Script_s_pause_toggle(c, c, false);
+    } finally { root.global.gmlbrowser = browser; }
   }
   // The line at the top of both screens. Each side reads it its own way.
   function status(mine, theirs) {
-    say(mine);
+    if (Date.now() >= noticeUntil) say(mine);
     if (theirs !== shown) { shown = theirs; link?.send({ type: "note", text: theirs }); }
   }
-  // Ends the match with a winner: 1 is the host, 2 the friend.
-  function end(winner, why) {
-    const other = link;
-    link = null;
-    const result = (won) => (won ? "YOU WIN" : "YOU LOSE") + " - " + why;
-    other.send({ type: "over", text: result(winner === 2) });
-    // A moment for the message to arrive before the line is cut.
-    setTimeout(() => {
-      other.close();
-      root.RBUMatch.stop();
-      flash(result(winner === 1));
-      setTimeout(() => location.reload(), 4000);
-    }, 500);
-    panel(null);
+  function score() {
+    if (!hosting) return lastScore;
+    const points = controller()?.gmlteam_score;
+    return points ? [Number(points[0]), Number(points[1])] : lastScore;
   }
-  function flash(words) {
-    const css = document.createElement("style");
-    css.id = "rbo-match-css"; css.textContent = CSS;
-    document.head.appendChild(css);
-    say(words);
+  function end(winner, reason, points = score()) {
+    if (!link) return;
+    link.send({ type: "over", winner, reason, score: points });
+    finish(winner, reason, points);
   }
   // What either player asked for on the pause screen or pause button.
   function ask(player, a) {
     if (!link || role === "menu") return;
-    if (a === "quit") return end(3 - player, player === 1 ? "HOST QUIT" : "FRIEND QUIT");
+    if (a === "quit") return end(2 - player, "PLAYER " + player + " QUIT");
     if (a === "pause") {
       if (hold || stopped() || pauses[player - 1] < 1) return;
       toggle();
-      if (!stopped()) return;        // the game cannot pause at this moment
+      if (!stopped()) {
+        if (player === 1) notice("PAUSE BETWEEN PLAYS");
+        else link.send({ type: "wait" });
+        return;
+      }
+      release();
       pauses[player - 1]--;
       hold = { by: player, until: Date.now() + PAUSE_MS };
     } else if (hold && a === "resume") {
       if (player !== hold.by && Date.now() < hold.until) return;
-      hold = null;
       if (stopped()) toggle();
+      if (stopped()) return;
+      hold = null;
       activeAt = Date.now();
     } else if (hold && a === "claim") {
-      if (player !== hold.by && Date.now() >= hold.until) end(player, "PAUSE TIME RAN OUT");
+      if (player !== hold.by && Date.now() >= hold.until) end(player - 1, "PAUSE TIME RAN OUT");
     }
   }
   function sendHold() {
@@ -381,101 +434,107 @@
     if (text !== held) { held = text; link?.send(msg); }
   }
   function rules() {
-    if (role === "menu" || Number(controller().gmlcomm_stage) === 31) {
-      pauses = [PAUSES, PAUSES]; hold = null; activeAt = Date.now(); panel(null); return status("", "");
+    // The guest has no local controller. Keep the score even if the host
+    // closes the tab before it can send a final result.
+    const points = controller().gmlteam_score;
+    if (points && (points[0] !== lastScore?.[0] || points[1] !== lastScore?.[1])) {
+      lastScore = score();
+      link.send({ type: "score", points: lastScore });
     }
     const now = Date.now();
     // The host used the game's own pause button.
     if (stopped() && !hold) {
-      if (pauses[0] > 0) { pauses[0]--; hold = { by: 1, until: now + PAUSE_MS }; }
+      if (pauses[0] > 0) { release(); pauses[0]--; hold = { by: 1, until: now + PAUSE_MS }; }
       else toggle();
     } else if (!stopped() && hold) hold = null;
     sendHold();
     if (hold) { activeAt = now; return status("", ""); }
     const idle = now - activeAt, left = Math.ceil((FORFEIT_MS - idle) / 1000);
-    if (idle >= FORFEIT_MS) return end(role === "offense" ? 2 : 1, "IDLE TOO LONG");
+    if (idle >= FORFEIT_MS) return end(role === "offense" ? 1 : 0, "IDLE TOO LONG");
     const mine = role === "offense" ? "YOUR BALL" : "DEFENSE", theirs = role === "offense" ? "DEFENSE" : "YOUR BALL";
     if (idle < WARN_MS) return status(mine, theirs);
     const slow = "PLAY OR FORFEIT - " + left, wait = "OPPONENT IDLE - " + left;
     status(role === "offense" ? slow : wait, role === "offense" ? wait : slow);
   }
 
-  // The host can always get out. Two taps, so a stray touch does not throw a
-  // game away.
-  let quit = null;
-  function quitButton(show) {
-    if (!show) { quit?.remove(); quit = null; return; }
-    if (quit) return;
-    const button = quit = el("rbo-quit", "QUIT");
-    let armed = 0;
-    button.addEventListener("pointerdown", () => {
-      if (Date.now() - armed > 3000) {
-        armed = Date.now();
-        button.textContent = "SURE?";
-        setTimeout(() => { button.textContent = "QUIT"; }, 3000);
-        return;
-      }
-      end(2, "HOST QUIT");
-    });
+  // Two taps for either player. Keep the button until the host confirms.
+  let quit = null, pauseKey = null, resetQuit, noticeUntil = 0;
+  function notice(words) {
+    noticeUntil = Date.now() + 1500;
+    say(words);
   }
-
-  // The friend's own pause button.
-  let pauseKey = null;
-  function pauseButton(count, press) {
-    if (count === null) { pauseKey?.remove(); pauseKey = null; return; }
-    if (!pauseKey) {
-      pauseKey = el("rbo-pause", "");
-      pauseKey.addEventListener("pointerdown", press || (() => link?.send({ type: "act", a: "pause" })));
+  function action(a) {
+    if (hosting) ask(1, a);
+    else link?.send({ type: "act", a });
+  }
+  function buttons(count) {
+    if (!quit) {
+      quit = el("rbo-quit rbc-ui-btn", "QUIT");
+      quit.addEventListener("pointerdown", () => {
+        if (quit.textContent === "SURE?") return action("quit");
+        quit.textContent = "SURE?";
+        resetQuit = setTimeout(() => { if (quit) quit.textContent = "QUIT"; }, 3000);
+      });
+      pauseKey = el("rbo-pause rbc-ui-btn");
+      pauseKey.addEventListener("pointerdown", () => action("pause"));
     }
-    pauseKey.textContent = "PAUSE " + count;
+    const label = "PAUSE " + count;
+    if (pauseKey.textContent !== label) {
+      pauseKey.textContent = label;
+      pauseKey.disabled = count === 0;
+    }
   }
-
-  // ---- Who is doing what (host side) ----------------------------------------
-  function hostRole() {
-    if (!inMatch()) return "menu";
-    return Number(controller().gmlpossession) === 1 ? "defense" : "offense";   // the host's own job
+  function setRole(next) {
+    release();
+    pad?.remove();
+    pad = null;
+    role = next;
+    clearArt();
+    defender = view = null;
+    wantSwitch = false;
+    defenders.clear();
+    activeAt = Date.now();
+    shown = held = "";
+    if (role === "defense") {
+      if (hosting) pad = controls((x, y) => { stick.x = x; stick.y = y; }, swap);
+      else {
+        let moving = false;
+        pad = controls((x, y) => {
+          const replace = moving && !!(x || y);
+          moving = !!(x || y);
+          link?.send({ type: "pad", x, y, turn, seq: ++lastPad }, replace);
+        }, () => link?.send({ type: "switch", turn }));
+      }
+    }
   }
   function tick() {
-    frame = requestAnimationFrame(tick);
-    if (!link) return;   // forfeited or quit, waiting to leave
-    // Picking teams: both sides are people, so Exhibition starts that way.
-    const m = root.RBC27.master();
-    if (m && root.global.gmlexhibition && !controller() && !twoHumans()) {
-      m.gmlplayerteamindex = -1;
-      try { root.gml_Script_s_update_exhibition_controllers(m, m); } catch (_) {}
+    if (!link) return;
+    if (match?.final) {
+      const [away, home] = match.final;
+      return end(away === home ? null : away > home ? 0 : 1, "FINAL", match.final);
     }
-    // Out of the way of the pause menu.
+    if (!inMatch()) return end(null, "MATCH INTERRUPTED");
+    const next = Number(controller().gmlpossession) === 1 ? "defense" : "offense";
+    if (next !== role) {
+      setRole(next);
+      link.send({ type: "role", turn: ++turn, role: next === "offense" ? "defense" : "offense" });
+    }
     document.documentElement.classList.toggle("rbo-paused", paused());
-    const now = hostRole();
-    if (now !== role) {
-      role = now;
-      pad?.remove();
-      pad = null;
-      stick.x = stick.y = 0;
-      defender = null;
-      defenders.clear();
-      // The host's stick is defense, so it does not count against the ball carrier.
-      if (role === "defense") pad = controls((x, y) => { stick.x = x; stick.y = y; }, swap);
-      activeAt = Date.now();
-      shown = "";
-      sent = 0;
-    }
-    // Repeated now and then, in case the friend's screen was not ready.
-    if (--sent < 0) { link.send({ type: "role", role: role === "menu" ? "menu" : role === "offense" ? "defense" : "offense" }); sent = 60; shown = null; held = ""; }
-    quitButton(role !== "menu");
-    // On defense the game's pause button is out of reach with everything else.
-    pauseButton(role === "defense" && !stopped() ? pauses[0] : null, () => ask(1, "pause"));
+    buttons(pauses[0]);
     rules();
-    if (link) flushArt();
+    if (!link) return;
+    flushArt();
+    frame = requestAnimationFrame(tick);
   }
 
-  // Everything the host hears, as one sound track for the friend.
+  // Combine the game's existing sound outputs into one optional audio track.
   function sound() {
-    const speakers = root.RBUSpeakers, mixer = new AudioContext(), out = mixer.createMediaStreamDestination();
+    const speakers = root.RBUSpeakers;
+    if (!speakers.connect || !root.AudioContext?.prototype.createMediaStreamDestination) return null;
+    const mixer = new AudioContext(), out = mixer.createMediaStreamDestination();
     const taps = new Map(), seen = new Set();
     speakers.mix = (node) => {
-      if (seen.has(node)) return;
-      seen.add(node);
+      if (seen.has(node) || node.context.state === "closed") return;
       let tap = taps.get(node.context);
       if (!tap) {
         tap = node.context.createMediaStreamDestination();
@@ -483,158 +542,209 @@
         mixer.createMediaStreamSource(tap.stream).connect(out);
       }
       speakers.connect.call(node, tap);
+      seen.add(node);
     };
     speakers.nodes.forEach(speakers.mix);
     mixer.resume().catch(() => {});
-    return { track: out.stream.getAudioTracks()[0], stop() { speakers.mix = null; mixer.close().catch(() => {}); } };
+    return { track: out.stream.getAudioTracks()[0], stop() {
+      speakers.mix = null;
+      for (const node of seen) {
+        try { node.disconnect(taps.get(node.context)); } catch (_) {}
+      }
+      for (const tap of taps.values()) tap.stream.getTracks().forEach((t) => t.stop());
+      mixer.close().catch(() => {});
+    } };
   }
 
-  // The friend sees one picture: the field with the scorebug drawn over it.
+  // Negotiate a blank track. Never stream a save, menu or the team picker.
+  // Draw once per new source frame, with a timer for older mobile WebViews.
   function picture() {
     const source = canvas(), feed = document.createElement("video"), out = document.createElement("canvas");
-    feed.muted = true; feed.playsInline = true;
-    feed.srcObject = source.captureStream(60);
-    feed.play().catch(() => {});
-    const ctx = out.getContext("2d");
-    let timer = 0, last = 0, done = false;
-    const draw = () => {
-      const view = source.getBoundingClientRect(), k = Math.min(1, 960 / (view.width || 960));
+    out.width = 960; out.height = 540;
+    const ctx = out.getContext("2d", { alpha: false });
+    const stream = out.captureStream(45);
+    let audio, timer = 0, done = false;
+    try {
+      audio = sound();
+      if (audio) stream.addTrack(audio.track);
+    } catch (_) {} // Game audio may be unavailable on this device.
+    function draw() {
+      if (done || feed.readyState < 2) return;
+      const view = source.getBoundingClientRect();
+      if (!view.width || !view.height) return;
+      const k = Math.min(1, 960 / view.width);
       const w = Math.round(view.width * k / 2) * 2, h = Math.round(view.height * k / 2) * 2;
-      if (!w || !h) return;
       if (out.width !== w || out.height !== h) { out.width = w; out.height = h; }
-      if (feed.readyState >= 2) ctx.drawImage(feed, 0, 0, w, h);
-      for (const bug of document.querySelectorAll("canvas#rbc-scorebug")) {
+      ctx.drawImage(feed, 0, 0, w, h);
+      const bug = document.getElementById("rbc-scorebug");
+      if (bug) {
         const r = bug.getBoundingClientRect(), css = getComputedStyle(bug);
         if (r.width && css.display !== "none" && css.visibility !== "hidden" && css.opacity !== "0")
           ctx.drawImage(bug, (r.x - view.x) * k, (r.y - view.y) * k, r.width * k, r.height * k);
       }
-      last = performance.now();
+    }
+    function next() { if (!done) { draw(); feed.requestVideoFrameCallback(next); } }
+    stream.startDrawing = () => {
+      feed.muted = true;
+      feed.playsInline = true;
+      feed.srcObject = source.captureStream(45);
+      if (feed.requestVideoFrameCallback) feed.requestVideoFrameCallback(next);
+      else timer = setInterval(draw, 1000 / 30);
+      return feed.play();
     };
-    draw();
-    const next = () => { if (done) return; draw(); feed.requestVideoFrameCallback(next); };
-    feed.requestVideoFrameCallback?.(next);
-    // A timer too, not animation frames, so the friend keeps a picture if the host switches apps briefly.
-    timer = setInterval(() => { if (performance.now() - last > 40) draw(); }, 1000 / 30);
-    const stream = out.captureStream(60), audio = sound();
-    stream.addTrack(audio.track);
-    stream.stopDrawing = () => { done = true; clearInterval(timer); feed.srcObject = null; audio.stop(); };
+    stream.stopDrawing = () => {
+      if (done) return;
+      done = true;
+      clearInterval(timer);
+      feed.srcObject?.getTracks().forEach((t) => t.stop());
+      feed.srcObject = null;
+      stream.getTracks().forEach((t) => t.stop());
+      audio?.stop();
+    };
     return stream;
   }
 
+  // Use Exhibition's scratch team list, roster and exit routine. No team's
+  // save is used to build a roster and no saved options are edited.
+  async function stage([away, home], signal) {
+    const m = root.RBC27.master(), g = root.global, clubs = root.RBC27FranchiseMatch;
+    if (!m || g.gmlexhibition || root.RBC27CareerStart?.suspendForOnline?.() === false)
+      throw Error("Exhibition unavailable");
+    const nflVenue = clubs.onlineVenue(away, home);
+    if (nflVenue) await clubs.preloadOnline(away, home);
+    if (signal.aborted) return;
+    match = root.RBC27H2HGameplay = {
+      active: true, authority: true, nflVenue, nflScorebug: nflVenue ? "nflespn" : null,
+      localPuntKicker: true,
+    };
+    root.rb_college_exh_begin(m, m);
+    if (!g.rbCollegeExhibition || !g.gmlexh_fix) throw Error("Exhibition unavailable");
+    m.gmlplayerteamindex = -1;
+    m.gmlqb_mode = 0;
+    m.gmlforce_uniform_sel1 = m.gmlforce_uniform_sel2 = 0;
+    if (nflVenue) root.RBC27HighSchools.startOnlinePro();
+    else {
+      root.ds_map_set(g.gmlexh_fix, "away_team", away);
+      root.ds_map_set(g.gmlexh_fix, "home_team", home);
+    }
+    const next = () => new Promise((resolve) => requestAnimationFrame(resolve));
+    // The uniform room's Create event builds both native player lists.
+    while (!signal.aborted && root.room_get_name(root.g_pBuiltIn.get_current_room()) !== "rm_exhibition") await next();
+    if (signal.aborted) return;
+    if (!root.RBC27FieldMatchReady(away, home))
+      await root.RBC27EnsureOnlineMatchField(away, home, "home");
+    if (signal.aborted) return;
+    root.gml_Script_s_set_up_uniforms_exhibition(m, m);
+    if ([away, home].some((uid, i) => Number(root.ds_map_find_value(m.gmlteam[i], "uid")) !== uid))
+      throw Error("Teams unavailable");
+    root.gml_Script_btn_click_Exhibition_Play(m, m);
+    m.gmlop_matchlength = -1;  // one-minute quarters on the temporary master
+    while (!signal.aborted && !inMatch()) await next();
+  }
+
+  function setup(newLink, done) {
+    link = newLink;
+    hosting = link.hosting;
+    finish = done;
+    lastScore = null;
+    turn = lastPad = artSequence = noticeUntil = 0;
+    pauses = [PAUSES, PAUSES];
+    activeAt = Date.now();
+    const css = document.createElement("style");
+    css.id = "rbo-match-css"; css.textContent = CSS;
+    document.head.appendChild(css);
+    root.addEventListener("blur", release);
+  }
+  function fromGuest(msg) {
+    if (msg.type === "act") {
+      if (["pause", "resume", "claim", "quit"].includes(msg.a)) ask(2, msg.a);
+      return;
+    }
+    if (msg.turn !== turn || hold || paused() || !inMatch()) return;
+    if (role === "defense" && Number(controller().gmlpossession) === 1) {
+      if (input.play(msg)) touched("defense");
+    } else if (role === "offense" && Number(controller().gmlpossession) === 0) {
+      if (msg.type === "pad" && Number.isSafeInteger(msg.seq) && msg.seq > lastPad &&
+          Number.isFinite(msg.x) && Number.isFinite(msg.y)) {
+        lastPad = msg.seq;
+        stick.x = Math.max(-1, Math.min(1, msg.x));
+        stick.y = Math.max(-1, Math.min(1, msg.y));
+      } else if (msg.type === "switch") swap();
+      else if (msg.type === "pick" && Number.isFinite(msg.x) && Number.isFinite(msg.y)) choose(msg.x, msg.y);
+    }
+  }
+
   root.RBUMatch = {
-    picture,
-    host(newLink) {
-      this.stop();
-      link = newLink;
-      hosting = true;
+    picture, score, liveBall,
+    async host(newLink, picks, stream, signal, live, done) {
+      setup(newLink, done);
       install();
-      pauses = [PAUSES, PAUSES];
-      hold = null;
-      held = "";
-      activeAt = Date.now();
-      for (const t of ["pointerdown", "pointerup"]) root.addEventListener(t, own, true);
-      const css = document.createElement("style");
-      css.id = "rbo-match-css"; css.textContent = CSS;
-      document.head.appendChild(css);
-      link.onmessage = (msg) => {
-        if (msg?.type === "pad") {
-          if (role !== "offense") return;
-          stick.x = Math.max(-1, Math.min(1, Number(msg.x) || 0));
-          stick.y = Math.max(-1, Math.min(1, Number(msg.y) || 0));
-        } else if (msg?.type === "switch") {
-          if (role === "offense") swap();
-        } else if (msg?.type === "pick") {
-          if (role === "offense") choose(Number(msg.x), Number(msg.y));
-        } else if (msg?.type === "act") {
-          if (["pause", "resume", "claim", "quit"].includes(msg.a)) ask(2, msg.a);
-        } else if (role === "defense" && !paused()) {
-          touched("defense");
-          root.RBURemote.play(canvas(), msg);   // their ball, their touches
-        }
-      };
+      await stage(picks, signal);
+      if (signal.aborted) return;
+      await stream.startDrawing();
+      if (signal.aborted) return;
+      input = root.RBURemote.receiver(canvas());
+      link.onmessage = fromGuest;
       tick();
+      live();
     },
-    guest(newLink, video) {
-      this.stop();
-      link = newLink;
-      hosting = false;
-      const css = document.createElement("style");
-      css.id = "rbo-match-css"; css.textContent = CSS;
-      document.head.appendChild(css);
-      const off = root.RBURemote.send(video, link);
-      // On defense, a press picks which defender to control.
-      const aim = (e) => {
-        const box = videoBox(video);
-        if (role === "defense" && box)
-          link?.send({ type: "pick", x: (e.clientX - box.left) / box.width, y: (e.clientY - box.top) / box.height });
-      };
-      video.addEventListener("pointerdown", aim);
-      this.unsend = () => { off(); video.removeEventListener("pointerdown", aim); };
-      let count = 5;
-      const pick = (a) => {
-        // Quitting is leaving: the host sees the line drop and takes the win.
-        if (a === "quit") return document.querySelector('#rbo [data-act="home"]')?.click();
-        link?.send({ type: "act", a });
-      };
+    guest(newLink, video, live, done) {
+      setup(newLink, done);
+      input = root.RBURemote.send(video, link, () => ({ role: screen ? "menu" : role, turn }));
+      let count = PAUSES;
+      function reveal() {
+        if (link === newLink && role !== "menu" && video.readyState >= 2) live();
+      }
+      video.onplaying = reveal;
       link.onmessage = (msg) => {
-        if (msg?.type === "hold") {
+        if (msg.type === "role" && ["offense", "defense"].includes(msg.role) && Number.isSafeInteger(msg.turn) && msg.turn > turn) {
+          setRole(msg.role);
+          turn = msg.turn;
+          buttons(count);
+          reveal();
+        } else if (msg.type === "hold") {
+          if (msg.hold && (typeof msg.hold.mine !== "boolean" || !Number.isSafeInteger(msg.hold.left))) return;
+          if (msg.hold && !screen) release();
           count = Number(msg.mine) || 0;
-          if (role !== "menu") pauseButton(count);
-          return holdScreen(msg.hold, count, Number(msg.theirs) || 0, pick);
-        }
-        if (msg?.type === "art") return drawArt(Array.isArray(msg.d) ? msg.d : [], videoBox(video));
-        if (msg?.type === "note") return say(String(msg.text).slice(0, 60));
-        if (msg?.type === "over") {
-          const words = String(msg.text).slice(0, 60);
-          panel(null); pauseButton(null);
-          return void setTimeout(() => { flash(words); setTimeout(() => say(""), 8000); }, 800);
-        }
-        if (msg?.type !== "role" || msg.role === role) return;
-        role = msg.role;
-        pauseButton(role === "menu" ? null : count);
-        pad?.remove();
-        pad = null;
-        if (role === "defense") {
-          let last = 0;
-          pad = controls((x, y) => {
-            const now = Date.now();
-            if ((x || y) && now - last < 33) return;
-            last = now;
-            link?.send({ type: "pad", x, y });
-          }, () => link?.send({ type: "switch" }));
-        }
+          buttons(count);
+          holdScreen(msg.hold, count, Number(msg.theirs) || 0, action);
+        } else if (msg.type === "art" && msg.turn === turn && Number.isSafeInteger(msg.seq) && msg.seq > artSequence && role === "offense") {
+          artSequence = msg.seq;
+          if (Array.isArray(msg.d) && msg.d.every((a) => Array.isArray(a) && ["a", "d", "l"].includes(a[0]) &&
+              a.length === ({ a: 7, d: 6, l: 8 })[a[0]] && a.slice(1).every(Number.isFinite) &&
+              (a[0] === "l" ? a[5] : a[3]) >= 0))
+            drawArt(msg.d, root.RBURemote.videoBox(video));
+        } else if (msg.type === "score" && Array.isArray(msg.points) && msg.points.length === 2 &&
+            msg.points.every(Number.isSafeInteger)) lastScore = msg.points;
+        else if (msg.type === "note") say(String(msg.text).slice(0, 60));
+        else if (msg.type === "wait") {
+          say("PAUSE BETWEEN PLAYS");
+          setTimeout(() => { if (link === newLink) say(role === "offense" ? "YOUR BALL" : "DEFENSE"); }, 1500);
+        } else if (msg.type === "over") finish(msg.winner, String(msg.reason).slice(0, 40), msg.score);
       };
     },
     stop() {
-      // Mid-game the two-player match carries on, so say who is in charge now.
-      const left = !!(link && hosting && role !== "menu");
-      for (const t of ["pointerdown", "pointerup"]) root.removeEventListener(t, own, true);
-      shown = "";
-      clearArt();
+      if (!link) return;
+      link.onmessage = null;
       cancelAnimationFrame(frame);
+      clearTimeout(resetQuit);
+      root.removeEventListener("blur", release);
       document.documentElement.classList.remove("rbo-paused");
-      this.unsend?.();
-      this.unsend = null;
-      quitButton(false);
-      pauseButton(null);
+      setRole("menu");
+      input?.remove?.();
+      input = null;
+      quit?.remove(); pauseKey?.remove();
+      quit = pauseKey = null;
       panel(null);
-      hold = null;
-      const old = pad;
-      pad = null;
-      link = null;
-      old?.remove();
       say("");
       document.getElementById("rbo-match-css")?.remove();
-      role = "menu";
-      stick.x = stick.y = 0;
-      defender = null;
-      defenders.clear();
-      if (left) {
-        const css = document.createElement("style");
-        css.id = "rbo-match-css"; css.textContent = CSS;
-        document.head.appendChild(css);
-        say("OPPONENT LEFT - YOU WIN");
-        setTimeout(() => location.reload(), 4000);
+      link = finish = hold = null;
+      hosting = false;
+      if (match) {
+        if (stopped()) toggle();
+        const m = root.RBC27.master();
+        if (root.global.rbCollegeExhibition) root.rb_college_exh_exit(m, m);
+        root.RBC27H2HGameplay = match = null;
       }
     },
   };

@@ -148,7 +148,9 @@
     if (!opts.teams || !opts.confs) return;
     build();
     var sel = opts.teams[opts.selected];
-    conf = sel ? sel.conference : null;
+    // A new online player has no previous club. Open the first pro tab
+    // without marking a team or showing the college division selector.
+    conf = sel ? sel.conference : opts.conferenceTabs ? Number(Object.keys(opts.confs)[0]) : null;
     step = conf != null ? 2 : 1;
     division = conf != null ? Number(opts.confs[conf].tier) || 1 : (confsIn(1).length ? 1 : confsIn(2).length ? 2 : 3);
     page = 0;

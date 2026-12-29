@@ -313,6 +313,10 @@
     originalCollision = balancedCollision(native);
     return function (p, other) {
       var cont = list(ASSET_CONTROLLER)[0], ball = currentBall();
+      // A short kick can touch the holder as it leaves his hands. The
+      // field-goal step cannot advance a caught pass (ball state 5).
+      // Leave field goals and PATs to the kick logic. Kickoffs can be caught.
+      if (cont && (cont.gmlkicking === 1 || cont.gmlkicking === 2) && onlineMatch()) return false;
       // The receiver side: contest the catch before the native code makes it.
       if (p && p.gmloffense && !p.gmldead && defense &&
           ball && Number(ball.gmlstate) === 3 && !ball.gmlis_dead &&

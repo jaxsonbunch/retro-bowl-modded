@@ -336,7 +336,8 @@ function welcome(m){
 function finish(){
   var m=match(); if(!m||S.final) return; S.final=true;
   var call=['ballgame'], u=num(m.gmlhuman_team), f=m.gmlteam_score;
-  if(f&&num(f[0])!==num(f[1])&&(u===0||u===1)){
+  // Both online players hear this audio. The human side follows possession.
+  if(!root.RBC27.online()&&f&&num(f[0])!==num(f[1])&&(u===0||u===1)){
     var d=num(f[u])-num(f[1-u]), won=d>0, near=Math.abs(d)<=8;
     if(won) call.push(near?pick('survive','whatawin','doneit','finish2'):d>=17?pick('dominant','doneit'):pick('doneit','whatawin'));
     else call.push(near?pick('tough','heartbreaker'):'tough');
@@ -349,7 +350,7 @@ function hook(name,fn){
     return function(){ try{ fn(); }catch(e){ S.err=name+' '+e; } return native.apply(this,arguments); };
   });
 }
-hook('s_end_match',finish);
+root.RBC27.matchEnd.listen('audio/commentary',{before:finish});
 hook('s_do_timeout',function(){ say('timeout',2); });
 hook('s_punt',function(){ if(match()) say('punt',3); });
 setInterval(function(){ try{ watch(); }catch(e){ S.err='watch '+(e&&e.stack||e); } },60);
