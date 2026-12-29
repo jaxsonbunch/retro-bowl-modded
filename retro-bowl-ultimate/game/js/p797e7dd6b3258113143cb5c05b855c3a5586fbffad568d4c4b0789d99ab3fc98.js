@@ -799,7 +799,7 @@ var RBDefense = {
       var editing = el && (el.isContentEditable ||
         /^(INPUT|TEXTAREA|SELECT)$/.test(String(el.tagName || '').toUpperCase()));
       if (!self.playing(self.controller) || !self.selected ||
-          self.waitingForSelection || editing ||
+          self.waitingForSelection || editing || self.returner(self.controller) ||
           evt.ctrlKey || evt.metaKey || evt.altKey) return;
       if (held) self.keys[key] = true;
       if (typeof evt.preventDefault === 'function') evt.preventDefault();
@@ -1672,6 +1672,15 @@ var RBDefense = {
   },
   awaitingSelection: function (cont) {
     return this.playing(cont) && this.waitingForSelection;
+  },
+  // After a takeaway the man with the ball is a runner, not a defender. He gets
+  // the normal ball-carrier moves (back is the stutter step, forward the dive).
+  returner: function (cont) {
+    if (!this.playing(cont)) return null;
+    var ball = this.ball();
+    if (!ball || !ball.gmlholder || ball.gmlholder === -4) return null;
+    var holder = GetWithArray(ball.gmlholder)[0];
+    return holder && !holder.gmloffense && !holder.gmldead ? holder : null;
   },
   // GML instance_create_layer returns an instance handle; never assume
   // global.gmlmaster_ball is itself a mutable JavaScript object.
@@ -3225,6 +3234,7 @@ var RBDefense = {
   },
   steer: function (p) {
     if (!this.selected || p !== this.selected || !this.playing(this.controller)) return;
+    if (this.returner(this.controller)) { this.keys = {}; return; }
     var kx = (this.keys.ArrowRight || this.keys.KeyD ? 1 : 0) -
       (this.keys.ArrowLeft || this.keys.KeyA ? 1 : 0);
     var ky = (this.keys.ArrowDown || this.keys.KeyS ? 1 : 0) -
@@ -108272,7 +108282,12 @@ function gml_Object_obj_player_Step_0(_inst, _other) {
       yyInst(_inst, _other, YYASSET_REF(0x00000069)));
     _inst.gmljforce = 1;
   }
-  if (!_inst.gmloffense) RBDefense.steer(_inst);
+  if (!_inst.gmloffense) {
+    var rbReturn = RBDefense.returner(yyInst(_inst, _other, YYASSET_REF(0x00000069)));
+    if (rbReturn && yyInst(_inst, _other, gmlball).gmlholder == _inst.id)
+      gml_Script_s_check_human_control(_inst, _other);
+    RBDefense.steer(_inst);
+  }
   if (_inst.gmloffense && RBDefense.playing(yyInst(_inst, _other, YYASSET_REF(0x00000069))) &&
       yyInst(_inst, _other, gmlball).gmlholder == _inst.id &&
       yyInst(_inst, _other, gmlball).gmlstate == 5) {
