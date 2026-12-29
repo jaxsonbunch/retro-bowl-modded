@@ -136,9 +136,11 @@
     // two buttons share the row.
     const app = menu.querySelector('[data-app="open"]');
     if (!app) menu.querySelector('[data-row="3"]').style.width = UI.gp(147);
-    menu.insertAdjacentHTML("beforeend", UI.button("<b>ONLINE</b>",
+    // Closed to players until it is solid. ?online=test opens it for testing.
+    const open = new URLSearchParams(location.search).get("online") === "test";
+    menu.insertAdjacentHTML("beforeend", UI.button(open ? "<b>ONLINE</b>" : "<b>ONLINE</b><small>COMING SOON</small>",
       { cls: "rbm-small", attrs: { "data-online": "1", style: "position:absolute;" + UI.at(app ? 267 : 319, 172, app ? 96 : 147, 40) } }));
-    menu.querySelector("[data-online]").addEventListener("click", (e) => { e.stopPropagation(); home(); });
+    menu.querySelector("[data-online]").addEventListener("click", (e) => { e.stopPropagation(); if (open) home(); });
   }
   mount();
 })();
