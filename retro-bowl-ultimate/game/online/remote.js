@@ -1,40 +1,112 @@
-// Remote play over an RBUNet link. One device runs the game; the other sees it
-// and sends its touches back, so the two can never fall out of step.
+// All touches use coordinates inside the actual picture, excluding black bars.
 (function (root) {
   "use strict";
-  const TYPES = ["pointerdown", "pointermove", "pointerup", "pointercancel"];
-  const MOUSE = { pointerdown: "mousedown", pointermove: "mousemove", pointerup: "mouseup", pointercancel: "mouseup" };
+  function videoBox(video) {
+    if (!video.videoWidth || !video.videoHeight) return null;
+    const box = video.getBoundingClientRect();
+    const k = Math.min(box.width / video.videoWidth, box.height / video.videoHeight);
+    if (!k) return null;
+    const width = video.videoWidth * k, height = video.videoHeight * k;
+    return { left: box.left + (box.width - width) / 2, top: box.top + (box.height - height) / 2, width, height };
+  }
+  const clamp = (v) => Math.max(0, Math.min(1, v));
 
-  // Guest: report touches on the video as fractions of the picture, 0 to 1.
-  function send(video, link) {
-    let down = false;
-    const listen = (e) => {
-      if (e.type === "pointerdown") { down = true; video.setPointerCapture?.(e.pointerId); }
-      if (!down) return;
-      if (e.type === "pointerup" || e.type === "pointercancel") down = false;
-      const box = video.getBoundingClientRect();
-      // The video is letterboxed inside its element.
-      const scale = Math.min(box.width / video.videoWidth, box.height / video.videoHeight);
-      const w = video.videoWidth * scale, h = video.videoHeight * scale;
-      const x = (e.clientX - box.left - (box.width - w) / 2) / w;
-      const y = (e.clientY - box.top - (box.height - h) / 2) / h;
-      link.send({ type: e.type, x, y });
-      e.preventDefault();
+  // One finger owns a throw. A second finger, the defense, and letterbox taps
+  // cannot move or release it. Always send the last position reliably.
+  function send(video, link, state) {
+    let id = null, gesture = 0, sequence = 0, last;
+    const emit = (type, x, y) => {
+      last = { x, y };
+      link.send({ type, x, y, gesture, seq: ++sequence, turn: state().turn }, type === "pointermove");
     };
-    video.style.touchAction = "none";
-    for (const t of TYPES) video.addEventListener(t, listen);
-    return () => { for (const t of TYPES) video.removeEventListener(t, listen); };
+    function reset() {
+      if (id !== null) emit("pointercancel", last.x, last.y);
+      id = null;
+    }
+    function listen(e) {
+      const { role, turn } = state();
+      const box = videoBox(video);
+      if (!box) return reset();
+      const x = (e.clientX - box.left) / box.width, y = (e.clientY - box.top) / box.height;
+      if (e.type === "pointerdown") {
+        if (id !== null || e.button !== 0 || x < 0 || x > 1 || y < 0 || y > 1) return;
+        if (role === "defense") return link.send({ type: "pick", x, y, turn });
+        if (role !== "offense") return;
+        id = e.pointerId;
+        gesture++;
+        video.setPointerCapture?.(id);
+      }
+      if (id !== e.pointerId) return;
+      e.preventDefault();
+      if (e.type === "lostpointercapture" || e.type === "pointercancel") return reset();
+      emit(e.type, clamp(x), clamp(y));
+      if (e.type === "pointerup") id = null;
+    }
+    const events = ["pointerdown", "pointermove", "pointerup", "pointercancel", "lostpointercapture"];
+    for (const t of events) video.addEventListener(t, listen);
+    root.addEventListener("blur", reset);
+    return { reset, remove() {
+      reset();
+      root.removeEventListener("blur", reset);
+      for (const t of events) video.removeEventListener(t, listen);
+    } };
   }
 
-  // Host: play the guest's touch on the game canvas.
-  function play(canvas, msg) {
-    if (!TYPES.includes(msg?.type) || !Number.isFinite(msg.x) || !Number.isFinite(msg.y)) return;
-    const box = canvas.getBoundingClientRect();
-    const at = (v, size) => Math.max(0, Math.min(1, v)) * size;
-    const init = { bubbles: true, cancelable: true, button: 0, buttons: /up|cancel/.test(msg.type) ? 0 : 1,
-      clientX: box.left + at(msg.x, box.width), clientY: box.top + at(msg.y, box.height) };
-    canvas.dispatchEvent(new PointerEvent(msg.type, { ...init, pointerId: 1, pointerType: "mouse", isPrimary: true }));
-    canvas.dispatchEvent(new MouseEvent(MOUSE[msg.type], init));
+  // GameMaker samples the button once per step. Even when the network delivers
+  // an entire tap/throw at once, let the game see down, aim and up separately.
+  function receiver(canvas) {
+    let down = null, position = null, pending = [], seq = 0, sampled = true;
+    function dispatch(type, point) {
+      const box = canvas.getBoundingClientRect();
+      const init = { bubbles: true, cancelable: true, button: 0,
+        buttons: type === "pointerup" || type === "pointercancel" ? 0 : 1,
+        clientX: box.left + point.x * box.width, clientY: box.top + point.y * box.height };
+      canvas.dispatchEvent(new PointerEvent(type, { ...init, pointerId: 1, pointerType: "mouse", isPrimary: true }));
+      const mouse = type === "pointerdown" ? "mousedown" : type === "pointermove" ? "mousemove" : "mouseup";
+      canvas.dispatchEvent(new MouseEvent(mouse, init));
+    }
+    function pump() {
+      if (!sampled || !pending.length) return;
+      const point = pending.shift();
+      dispatch(point.type, point);
+      position = point.type === "pointerup" ? null : point;
+      sampled = false;
+    }
+    function step() { sampled = true; pump(); }
+    function reset() {
+      if (position) dispatch("pointercancel", position);
+      position = down = null;
+      pending = [];
+      seq = 0;
+      sampled = true;
+    }
+    function play(msg) {
+      if (!Number.isFinite(msg.x) || !Number.isFinite(msg.y) || !Number.isSafeInteger(msg.gesture) ||
+          !Number.isSafeInteger(msg.seq) || msg.seq <= seq) return false;
+      const point = { type: msg.type, x: clamp(msg.x), y: clamp(msg.y) };
+      if (msg.type === "pointerdown") {
+        if (down !== null || pending.length > 6) return false;
+        down = msg.gesture;
+      } else {
+        if (down !== msg.gesture) return false;
+        if (msg.type === "pointercancel") { reset(); return true; }
+        if (msg.type !== "pointermove" && msg.type !== "pointerup") return false;
+        // Keep only the newest unsampled movement. A lost final movement
+        // is recovered from the reliable release packet.
+        if (pending.at(-1)?.type === "pointermove") pending.pop();
+        if (msg.type === "pointerup") {
+          const prev = pending.at(-1) || position;
+          if (prev && (prev.x !== point.x || prev.y !== point.y))
+            pending.push({ ...point, type: "pointermove" });
+          down = null;
+        }
+      }
+      seq = msg.seq;
+      pending.push(point);
+      pump();
+      return true;
+    }
+    return { play, step, reset };
   }
-  root.RBURemote = { send, play };
+  root.RBURemote = { send, receiver, videoBox };
 })(window);

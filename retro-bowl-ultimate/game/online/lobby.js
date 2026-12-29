@@ -1,146 +1,230 @@
-/* Online lobby: the main menu button, quick match, hosting and joining. */
+/* Online lobby: main menu, matchmaking, ready-up and the final score. */
 (function () {
   "use strict";
   const SERVER = "https://rbu-online.tazisadev.workers.dev";
   const override = new URLSearchParams(location.search).get("server");
-  // Only a local server may replace ours, so a shared link cannot redirect players.
-  const server = /^http:\/\/localhost:\d+$/.test(override || "") ? override : SERVER;
-  // Note what plays through the speakers, so a host can send the same sound to
-  // their friend. This has to be in place before the game makes any.
-  const speakers = window.RBUSpeakers = { nodes: [], mix: null };
-  const connect = AudioNode.prototype.connect;
-  AudioNode.prototype.connect = function (to, ...rest) {
-    if (to instanceof AudioDestinationNode && this.context instanceof AudioContext) {
-      speakers.nodes.push(this);
-      speakers.mix?.(this);
-    }
-    return connect.call(this, to, ...rest);
-  };
-  speakers.connect = connect;
+  const local = ["localhost", "127.0.0.1"].includes(location.hostname);
+  const server = local && /^http:\/\/localhost:\d+$/.test(override || "") ? override : SERVER;
+
+  // Remember game sound outputs, never the microphone. Audio is optional.
+  const speakers = window.RBUSpeakers = { nodes: new Set(), mix: null };
+  if (window.AudioNode && window.AudioContext && window.AudioDestinationNode) {
+    const connect = speakers.connect = AudioNode.prototype.connect;
+    AudioNode.prototype.connect = function (to, ...rest) {
+      if (to instanceof AudioDestinationNode && this.context instanceof AudioContext) {
+        speakers.nodes.add(this);
+        speakers.mix?.(this);
+      }
+      return connect.call(this, to, ...rest);
+    };
+  }
+
   const UI = window.RBC27UI;
-  const load = (name) => new Promise((done, fail) => {
-    const s = document.createElement("script");
-    s.src = "online/" + name; s.onload = done; s.onerror = fail;
-    document.head.appendChild(s);
+  const { at, gp, esc } = UI;
+  const text = (y, body, size = 8) => '<div style="' + at(0, y, 480) + ';font-size:' + gp(size) + '">' + esc(body) + "</div>";
+  const button = (label, x, y, width, act, disabled) => UI.button(esc(label), {
+    cls: disabled ? "rbc-ui-off" : "",
+    attrs: { "data-act": act, style: at(x, y, width, 32), ...(disabled ? { disabled: "" } : {}) },
   });
-  let link = null, panel = null, picture = null;
+  const back = (act) => button("BACK", 14, 224, 76, act);
+  const cancel = () => button("CANCEL", 185, 196, 110, "home");
+  let panel, stage, session, pickerAction, statusCheck;
+  function show(title, body) {
+    statusCheck?.abort();
+    stage.innerHTML = UI.header(title) + body;
+    panel.style.display = "flex";
+  }
+  const waiting = (message) => show("HEAD TO HEAD", text(113, message) + cancel());
 
-  const text = (y, body, size) => '<p style="position:absolute;margin:0;text-align:center;' + UI.at(0, y, 480) +
-    ";font-size:" + UI.gp(size || 7) + '">' + body + "</p>";
-  const button = (label, x, y, w, act) =>
-    UI.button("<b>" + label + "</b>", { attrs: { "data-act": act, style: "position:absolute;" + UI.at(x, y, w, 32) } });
-  function show(body) {
-    panel.innerHTML = text(20, "ONLINE", 13) + body;
-    panel.parentNode.classList.add("rbo-open");
-  }
-  const menuButtons = () => button("QUICK MATCH", 130, 90, 220, "quick") + button("HOST A GAME", 130, 132, 220, "host") +
-    button("JOIN BY CODE", 130, 174, 220, "join") + button("BACK", 14, 224, 70, "close");
-  function home(message) {
-    show(text(60, message || "PLAY A FRIEND OR FIND AN OPPONENT.") + menuButtons());
-    // Say so up front if the server cannot be reached.
-    RBUNet.up(server).then((status) => {
-      const quickButton = panel.querySelector('[data-act="quick"]');
-      // A server that has not updated yet cannot match strangers.
-      if (status && !status.quickMatch) quickButton?.remove();
-      if (status || link || !quickButton) return;
-      show(text(90, "ONLINE IS DOWN RIGHT NOW. TRY AGAIN LATER.") +
-        button("TRY AGAIN", 165, 140, 150, "home") + button("BACK", 14, 224, 70, "close"));
-    });
-  }
   function leave() {
-    const old = link;
-    link = null;
-    window.RBUMatch?.stop();
-    picture?.stopDrawing();
-    picture = null;
-    old?.close();
+    statusCheck?.abort();
+    if (pickerAction) RBC27TeamPicker.close();
+    pickerAction = null;
+    const old = session;
+    session = null;
+    if (!old) return;
+    clearTimeout(old.timer);
+    old.cancel.abort();
+    old.link?.close();
+    old.picture?.stopDrawing();
+    old.video?.remove();
+    RBUMatch.stop();
   }
-  function fail(error) { leave(); home(String(error.message || error).toUpperCase()); }
 
-  const connecting = () => show(text(100, "CONNECTING...") + button("CANCEL", 190, 190, 100, "home"));
-  // Once the two are connected: the host runs the game, the guest watches it.
-  async function play(mine) {
-    mine.onclose = (why) => { if (link === mine) fail(why); };
-    await mine.ready;
-    if (link !== mine) return;
-    if (mine.hosting) {
-      RBUMatch.host(mine);
-      return show(text(70, "OPPONENT IN. YOU ARE P1, THEY ARE P2.") +
-        text(100, "PICK TEAMS IN EXHIBITION AND PLAY.") + button("PICK TEAMS", 165, 150, 150, "play"));
-    }
-    show('<video autoplay playsinline style="position:fixed;left:0;top:0;width:100vw;height:100%;object-fit:contain;background:#000"></video>' +
-      UI.button("<b>LEAVE</b>", { cls: "rbm-small", attrs: { "data-act": "home", style: "position:absolute;" + UI.at(2, 88, 52, 22) } }));
-    const video = panel.querySelector("video");
-    video.srcObject = mine.stream;
-    // Some browsers only allow sound after a touch on the page.
-    video.play().catch(() => {
-      video.muted = true; video.play();
-      window.addEventListener("pointerdown", () => { video.muted = false; video.play().catch(() => {}); }, { once: true, capture: true });
+  function home(message) {
+    leave();
+    if (!window.RTCPeerConnection || !HTMLCanvasElement.prototype.captureStream || !window.PointerEvent)
+      return show("HEAD TO HEAD", text(105, "THIS BROWSER CANNOT PLAY ONLINE.") + back("close"));
+    show("HEAD TO HEAD", text(53, message || "PLAY A FRIEND OR FIND AN OPPONENT.", 7) +
+      button("QUICK MATCH", 130, 86, 220, "quick") + button("HOST A GAME", 130, 128, 220, "host") +
+      button("JOIN BY CODE", 130, 170, 220, "join") + back("close"));
+    const check = statusCheck = new AbortController();
+    RBUNet.up(server, check.signal).then((status) => {
+      if (check.signal.aborted) return;
+      if (!status) show("HEAD TO HEAD", text(86, "ONLINE IS DOWN RIGHT NOW.") +
+        button("TRY AGAIN", 165, 138, 150, "home") + back("close"));
+      else if (!status.quickMatch) stage.querySelector('[data-act="quick"]')?.remove();
     });
-    RBUMatch.guest(mine, video);
   }
-  // Only the side picked to run the game ever calls this.
-  const makePicture = () => (picture = RBUMatch.picture());
-  async function host() {
-    connecting();
-    const mine = link = await RBUNet.host(server, makePicture);
-    show(text(70, "TELL YOUR FRIEND THIS CODE") + text(100, mine.code, 30) +
-      text(160, "WAITING FOR THEM TO JOIN...") + button("CANCEL", 190, 190, 100, "home"));
-    await play(mine);
-  }
+
   function joinForm() {
-    show(text(70, "TYPE THE 4 LETTER CODE") +
-      '<input id="rbo-code" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" style="position:absolute;box-sizing:border-box;' +
-      "text-align:center;text-transform:uppercase;font:inherit;color:inherit;background:transparent;border:" + UI.gp(2) + " solid;font-size:" + UI.gp(20) + ";" + UI.at(170, 92, 140, 40) + '">' +
-      button("JOIN", 180, 150, 120, "go") + button("BACK", 14, 224, 70, "home"));
-    panel.querySelector("#rbo-code").focus();
-  }
-  async function join() {
-    const code = panel.querySelector("#rbo-code").value;
-    connecting();
-    const mine = link = await RBUNet.join(server, code, makePicture);
-    await play(mine);
-  }
-  async function quick() {
-    connecting();
-    const mine = link = await RBUNet.quick(server, makePicture);
-    if (mine.creator) show(text(100, "LOOKING FOR AN OPPONENT...") + button("CANCEL", 190, 190, 100, "home"));
-    await play(mine);
+    show("JOIN BY CODE", text(64, "ENTER THE 4 LETTER CODE") +
+      '<form class="rbc-ui-fields" style="inset:0">' +
+      '<input type="text" id="rbo-code" aria-label="Game code" maxlength="4" autocomplete="off" autocapitalize="characters" ' +
+      'spellcheck="false" enterkeyhint="go" style="position:absolute;text-align:center;text-transform:uppercase;font-size:' +
+      gp(20) + ';' + at(165, 87, 150, 42) + '">' +
+      '<button type="submit" class="rbc-ui-btn" style="position:absolute;' + at(180, 153, 120, 32) + '">JOIN</button></form>' +
+      '<div role="status" style="' + at(0, 198, 480) + '"></div>' + back("home"));
+    const input = stage.querySelector("input");
+    input.addEventListener("input", () => { input.value = input.value.toUpperCase().replace(/[^A-Z]/g, ""); });
+    stage.querySelector("form").onsubmit = (e) => {
+      e.preventDefault();
+      if (!/^[A-Z]{4}$/.test(input.value)) {
+        stage.querySelector('[role="status"]').textContent = "CODES ARE 4 LETTERS";
+        return input.focus();
+      }
+      connect("join", input.value);
+    };
+    input.focus();
   }
 
-  const actions = {
-    quick, host, join: joinForm, go: join,
-    home() { leave(); home(); },
-    close() { panel.parentNode.classList.remove("rbo-open"); },
-    play() { actions.close(); document.querySelector("#rbh-play-exhibition")?.click(); },
-  };
+  function failure(game, why) {
+    if (session !== game || game.ended) return;
+    home(String(why?.message || why || "Could not connect").toUpperCase().slice(0, 48));
+  }
 
-  async function mount() {
+  function result(game, winner, reason, score) {
+    if (session !== game || game.ended) return;
+    game.ended = true;
+    clearTimeout(game.timer);
+    // Leave time for the reliable final-score message before closing the peer.
+    game.timer = setTimeout(() => game.link.close(), 1500);
+    game.picture?.stopDrawing();
+    game.video?.remove();
+    RBUMatch.stop();
+    const side = game.link.hosting ? 0 : 1;
+    const title = winner == null ? (reason === "FINAL" ? "TIE GAME" : "GAME ENDED") : winner === side ? "YOU WIN" : "YOU LOSE";
+    const rows = game.picks.map((uid, i) => {
+      const name = game.data.teams[uid].name.toUpperCase();
+      return '<div class="rbc-ui-frame" style="' + at(55, 78 + 54 * i, 370, 44) + '">' +
+        '<div style="position:absolute;text-align:left;' + at(12, 17, 290) + ';font-size:' + gp(Math.min(10, 278 / name.length)) +
+        '">' + esc(name) + '</div><div style="position:absolute;' + at(300, 13, 62) + ';font-size:' + gp(16) + '">' +
+        esc(score?.[i] ?? "-") + '</div></div>';
+    });
+    show(title, text(46, reason) + rows.join("") +
+      button("ONLINE", 85, 207, 145, "home") + button("MAIN MENU", 250, 207, 145, "close"));
+  }
+
+  async function begin(game, picks) {
+    pickerAction = null;
+    game.picks = picks;
+    const { link, cancel } = game;
+    waiting("LOADING MATCH...");
+    game.timer = setTimeout(() => failure(game, "Match could not start"), 35000);
+    const live = () => {
+      if (session !== game || game.ended) return;
+      clearTimeout(game.timer);
+      game.playing = true;
+      panel.style.display = "none";
+      stage.replaceChildren();
+    };
+    const finish = (...args) => result(game, ...args);
+    try {
+      if (link.hosting) {
+        await RBUMatch.host(link, picks, game.picture, cancel.signal, live, finish);
+      } else {
+        const video = game.video = document.createElement("video");
+        video.id = "rbo-video";
+        video.playsInline = true;
+        video.srcObject = link.stream;
+        document.body.appendChild(video);
+        RBUMatch.guest(link, video, live, finish);
+        try { await video.play(); }
+        catch (_) {
+          if (cancel.signal.aborted) return;
+          video.muted = true;
+          await video.play();
+          video.addEventListener("pointerdown", () => { video.muted = false; }, { once: true });
+        }
+      }
+    } catch (e) {
+      if (!cancel.signal.aborted) {
+        console.warn("[Online] Match setup failed", e);
+        failure(game, "Could not start this match");
+      }
+    }
+  }
+
+  async function connect(mode, code) {
+    leave();
+    const game = session = { cancel: new AbortController() };
+    const { signal } = game.cancel;
+    waiting("CONNECTING...");
+    try {
+      game.data = await RBUTeams.load();
+      if (signal.aborted) return;
+      const picture = () => (game.picture = RBUMatch.picture());
+      const link = game.link = await (mode === "join" ? RBUNet.join(server, code, picture, signal) :
+        RBUNet[mode](server, picture, signal));
+      if (signal.aborted) return link.close();
+      if (mode === "host") {
+        show("HOST A GAME", text(68, "TELL YOUR FRIEND THIS CODE") +
+          '<div id="rbo-room" style="' + at(0, 96, 480) + ';font-size:' + gp(32) + '">' + esc(link.code) + '</div>' +
+          text(155, "WAITING FOR THEM TO JOIN...") + cancel());
+      } else if (link.creator) waiting("LOOKING FOR AN OPPONENT...");
+      link.onpaired = () => { if (!signal.aborted) waiting("CONNECTING TO YOUR OPPONENT..."); };
+      link.onclose = (why) => {
+        if (game.playing) result(game, null, why.toUpperCase(), RBUMatch.score());
+        else failure(game, why);
+      };
+      await link.ready;
+      if (signal.aborted) return;
+      pickerAction = RBUTeams.open(link, game.data, stage, button, (picks) => begin(game, picks));
+    } catch (e) { failure(game, e); }
+  }
+
+  function mount() {
     const menu = document.getElementById("rbm");
     if (!menu) return requestAnimationFrame(mount);
-    await load("net.js");
-    await load("remote.js");
-    await load("match.js");
     panel = document.createElement("div");
     panel.id = "rbo";
+    panel.className = "rbc-ui-screen";
+    stage = document.createElement("div");
+    stage.className = "rbc-ui-stage";
+    panel.appendChild(stage);
     const css = document.createElement("style");
-    css.textContent = "#rbo{display:none;position:absolute;inset:0}#rbm.rbo-open>#rbo{display:block}#rbm.rbo-open>:not(#rbo){display:none!important}";
+    css.textContent = "#rbo{--rbc-ui-fill:var(--rbu-fill,#392751);z-index:2147483010;text-align:center}" +
+      "#rbo-video{position:fixed;inset:0;width:100%;height:100%;object-fit:contain;background:#000;z-index:2147481000;touch-action:none}";
     document.head.appendChild(css);
-    menu.appendChild(panel);
+    document.body.appendChild(panel);
+    // GameMaker prevents the window's default key actions. Let the room
+    // field handle typing, deletion and Enter through the browser instead.
+    for (const type of ["keydown", "keypress", "keyup"])
+      panel.addEventListener(type, (event) => event.stopPropagation());
     panel.addEventListener("click", (e) => {
       const act = e.target.closest("[data-act]")?.dataset.act;
+      if (!act) return;
       e.stopPropagation();
-      if (act) Promise.resolve(actions[act]()).catch(fail);
+      if (act === "close") {
+        leave();
+        panel.style.display = "none";
+        RBC27Home.open();
+      } else if (act === "home") home();
+      else if (act === "join") joinForm();
+      else if (act === "quick" || act === "host") connect(act);
+      else pickerAction?.(act);
     });
-    // Middle of the Exhibition row. The apps have no Get the App, so there the
-    // two buttons share the row.
     const app = menu.querySelector('[data-app="open"]');
-    if (!app) menu.querySelector('[data-row="3"]').style.width = UI.gp(147);
-    // Closed to players until it is solid. ?online=test opens it for testing.
-    const open = new URLSearchParams(location.search).get("online") === "test";
-    menu.insertAdjacentHTML("beforeend", UI.button(open ? "<b>ONLINE</b>" : "<b>ONLINE</b><small>COMING SOON</small>",
-      { cls: "rbm-small", attrs: { "data-online": "1", style: "position:absolute;" + UI.at(app ? 267 : 319, 172, app ? 96 : 147, 40) } }));
-    menu.querySelector("[data-online]").addEventListener("click", (e) => { e.stopPropagation(); if (open) home(); });
+    if (!app) menu.querySelector('[data-row="3"]').style.width = gp(147);
+    menu.insertAdjacentHTML("beforeend", UI.button("<b>ONLINE</b>",
+      { cls: "rbm-small", attrs: { "data-online": "1", style: "position:absolute;" + at(app ? 267 : 319, 172, app ? 96 : 147, 40) } }));
+    menu.querySelector("[data-online]").addEventListener("click", (e) => {
+      e.stopPropagation();
+      RBC27Home.close();
+      if (!window.RBUNet || !window.RBUMatch || !window.RBURemote || !window.RBUTeams)
+        return show("HEAD TO HEAD", text(100, "RELOAD THE GAME TO PLAY ONLINE.") + back("close"));
+      home();
+    });
   }
   mount();
 })();
