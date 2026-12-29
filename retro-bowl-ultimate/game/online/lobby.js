@@ -19,6 +19,26 @@
     };
   }
 
+  // Display names. Both sides clean what they type and what they are sent.
+  const NAME_KEY = "rbu-online-name";
+  // Blocked anywhere in a name, and blocked only as a word of their own.
+  const ANYWHERE = ["FUCK", "FUK", "FVCK", "SHIT", "CUNT", "BITCH", "NIGG", "NIGA", "FAGG", "PUSSY", "WHORE", "SLUT",
+    "PENIS", "VAGINA", "DILDO", "PORN", "HITLER", "NAZI", "RETARD", "ASSHOLE", "DICKHEAD", "COCKSUCK", "JIZZ"];
+  const ALONE = ["ASS", "CUM", "TIT", "TITS", "DICK", "COCK", "FAG", "KKK", "KYS", "RAPE", "RAPIST", "SEX", "ANAL",
+    "SPIC", "CHINK", "KIKE", "TWAT", "HOE", "HOMO"];
+  const tidy = (v) => String(v || "").toUpperCase().replace(/[^A-Z0-9 _-]/g, "").replace(/ +/g, " ").trim().slice(0, 12);
+  function rude(name) {
+    const plain = tidy(name).replace(/[0134578]/g, (d) => ({ 0: "O", 1: "I", 3: "E", 4: "A", 5: "S", 7: "T", 8: "B" })[d]);
+    const joined = plain.replace(/[^A-Z]/g, ""), squeezed = joined.replace(/(.)\1+/g, "$1");
+    // Stretched spellings ("FUUUCK") only matter for words without double letters.
+    return ANYWHERE.some((w) => joined.includes(w) || (!/(.)\1/.test(w) && squeezed.includes(w))) ||
+      [joined, ...plain.split(/[^A-Z]+/)].some((w) => ALONE.includes(w));
+  }
+  let myName = "";
+  try { myName = tidy(localStorage.getItem(NAME_KEY)); } catch (_) {}
+  const shownName = (v) => (tidy(v) && !rude(v) ? tidy(v) : "PLAYER");
+  window.RBUName = { tidy, rude, mine: () => shownName(myName) };
+
   const UI = window.RBC27UI;
   const { at, gp, esc } = UI;
   const text = (y, body, size = 8) => '<div style="' + at(0, y, 480) + ';font-size:' + gp(size) + '">' + esc(body) + "</div>";
@@ -58,9 +78,21 @@
     leave();
     if (!window.RTCPeerConnection || !HTMLCanvasElement.prototype.captureStream || !window.PointerEvent)
       return show("HEAD TO HEAD", text(105, "THIS BROWSER CANNOT PLAY ONLINE.") + back("close"));
-    show("HEAD TO HEAD", text(53, message || "PLAY A FRIEND OR FIND AN OPPONENT.", 7) +
-      button("QUICK MATCH", 130, 86, 220, "quick") + button("HOST A GAME", 130, 128, 220, "host") +
-      button("JOIN BY CODE", 130, 170, 220, "join") + back("close"));
+    show("HEAD TO HEAD", text(38, message || "PLAY A FRIEND OR FIND AN OPPONENT.", 7) +
+      '<div class="rbc-ui-gold" style="' + at(60, 64, 100) + ';text-align:right;font-size:' + gp(8) + '">NAME</div>' +
+      '<div class="rbc-ui-fields" style="inset:0;pointer-events:none"><input type="text" id="rbo-name" aria-label="Display name" ' +
+      'maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done" placeholder="PLAYER" ' +
+      'style="position:absolute;pointer-events:auto;text-align:center;text-transform:uppercase;font-family:inherit;font-size:' + gp(10) + ';' +
+      at(170, 54, 180, 28) + '"></div>' +
+      button("QUICK MATCH", 130, 94, 220, "quick") + button("HOST A GAME", 130, 134, 220, "host") +
+      button("JOIN BY CODE", 130, 174, 220, "join") + back("close"));
+    const field = stage.querySelector("#rbo-name");
+    field.value = myName;
+    field.addEventListener("input", () => {
+      myName = tidy(field.value);
+      try { localStorage.setItem(NAME_KEY, rude(myName) ? "" : myName); } catch (_) {}
+    });
+    field.addEventListener("keydown", (e) => { if (e.key === "Enter") field.blur(); });
     const check = statusCheck = new AbortController();
     RBUNet.up(server, check.signal).then((status) => {
       if (check.signal.aborted) return;
@@ -114,7 +146,8 @@
         '">' + esc(name) + '</div><div style="position:absolute;' + at(300, 13, 62) + ';font-size:' + gp(16) + '">' +
         esc(score?.[i] ?? "-") + '</div></div>';
     });
-    show(title, text(46, reason) + rows.join("") +
+    const who = reason.replace(/PLAYER ([12]) QUIT/, (_, n) => (game.names?.[n - 1] || "PLAYER") + " QUIT");
+    show(title, text(46, game.link.opponent && !who.includes(" QUIT") ? who + " - VS " + game.link.opponent : who) + rows.join("") +
       button("ONLINE", 85, 207, 145, "home") + button("MAIN MENU", 250, 207, 145, "close"));
   }
 
@@ -182,7 +215,12 @@
       };
       await link.ready;
       if (signal.aborted) return;
-      pickerAction = RBUTeams.open(link, game.data, stage, button, (picks) => begin(game, picks));
+      // Same name on both sides: P1 keeps it and P2 gets "(1)".
+      const mine = RBUName.mine(), theirs = shownName(link.theirName);
+      const names = game.names = link.hosting ? [mine, theirs] : [theirs, mine];
+      if (names[0] === names[1]) names[1] += " (1)";
+      link.opponent = names[link.hosting ? 1 : 0];
+      pickerAction = RBUTeams.open(link, game.data, stage, button, (picks) => begin(game, picks), names);
     } catch (e) { failure(game, e); }
   }
 
@@ -213,7 +251,10 @@
         panel.style.display = "none";
         RBC27Home.open();
       } else if (act === "home") home();
-      else if (act === "join") joinForm();
+      else if ((act === "join" || act === "quick" || act === "host") && rude(myName)) {
+        myName = "";
+        home("PICK A DIFFERENT NAME.");
+      } else if (act === "join") joinForm();
       else if (act === "quick" || act === "host") connect(act);
       else pickerAction?.(act);
     });

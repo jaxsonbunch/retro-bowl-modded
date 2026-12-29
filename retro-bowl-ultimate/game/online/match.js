@@ -32,6 +32,7 @@
     ".rbo-pause{top:47vh}" +
     ".rbo-pad.rbo-screen{display:flex;left:0;top:0;right:0;bottom:0;border:0;z-index:2147483005;background:var(--rbu-fill,#392751);--rbc-ui-fill:var(--rbu-fill,#392751)}" +
     ".rbo-quit{top:36vh}" +
+    ".rbo-pad.rbo-wait{display:flex;align-items:center;justify-content:center;text-align:center;padding:0 3vh;border-radius:2vh;background:var(--rbu-fill,#392751);font-size:3.6vh}" +
     ".rbo-note{left:50%;top:1vh;transform:translateX(-50%);padding:6px 12px;font-size:2.6vh;pointer-events:none;white-space:nowrap}";
   function el(cls, html) {
     const d = document.createElement(cls.includes("rbc-ui-btn") ? "button" : "div");
@@ -103,8 +104,20 @@
     button.addEventListener("pointerdown", onSwitch);
     return { reset, remove() { base.remove(); button.remove(); } };
   }
+  // The other side's message box ("go for it or kick?") is in the shared
+  // picture but is not this player's to answer, so it is covered.
+  let cover = null, told = null, theyChoose = false;
+  function waitBox(on, box) {
+    if (!on || !box) { cover?.remove(); cover = null; return; }
+    if (!cover) cover = el("rbo-wait");
+    const words = (link?.opponent || "OPPONENT") + " IS CHOOSING...";
+    if (cover.textContent !== words) cover.textContent = words;
+    Object.assign(cover.style, { left: box.left + box.width * 0.2 + "px", top: box.top + box.height * 0.38 + "px",
+      width: box.width * 0.6 + "px", height: box.height * 0.43 + "px" });
+  }
   let note = null;
   function say(words) {
+    if (link?.opponent && (words === "YOUR BALL" || words === "DEFENSE")) words += " - VS " + link.opponent;
     if (!words) { note?.remove(); note = null; return; }
     if (!note) note = el("rbo-note");
     if (note.textContent !== words) note.textContent = words;
@@ -364,7 +377,7 @@
   function holdScreen(hold, mine, theirs, onPick) {
     if (!hold) return panel(null);
     const counts = "PAUSES LEFT: " + mine + " - OPPONENT: " + theirs;
-    if (hold.left > 0) return panel(hold.mine ? "GAME PAUSED" : "OPPONENT PAUSED", [hold.left + " SECONDS LEFT", counts],
+    if (hold.left > 0) return panel(hold.mine ? "GAME PAUSED" : (link?.opponent || "OPPONENT") + " PAUSED", [hold.left + " SECONDS LEFT", counts],
       hold.mine ? [["RESUME", "resume"], ["QUIT", "quit"]] : [["QUIT", "quit"]], onPick);
     if (hold.mine) return panel("YOUR PAUSE IS UP", ["YOUR OPPONENT CAN NOW END THE GAME."],
       [["RESUME", "resume"], ["QUIT", "quit"]], onPick);
@@ -442,6 +455,9 @@
       link.send({ type: "score", points: lastScore });
     }
     const now = Date.now();
+    const choosing = root.instance_number(root.YYASSET_REF(POPUP)) > 0;
+    waitBox(choosing && role === "defense", canvas().getBoundingClientRect());
+    if (choosing !== told) { told = choosing; link.send({ type: "choosing", on: choosing }); }
     // The host used the game's own pause button.
     if (stopped() && !hold) {
       if (pauses[0] > 0) { release(); pauses[0]--; hold = { by: 1, until: now + PAUSE_MS }; }
@@ -495,6 +511,8 @@
     defenders.clear();
     activeAt = Date.now();
     shown = held = "";
+    told = null;
+    waitBox(false);
     if (role === "defense") {
       if (hosting) pad = controls((x, y) => { stick.x = x; stick.y = y; }, swap);
       else {
@@ -702,6 +720,10 @@
           turn = msg.turn;
           buttons(count);
           reveal();
+          waitBox(theyChoose && role === "defense", root.RBURemote.videoBox(video));
+        } else if (msg.type === "choosing") {
+          theyChoose = msg.on === true;
+          waitBox(theyChoose && role === "defense", root.RBURemote.videoBox(video));
         } else if (msg.type === "hold") {
           if (msg.hold && (typeof msg.hold.mine !== "boolean" || !Number.isSafeInteger(msg.hold.left))) return;
           if (msg.hold && !screen) release();
@@ -738,6 +760,8 @@
       panel(null);
       say("");
       document.getElementById("rbo-match-css")?.remove();
+      theyChoose = false;
+      waitBox(false);
       link = finish = hold = null;
       hosting = false;
       if (match) {

@@ -24,6 +24,8 @@ async function open(browser, url) {
   await p.locator("#rbu-boot").waitFor({ state: "detached", timeout: 90000 });
   await p.locator("#rbm [data-online]").tap();
   await text(p, "HEAD TO HEAD");
+  await p.locator("#rbo-name").fill("taz");
+  if (process.env.SHOTS) await p.screenshot({ path: process.env.SHOTS + "/home.png" });
   return p;
 }
 
@@ -41,8 +43,14 @@ async function connect(a, b, quick) {
     await field.press("Enter");
   }
   await Promise.all([a, b].map((p) => action(p, "ready").waitFor()));
+  if (process.env.SHOTS) await a.screenshot({ path: process.env.SHOTS + "/ready.png" });
   // The side with the faster upload can be the one that joined by code.
-  return /P1\s+AWAY\s+\(YOU\)/.test(await a.locator("#rbo").innerText()) ? [a, b] : [b, a];
+  return /AWAY - TAZ \(YOU\)/.test(await a.locator("#rbo").innerText()) ? [a, b] : [b, a];
+}
+
+// Both typed the same name, so P2 gets a number on both screens.
+async function checkNames(a) {
+  assert.match(await a.locator("#rbo").innerText(), /HOME - TAZ \(1\)/);
 }
 
 async function pick(p, team, conference, division) {
@@ -55,6 +63,8 @@ async function pick(p, team, conference, division) {
 }
 
 async function start(host, guest, teams) {
+  await checkNames(host);
+  await checkNames(guest);
   await text(host, "PRESS READY TO PLAY");
   await action(guest, "ready").tap();
   await text(guest, "WAITING FOR OPPONENT");
@@ -183,6 +193,14 @@ async function play(host, guest, full) {
     if (!quarters.has(s.quarter)) console.log("Quarter", s.quarter, "snaps", snaps);
     quarters.add(s.quarter);
     if (s.popup || s.phase === 1 || (s.kick && !s.dead && s.ball <= 2)) {
+      if (s.popup) {
+        await defense.locator(".rbo-wait").waitFor({ timeout: 3000 });
+        assert.equal(await qb.locator(".rbo-wait").count(), 0, "the player choosing was covered");
+        if (process.env.SHOTS) {
+          await qb.screenshot({ path: process.env.SHOTS + "/pop_qb.png" });
+          await defense.screenshot({ path: process.env.SHOTS + "/pop_def.png" });
+        }
+      }
       await tap(qb, s.popup ? (s.down === 6 ? .66 : .33) : .5, .72);
       await tick(host, 450);
     } else if (s.phase === 2 && s.ball === 0 && s.down !== 99 && !s.kick && !s.dead && s.alarm <= 0) {
@@ -232,7 +250,7 @@ async function play(host, guest, full) {
     for (const n of [1, 2, 3, 4]) assert.ok(quarters.has(n));
     assert.ok(handoffs > 0);
   }
-  await Promise.all([host, guest].map((p) => text(p, "FINAL")));
+  await Promise.all([host, guest].map((p) => p.locator("#rbo").getByText(/^FINAL - VS TAZ/).waitFor()));
   const scores = await Promise.all([host, guest].map((p) => p.locator("#rbo").innerText()));
   const points = scores[0].split("\n").filter((s) => /^\d+$/.test(s)).map(Number);
   assert.equal(points.length, 2);
@@ -241,7 +259,8 @@ async function play(host, guest, full) {
   const winner = points[0] > points[1] ? 0 : 1;
   assert.match(scores[winner], /^YOU WIN/);
   assert.match(scores[1 - winner], /^YOU LOSE/);
-  assert.equal(scores[0].split("FINAL")[1], scores[1].split("FINAL")[1]);
+  const board = (s) => s.split("\n").filter((l, i) => i && !l.startsWith("FINAL") && !/^YOU /.test(l)).join();
+  assert.equal(board(scores[0]), board(scores[1]));
   console.log("Final", points, "snaps by side", snaps, "handoffs", handoffs);
 }
 

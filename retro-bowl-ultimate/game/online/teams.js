@@ -86,13 +86,13 @@
     };
   }
 
-  function open(link, data, stage, button, start) {
+  function open(link, data, stage, button, start, names = []) {
     const mine = link.hosting ? 0 : 1;
     const state = lineup(data.teams, mine, link.send, render, start);
     const { at, gp, esc } = UI;
     function card(side) {
       const x = side ? 247 : 15, uid = state.picks[side], team = data.teams[uid];
-      const title = (side ? "P2  HOME" : "P1  AWAY") + (side === mine ? "  (YOU)" : "");
+      const title = (side ? "HOME - " : "AWAY - ") + UI.esc(names[side] || (side ? "P2" : "P1")) + (side === mine ? " (YOU)" : "");
       const status = state.ready[side] ? "READY" : team ? "NOT READY" : "CHOOSING...";
       const name = team ? team.name.toUpperCase() : "PICK A TEAM";
       const size = Math.min(11, 185 / name.length);

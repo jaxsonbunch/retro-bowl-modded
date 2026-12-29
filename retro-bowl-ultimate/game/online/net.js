@@ -1,7 +1,7 @@
 // Player-to-player link for online games. Only the two browsers see gameplay.
 (function (root) {
   "use strict";
-  const VERSION = 3; // Both sides must confirm the same teams and ready votes.
+  const VERSION = 4; // Both sides must confirm the same teams and ready votes.
   async function call(server, path, method, signal) {
     const controller = new AbortController();
     const cancel = () => controller.abort();
@@ -139,12 +139,13 @@
         clearTimeout(timer);
         timer = timeout();
         link.onpaired?.();
-        return void speed.then((mine) => signal({ type: "speed", mbps: mine, version: VERSION }));
+        return void speed.then((mine) => signal({ type: "speed", mbps: mine, version: VERSION, name: root.RBUName?.mine() || "" }));
       }
       if (msg.type === "speed") {
         if (decided) return;
         if (msg.version !== VERSION) return end("Both players must update the game");
         decided = true;
+        link.theirName = msg.name;
         const mine = await speed, theirs = Number(msg.mbps) || 0;
         if (closed) return;
         const faster = mine && theirs && mine > theirs * 1.25, slower = mine && theirs && theirs > mine * 1.25;
