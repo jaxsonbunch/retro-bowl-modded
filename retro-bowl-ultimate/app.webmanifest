@@ -1,0 +1,14 @@
+{
+  "name": "Retro Bowl Ultimate",
+  "short_name": "RB Ultimate",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#392751",
+  "theme_color": "#392751",
+  "icons": [
+    { "src": "../assets/icons/rbu-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
