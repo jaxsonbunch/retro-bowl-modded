@@ -727,7 +727,9 @@
     // A dynasty whose coach is in the NFL shows the club (rb_coach_side, dynasty/coach-mode.js).
     const side = !info.empty && !info.franchise && pro ? /^nfl:(\d+)(?::(\d+))?$/.exec(info.coachSide || "") : null;
     const nfl = side ? Number(side[1]) : null;
-    const t = info.empty ? null : nfl != null ? pro.club(nfl) : info.franchise ? pro.club(info.teamId) : info.school ? {name:info.school,primary:info.schoolPrimary,secondary:info.schoolSecondary,schoolLogo:true} : teams.get(info.teamId);
+    const career = !info.empty && pro ? info.proCareer : null;
+    const careerClub = career && career.club >= 0 ? career.club : null;
+    const t = info.empty ? null : careerClub != null ? pro.club(careerClub) : nfl != null ? pro.club(nfl) : info.franchise ? pro.club(info.teamId) : info.school ? {name:info.school,primary:info.schoolPrimary,secondary:info.schoolSecondary,schoolLogo:true} : teams.get(info.teamId);
     const title = "SLOT " + (info.label || info.slot) + (!info.careerSlot && slotKind === "career" ? " (OLD)" : "") + (info.active ? ' &middot; <span class="rbc-ui-gold">IN PLAY</span>' : "");
     let h = '<div class="rbc-ui-frame" style="' + at(x, 46, 148, 176) + '"><div class="rbc-ui-ft"><span>' + title + "</span></div></div>";
     const btn = (label, act, y, bx, w, hh) => UI.button(label, { attrs: { "data-slot-act": act, "data-slot": info.slot, style: at(x + bx, y, w, hh) } });
@@ -776,16 +778,17 @@
       return h;
     }
     const name = t ? t.name.toUpperCase() : "DYNASTY";
-    const clubId = nfl != null ? nfl : info.teamId;
-    const logo = info.franchise || nfl != null ? proLogo(clubId) : logoUrl(t);
-    if((info.franchise || nfl != null) && t){
+    const clubId = careerClub != null ? careerClub : nfl != null ? nfl : info.teamId;
+    const proCard = info.franchise || nfl != null || careerClub != null;
+    const logo = proCard ? proLogo(clubId) : logoUrl(t);
+    if(proCard && t){
       // Keep the abbreviation only as a loading/error fallback.
       h+='<div class="rbh-slotname"'+(logo?' hidden':'')+' style="'+at(x+41,64,66,29)+';line-height:'+gp(29)+';font-size:'+gp(16)+';background:#'+t.primary+';border-bottom:'+gp(3)+' solid #'+t.secondary+'">'+t.code+'</div>';
       h+='<img class="rbh-slotlogo" data-pro-logo="'+Number(clubId)+'"'+(logo?' src="'+logo+'"':' hidden')+' alt="" style="'+at(x+52,58,44,40)+'">';
     }else if(logo)h+='<img class="rbh-slotlogo" src="'+logo+'" alt="" style="'+at(x+52,58,44,40)+'">';
     h +=
       '<div class="rbh-slotname" style="' + at(x + 4, 104, 140) + ";font-size:" + gp(name.length > 9 ? 8 : 16) + '">' + UI.esc(name) + "</div>" +
-      '<div class="rbh-slottext" style="' + at(x + 8, 126, 132) + '">YEAR ' + (info.year || 1) + " &middot; " + (side ? (Number(side[2]) ? "NFL WEEK " + Number(side[2]) : "NFL OFFSEASON") : "WEEK " + (info.week || 0)) +
+      '<div class="rbh-slottext" style="' + at(x + 8, 126, 132) + '">' + (career ? "NFL YEAR " + career.year : "YEAR " + (info.year || 1)) + " &middot; " + (career ? (careerClub == null ? "FREE AGENT" : career.week ? "WEEK " + career.week : "OFFSEASON") : side ? (Number(side[2]) ? "NFL WEEK " + Number(side[2]) : "NFL OFFSEASON") : "WEEK " + (info.week || 0)) +
       (info.franchise ? '<br><span class="rbc-ui-gold">FRANCHISE'+(pro.enabled()?'':' LOCKED')+'</span>' :
         nfl != null ? '<br><span class="rbc-ui-gold">'+((ultimateModes || info.coachMode) ? 'COACH MODE &middot; NFL' : 'NFL HEAD COACH')+'</span>' : info.career ? '<br><span class="rbc-ui-gold">CAREER</span>' : info.school ? '<br><span class="rbc-ui-gold">HIGH SCHOOL</span>' :
         ultimateModes ? '<br><span class="rbc-ui-gold">COACH MODE &middot; COLLEGE</span>' : "") + "</div>" +

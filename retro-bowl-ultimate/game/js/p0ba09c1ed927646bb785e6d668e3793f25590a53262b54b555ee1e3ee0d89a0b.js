@@ -117,6 +117,22 @@
     var m = new RegExp('(?:^|\\n)\\s*' + key + '\\s*=\\s*"?([^"\\r\\n]*)', 'i').exec(text);
     return m ? m[1] : null;
   }
+  // A My Career player in the NFL: the college fields in the save stop moving,
+  // so the slot card reads his club, season and week from the league state.
+  function proCareer(text) {
+    var m = /(?:^|\n)\s*rb_nfl_state\s*=\s*([^\r\n]*)/.exec(text);
+    if (!m) return null;
+    try {
+      var s = JSON.parse(m[1].trim().replace(/^'(.*)'$/, '$1')), entry = s.rbPlayerCareer;
+      if (!entry) return null;
+      var club = -1;
+      (s.teams || []).forEach(function (roster, i) {
+        if (roster.some(function (p) { return p.rbCareerProspect === entry.ref; })) club = i;
+      });
+      return {club: club, year: Math.max(1, s.year - (entry.rookieYear || s.year) + 1),
+        week: s.phase === 'season' ? s.week : 0};
+    } catch (_) { return null; }
+  }
   function summarize(text) {
     if (!text || !/\[savegame\]/i.test(text)) return null;
     var num = function (k) { var v = Number(iniValue(text, k)); return Number.isFinite(v) ? v : null; };
@@ -132,7 +148,8 @@
       // Coach mode / NFL league (dynasty/coach-mode.js): 'nfl:<club>' while
       // the coach is in the NFL, and whether Coach mode started the save.
       coachSide: iniValue(text, 'rb_coach_side'),
-      coachMode: /(?:^|\n)\s*rb_coach_mode\s*=/.test(text)
+      coachMode: /(?:^|\n)\s*rb_coach_mode\s*=/.test(text),
+      proCareer: iniValue(text, 'rb_player_career') ? proCareer(text) : null
     };
   }
   function storage() { return root.RBSaveStorage; }
