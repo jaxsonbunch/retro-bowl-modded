@@ -142,6 +142,7 @@ async function checkDefense(host, qb, defense) {
   assert.equal(atLine.length, 11);
   // Tapping on defense can select a player, never act as the quarterback.
   await tap(defense, .5, .5);
+  assert.ok(await defense.locator(".rbo-switch").isVisible(), "defender switch button");
   const rect = await defense.locator(".rbo-stick").boundingBox();
   const pad = await finger(defense), aim = await finger(qb);
   await pad.down(rect.x + rect.width / 2, rect.y + 2);

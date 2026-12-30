@@ -53,7 +53,10 @@
     KeyD: [1, 0], ArrowRight: [1, 0] };
   function keys(onStick, onSwitch) {
     const held = new Set();
-    const hint = el("rbo-hint", "WASD MOVE - CLICK PICK - SPACE SWITCH");
+    const hint = el("rbo-hint", "WASD OR ARROWS MOVE - CLICK A DEFENDER OR SPACE TO SWITCH");
+    // A computer gets the button too, so switching is not a hidden key.
+    const button = el("rbo-switch", "SWITCH");
+    button.addEventListener("pointerdown", onSwitch);
     const key = (e) => {
       const down = e.type === "keydown";
       if (e.code !== "Space" && !MOVES[e.code]) return;
@@ -73,6 +76,7 @@
       root.removeEventListener("keydown", key, true);
       root.removeEventListener("keyup", key, true);
       hint.remove();
+      button.remove();
     } };
   }
   function controls(onStick, onSwitch) {
