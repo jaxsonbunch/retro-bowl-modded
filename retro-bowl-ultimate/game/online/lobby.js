@@ -235,7 +235,7 @@
       button("ONLINE", 85, 207, 145, "home") + button("MAIN MENU", 250, 207, 145, "close"));
   }
 
-  async function begin(game, picks) {
+  async function begin(game, picks, minutes) {
     pickerAction = null;
     game.picks = picks;
     const { link, cancel } = game;
@@ -251,7 +251,7 @@
     const finish = (...args) => result(game, ...args);
     try {
       if (link.hosting) {
-        await RBUMatch.host(link, picks, game.picture, cancel.signal, live, finish);
+        await RBUMatch.host(link, picks, game.picture, cancel.signal, live, finish, minutes);
       } else {
         const video = game.video = document.createElement("video");
         video.id = "rbo-video";
@@ -311,7 +311,7 @@
       const names = game.names = link.hosting ? [mine, theirs] : [theirs, mine];
       if (names[0] === names[1]) names[1] += " (1)";
       link.opponent = names[link.hosting ? 1 : 0];
-      pickerAction = RBUTeams.open(link, game.data, stage, button, (picks) => begin(game, picks), names);
+      pickerAction = RBUTeams.open(link, game.data, stage, button, (picks, minutes) => begin(game, picks, minutes), names);
     } catch (e) { failure(game, e); }
   }
 

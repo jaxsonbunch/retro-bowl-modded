@@ -337,7 +337,16 @@ async function run(browser, url) {
   await pick(g, 900009, 1);
   await text(h, "PRESS READY TO PLAY");
   await pick(g, 900026, 2);
+  // The host picks the quarter length; the guest only sees it.
+  assert.equal(await action(g, "length").count(), 0);
+  await action(h, "length").tap();
+  await text(g, "3 MINUTE QUARTERS - HOST PICKS");
+  if (process.env.SHOTS) {
+    await h.screenshot({ path: process.env.SHOTS + "/length-host.png" });
+    await g.screenshot({ path: process.env.SHOTS + "/length-guest.png" });
+  }
   await start(h, g, [900000, 900026]);
+  assert.equal(await h.evaluate(() => Number(RBC27.controller().gmlminutes)), 3);
   await play(h, g, process.argv.includes("--full"));
 
   // Remain in the same two browser contexts for a second game.

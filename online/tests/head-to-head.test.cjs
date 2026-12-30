@@ -255,3 +255,31 @@ test("a failed catalog load can retry and the picker includes every college divi
   assert.equal(pro.teams[900000].conference, 1);
   assert.equal(pro.teams[900026].conference, 2);
 });
+
+test("only the host sets the quarter length, and changing it clears ready votes", () => {
+  const { host, guest, flush, starts } = room();
+  host.select(33); guest.select(457); flush();
+  guest.toggle(); flush();
+  host.nextLength(); flush();
+  assert.equal(guest.settings.minutes, 3);
+  assert.deepEqual(Array.from(host.ready), [false, false]);
+  assert.deepEqual(Array.from(guest.ready), [false, false]);
+  guest.nextLength(); guest.receive({ type: "nothing" }); flush();
+  assert.equal(host.settings.minutes, 3);
+  host.receive({ type: "length", minutes: 5 });
+  assert.equal(host.settings.minutes, 3);
+  host.toggle(); guest.toggle(); flush();
+  assert.equal(starts[0].length, 1);
+  assert.equal(starts[1].length, 1);
+});
+
+test("a ready vote for the old quarter length cannot start the game", () => {
+  const { host, guest, flush, starts, deliver } = room();
+  host.select(33); guest.select(457); flush();
+  host.toggle(); flush();
+  guest.toggle();      // the guest readies up for 1 minute...
+  host.toggle();       // ...as the host backs out
+  host.nextLength();   // and changes the length
+  flush();
+  assert.deepEqual(starts, [[], []]);
+});

@@ -34,13 +34,18 @@
     return catalog = { college, pro, teams: { ...college.teams, ...pro.teams } };
   }
 
+  const MINUTES = [1, 2, 3, 5];
+
   // A ready vote belongs to the exact pair displayed, even if someone changes
   // away and back to the same team. The peer can only write its own slot.
   function lineup(teams, mine, send, changed, start) {
     const picks = [null, null], revisions = [0, 0], ready = [false, false], votes = [0, 0];
     const other = 1 - mine;
-    let started = false;
-    const key = () => picks.join("/") + ":" + revisions.join("/");
+    let started = false, lengthRevision = 0;
+    // The host picks the quarter length. Changing it clears both ready votes,
+    // so nobody is ever started on a length they did not see.
+    const settings = { minutes: 2 };
+    const key = () => picks.join("/") + ":" + revisions.join("/") + ":" + settings.minutes + "." + lengthRevision;
     // Ready messages may cross in flight. Confirm only the exact votes
     // seen by both players, even after Ready → Unready → Ready on one team.
     const confirmation = () => key() + ":" + votes.join("/");
@@ -60,6 +65,15 @@
       if (side === mine) send({ type: "team", uid });
       changed();
     }
+    function length(side, minutes) {
+      if (started || side !== 0 || !MINUTES.includes(minutes) || settings.minutes === minutes) return;
+      settings.minutes = minutes;
+      lengthRevision++;
+      ready.fill(false);
+      votes.fill(0);
+      if (side === mine) send({ type: "length", minutes });
+      changed();
+    }
     function vote(side, value) {
       if (started || problem() || typeof value !== "boolean" || ready[side] === value) return;
       ready[side] = value;
@@ -70,18 +84,20 @@
       if (mine === 1 && ready.every(Boolean)) send({ type: "confirmed", key: confirmation() });
     }
     return {
-      picks, ready, problem,
+      picks, ready, problem, settings,
+      nextLength() { if (!ready[mine]) length(mine, MINUTES[(MINUTES.indexOf(settings.minutes) + 1) % MINUTES.length]); },
       select(uid) { if (!ready[mine]) pick(mine, uid); },
       toggle() { if (!ready.every(Boolean)) vote(mine, !ready[mine]); },
       receive(msg) {
         if (started || !msg) return;
         if (msg.type === "team") return pick(other, msg.uid);
+        if (msg.type === "length") return length(other, msg.minutes);
         if (msg.type === "ready" && msg.key === key()) return vote(other, msg.value);
         if (msg.type !== (mine === 0 ? "confirmed" : "start") || msg.key !== confirmation() ||
             !ready.every(Boolean) || problem()) return;
         started = true;
         if (mine === 0) send({ type: "start", key: confirmation() });
-        start(picks.slice());
+        start(picks.slice(), settings.minutes);
       },
     };
   }
@@ -108,8 +124,10 @@
       const voted = state.ready[mine], problem = state.problem();
       const hint = problem || (state.ready.every(Boolean) ? "BOTH READY" : voted ? "WAITING FOR OPPONENT" : "PRESS READY TO PLAY");
       stage.innerHTML = UI.header("HEAD TO HEAD") +
-        '<div class="rbc-ui-gold" style="' + at(0, 30, 480) + ';font-size:' + gp(7) + '">1 MINUTE QUARTERS</div>' +
-        card(0) + card(1) + '<div role="status" style="' + at(0, 188, 480) + '">' + hint + '</div>' +
+        card(0) + card(1) + '<div role="status" style="' + at(0, 176, 480) + '">' + hint + '</div>' +
+        (mine === 0 ? button("QUARTERS: " + state.settings.minutes + " MIN", 150, 185, 180, "length", voted) :
+          '<div class="rbc-ui-gold" style="' + at(0, 198, 480) + ';font-size:' + gp(7) + '">' +
+          state.settings.minutes + " MINUTE QUARTERS - HOST PICKS</div>") +
         button("LEAVE", 15, 218, 78, "home") +
         button("NFL", 111, 218, 78, "pro", voted) + button("COLLEGE", 199, 218, 110, "college", voted) +
         button(voted ? "UNREADY" : "READY", 327, 218, 138, "ready", !!problem || state.ready.every(Boolean));
@@ -123,6 +141,7 @@
     link.onmessage = state.receive;
     return (action) => {
       if (action === "ready") return state.toggle();
+      if (action === "length") return state.nextLength();
       if ((action !== "college" && action !== "pro") || state.ready[mine]) return;
       const group = data[action], current = state.picks[mine];
       // The shared NFL grid opens on a conference, the college grid on divisions.

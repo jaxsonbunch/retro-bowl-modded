@@ -1,7 +1,7 @@
 // Player-to-player link for online games. Only the two browsers see gameplay.
 (function (root) {
   "use strict";
-  const VERSION = 4; // Both sides must confirm the same teams and ready votes.
+  const VERSION = 5; // Both sides must agree on teams, quarter length and ready votes.
   async function call(server, path, method, signal) {
     const controller = new AbortController();
     const cancel = () => controller.abort();

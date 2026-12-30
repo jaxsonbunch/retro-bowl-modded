@@ -628,7 +628,7 @@
 
   // Use Exhibition's scratch team list, roster and exit routine. No team's
   // save is used to build a roster and no saved options are edited.
-  async function stage([away, home], signal) {
+  async function stage([away, home], signal, minutes) {
     const m = root.RBC27.master(), g = root.global, clubs = root.RBC27FranchiseMatch;
     if (!m || g.gmlexhibition || root.RBC27CareerStart?.suspendForOnline?.() === false)
       throw Error("Exhibition unavailable");
@@ -660,7 +660,8 @@
     if ([away, home].some((uid, i) => Number(root.ds_map_find_value(m.gmlteam[i], "uid")) !== uid))
       throw Error("Teams unavailable");
     root.gml_Script_btn_click_Exhibition_Play(m, m);
-    m.gmlop_matchlength = -1;  // one-minute quarters on the temporary master
+    // The engine's quarter is 2 + op_matchlength minutes, set on the temporary master.
+    m.gmlop_matchlength = minutes - 2;
     while (!signal.aborted && !inMatch()) await next();
   }
 
@@ -698,10 +699,10 @@
 
   root.RBUMatch = {
     picture, score, liveBall,
-    async host(newLink, picks, stream, signal, live, done) {
+    async host(newLink, picks, stream, signal, live, done, minutes = 2) {
       setup(newLink, done);
       install();
-      await stage(picks, signal);
+      await stage(picks, signal, minutes);
       if (signal.aborted) return;
       await stream.startDrawing();
       if (signal.aborted) return;
