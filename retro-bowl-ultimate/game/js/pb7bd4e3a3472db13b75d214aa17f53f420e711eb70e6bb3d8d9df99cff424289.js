@@ -663,7 +663,7 @@
         for(const p of active)if(lines?.has(p.id))record(p,lines.get(p.id),week);
         continue;
       }
-      const depth=active.map(p=>({role:p.pos,stars:unitRating(s,id,p)/2,status:'active'}));
+      const depth=active.map(p=>({role:p.pos,stars:unitRating(s,id,p)/2,speed:abilities(p,unitRating(s,id,p))[2],status:'active'}));
       const split=box.split(depth,sim[side],sim[side==='away'?'home':'away'],box.sideRng(seed,side));
       if(split.punter!==undefined)split.lines[split.punter].attempts=split.punts;
       active.forEach((p,i)=>record(p,split.lines[i],week));

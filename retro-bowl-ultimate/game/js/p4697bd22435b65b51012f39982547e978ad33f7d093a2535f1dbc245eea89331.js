@@ -266,6 +266,15 @@
     var qbs = lineup('QB', 2), qb = qbs[0];
     if (qb === undefined) qb = group('QB', ['out'])[0];
     var mopUp = qbs[1];
+    // A great passer throws for more than the depth chart average and a fast
+    // one runs more. 3.5 stars is neutral; a 5-star QB throws about 40% more.
+    var legs = 0;
+    if (qb !== undefined) {
+      var arm = clamp(1 + (quality(players[qb]) - 3.5) * 0.26, 0.8, 1.4);
+      own = Object.assign({}, own, {passYards: Math.round(own.passYards * arm),
+        completions: Math.min(own.attempts, Math.round(own.completions * Math.sqrt(arm)))});
+      legs = clamp((Number(players[qb].speed) || quality(players[qb]) * 2) - 5, 0, 5) / 5;
+    }
     var blowout = own.points - opp.points >= 24 && mopUp !== undefined;
 
     // Passing: the mop-up QB throws a few in a blowout.
@@ -318,7 +327,7 @@
     // took the whole backfield's work: ~530 carries and 2,000+ yards for a
     // typical starter.
     var runners = [], carryWeights = [], UNLISTED = -1;
-    if (qb !== undefined) { runners.push(qb); carryWeights.push(between(r, 0.10, 0.22) * gemScale(players[qb], ['escape'], .12)); }
+    if (qb !== undefined) { runners.push(qb); carryWeights.push(between(r, 0.10, 0.22) * (1 + 0.9 * legs) * gemScale(players[qb], ['escape'], .12)); }
     var backs = lineup('RB', 3);
     BACK_SHARE.forEach(function (base, n) {
       var i = backs[n];
@@ -329,7 +338,7 @@
     if (runners.length) {
       var carries = share(own.carries, carryWeights);
       var gain = runners.map(function (i, n) {
-        var perCarry = i === qb ? between(r, 0.4, 1.0) :
+        var perCarry = i === qb ? between(r, 0.4, 1.0) * (1 + 0.9 * legs) :
           between(r, 0.8, 1.25) * (0.85 + 0.06 * (i === UNLISTED ? 2.5 : quality(players[i])));
         return carries[n] * perCarry * (i === UNLISTED ? 1 :
           gemScale(players[i], ['escape','stiff'], .09));
