@@ -79,6 +79,12 @@ export default {
       await request.arrayBuffer();
       return json({ ok: true });
     }
+    // Who has the online screen open, and how long Quick Match has been taking.
+    if (request.method === "POST" && url.pathname === "/presence") {
+      const id = url.searchParams.get("id") || "";
+      if (!/^[a-z0-9]{8,24}$/.test(id)) return json({ error: "Bad id" }, 400);
+      return json(await env.ROOMS.get(env.ROOMS.idFromName("quick-match")).presence(id));
+    }
     if (url.pathname === "/ice") return json({ iceServers: (await relay(env)).iceServers });
     // Says what is wrong with the setup, never the keys themselves.
     if (url.pathname === "/status") {
@@ -109,12 +115,32 @@ export class Room extends DurableObject {
     return this.ctx.blockConcurrencyWhile(async () => {
       const code = await this.ctx.storage.get("next");
       if (code && (await this.env.ROOMS.get(this.env.ROOMS.idFromName(code)).waiting())) {
-        await this.ctx.storage.delete("next");
+        const since = await this.ctx.storage.get("since");
+        if (since) {
+          const waits = (await this.ctx.storage.get("waits")) || [];
+          await this.ctx.storage.put("waits", [...waits, Date.now() - since].slice(-10));
+        }
+        await this.ctx.storage.delete(["next", "since"]);
         return { code, host: false };
       }
       await this.ctx.storage.put("next", fresh);
+      await this.ctx.storage.put("since", Date.now());
       return { code: fresh, host: true };
     });
+  }
+  // Also only the "quick-match" room. Kept in memory: every open game checks
+  // in every 15 seconds, so a restart is filled back in almost at once.
+  async presence(id) {
+    const now = Date.now(), seen = (this.seen ||= new Map());
+    seen.delete(id);
+    seen.set(id, now);
+    // Oldest first, so the stale ones are all at the front.
+    for (const [key, at] of seen) {
+      if (now - at < 40000 && seen.size <= 5000) break;
+      seen.delete(key);
+    }
+    const waits = (await this.ctx.storage.get("waits")) || [];
+    return { online: seen.size, wait: waits.length ? Math.round(waits.reduce((a, b) => a + b, 0) / waits.length / 1000) : null };
   }
   async fetch() {
     const players = this.ctx.getWebSockets();

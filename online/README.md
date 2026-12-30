@@ -25,6 +25,12 @@ networks that block direct connections. The game data goes player to player.
 
 Never put the tokens in a file in this repo.
 
+## Players online and expected wait
+
+`/presence` counts the games that have the online screens open, and averages how
+long the last 10 Quick Matches waited. The game hides both until the Worker with
+this route is deployed.
+
 ## The 800 GB cap
 
 `CAP_GB` in `wrangler.toml`. Once TURN data for the month reaches it, or if usage

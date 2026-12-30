@@ -39,6 +39,22 @@
   const shownName = (v) => (tidy(v) && !rude(v) ? tidy(v) : "PLAYER");
   window.RBUName = { tidy, rude, mine: () => shownName(myName) };
 
+  // Your own head to head results, kept on this device.
+  const LOG_KEY = "rbu-online-log";
+  function history() {
+    try {
+      const rows = JSON.parse(localStorage.getItem(LOG_KEY));
+      return Array.isArray(rows) ? rows.filter((r) => r && typeof r === "object") : [];
+    } catch (_) { return []; }
+  }
+  function remember(row) {
+    try { localStorage.setItem(LOG_KEY, JSON.stringify([row, ...history()].slice(0, 50))); } catch (_) {}
+  }
+  function tally() {
+    const rows = history(), count = (r) => rows.filter((row) => row.result === r).length;
+    return "RECORD  " + count("W") + " - " + count("L") + (count("T") ? " - " + count("T") : "");
+  }
+
   const UI = window.RBC27UI;
   const { at, gp, esc } = UI;
   const text = (y, body, size = 8) => '<div style="' + at(0, y, 480) + ';font-size:' + gp(size) + '">' + esc(body) + "</div>";
@@ -57,7 +73,60 @@
   // Career, Coach Mode and the auto-updater stand aside while this is true.
   // It covers the lobby and both sides of a match, not just the host's game.
   window.RBC27Online = { get busy() { return !!session; } };
-  const waiting = (message) => show("HEAD TO HEAD", text(113, message) + cancel());
+  // queued is set while Quick Match is looking for someone.
+  const waiting = (message, queued) => {
+    show("HEAD TO HEAD", text(queued ? 80 : 113, message) + (queued ?
+      '<div data-live="elapsed" style="' + at(0, 108, 480) + ';font-size:' + gp(16) + '"></div>' +
+      '<div data-live="online" class="rbc-ui-gold" style="' + at(0, 144, 480) + ';font-size:' + gp(8) + '"></div>' +
+      '<div data-live="wait" style="' + at(0, 164, 480) + ';font-size:' + gp(7) + '"></div>' : "") + cancel());
+    if (queued) paint();
+  };
+
+  // How many people have online open right now, and how long matches take.
+  const me = Array.from(crypto.getRandomValues(new Uint8Array(12)), (n) => (n % 36).toString(36)).join("");
+  let live = null, asked = 0, queuedAt = 0;
+  async function beat() {
+    asked = Date.now();
+    try {
+      const response = await fetch(server + "/presence?id=" + me, { method: "POST", signal: AbortSignal.timeout?.(8000) });
+      const body = response.ok ? await response.json() : null;
+      live = Number.isFinite(body?.online) ? body : null;
+    } catch (_) { live = null; }
+    paint();
+  }
+  const clock = (s) => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  function paint() {
+    const set = (name, value) => {
+      const el = stage?.querySelector('[data-live="' + name + '"]');
+      if (el && el.textContent !== value) el.textContent = value;
+    };
+    set("online", !live ? "" : live.online + (live.online === 1 ? " PLAYER ONLINE" : " PLAYERS ONLINE"));
+    set("elapsed", queuedAt ? clock(Math.floor((Date.now() - queuedAt) / 1000)) : "");
+    set("wait", !live ? "" : live.online < 2 ? "NO ONE ELSE IS ON RIGHT NOW. TRY A FRIEND CODE." :
+      live.wait == null ? "EXPECTED WAIT: NOT ENOUGH MATCHES YET" :
+      "EXPECTED WAIT: ABOUT " + (live.wait < 60 ? Math.max(5, Math.round(live.wait / 5) * 5) + " SEC" :
+        Math.round(live.wait / 60) + " MIN"));
+  }
+  setInterval(() => {
+    if (!session && panel?.style.display !== "flex") return;
+    if (Date.now() - asked >= 15000) beat();
+    else paint();
+  }, 1000);
+
+  function record(page = 0) {
+    const rows = history(), pages = Math.max(1, Math.ceil(rows.length / 4));
+    page = Math.min(Math.max(0, page), pages - 1);
+    const line = (row, i) => '<div class="rbc-ui-frame" style="' + at(30, 62 + 38 * i, 420, 34) + '">' +
+      '<div style="position:absolute;' + at(6, 10, 34) + ';font-size:' + gp(11) + '">' + esc(row.result || "-") + '</div>' +
+      '<div style="position:absolute;text-align:left;' + at(46, 5, 292) + ';font-size:' + gp(7) + '">VS ' + esc(shownName(row.opponent)) +
+      '</div><div style="position:absolute;text-align:left;white-space:nowrap;overflow:hidden;' + at(46, 19, 292) +
+      ';font-size:' + gp(6) + '">' + esc(String(row.teams || "") + (row.note ? "  /  " + row.note : "")) + '</div>' +
+      '<div style="position:absolute;' + at(342, 11, 72) + ';font-size:' + gp(9) + '">' + esc(row.score || "-") + '</div></div>';
+    show("YOUR GAMES", text(42, tally()) +
+      (rows.length ? rows.slice(page * 4, page * 4 + 4).map(line).join("") : text(125, "NO ONLINE GAMES PLAYED YET.")) +
+      back("home") + (page ? button("NEWER", 165, 224, 100, "log-" + (page - 1)) : "") +
+      (page < pages - 1 ? button("OLDER", 275, 224, 100, "log-" + (page + 1)) : ""));
+  }
 
   function leave() {
     statusCheck?.abort();
@@ -65,6 +134,7 @@
     pickerAction = null;
     const old = session;
     session = null;
+    queuedAt = 0;
     if (!old) return;
     clearTimeout(old.timer);
     old.cancel.abort();
@@ -85,7 +155,9 @@
       'style="position:absolute;pointer-events:auto;text-align:center;text-transform:uppercase;font-family:inherit;font-size:' + gp(10) + ';' +
       at(170, 54, 180, 28) + '"></div>' +
       button("QUICK MATCH", 130, 94, 220, "quick") + button("HOST A GAME", 130, 134, 220, "host") +
-      button("JOIN BY CODE", 130, 174, 220, "join") + back("close"));
+      button("JOIN BY CODE", 130, 174, 220, "join") + back("close") + button("MY GAMES", 366, 224, 100, "log-0") +
+      '<div data-live="online" class="rbc-ui-gold" style="' + at(130, 212, 220) + ';font-size:' + gp(7) + '"></div>');
+    beat();
     const field = stage.querySelector("#rbo-name");
     field.value = myName;
     field.addEventListener("input", () => {
@@ -97,7 +169,7 @@
     RBUNet.up(server, check.signal).then((status) => {
       if (check.signal.aborted) return;
       if (!status) show("HEAD TO HEAD", text(86, "ONLINE IS DOWN RIGHT NOW.") +
-        button("TRY AGAIN", 165, 138, 150, "home") + back("close"));
+        button("TRY AGAIN", 165, 138, 150, "home") + back("close") + button("MY GAMES", 366, 224, 100, "log-0"));
       else if (!status.quickMatch) stage.querySelector('[data-act="quick"]')?.remove();
     });
   }
@@ -138,6 +210,18 @@
     game.video?.remove();
     RBUMatch.stop();
     const side = game.link.hosting ? 0 : 1;
+    if (game.playing) {
+      const mine = Number(score?.[side]), theirs = Number(score?.[1 - side]);
+      const names = [side, 1 - side].map((i) => String(game.data.teams[game.picks[i]].name).toUpperCase());
+      // A dropped connection has no winner, so it stays off the win-loss count.
+      remember({
+        result: winner == null ? (reason === "FINAL" ? "T" : "-") : winner === side ? "W" : "L",
+        opponent: game.link.opponent, teams: names.join(" VS "),
+        score: Number.isFinite(mine) && Number.isFinite(theirs) ? mine + " - " + theirs : "-",
+        note: reason === "FINAL" ? "" : winner == null ? "NO RESULT" : winner === side ? "THEY QUIT" : "YOU QUIT",
+        at: Date.now(),
+      });
+    }
     const title = winner == null ? (reason === "FINAL" ? "TIE GAME" : "GAME ENDED") : winner === side ? "YOU WIN" : "YOU LOSE";
     const rows = game.picks.map((uid, i) => {
       const name = game.data.teams[uid].name.toUpperCase();
@@ -207,8 +291,15 @@
         show("HOST A GAME", text(68, "TELL YOUR FRIEND THIS CODE") +
           '<div id="rbo-room" style="' + at(0, 96, 480) + ';font-size:' + gp(32) + '">' + esc(link.code) + '</div>' +
           text(155, "WAITING FOR THEM TO JOIN...") + cancel());
-      } else if (link.creator) waiting("LOOKING FOR AN OPPONENT...");
-      link.onpaired = () => { if (!signal.aborted) waiting("CONNECTING TO YOUR OPPONENT..."); };
+      } else if (link.creator) {
+        queuedAt = Date.now();
+        waiting("LOOKING FOR AN OPPONENT...", true);
+        beat();
+      }
+      link.onpaired = () => {
+        queuedAt = 0;
+        if (!signal.aborted) waiting("CONNECTING TO YOUR OPPONENT...");
+      };
       link.onclose = (why) => {
         if (game.playing) result(game, null, why.toUpperCase(), RBUMatch.score());
         else failure(game, why);
@@ -256,6 +347,7 @@
         home("PICK A DIFFERENT NAME.");
       } else if (act === "join") joinForm();
       else if (act === "quick" || act === "host") connect(act);
+      else if (/^log-\d+$/.test(act)) record(Number(act.slice(4)));
       else pickerAction?.(act);
     });
     const app = menu.querySelector('[data-app="open"]');
