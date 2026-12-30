@@ -241,12 +241,13 @@
       btn('CANCEL',reset,80,187,154,38)+btn('SIGN CONTRACT',()=>sign(x,o),244,187,158,38,'j-primary')};
     let out=t('ASKING PRICE',12,36,112,19,9,gold)+t(salary(q)+' / YEAR    '+term(q),129,36,198,19,9)+
       t(x.pos+'   '+(q.rating??root.RBC27CareerBuilder.grade(x.s))+' OVR',337,36,130,19,9,mint,'right')+
-      t('CLUB',16,60,91,16,8,muted)+t('ROLE',169,60,94,16,8,muted)+t('OVR EDGE',294,60,76,16,8,muted);
+      t('CLUB',16,60,91,16,8,muted)+t('ROLE',155,60,76,16,8,muted)+t('OVR EDGE',236,60,66,16,8,muted)+t('THEY PAY',306,60,68,16,8,muted);
     q.offers.forEach((a,i)=>{
       const y=79+i*42;
-      out+=b(9,y,462,39,ink)+logo(a.club,13,y+3,33,true)+t(team(a.club),51,y,112,39,9)+
-        t(a.gap>=0?'STARTER':'COMPETE',169,y,112,39,9,a.gap>=0?mint:gold)+
-        t(a.gap===99?'OPEN':(a.gap>=0?'+':'')+a.gap,294,y,66,39,9)+
+      out+=b(9,y,462,39,ink)+logo(a.club,13,y+3,33,true)+t(team(a.club),51,y,101,39,9)+
+        t(a.gap>=0?'STARTER':'COMPETE',155,y,78,39,9,a.gap>=0?mint:gold)+
+        t(a.gap===99?'OPEN':(a.gap>=0?'+':'')+a.gap,236,y,50,39,9)+
+        t(salary(a.salary!=null?a:q),306,y,66,39,9,gold)+
         btn('SIGN',()=>{frame.offer=a.club;H.refresh();},377,y+4,87,31,i===0?'j-primary':'j-tab');
     });
     return {title:'FREE AGENCY',extra:out+t('Your rating minus the lowest starter at '+x.pos+'.',13,207,451,20,8,muted),
