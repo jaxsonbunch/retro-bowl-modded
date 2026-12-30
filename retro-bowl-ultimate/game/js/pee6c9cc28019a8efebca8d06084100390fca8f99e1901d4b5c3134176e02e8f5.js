@@ -6,8 +6,8 @@
  * banks glow along the top of the stands. All of it is a handful of
  * rectangles a frame (no textures), snapped
  * to the art's pixel grid. Players are drawn after this pass, so they stay
- * at full colour and read as floodlit. During a home touchdown celebration
- * the banks fade out and the field, players and goalposts dim together.
+ * at full colour and read as floodlit. Touchdowns leave the
+ * lights alone: the scorer card and dance need to be seen.
  *
  * Schedule: there are no kickoff times in the save, so the night flag is a
  * hash of season, week and the two schools (like the crowd-size roll). The
@@ -711,7 +711,7 @@
       lastDim = targetDim = fromDim = 0;
     }
     if (!night) return 0;
-    var goal = root.RBC27TouchdownCelebration?.active(c) ? 1 : 0;
+    var goal = 0; // touchdowns keep the lights up
     if (lastDim === goal && targetDim === goal) return goal;
     var now = root.g_pBuiltIn?.get_current_time?.() ?? Date.now();
     if (targetDim !== goal) {
