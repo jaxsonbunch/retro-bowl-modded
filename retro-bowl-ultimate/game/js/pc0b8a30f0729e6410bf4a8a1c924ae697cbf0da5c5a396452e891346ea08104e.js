@@ -21,7 +21,8 @@
 
   var css = document.createElement('style');
   css.textContent = [
-    '#rbc-recruit{z-index:99990;text-transform:uppercase}',
+    // Just under the home menu (99990): going home must cover this board.
+    '#rbc-recruit{z-index:99989;text-transform:uppercase}',
     '#rbc-recruit .rbc-ui-gold{color:var(--sr-accent,#e8c86a)}',
     '#rbc-recruit .sr-c{white-space:nowrap;overflow:hidden}',
     '#rbc-recruit .j-label{white-space:nowrap;overflow:hidden;pointer-events:none}',
@@ -562,6 +563,22 @@
     note = '';
     show();
   }
+
+  // The board is a page over the game, so it has to stand aside itself when the
+  // player leaves this career (Exhibition, another save). It stays "open", and
+  // comes back when they return to the room it belongs to.
+  var owner = null;
+  function follow() {
+    if (screen && screen.style.display !== 'none') {
+      var file = root.global && root.global.gmlg_savename1;
+      if (owner === null) owner = file;
+      var here = transitioning || (C.active() && C.room() === 2 && file === owner);
+      var want = here ? '' : 'hidden';
+      if (screen.style.visibility !== want) screen.style.visibility = want;
+    } else owner = null;
+    root.requestAnimationFrame(follow);
+  }
+  root.requestAnimationFrame(follow);
 
   root.RBC27CareerRecruit = {open: open, close: close, leave:leave, showDemo:showDemo, played: played, reopen: show, finishTransition:finishTransition, state: function () { return st; },
     get visible() { return !!(screen && screen.style.display === 'flex'); }};

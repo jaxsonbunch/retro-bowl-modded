@@ -65,6 +65,9 @@
     const app = document.createElement("div");
     app.id = "rbm-app";
     menu.appendChild(app);
+    /* A newer tap replaces one still waiting for the engine, so nothing fires later
+       from a screen the player has already left. Capture: this runs for every button. */
+    menu.addEventListener("click", (e) => { if (e.target.closest(".rbc-ui-btn")) forget(); }, true);
     menu.addEventListener("click", (e) => {
       const a = e.target.closest("[data-app]");
       if (a) {
@@ -87,6 +90,10 @@
     const needsEngine = [0, 1, 2, 3, 5];
     const ready = () => !!window.RBC27Home?.state?.ready;
     let waiting = null;
+    function forget() {
+      waiting = null;
+      menu.querySelectorAll(".rbm-wait").forEach((b) => b.classList.remove("rbm-wait"));
+    }
     function press(row) {
       if (needsEngine.includes(Number(row)) && !ready()) {
         waiting = row;
@@ -120,10 +127,10 @@
     const btns = menu.querySelectorAll("[data-row]");
     let shown;
     (function sync() {
+      if (waiting !== null && !menu.offsetParent) forget(); /* the menu was left */
       if (waiting !== null && ready()) {
         const row = waiting;
-        waiting = null;
-        menu.querySelector(".rbm-wait")?.classList.remove("rbm-wait");
+        forget();
         press(row);
       }
       let saved = false;
