@@ -932,12 +932,31 @@
       tradeOpen: club >= 0 && !!p && !p.retired && tradeOpen(entry),
       award: state.rbAwards?.[state.year] || null};
   }
+  // What a club has to do to fit you: cut its weakest reserves, and only then
+  // ask you to play for less. Without this a league of full, capped rosters
+  // made no offers at all and an unsigned player could never get back in.
+  function careerRoom(p, club) {
+    var max = C.ceiling(state, club), keep = state.teams[club].slice(), cut = [];
+    var signed = Object.assign({}, p, {years: p.years > 0 ? p.years : 2});
+    while (!C.fits(keep.concat(signed), max)) {
+      var first = C.starters(keep.concat(signed));
+      var spare = keep.filter(function (q) { return first.indexOf(q) < 0 && !q.rbCareerProspect; })
+        .sort(function (a, b) { return a.ovr - b.ovr; })[0];
+      if (spare) { keep.splice(keep.indexOf(spare), 1); cut.push(spare); }
+      else if (signed.salary > 1) signed.salary--;
+      else return null;
+    }
+    return {keep: keep, cut: cut, signed: signed};
+  }
   function careerOffers(p) {
     return state.teams.map(function (roster, club) {
+      var room = careerRoom(p, club);
+      if (!room) return null;
       var peers = C.lineup(state, club).filter(function (q) { return q.pos === p.pos; });
-      return {club: club, fits: C.fits(roster.concat(p), C.ceiling(state, club)),
+      return {club: club, salary: room.signed.salary, open: !room.cut.length && room.signed.salary === p.salary,
         gap: peers.length ? p.ovr - Math.min.apply(null, peers.map(function (q) { return q.ovr; })) : 99};
-    }).filter(function (offer) { return offer.fits; }).sort(function (a, b) { return b.gap - a.gap || a.club - b.club; }).slice(0, 3);
+    }).filter(Boolean).sort(function (a, b) { return b.open - a.open || b.gap - a.gap || a.club - b.club; })
+      .slice(0, 3).sort(function (a, b) { return b.gap - a.gap || a.club - b.club; });
   }
   // A signed player may ask to be traded once a season, up to the deadline.
   var TRADE_DEADLINE = 9;
@@ -986,8 +1005,14 @@
     var prior = state;
     try {
       state = JSON.parse(JSON.stringify(state));
-      state.user = club;
-      try { C.sign(state, info.player.id); } finally { state.user = C.SPECTATOR; }
+      var p = state.market.find(function (q) { return q.id === info.player.id; });
+      var room = p && careerRoom(p, club);
+      if (!room) throw Error('Club cannot fit this contract');
+      room.signed.rbSignedWeek = state.year * 100 + state.week;
+      state.teams[club] = room.keep.concat(room.signed);
+      state.market.splice(state.market.indexOf(p), 1);
+      room.cut.forEach(function (q) { state.market.push(C.freeAgent(state, q)); });
+      C.validate(state);
       if (!writeDynasty()) throw Error('Could not save the rookie contract');
       return true;
     } catch (error) {
@@ -1014,33 +1039,45 @@
   // NFL development: a point for every game you appear in, two for a win.
   // Three points buy one overall rating point.
   var UPGRADE_COST = 3;
-  function earnPoints(week) {
+  function earnPoints(week, played) {
     var entry = state.rbPlayerCareer, found = careerPlayer(entry.ref), p = found?.player;
     if (!p || found.club < 0) return;
     // info.year/week is the game just played; advance() has already moved on.
-    var key = p.lastGameWeek;
+    // A live game counts even when you finished it without a stat.
+    var key = played ? state.year * 100 + week : p.lastGameWeek;
     if (!key || key % 100 !== week || entry.pointsWeek === key) return;
     var game = (state.weeks[week - 1] || []).find(function (g) { return g.away === found.club || g.home === found.club; });
     var won = !!game && (game.away === found.club ? game.a > game.h : game.h > game.a);
     entry.points = (entry.points || 0) + (won ? 2 : 1);
     entry.pointsWeek = key;
   }
-  function careerUpgrade(m) {
-    var info = careerStatus(m);
-    if (!info?.player || info.retired || (info.entry.points || 0) < UPGRADE_COST || !(info.rating < 99)) return false;
+  // Every 3 points spent, on an upgrade or on attribute training, is one NFL
+  // overall point. banked = the part of the cost paid with leftover college
+  // points, which live in the career save and are taken off by the caller.
+  function careerSpend(m, cost, banked) {
+    var info = careerStatus(m), need = cost - (banked || 0);
+    if (!info?.player || info.retired || !(need >= 0) || (info.entry.points || 0) < need) return false;
     var prior = state;
     try {
       state = JSON.parse(JSON.stringify(state));
-      var p = careerPlayer(info.entry.ref).player;
-      state.rbPlayerCareer.points -= UPGRADE_COST;
-      p.ovr = Math.min(99, p.ovr + 1);
-      p.nflPotential = Math.max(p.ovr, p.nflPotential || 0);
+      var entry = state.rbPlayerCareer, p = careerPlayer(info.entry.ref).player;
+      entry.points = (entry.points || 0) - need;
+      var spent = (entry.spent || 0) + cost;
+      entry.spent = spent % UPGRADE_COST;
+      if (spent >= UPGRADE_COST && p.ovr < 99) {
+        p.ovr = Math.min(99, p.ovr + Math.floor(spent / UPGRADE_COST));
+        p.nflPotential = Math.max(p.ovr, p.nflPotential || 0);
+      }
       if (!writeDynasty()) throw Error('Could not save the upgrade');
       return true;
     } catch (error) {
       state = prior;
       throw error;
     }
+  }
+  function careerUpgrade(m, banked) {
+    var info = careerStatus(m);
+    return !!info && info.rating < 99 && careerSpend(m, UPGRADE_COST, banked);
   }
   function careerWeek(m, week, match) {
     var info = careerStatus(m);
@@ -1055,7 +1092,7 @@
         state.user=info.club;
         try{C.advance(state,match?.score,match?.lines);}finally{state.user=C.SPECTATOR;state.rbDepthChart=depth;}
       }else C.advance(state);
-      earnPoints(week);
+      earnPoints(week, !!match);
       advanced('playerCareer');
       if (!writeDynasty()) throw Error('Could not save this NFL week');
       return true;
@@ -2244,6 +2281,6 @@
     franchise: openFranchise, you: function () { return state && state.rbYou || null; }, pickClub: pickClub,
     headlines: function () { return collegeHeadlines(RBC27.master()); },
     carouselMoves: carouselMoves,
-    careerDraft: careerDraft, careerStatus: careerStatus, careerWeek: careerWeek, careerSign: careerSign, careerTrade: careerTrade, careerRenew:careerRenew, careerPractice:careerPractice, careerUpgrade:careerUpgrade,
+    careerDraft: careerDraft, careerSpend: careerSpend, careerStatus: careerStatus, careerWeek: careerWeek, careerSign: careerSign, careerTrade: careerTrade, careerRenew:careerRenew, careerPractice:careerPractice, careerUpgrade:careerUpgrade,
     offseason: function (candidates) { var m = RBC27.master(); return dynasty(m) && state ? offseason(m, num(m.gmlyear, 1), candidates || []) : null; }};
 })(typeof window !== 'undefined' ? window : null);

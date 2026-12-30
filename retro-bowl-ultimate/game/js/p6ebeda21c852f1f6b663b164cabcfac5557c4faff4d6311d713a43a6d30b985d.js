@@ -208,7 +208,7 @@
   }
   H.proWeekActions=x=>{
     const q=x.pro;
-    if(!q?.player||q.club<0||q.finished||q.retired||x.j.retired||q.offers?.length)return null;
+    if(!q?.player||(q.club<0&&q.offers?.length)||q.finished||q.retired||x.j.retired||q.offers?.length)return null;
     return {play:q.player.start&&q.opponent>=0?()=>play(x):null,sim:()=>sim(x)};
   };
   function renew(x,explore){
@@ -235,7 +235,7 @@
     const q=x.pro,{box:b,text:t,logo}=H.ui,frame=H.frame(),o=q.offers.find(a=>a.club===frame.offer);
     function reset(){delete frame.offer;H.refresh();}
     if(o)return {title:'SIGN CONTRACT?',back:reset,extra:b(9,35,462,139,ink)+logo(o.club,27,57,91,true)+
-      t(team(o.club),139,47,314,25,14,gold)+t(term(q)+'    '+salary(q)+' / YEAR',139,81,310,19,10)+
+      t(team(o.club),139,47,314,25,14,gold)+t(term(q)+'    '+salary(o.salary!=null?o:q)+' / YEAR',139,81,310,19,10)+
       t(o.gap>=0?'Projected starter':'Compete for a roster spot',139,108,310,18,9,mint)+
       t('Accepting closes all other offers.',139,136,310,19,8,muted)+
       btn('CANCEL',reset,80,187,154,38)+btn('SIGN CONTRACT',()=>sign(x,o),244,187,158,38,'j-primary')};
@@ -336,7 +336,7 @@
   H.page('proGame',x=>{
     const q=x.pro;
     if(!q)return notYet('GAME REPORT');
-    const {text:t,box:b}=H.ui,points=q.entry?.points||0,rating=q.rating??root.RBC27CareerBuilder.grade(x.s);
+    const {text:t,box:b}=H.ui,college=root.RBC27CareerDevelopment?.progress(x.s).points||0,points=(q.entry?.points||0)+college,rating=q.rating??root.RBC27CareerBuilder.grade(x.s);
     const stats=Object.entries(q.player?.last||{}).filter(([k,v])=>k!=='games'&&Number.isFinite(v));
     let out=clubPanel(x)+t('LAST GAME',214,37,160,16,9,gold);
     if(!stats.length)out+=t('No stats yet.',214,94,251,36,9,muted,'center');
@@ -348,8 +348,10 @@
       btn('+1 OVERALL  /  3 POINTS',()=>{
         if(x.preview)return H.toast('Not available in the test career');
         try{
-          if(!L().careerUpgrade(x.m))return H.toast(rating>=99?'Already at 99 overall':'Earn 3 points by playing games');
-          H.open('proGame');
+          const banked=Math.min(college,3);
+          if(!L().careerUpgrade(x.m,banked))return H.toast(rating>=99?'Already at 99 overall':'Earn 3 points by playing games');
+          if(banked){const d=root.RBC27CareerDevelopment.progress(x.s);d.points-=banked;x.s.development=d;H.save();}
+          H.refresh();
         }catch(e){C.warn('pro upgrade',e);H.toast('Upgrade could not be saved. Try again.');}
       },213,196,256,30,points>=3&&rating<99?'j-primary':'j-flat');
     return {title:'GAME REPORT',extra:out,footer:btn('SEASON STATS','proStats',229,238,126,28)+btn('CONTINUE','pros',360,238,109,28,'j-primary')};

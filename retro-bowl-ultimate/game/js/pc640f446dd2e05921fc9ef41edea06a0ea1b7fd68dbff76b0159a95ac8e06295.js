@@ -313,7 +313,9 @@
     return {title:'ARCHETYPE',extra:out};
   });
 
-  function points(x){return D.progress(x.s).points;}
+  // In the NFL, game points and leftover college points are one balance.
+  function inPros(x){return !!(x.pro&&!x.preview&&x.pro.player&&!x.pro.retired&&!x.j.retired);}
+  function points(x){return D.progress(x.s).points+(inPros(x)?x.pro.entry?.points||0:0);}
   function effect(key,position){
     if(mental.includes(key))return 'Handling and skill';
     if(key==='speed'||key==='agility'||key==='acceleration')return 'Speed and burst';
@@ -354,22 +356,28 @@
       ui.text(game,243,207,218,24,8,ui.green,'right');
     function spend(){
       var d=D.progress(x.s);
-      if(d.points<cost||!gain||(!native&&ratings(x.s)[k]!==current))return;
+      var total=points(x),college=Math.min(d.points,cost),pros=inPros(x);
+      if(total<cost||!gain||(!native&&ratings(x.s)[k]!==current))return;
       if(native){
         if(score(k)!==current)return;
         d=D.skillOffer(x.s,k,current,ceiling(k));
         if(!d)return;
         C.set(x.p,k,d.floors[k]);
       }else{
+        if(pros){
+          try{if(!root.RBC27ProLeague.careerSpend(x.m,cost,college))return H.toast('Upgrade could not be saved. Try again.');}
+          catch(e){C.warn('pro training',e);return H.toast('Upgrade could not be saved. Try again.');}
+        }
         if(!train(x.s,k,gain))return;
-        d.points-=cost;
+        d.points-=college;
+        if(!pros)d.points-=cost-college;
       }
       x.s.development=d;save(x);
-      H.toast(label(k)+'  +'+gain+'   /   '+d.points+' DP LEFT');
+      H.toast(label(k)+'  +'+gain+'   /   '+(total-cost)+' DP LEFT');
     }
     var action=!gain?'AT LIMIT':dp<cost?'NEED '+cost+' DP':'+'+gain+' FOR '+cost+' DP';
     return {title:'TRAIN ATTRIBUTES',extra:out,
-      footer:ui.text(native?'Roster rating':effect(k,pos),151,237,165,29,8,ui.muted)+
+      footer:ui.text(inPros(x)?'3 DP = +1 NFL OVR':native?'Roster rating':effect(k,pos),151,237,165,29,8,ui.muted)+
         H.button(action,320,237,150,29,gain&&dp>=cost?spend:null,'j-primary')};
   }
   groups.forEach(function(id,i){H.page(id,function(x){return group(x,i);});});
@@ -446,7 +454,7 @@
       ui.text(p.archetype,16,187,152,13,8,ui.gold,'center')+
       H.button('EDIT PLAYER',17,201,150,29,go('builder'),'j-quiet');
     out+=ui.box(184,35,286,42,'var(--j-ink,#211930)');
-    [['OVERALL',p.grade],['POTENTIAL',p.potential],['AVAILABLE',points(x)+' DP']].forEach(function(pair,i){
+    [['OVERALL',x.pro?.rating??p.grade],['POTENTIAL',p.potential],['AVAILABLE',points(x)+' DP']].forEach(function(pair,i){
       var l=184+95*i;
       out+=ui.text(pair[0],l+3,38,89,15,7,ui.muted,'center')+
         ui.text(pair[1],l+3,52,89,21,12,i===2?ui.gold:'#fff','center');
