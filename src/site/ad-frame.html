@@ -15,7 +15,7 @@
   if (!/^[0-9a-f]{32}$/.test(key) || !width || !height) return;
 
   window.atOptions = { key: key, format: "iframe", height: height, width: width, params: {} };
-  var tell = "parent.postMessage('%s', location.origin)";
+  var tell = "parent.postMessage('%s', '*')";
   document.write(
     '<script data-cfasync="false" src="https://bauval.org/22/' + key + '"' +
     ' onload="' + tell.replace("%s", "script-loaded") + '"' +

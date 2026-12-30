@@ -1,7 +1,7 @@
 (function () {
   var drawn = "body > :not(script)";
   var tell = function () {
-    parent.postMessage("slot-rendered", location.origin);
+    parent.postMessage("slot-rendered", "*");
   };
   if (document.querySelector(drawn)) return tell();
   new MutationObserver(function (_, observer) {
