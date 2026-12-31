@@ -354,6 +354,10 @@ function viewportBox(gameplay){
     box.width=vv.width;box.height=vv.height;
     box.left=Number(vv.offsetLeft)||0;box.top=Number(vv.offsetTop)||0;
   }
+  // A phone held upright only shows the "turn sideways" cover. Keep the game
+  // laid out sideways underneath it, so the camera cannot come back zoomed in.
+  if(mobile&&box.height>box.width&&window.matchMedia("(orientation: portrait)").matches)
+    box={width:box.height,height:box.width,left:0,top:0};
   return box;
 }
 function viewportFit(gameplay){
@@ -548,6 +552,16 @@ gml_Script_s_create_camera=function(_inst,_other){
   }
   window.addEventListener("resize",refreshViewport);
   window.addEventListener("orientationchange",refreshViewport);
+  // iOS reports the new size late and can leave the page zoomed after a turn,
+  // so lay the game out again once the rotation has settled.
+  function settle(){
+    var meta=document.querySelector('meta[name="viewport"]');
+    if(meta)meta.setAttribute("content",meta.getAttribute("content"));
+    window.scrollTo(0,0);lastLayout="";refreshViewport();
+  }
+  if(mobile)window.addEventListener("orientationchange",function(){
+    window.setTimeout(settle,300);window.setTimeout(settle,1000);
+  });
   window.addEventListener("pageshow",refreshViewport);
   document.addEventListener("fullscreenchange",refreshViewport);
   document.addEventListener("webkitfullscreenchange",refreshViewport);

@@ -104,7 +104,8 @@
     // Once he has the ball he is an ordinary ball carrier: he runs on his
     // own, and offense-touch steers him. Manual movement is for before that.
     if(['RB','WR','TE','OL'].includes(pos))return carrying(p)?manual:true;
-    return !!(isDefense(pos)&&D&&D.liveSnap&&D.selected===p);
+    // After an interception the defender is a ball carrier too.
+    return !!(isDefense(pos)&&D&&D.liveSnap&&D.selected===p&&!carrying(p));
   });
   // Career defenders use direct stick input for the whole snap. The
   // defense-touch owner disables pursuit steering and camera-relative
