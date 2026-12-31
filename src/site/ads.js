@@ -13,6 +13,8 @@ const BANNERS = {
   "160x600": { key: "d1fcf783a8720913d668c9113d184742", width: 160, height: 600 },
 };
 
+const NATIVE_KEY = "1e2c85dae656c48f7bf70781ab717828";
+
 const FAILURE_REASONS = {
   "script-failed": "the network refused or blocked the ad script (403, blocked by the browser or an extension)",
   "script-loaded": "the ad script loaded but the network served no ad (unit not active or approved for this domain, or no fill)",
@@ -58,17 +60,25 @@ function whenFrameRenders(frame) {
 }
 
 async function mountBanner(slot) {
-  const banner = BANNERS[slot.dataset.size];
+  const native = slot.dataset.native !== undefined;
+  const banner = native ? { key: NATIVE_KEY } : BANNERS[slot.dataset.size];
   const frame = document.createElement("iframe");
-  frame.width = banner.width;
-  frame.height = banner.height;
+  frame.width = native ? "100%" : banner.width;
+  frame.height = native ? 250 : banner.height;
   frame.title = "Advertisement";
   frame.scrolling = "no";
   // Banners only: the ad can never move this page. No allow-top-navigation, and
   // no allow-same-origin (with it, ad code could reach the page and unsandbox).
   // Popups stay so that tapping an ad still opens it in a new tab.
   frame.setAttribute("sandbox", "allow-scripts allow-popups allow-popups-to-escape-sandbox");
-  frame.src = new URL(`ad-frame.html?key=${banner.key}&w=${banner.width}&h=${banner.height}`, import.meta.url).href;
+  const size = native ? "&native=1" : `&w=${banner.width}&h=${banner.height}`;
+  frame.src = new URL(`ad-frame.html?key=${banner.key}${size}`, import.meta.url).href;
+  if (native) {
+    addEventListener("message", (event) => {
+      const height = Number(event.data?.slotHeight);
+      if (event.source === frame.contentWindow && height > 0) frame.height = Math.min(height, 600);
+    });
+  }
   setState(slot, "loading");
   slot.append(frame);
 
@@ -76,7 +86,7 @@ async function mountBanner(slot) {
   if (outcome === "rendered") return setState(slot, "live");
   frame.remove();
   setState(slot, null);
-  console.warn(`[ads] the ${slot.dataset.size} banner did not render: ${FAILURE_REASONS[outcome]}`);
+  console.warn(`[ads] the ${slot.dataset.size || "native"} banner did not render: ${FAILURE_REASONS[outcome]}`);
 }
 
 function viewportQuery(slot) {
@@ -104,7 +114,7 @@ let started = false;
 export async function startAds() {
   if (started) return;
   started = true;
-  const slots = document.querySelectorAll("[data-size]");
+  const slots = document.querySelectorAll("[data-size], [data-native]");
   if (!slots.length) return;
   if (!(await networkIsReachable())) {
     console.warn("[ads] the ad network could not be reached (blocked by an extension or the browser, or offline), so no ads were requested");

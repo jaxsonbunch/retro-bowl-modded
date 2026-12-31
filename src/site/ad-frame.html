@@ -8,11 +8,54 @@
 <body style="margin:0;overflow:hidden">
 <script>
 (function () {
+  // The sandbox gives this frame no origin of its own, so cookies and storage
+  // throw here and ad code that expects them gives up. Stand-ins that only
+  // last as long as the frame keep it running.
+  function memory() {
+    var data = {};
+    return {
+      getItem: function (k) { return k in data ? data[k] : null; },
+      setItem: function (k, v) { data[k] = String(v); },
+      removeItem: function (k) { delete data[k]; },
+      clear: function () { data = {}; },
+      key: function (i) { return Object.keys(data)[i] || null; },
+      get length() { return Object.keys(data).length; }
+    };
+  }
+  ["localStorage", "sessionStorage"].forEach(function (name) {
+    try { window[name].length; }
+    catch (e) { Object.defineProperty(window, name, { value: memory(), configurable: true }); }
+  });
+  try { document.cookie; }
+  catch (e) {
+    var jar = {};
+    Object.defineProperty(document, "cookie", {
+      configurable: true,
+      get: function () { return Object.keys(jar).map(function (k) { return k + "=" + jar[k]; }).join("; "); },
+      set: function (line) {
+        var pair = String(line).split(";")[0], at = pair.indexOf("=");
+        if (at > 0) jar[pair.slice(0, at).trim()] = pair.slice(at + 1);
+      }
+    });
+  }
+
   var query = new URLSearchParams(location.search);
   var key = query.get("key");
   var width = Number(query.get("w"));
   var height = Number(query.get("h"));
-  if (!/^[0-9a-f]{32}$/.test(key) || !width || !height) return;
+  var native = query.has("native");
+  if (!/^[0-9a-f]{32}$/.test(key) || (!native && (!width || !height))) return;
+
+  if (native) {
+    document.write('<div id="container-' + key + '"></div>');
+    document.write(
+      '<script async data-cfasync="false" src="https://bauval.org/21/' + key + '"' +
+      ' onload="parent.postMessage(\'script-loaded\', \'*\')"' +
+      ' onerror="parent.postMessage(\'script-failed\', \'*\')"><\/script>'
+    );
+    document.write('<script src="ad-frame-report.js"><\/script>');
+    return;
+  }
 
   window.atOptions = { key: key, format: "iframe", height: height, width: width, params: {} };
   var tell = "parent.postMessage('%s', '*')";
