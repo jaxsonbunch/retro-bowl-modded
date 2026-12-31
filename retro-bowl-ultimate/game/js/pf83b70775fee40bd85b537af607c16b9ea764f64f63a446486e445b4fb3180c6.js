@@ -85,6 +85,9 @@
     var stage = Number(c.gmlcomm_stage), team = Number(c.gmlpossession);
     if (stage === 2 && (team === 0 || team === 1)) {
       if (o.drive !== null && o.drive !== team) closeDrive(o, o.drive);
+      // A live kickoff skips the receiving team's announcement, so their
+      // drive is only seen when the ball comes back the other way.
+      else if (o.drive === null && team === 1 - o.receiving) closeDrive(o, o.receiving);
       if (bothEnded(o) && leader(c) !== -1) { stageFinal(c); return false; }
       if (clock(c) > 0) o.drive = team;
     } else if (stage === 1 && (team === 0 || team === 1)) {

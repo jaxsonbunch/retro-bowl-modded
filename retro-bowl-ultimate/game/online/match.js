@@ -424,6 +424,14 @@
     if (a === "quit") return end(2 - player, "PLAYER " + player + " QUIT");
     if (a === "pause") {
       if (hold || stopped() || pauses[player - 1] < 1) return;
+      // The defender can't freeze the other player's play.
+      const defending = (player === 1) === (role === "defense");
+      const live = [1, 2, 3, 5].includes(Number(root.RBDefense?.ball?.()?.gmlstate));
+      if (defending && live && Number(controller()?.gmlstate) === 2) {
+        if (player === 1) notice("PAUSE BETWEEN PLAYS");
+        else link.send({ type: "wait" });
+        return;
+      }
       toggle();
       if (!stopped()) {
         if (player === 1) notice("PAUSE BETWEEN PLAYS");
