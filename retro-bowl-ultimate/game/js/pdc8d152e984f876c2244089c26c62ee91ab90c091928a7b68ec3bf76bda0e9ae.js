@@ -76,11 +76,12 @@
     autoRecruit: "rb_set_auto_recruit",
     touchStick: "rb_set_touch_stick",
     dynamicCrowd: "rb_set_dynamic_crowd",
-    commentary: "rb_set_commentary"
+    commentary: "rb_set_commentary",
+    fightSongs: "rb_set_fight_songs"
   };
   // realism: legacy, read only (see the header). autoRecruit starts off so
   // recruiting stays yours until you hand it over.
-  var DEFAULTS = {announcers: true, weather: true, lighting: true, pulse: true, teamColors: true, realism: false, autoRecruit: false, touchStick: false, dynamicCrowd: true, commentary: true};
+  var DEFAULTS = {announcers: true, weather: true, lighting: true, pulse: true, teamColors: true, realism: false, autoRecruit: false, touchStick: false, dynamicCrowd: true, commentary: true, fightSongs: true};
   // Settings that follow the save file (see the header).
   var PER_SAVE = ["autoRecruit", "teamColors"];
 
@@ -426,7 +427,9 @@
     {slot: "DynamicCrowd", name: "DYNAMIC\nCROWD", value: function () { return get("dynamicCrowd") ? "ON" : "OFF"; },
       click: toggle("dynamicCrowd"), x: RIGHT_X, y: DAY_Y[2]},
     {slot: "Commentary", name: "COMMENTARY", value: function () { return get("commentary") ? "ON" : "OFF"; },
-      click: toggle("commentary"), x: RIGHT_X, y: DAY_Y[3]}
+      click: toggle("commentary"), x: RIGHT_X, y: DAY_Y[3]},
+    {slot: "FightSongs", name: "FIGHT SONGS", value: function () { return get("fightSongs") ? "ON" : "OFF"; },
+      click: toggle("fightSongs"), x: LEFT_X, y: DAY_Y[4]}
   ];
   var WEATHER_TEXT = ["OFF", "CLASSIC", "DYNAMIC"];
 

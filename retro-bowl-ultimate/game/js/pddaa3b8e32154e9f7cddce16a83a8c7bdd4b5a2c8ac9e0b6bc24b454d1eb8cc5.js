@@ -292,6 +292,7 @@
 
   function open(c, random, output, active, homeField) {
     const ctx = root.g_WebAudioContext;
+    if (root.RBC27Settings?.get?.('fightSongs') === false) return null;
     if (!ctx || !root.fetch || root.RBC27FranchiseMatch?.active() ||
         root.RBC27HighSchools?.active() || root.global?.rbCareerHS?.stage === 'game') return null;
     const local = root.RBC27App || root.location?.origin === 'http://127.0.0.1:27327';
