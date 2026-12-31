@@ -3599,10 +3599,10 @@
   }
 
   // SCOREBUG SIZE on the GAME DAY options page (mod/menus/settings.js):
-  // 0 SMALL, 1 MEDIUM (the size this file always drew), 2 LARGE. It
+  // 0 SMALL, 1 MEDIUM, 2 LARGE (the full fitted size). It
   // multiplies the fitted size below, so each device keeps its own fit and
   // the three choices stay in the same proportion everywhere.
-  const SIZE_FACTORS = [0.8, 1, 1.25];
+  const SIZE_FACTORS = [0.65, 0.8, 1];
   function sizeFactor() {
     try {
       const level = window.RBC27Settings?.level?.('scorebugSize');
@@ -3637,10 +3637,11 @@
     const viewportWidth = viewport && viewport.width > 0 ? viewport.width : window.innerWidth;
     const viewportHeight = viewport && viewport.height > 0 ? viewport.height : window.innerHeight;
     if (state.current.scorebug === 'cfp') {
-      const width = viewportWidth || rect.width;
+      const full = viewportWidth || rect.width;
+      const width = full * Math.min(1, sizeFactor());
       const height = width * nativeHeight / nativeWidth;
       Object.assign(state.element.style, {
-        left: (viewport?.offsetLeft || 0) + 'px', width: width + 'px', height: height + 'px',
+        left: (viewport?.offsetLeft || 0) + (full - width) / 2 + 'px', width: width + 'px', height: height + 'px',
         top: ((viewport?.offsetTop || 0) + (viewportHeight || rect.bottom) - height) + 'px'
       });
       return;

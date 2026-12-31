@@ -228,7 +228,7 @@
     let g = canvas.getContext('2d'), size = 22;
     const measure = text => { g.font = bug.font(size, family); return Math.ceil(g.measureText(text).width); };
     const head = art?.width ? HEAD + 3 : 0;
-    while (size > 14 && PAD + head + measure(name) + 12 + measure(stats) + PAD > most) size--;
+    while (size > 9 && PAD + head + measure(name) + 12 + measure(stats) + PAD > most) size--;
     const width = Math.min(most, PAD + head + measure(name) + 12 + measure(stats) + PAD);
     canvas.width = width; canvas.height = TAB_H + SKIRT;
     g = canvas.getContext('2d');
@@ -265,31 +265,52 @@
     return width;
   }
 
-  // Where the bug's art is on screen, and how far down its top edge gets under
-  // a span of it, so the tab leaves no gap over a bug with a stepped top.
-  function bugEdge(box, from, to) {
+  // Where the bug's art is, column by column, and the flat stretches of its top
+  // edge. Logos and pop-ups stick up above that edge and rounded ends drop below
+  // it; a tab only sits on the flat.
+  function bugShape(box) {
     const live = doc.getElementById('rbc-scorebug');
     const {width, height} = live, data = live.getContext('2d').getImageData(0, 0, width, height).data;
     const top = new Array(width).fill(-1);
-    let x0 = width, x1 = 0, y0 = height;
     for (let x = 0; x < width; x++) for (let y = 0; y < height; y++) {
-      if (data[(y * width + x) * 4 + 3] < 128) continue;
-      top[x] = y; x0 = Math.min(x0, x); x1 = Math.max(x1, x + 1); y0 = Math.min(y0, y); break;
+      if (data[(y * width + x) * 4 + 3] >= 128) { top[x] = y; break; }
+    }
+    // The bar itself: the widest unbroken stretch, so stray pixels don't count.
+    let x0 = 0, x1 = 0;
+    for (let x = 0, from = null; x <= width; x++) {
+      if (x < width && top[x] >= 0) { if (from === null) from = x; continue; }
+      if (from !== null && x - from > x1 - x0) { x0 = from; x1 = x; }
+      from = null;
     }
     if (x1 <= x0) return null;
-    const sx = box.width / width, sy = box.height / height;
-    const edge = {left: box.left + x0 * sx, width: (x1 - x0) * sx, top: box.top + y0 * sy};
-    if (from != null) {
-      // The usual height of the top under the tab: rounded ends and little
-      // pop-ups above the bug shouldn't decide where the tab sits.
-      const tops = [];
-      for (let x = Math.max(x0, Math.floor((from - box.left) / sx)); x < Math.min(x1, Math.ceil((to - box.left) / sx)); x++)
-        if (top[x] >= 0) tops.push(top[x]);
-      tops.sort((a, b) => a - b);
-      const low = tops.length ? tops[tops.length >> 1] : y0;
-      edge.tuck = box.top + low * sy;
+    // The edge height most of the bar shares.
+    const near = Math.max(2, Math.round(height * .04));
+    const tops = top.slice(x0, x1);
+    const count = level => tops.filter(y => Math.abs(y - level) <= near).length;
+    const base = [...new Set(tops)].reduce((best, y) => count(y) > count(best) ? y : best, tops[0]);
+    // Room for a tab: not where a logo or pop-up stands tall, nor where the
+    // bar has curved away underneath.
+    const rise = height * .07, drop = height * .2, runs = [];
+    for (let x = x0, from = null; x <= x1; x++) {
+      const open = x < x1 && base - top[x] <= rise && top[x] - base <= drop;
+      if (open && from === null) from = x;
+      if (!open && from !== null) { runs.push([from, x]); from = null; }
     }
-    return edge;
+    const sx = box.width / width, sy = box.height / height;
+    return {left: box.left + x0 * sx, width: (x1 - x0) * sx, tuck: box.top + base * sy + 3,
+      runs: runs.map(([a, b]) => [box.left + a * sx, box.left + b * sx])};
+  }
+
+  // The open stretch on his team's half, as far out toward its side as it goes.
+  function seat(bug, side, unit) {
+    const middle = bug.left + bug.width / 2, size = ([a, b]) => b - a;
+    const widest = runs => runs.slice().sort((p, q) => size(q) - size(p))[0];
+    const halves = bug.runs.map(([a, b]) => side ? [Math.max(a, middle), b] : [a, Math.min(b, middle)]);
+    const half = widest(halves.filter(run => size(run) > 0));
+    if (half && size(half) >= 170 * unit) return half;
+    const any = widest(bug.runs);
+    if (any && size(any) >= 170 * unit) return any;
+    return side ? [middle, bug.left + bug.width] : [bug.left, middle];
   }
 
   // Repainted now and then, because logos, the face and the art can arrive late.
@@ -298,22 +319,20 @@
     if (!box) { s.el.hidden = true; return false; }
     if (Date.now() - s.painted_at < 250) return !s.el.hidden;
     s.painted_at = Date.now();
-    const bug = bugEdge(box);
+    const bug = bugShape(box);
     if (!bug) { s.el.hidden = true; return false; }
     const live = doc.getElementById('rbc-scorebug'), canvas = s.el.firstChild;
     // Screen size of one scorebug pixel. Some bugs are drawn at two or more
     // times that density.
     const unit = bug.width / (live.width / Math.max(1, Math.round(live.width / 744)));
-    const wide = paintTab(s, canvas, Math.max(250, Math.floor(bug.width * .34 / unit)));
+    const [from, to] = seat(bug, s.side, unit), gap = Math.round(4 * unit);
+    const wide = paintTab(s, canvas, Math.floor(Math.min(bug.width * .42, to - from - 2 * gap) / unit));
     const width = Math.round(wide * unit), height = Math.round(TAB_H * unit);
     canvas.style.width = width + 'px';
     canvas.style.height = Math.round((TAB_H + SKIRT) * unit) + 'px';
-    // Flush with the outer corner of his team's side.
-    const gap = Math.round(6 * unit);
-    const left = Math.round(s.side ? bug.left + bug.width - width - gap : bug.left + gap);
-    const tuck = bugEdge(box, left, left + width).tuck;
+    const left = Math.round(s.side ? to - width - gap : from + gap);
     s.el.hidden = false;
-    Object.assign(s.el.style, {left: left + 'px', top: tuck - height + 'px', width: width + 'px', height: height + 1 + 'px'});
+    Object.assign(s.el.style, {left: left + 'px', top: bug.tuck - height + 'px', width: width + 'px', height: height + 1 + 'px'});
     return true;
   }
 
@@ -321,8 +340,9 @@
     const el = doc.createElement('div');
     el.id = 'rbc-touchdown-card';
     el.hidden = true;
-    // One step under the scorebug, so its bottom edge is always behind the bug.
-    el.style.cssText = 'position:fixed;z-index:2147483645;pointer-events:none;overflow:hidden';
+    // Over the scorebug, so a logo never covers it; it stops at the bar's top
+    // edge, which is what it slides out of.
+    el.style.cssText = 'position:fixed;z-index:2147483647;pointer-events:none;overflow:hidden';
     const canvas = doc.createElement('canvas');
     canvas.style.cssText = 'display:block;image-rendering:pixelated;transform:translateY(100%);transition:transform .42s cubic-bezier(.2,.85,.3,1.18)';
     el.appendChild(canvas);
@@ -361,33 +381,48 @@
     return true;
   }
   const mix = (from, to, t) => from + (to - from) * t;
+  // Slow away and slow to a stop, both ways.
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const ZOOM = 1.5, IN_MS = 1100, OUT_MS = 550;
+  function frame(x, y, w, h) {
+    Object.assign(lens, {x, y, w, h});
+    game.size(lens.camera, w, h);
+    game.pos(lens.camera, x, y);
+  }
   function zoom(s) {
-    if (!s.dancing || !hookCamera()) return;
-    if (!lens) {
+    if (!(s.dancing || s.dove) || !hookCamera()) return;
+    if (!lens || lens.leaving) {
       const camera = root.g_pBuiltIn?.view_camera?.[0];
       const x = root.camera_get_view_x?.(camera), y = root.camera_get_view_y?.(camera);
       const w = root.camera_get_view_width?.(camera), h = root.camera_get_view_height?.(camera);
       if (![x, y, w, h].every(Number.isFinite) || !w || !h) return;
-      Object.assign(game, {x, y, w, h});
-      lens = {camera, x, y, w, h, from: {x, y, w, h}, since: Date.now()};
+      if (!lens) Object.assign(game, {x, y, w, h});
+      lens = {camera, x, y, w, h, from: {x, y, w, h}, since: Date.now(), aim: s.holder.x, aimY: s.holder.y};
     }
-    const t = Math.min(1, (Date.now() - lens.since) / 700), eased = t * (2 - t);
-    const w = lens.from.w / 1.6, h = lens.from.h / 1.6;
-    // He sits a third of the way down, clear of the tab along the bottom.
-    lens.w = mix(lens.from.w, w, eased); lens.h = mix(lens.from.h, h, eased);
+    const eased = ease(Math.min(1, (Date.now() - lens.since) / IN_MS));
+    const w = game.w / ZOOM, h = game.h / ZOOM;
+    // Follow him with a little give, so a step or a hop doesn't shake the picture.
+    lens.aim = mix(lens.aim, s.holder.x, .08); lens.aimY = mix(lens.aimY, s.holder.y, .08);
     // Never past the ends of the field, where there is nothing to show.
     const room = Number(root.g_pBuiltIn.room_width) || Infinity;
-    lens.x = mix(lens.from.x, Math.max(0, Math.min(room - w, s.holder.x - w / 2)), eased);
-    lens.y = mix(lens.from.y, Math.max(0, Math.min(lens.from.h - h + 70, s.holder.y - h * .4)), eased);
-    game.size(lens.camera, lens.w, lens.h);
-    game.pos(lens.camera, lens.x, lens.y);
+    // He sits a third of the way down, clear of the tab along the bottom.
+    frame(mix(lens.from.x, Math.max(0, Math.min(room - w, lens.aim - w / 2)), eased),
+      mix(lens.from.y, Math.max(0, Math.min(game.h - h + 70, lens.aimY - h * .4)), eased),
+      mix(lens.from.w, w, eased), mix(lens.from.h, h, eased));
   }
+  // Ease back to wherever the game is aiming by then.
   function unzoom() {
-    if (!lens) return;
-    const camera = lens.camera;
-    lens = null;
-    game.size(camera, game.w, game.h);
-    game.pos(camera, game.x, game.y);
+    if (!lens || lens.leaving) return;
+    const out = lens, from = {x: out.x, y: out.y, w: out.w, h: out.h}, since = Date.now();
+    out.leaving = true;
+    const step = () => {
+      if (lens !== out) return;
+      const p = Math.min(1, (Date.now() - since) / OUT_MS), eased = ease(p);
+      frame(mix(from.x, game.x, eased), mix(from.y, game.y, eased), mix(from.w, game.w, eased), mix(from.h, game.h, eased));
+      if (p < 1 && root.room_get_name(root.g_pBuiltIn.get_current_room()) === 'rm_match') root.requestAnimationFrame(step);
+      else { lens = null; game.size(out.camera, game.w, game.h); game.pos(out.camera, game.x, game.y); }
+    };
+    root.requestAnimationFrame(step);
   }
 
   function show(c, holder, ball, thrown, kind = 'TOUCHDOWN') {
@@ -424,23 +459,31 @@
   function frameNow(s, moves) {
     return s.danceStart ? Math.min(moves.frames - 1, Math.floor((Date.now() - s.danceStart) / FRAME_MS)) : 0;
   }
+  // Diving or being brought down: the game's own animation finishes the score.
+  const DOWNED = [4, 5, 8, 10];
   function perform(s, moves) {
     const p = s.holder;
-    if (!(moves.id >= 0) || !root.sprite_exists?.(moves.id) || p.marked) return;
+    if (p.marked || s.dove) return;
     if (!s.dancing) {
+      if (DOWNED.includes(Number(p.gmlanim))) { s.dove = true; return; }
+      if (!(moves.id >= 0) || !root.sprite_exists?.(moves.id)) return;
       // Let him carry it into the end zone first.
       if (!(p.x < 250 || p.x > 2350) && Date.now() - s.start < 1200) return;
       s.dancing = true; s.danceStart = Date.now();
-      s.sprite = p.sprite_index; s.image = p.image_index;
+      s.sprite = p.sprite_index; s.image = p.image_index; s.imageSpeed = p.image_speed;
       root.gml_Script_s_set_anim?.(p, p, 0);
     }
     p.speed = 0; p.gmljforce = 0;
     p.sprite_index = moves.id; p.image_speed = 0; p.image_index = frameNow(s, moves);
+    s.ball.visible = false; // the football is already in the dance frames
   }
   function settle(s) {
-    if (!s.dancing || s.holder.marked) return;
+    if (!s.dancing) return;
+    s.ball.visible = true;
+    if (s.holder.marked) return;
     s.holder.sprite_index = s.sprite;
     s.holder.image_index = s.image;
+    s.holder.image_speed = s.imageSpeed;
   }
 
   function hide() {
