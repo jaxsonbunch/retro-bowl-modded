@@ -250,14 +250,29 @@ var RBSaveStorage = (function () {
         tx.onerror = function () { reject(tx.error || new Error('cannot preload saves')); };
       });
     }).then(async function () {
+      // Repair: a high school season that was moved here as if it were a save
+      // file goes back where the career reads it, and frees the slot.
+      for (var name of Object.keys(cache)) {
+        try {
+          if (cache[name].charAt(0) !== '{') continue;
+          var record = JSON.parse(cache[name]);
+          if (record.file !== name || !record.h) continue;
+          var hsKey = 'rbc27-career-hs:' + name;
+          if (window.localStorage.getItem(hsKey) === null) window.localStorage.setItem(hsKey, cache[name]);
+          await removePersisted(name);
+          delete cache[name];
+        } catch (e) { console.warn('[Dynasty save] Could not repair ' + name, e); }
+      }
       // Preserve existing localStorage dynasties. The old GameMaker namespace
       // prefix varies by build, so match only recognized save filenames.
       var legacy = [];
       try {
         for (var j = 0; j < window.localStorage.length; j++) {
           var key = window.localStorage.key(j);
-          var match = /((?:backup_)?savedata(?:[2-9]|10)?\.ini)$/i.exec(key);
-          if (match) legacy.push([key, match[1]]);
+          // The filename must start the key or follow the game's "Name.0."
+          // prefix. The mod's own "rbc27-...:savedata6.ini" records are not saves.
+          var match = /(?:^|\.)((?:backup_)?savedata(?:[2-9]|10)?\.ini)$/i.exec(key);
+          if (match && key.indexOf('rbc27-') !== 0) legacy.push([key, match[1]]);
         }
       } catch (e) { report('migration scan', e); }
       for (var k = 0; k < legacy.length; k++) {
