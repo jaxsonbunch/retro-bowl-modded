@@ -84,7 +84,60 @@ var RBSaveStorage = (function () {
       if (banner && banner.parentNode) banner.parentNode.removeChild(banner);
     }
   }
+  // Phones drop the database connection mid-session (iOS does it after the app
+  // has been in the background). Every save after that failed until the game
+  // was closed, and everything played since was gone.
+  var opening = null;
+  function openOnce() {
+    return new Promise(function (resolve, reject) {
+      var done = false;
+      var timer = setTimeout(function () { done = true; reject(new Error('IndexedDB did not answer')); }, 8000);
+      function finish(error, database) {
+        if (done) { if (database) database.close(); return; }
+        done = true; clearTimeout(timer);
+        if (error) reject(error); else resolve(database);
+      }
+      try {
+        var request = window.indexedDB.open(DB_NAME, 1);
+        request.onupgradeneeded = function () {
+          var database = request.result;
+          if (!database.objectStoreNames.contains(STORE)) database.createObjectStore(STORE);
+        };
+        request.onsuccess = function () { finish(null, request.result); };
+        request.onerror = function () { finish(request.error || new Error('cannot open IndexedDB')); };
+        request.onblocked = function () { console.warn('[Dynasty save] Database upgrade blocked by another tab.'); };
+      } catch (e) { finish(e); }
+    });
+  }
+  function connect() {
+    if (db) return Promise.resolve(db);
+    if (opening) return opening;
+    var attempt = function (left) {
+      return openOnce().catch(function (e) {
+        if (left <= 1) throw e;
+        return new Promise(function (r) { setTimeout(r, 500); }).then(function () { return attempt(left - 1); });
+      });
+    };
+    opening = attempt(3).then(function (database) {
+      opening = null; db = database;
+      database.onclose = function () { if (db === database) db = null; };
+      database.onversionchange = function () { database.close(); if (db === database) db = null; };
+      return database;
+    }, function (e) { opening = null; throw e; });
+    return opening;
+  }
+  // Run on the current connection; if that fails, open a fresh one and retry.
+  function withDb(work) {
+    return connect().then(work).catch(function () {
+      var stale = db; db = null;
+      try { if (stale) stale.close(); } catch (_) {}
+      return connect().then(work);
+    });
+  }
   function transaction(mode, action) {
+    return withDb(function () { return transactionOnce(mode, action); });
+  }
+  function transactionOnce(mode, action) {
     return new Promise(function (resolve, reject) {
       var tx;
       try { tx = db.transaction(STORE, mode); action(tx.objectStore(STORE)); }
@@ -96,13 +149,10 @@ var RBSaveStorage = (function () {
       tx._rbSetValue = function (v) { outcome = v; };
     });
   }
-  function getPersisted(name) {
-    return transaction('readonly', function (store) {
-      var request = store.get(name);
-      request.onsuccess = function () { /* see promise wrapper below */ };
-    });
-  }
   function readBack(name) {
+    return withDb(function () { return readOnce(name); });
+  }
+  function readOnce(name) {
     return new Promise(function (resolve, reject) {
       try {
         var tx = db.transaction(STORE, 'readonly');
@@ -167,16 +217,7 @@ var RBSaveStorage = (function () {
       report('IndexedDB', new Error('IndexedDB unavailable. No dynasty save will be written to localStorage.'));
       return Promise.resolve(false);
     }
-    return new Promise(function (resolve, reject) {
-      var request = window.indexedDB.open(DB_NAME, 1);
-      request.onupgradeneeded = function () {
-        var database = request.result;
-        if (!database.objectStoreNames.contains(STORE)) database.createObjectStore(STORE);
-      };
-      request.onsuccess = function () { db = request.result; resolve(); };
-      request.onerror = function () { reject(request.error || new Error('cannot open IndexedDB')); };
-      request.onblocked = function () { console.warn('[Dynasty save] Database upgrade blocked by another tab.'); };
-    }).then(function () {
+    return connect().then(function () {
       return new Promise(function (resolve, reject) {
         var tx = db.transaction(STORE, 'readonly');
         var store = tx.objectStore(STORE), keys = store.getAllKeys(), values = store.getAll();
@@ -215,7 +256,7 @@ var RBSaveStorage = (function () {
       try {
         for (var j = 0; j < window.localStorage.length; j++) {
           var key = window.localStorage.key(j);
-          var match = /((?:backup_)?savedata(?:[2-5])?\.ini)$/i.exec(key);
+          var match = /((?:backup_)?savedata(?:[2-9]|10)?\.ini)$/i.exec(key);
           if (match) legacy.push([key, match[1]]);
         }
       } catch (e) { report('migration scan', e); }
@@ -238,7 +279,8 @@ var RBSaveStorage = (function () {
       return true;
     }).catch(function (e) {
       fallback = true;
-      report('initialization', e);
+      report('initialization', e,
+        'YOUR SAVES COULD NOT BE LOADED. They are not deleted. Close the game completely and open it again.');
       return false;
     });
   }
@@ -256,7 +298,7 @@ var RBSaveStorage = (function () {
       report(name, new Error('Stored save could not be read; it was NOT overwritten.'));
       return false;
     }
-    if (fallback || !db) {
+    if (fallback) {
       // Full dynasty files exceed localStorage's quota. Never silently
       // fall back to a write path that cannot safely persist this save.
       report(name, new Error('IndexedDB unavailable. Dynasty was NOT saved; check browser storage permissions.'));
@@ -294,17 +336,18 @@ var RBSaveStorage = (function () {
     var previous = queues[name] || Promise.resolve();
     var pending = previous.catch(function () {}).then(function () {
       var backupDue = !lastBackupAt[name] || Date.now() - lastBackupAt[name] >= BACKUP_INTERVAL_MS;
-      if (mainSave && backupDue && oldCount > 0 && newCount > 0 && oldContents !== contents) {
+      // The new save goes in first, so closing the game right away keeps it.
+      return putVerified(name, contents).then(function () {
         // Rolling last-good backup: populated by successful, VERIFIED data,
         // not by a broken empty-roster save. Uses the existing backup_ slot.
+        if (!(mainSave && backupDue && oldCount > 0 && newCount > 0 && oldContents !== contents)) return true;
         var backupName = 'backup_' + name;
         return putVerified(backupName, oldContents).then(function () {
           cache[backupName] = oldContents;
           lastBackupAt[name] = Date.now();
-          return putVerified(name, contents);
-        });
-      }
-      return putVerified(name, contents);
+          return true;
+        }, function (e) { console.warn('[Dynasty save] Backup not written', e); return true; });
+      });
     }).then(function () {
       completed[name] = Math.max(completed[name] || 0, rev);
       clearError(name);
@@ -312,12 +355,38 @@ var RBSaveStorage = (function () {
       console.info('[Dynasty save] Verified ' + name + ' rev ' + rev + ' (' + contents.length + ' chars)');
       return true;
     }).catch(function (e) {
-      report(name, e);
+      report(name, e, 'NOT SAVED YET. Keep the game open, it is trying again.');
+      retryLater();
       throw e;
     });
     // Catch on stored queue so other save operations can still proceed.
     queues[name] = pending.catch(function () { return false; });
     return true;
+  }
+  // A save that failed stays in memory; keep writing it until it lands.
+  var retryTimer = null;
+  function retryLater() {
+    if (!retryTimer) retryTimer = setTimeout(retryFailed, 5000);
+  }
+  function retryFailed() {
+    clearTimeout(retryTimer); retryTimer = null;
+    Object.keys(errors).forEach(function (name) {
+      if (!isSaveFile(name) || unreadable[name] || changedElsewhere(name)) return;
+      if (!Object.prototype.hasOwnProperty.call(cache, name)) return;
+      queues[name] = (queues[name] || Promise.resolve()).then(function () {
+        if (!errors[name]) return true;
+        var rev = revision(name);
+        return putVerified(name, cache[name]).then(function () {
+          completed[name] = Math.max(completed[name] || 0, rev);
+          clearError(name);
+          return true;
+        });
+      }).catch(function () { retryLater(); return false; });
+    });
+  }
+  if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
+    // Coming back to the game, or leaving it, is the moment to try again.
+    document.addEventListener('visibilitychange', retryFailed);
   }
   function confirmed(name, targetRev) {
     if (!targetRev || targetRev > revision(name)) return Promise.resolve(false);
@@ -329,7 +398,7 @@ var RBSaveStorage = (function () {
     claim(name);
     delete cache[name];
     revisions[name] = revision(name) + 1;
-    if (fallback || !db) return true;
+    if (fallback) return true;
     var prior = queues[name] || Promise.resolve();
     queues[name] = prior.catch(function () {}).then(function () { return removePersisted(name); })
       .catch(function (e) { report(name, e); });
