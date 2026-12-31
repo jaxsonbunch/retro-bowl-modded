@@ -5,7 +5,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["apps/**", ".github/workflows/apps.yml"]
+    paths: ["apps/**", ".github/workflows/apps.yml", "retro-bowl-ultimate/game/**"]
+# The downloads carry the game, so they are rebuilt when it changes; a newer
+# push replaces a build that is still running.
+concurrency:
+  group: desktop-apps
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
