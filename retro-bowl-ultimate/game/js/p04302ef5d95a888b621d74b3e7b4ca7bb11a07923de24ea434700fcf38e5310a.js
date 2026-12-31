@@ -3893,6 +3893,13 @@
 
   window.RBCScorebug = {
     build: SCOREBUG_BUILD,
+    // For the stat tab that slides out of the bug: the two sides as shown,
+    // where the bug is on screen, and the bug's own fonts.
+    sides() { return state.current && [state.current.away, state.current.home]
+      .map((team, i) => ({color: team.color, logo: state.logos[i], name: team.name})); },
+    box() { return state.element?.style.display === 'block' ? state.element.getBoundingClientRect() : null; },
+    get style() { return state.current?.scorebug || ''; },
+    font,
     get debug() { return state.debug; },
     set debug(value) { state.debug = !!value; },
     get active() { return !!state.current; },
