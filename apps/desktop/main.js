@@ -1,5 +1,5 @@
 "use strict";
-const { app, BrowserWindow, Menu, shell } = require("electron");
+const { app, BrowserWindow, Menu, dialog, shell } = require("electron");
 const fs = require("fs");
 const http = require("http");
 const path = require("path");
@@ -66,9 +66,19 @@ else {
     const bundled = gameFolder();
     const dir = path.join(app.getPath("userData"), "update");
     await serve(bundled, dir);
-    open();
+    const window = open();
     discord.start(config.discordClientId);
-    updater.update(bundled, dir).catch(() => {});
+    // A new install is as old as its download, so offer the update right away
+    // instead of leaving it for some later launch.
+    updater.update(bundled, dir).then(async (changed) => {
+      if (!changed || window.isDestroyed()) return;
+      const { response } = await dialog.showMessageBox(window, {
+        type: "info", title: "Retro Bowl Ultimate", message: "A new version of the game is ready.",
+        detail: "Restart now to play it, or it will load the next time you open the game. Your saves stay.",
+        buttons: ["Restart now", "Later"], defaultId: 0, cancelId: 1
+      });
+      if (response === 0) { app.relaunch(); app.exit(); }
+    }).catch(() => {});
   });
   app.on("window-all-closed", () => app.quit());
 }
