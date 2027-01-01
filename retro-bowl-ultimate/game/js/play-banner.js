@@ -101,6 +101,21 @@
     place(shown.el);
   }
 
+  // Hidden the moment the game makes a message, so its plain text never gets
+  // a frame on screen before the banner takes over.
+  const create = root.instance_create_layer;
+  if (typeof create === 'function') {
+    root.instance_create_layer = function () {
+      const made = create.apply(this, arguments);
+      try {
+        if (!root.RBC27Online?.busy && root.yyGetInt32(arguments[3]) === 0x71 &&
+            root.room_get_name(root.g_pBuiltIn.get_current_room()) === 'rm_match')
+          (root.GetWithArray(made) || []).forEach(message => { message.visible = false; });
+      } catch (error) { console.warn('play banner', error); }
+      return made;
+    };
+  }
+
   const loop = () => {
     try { watch(); } catch (error) { hide(); console.warn('play banner', error); }
     root.requestAnimationFrame(loop);
