@@ -229,8 +229,9 @@
   // part of it.
   const FONT = {cw: 'RBCBounce', abc: 'RBCBounce', espn: 'RBCBounce', cbs: 'RBCBounce', fox: 'RBCRasterForge'};
   // Sizes are in the scorebug's own pixels, so the tab is exactly as chunky as
-  // the bug under it: one line, sized to be read at a glance.
-  const TAB_H = 44, SKIRT = 8, PAD = 11, HEAD = 48;
+  // the bug under it. Play is stopped while it is up, so it is big: the face,
+  // then his name over what he did.
+  const TAB_H = 116, SKIRT = 8, PAD = 18, HEAD = 112, TOP = 7;
 
   const hex = value => {
     const m = /^#?([0-9a-f]{6})$/i.exec(String(value || ''));
@@ -259,15 +260,16 @@
     const words = s.scorer.name.split(' ');
     let name = (words.length > 1 ? `${words[0][0]}. ${words.slice(1).join(' ')}` : words[0]).toUpperCase();
     const stats = statLine(s), art = s.portrait?.width ? s.portrait : team?.logo;
-    let g = canvas.getContext('2d'), size = 34;
-    const measure = text => { g.font = bug.font(size, family); return Math.ceil(g.measureText(text).width); };
-    const head = art?.width ? HEAD + 4 : 0;
-    const need = () => PAD + head + measure(name) + 16 + measure(stats) + PAD;
-    while (size > 24 && need() > most) size--;
+    let g = canvas.getContext('2d');
+    const measure = (text, size) => { g.font = bug.font(size, family); return Math.ceil(g.measureText(text).width); };
+    const head = art?.width ? HEAD + 16 : 0;
+    const room = most - PAD * 2 - head;
+    const fit = (text, size) => { while (size > 16 && measure(text, size) > room) size--; return size; };
     // A narrow spot: his last name alone, rather than small print.
-    if (need() > most && words.length > 1) name = words.slice(1).join(' ').toUpperCase();
-    while (size > 12 && need() > most) size--;
-    const width = Math.min(most, need());
+    if (measure(name, 38) > room && words.length > 1) name = words.slice(1).join(' ').toUpperCase();
+    const nameSize = fit(name, 54), statSize = fit(stats, 44);
+    const width = Math.min(most, PAD * 2 + head +
+      Math.max(measure(name, nameSize), measure(stats, statSize), 190));
     canvas.width = width; canvas.height = TAB_H + SKIRT;
     g = canvas.getContext('2d');
     g.imageSmoothingEnabled = false;
@@ -275,8 +277,8 @@
     const shape = inset => {
       g.beginPath();
       g.moveTo(inset, TAB_H + SKIRT);
-      g.lineTo(inset, 6 + inset / 2); g.arcTo(inset, inset, 6 + inset, inset, 6);
-      g.lineTo(width - 6 - inset, inset); g.arcTo(width - inset, inset, width - inset, 6 + inset, 6);
+      g.lineTo(inset, 10 + inset / 2); g.arcTo(inset, inset, 10 + inset, inset, 10);
+      g.lineTo(width - 10 - inset, inset); g.arcTo(width - inset, inset, width - inset, 10 + inset, 10);
       g.lineTo(width - inset, TAB_H + SKIRT);
       g.closePath();
     };
@@ -287,19 +289,25 @@
     fade.addColorStop(.5, css(shade(color, .45)));
     fade.addColorStop(s.side ? 0 : 1, css(dark));
     shape(0); g.fillStyle = css(shade(color, .9).map((v, i) => Math.min(255, v + [50, 50, 50][i]))); g.fill();
-    shape(2); g.fillStyle = fade; g.fill();
-    g.textBaseline = 'middle'; g.textAlign = 'left'; g.font = bug.font(size, family);
+    shape(4); g.fillStyle = fade; g.fill();
+    // A gold lip along the top, to catch the eye.
+    g.save(); shape(0); g.clip(); g.fillStyle = '#ffd54a'; g.fillRect(0, 0, width, TOP); g.restore();
+    g.textBaseline = 'middle'; g.textAlign = 'left';
     let x = PAD;
     if (art?.width) {
       // Head and shoulders only.
-      const scale = Math.min(1, HEAD / art.width);
-      const rows = Math.min(art.height, (TAB_H - 1) / scale);
+      const scale = HEAD / art.width;
+      const rows = Math.min(art.height, (TAB_H - TOP - 3) / scale);
       g.drawImage(art, 0, 0, art.width, rows, x, TAB_H - rows * scale, art.width * scale, rows * scale);
       x += head;
     }
-    const middle = TAB_H / 2 + 2;
-    g.fillStyle = '#ffffff'; g.fillText(name, x, middle);
-    g.fillStyle = '#ffd54a'; g.fillText(stats, x + measure(name) + 16, middle);
+    const line = (text, size, y, colour) => {
+      g.font = bug.font(size, family);
+      g.fillStyle = 'rgba(0,0,0,.65)'; g.fillText(text, x + 3, y + 3);
+      g.fillStyle = colour; g.fillText(text, x, y);
+    };
+    line(name, nameSize, TAB_H * .36, '#ffffff');
+    line(stats, statSize, TAB_H * .75, '#ffd54a');
     return width;
   }
 
@@ -364,11 +372,12 @@
     // times that density.
     const unit = bug.width / (live.width / Math.max(1, Math.round(live.width / 744)));
     const [from, to] = seat(bug, s.side, unit), gap = Math.round(4 * unit);
-    const wide = paintTab(s, canvas, Math.floor(Math.min(bug.width * .52, to - from - 2 * gap) / unit));
+    // Never squeezed small by a narrow gap between logos: it may overlap them.
+    const wide = paintTab(s, canvas, Math.max(500, Math.floor(Math.min(bug.width * .6, to - from - 2 * gap) / unit)));
     const width = Math.round(wide * unit), height = Math.round(TAB_H * unit);
     canvas.style.width = width + 'px';
     canvas.style.height = Math.round((TAB_H + SKIRT) * unit) + 'px';
-    const left = Math.round(s.side ? to - width - gap : from + gap);
+    const left = Math.round(Math.max(bug.left, Math.min(bug.left + bug.width - width, s.side ? to - width - gap : from + gap)));
     s.el.hidden = false;
     Object.assign(s.el.style, {left: left + 'px', top: bug.tuck - height + 'px', width: width + 'px', height: height + 1 + 'px'});
     return true;
@@ -392,6 +401,10 @@
     s.up = true;
     void s.el.firstChild.offsetWidth; // start the slide from below
     s.el.firstChild.style.transform = 'translateY(0)';
+    // A flash as it lands, and a second one, so it is seen.
+    s.el.firstChild.animate?.([{filter: 'brightness(1)'}, {filter: 'brightness(2.3)', offset: .12},
+      {filter: 'brightness(1)', offset: .35}, {filter: 'brightness(1.9)', offset: .55}, {filter: 'brightness(1)'}],
+      {duration: 950, delay: 340});
   }
   function dropTab(el) {
     el.removeAttribute('id');
@@ -488,7 +501,8 @@
     const {c} = s;
     if (root.RBC27?.controller?.() !== c ||
       root.room_get_name(root.g_pBuiltIn.get_current_room()) !== 'rm_match') return false;
-    if (s.kind !== 'TOUCHDOWN') return Date.now() - s.start < 4200;
+    // A pick or a sack: long enough to read, and gone once the next play starts.
+    if (s.kind !== 'TOUCHDOWN') return Date.now() - s.start < (c.gmlplaystart_time === s.play ? 8000 : 4500);
     return Number(c.gmlstate) === 2 && c.gmlplaystart_time === s.play &&
       Number(s.ball.gmlstate) === 6 && Date.now() - s.start < 9000;
   }
