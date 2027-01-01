@@ -556,11 +556,6 @@
     if (s.kind !== 'TOUCHDOWN') return;
     const moves = bake(s.dance, s.look);
     if (moves) { perform(s, moves); zoom(s); }
-    // The tab says it already; drop the plain TOUCHDOWN banner. Online the
-    // other player only gets the game picture, so it stays for them.
-    if (tabbed && !root.RBC27Online?.busy) for (const msg of root.GetWithArray(root.YYASSET_REF(0x71)) || []) {
-      if (msg.gmlflash && msg.gmlcol === 65535) msg.visible = false;
-    }
   }
 
   // The defender who got there: the closest one to the passer.
