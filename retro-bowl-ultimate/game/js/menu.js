@@ -58,6 +58,7 @@
       '<div class="rbc-ui-frame" style="' + UI.at(14, 52, 140, 202) + '"><div class="rbc-ui-ft"><span>TAZ NETWORK</span></div></div>' +
       '<img id="rbm-logo" src="icons/menu-logo.png" alt="" style="' + UI.at(24, 72, 120, 120) + '">' +
       '<p class="rbm-note" style="' + UI.at(14, 191, 140) + '">ORIGINAL MOD<br>BY TFM</p>' +
+      UI.button("<b>REALIGNMENT</b>", { cls: "rbm-small", attrs: { "data-realign": "open", style: place([24, 220, 120, 26]) } }) +
       (inApp ? "" : UI.button("<b>GET THE APP</b>", { cls: "rbm-small", attrs: { "data-app": "open", style: place([371, 172, 95, 40]) } })) +
       rows.map(([name, , caption, box], i) => UI.button("<b>" + name + "</b>" + (caption ? "<small>" + caption + "</small>" : ""),
         { cls: box[3] > 60 ? "rbm-big" : "rbm-small", attrs: { "data-row": String(i), style: place(box) } })).join("");
@@ -78,6 +79,11 @@
           menu.classList.toggle("rbm-app-open", to !== "close");
           app.innerHTML = to === "close" ? "" : appScreen(to === "open" ? "list" : to);
         });
+        return;
+      }
+      if (e.target.closest("[data-realign]")) {
+        e.stopPropagation();
+        window.RBC27RealignmentEditor?.open();
         return;
       }
       const b = e.target.closest("[data-row]");
