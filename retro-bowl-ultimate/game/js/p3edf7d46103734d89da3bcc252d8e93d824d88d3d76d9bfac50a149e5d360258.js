@@ -4,6 +4,7 @@
  * Owner of how a touch (or mouse) player steers the ball carrier on offense,
  * offline and online. Player setting: DRAG TO RUN on the GAMEPLAY options
  * page (menus/settings.js, key rb_set_touch_stick, off until switched on).
+ * Head to Head turns it on for both players, whatever the setting says.
  *
  * Why: on a controller the left stick points the carrier anywhere (native
  * s_get_destination, ball states 5/9). On touch the engine resets the
@@ -141,9 +142,11 @@
   // dragging before the catch, so his carry always steers that way too. With
   // the native swipes, letting go of a forward drag made him dive.
   function enabled(p, c) {
-    return !gamepad() && (root.RBC27.on('touchStick') || !!(p && c && receiver(p, c)));
+    return !gamepad() && (headToHead() || root.RBC27.on('touchStick') || !!(p && c && receiver(p, c)));
   }
   function onlineHost() { return root.RBC27.onlineHost(); }
+  // Head to Head: whoever is on offense always has the man with the ball.
+  function headToHead() { return !!(root.RBC27Online && root.RBC27Online.busy); }
   function pointer() {
     var mx = root.g_pBuiltIn.get_mouse_x(), my = root.g_pBuiltIn.get_mouse_y();
     var d = root.RBDefense;
