@@ -39,7 +39,8 @@
   // A turn in the air: quarter turns with the height to go with them.
   const flip = (heights, way = 1, slide = () => 0) => heights.map((rise, i) =>
     n('jump', 1, {rise, turn: way * 90 * ((i + 1) % 4), slide: slide(i)}));
-  const land = () => [...hold(2, n('getup_ball', 0)), n('getup_ball', 1), n('jump_catch_ball', 1), n('jump_catch_ball', 2)];
+  // Every dance finishes on his feet: the last frame stays up until a tap.
+  const land = () => [...hold(2, n('getup_ball', 0)), ...hold(2, n('getup_ball', 1)), n('stand_ball', 0)];
   const crouch = () => [n('stand_ball', 0), ...hold(2, n('stand_ball', 1))];
   const raise = () => hold(4, n('firstdown_kneel', 1));
 
@@ -55,15 +56,15 @@
     'DOUBLE BACKFLIP': () => [...crouch(), ...flip([7, 13, 17, 19, 19, 17, 12, 4]), ...land()],
     'FRONT FLIP': () => [...run(4, i => ({slide: -12 + i * 3})), ...flip([8, 14, 12, 4], -1), ...land()],
     'CARTWHEELS': () => [n('stand_ball', 0, {slide: -14}), ...[1, 2, 3, 0, 1, 2, 3, 0].map((q, i) =>
-      n('jump', 1, {turn: q * 90, slide: -11 + i * 3, rise: q === 2 ? 3 : 1})), n('jump_catch_ball', 1, {slide: 11}),
-      n('jump_catch_ball', 2, {slide: 11})],
+      n('jump', 1, {turn: q * 90, slide: -11 + i * 3, rise: q === 2 ? 3 : 1})), ...hold(2, n('stand_ball', 0, {slide: 11}))],
     'SPIN MOVE': () => [...Array.from({length: 16}, (_, i) => n('stand_ball', i % 2 ? 2 : 0, {flip: i % 4 > 1,
       rise: i % 4 === 2 ? 1 : 0})), ...raise()],
     'HIGH STEP': () => [...run(20, i => ({slide: -12 + i, rise: i % 3 === 1 ? 3 : 0})), ...raise().map(step => ({...step, slide: 8}))],
     'MOONWALK': () => [...run(18, i => ({slide: -10 + i, flip: true})), ...hold(4, n('stand_ball', 0, {slide: 8, flip: true}))],
     'THE STRUT': () => [...Array.from({length: 10}, (_, i) => n('qb_walk', i >> 1 & 1, {slide: -8 + i * 2})),
       ...Array.from({length: 10}, (_, i) => n('qb_walk', i >> 1 & 1, {slide: 10 - i * 2, flip: true})), n('stand_ball', 0, {slide: -8})],
-    'HEISMAN': () => [...run(6, i => ({slide: -8 + i})), ...hold(16, n('jump', 1, {rise: 1, slide: -2}))],
+    'HEISMAN': () => [...run(6, i => ({slide: -8 + i})), ...hold(10, n('jump', 1, {rise: -5, slide: -2})),
+      n('stand_ball', 0, {slide: -2})],
     'SUPERMAN': () => [...run(5, i => ({slide: -14 + i * 3})), n('dive_ball', 0, {rise: 5, slide: -1}),
       n('dive_ball', 0, {rise: 10, slide: 2}), ...hold(3, n('dive_ball', 0, {rise: 12, slide: 4})),
       n('dive_ball', 0, {rise: 7, slide: 7}), n('dive_ball', 1, {rise: 2, slide: 9}), ...hold(2, n('dive_ball', 2, {slide: 10})),
@@ -511,6 +512,7 @@
       root.gml_Script_s_set_anim?.(p, p, 0);
     }
     p.speed = 0; p.gmljforce = 0;
+    p.gmlz = 0; p.gmlzvel = 0; // no hanging in the air from a hurdle or a jump
     p.sprite_index = moves.id; p.image_speed = 0; p.image_index = frameNow(s, moves);
     s.ball.visible = false; // the football is already in the dance frames
   }
