@@ -99,6 +99,23 @@
     var r = root.RBC27Realism;
     return r && typeof r.level === 'function' ? r.level(cont) : null;
   }
+  // IMPOSSIBLE sits above Heisman: the Heisman game underneath (Realism off)
+  // plus the sharper CPU set up at the bottom of this file.
+  var LABEL = 'IMPOSSIBLE';
+  function impossible() {
+    var m = master();
+    return !!(m && m.rbImpossible === true) && !online();
+  }
+  function setImpossible(m, on) {
+    if (on && !m.rbImpossible) {
+      m.rbRealismBefore = m.rbRealism === true;
+      store(m, 4, false);
+      m.rbImpossible = true;
+    } else if (!on && m.rbImpossible) {
+      m.rbImpossible = false;
+      store(m, setting(), m.rbRealismBefore === true);
+    }
+  }
   function level(cont) {
     var e = realism(cont);
     return e === null || e === undefined ? setting() : Math.round(e);
@@ -132,15 +149,23 @@
   function setDifficulty(n) {
     var m = master();
     if (!m || ![1,2,3,4].includes(Number(n))) return false;
+    setImpossible(m, false);
     store(m, Number(n), realismOn());
     return true;
   }
+  // Freshman, Varsity, All-American, Heisman, IMPOSSIBLE, round again.
   function cycle() {
-    setDifficulty(setting() % 4 + 1);
+    var m = master();
+    if (!m) return;
+    if (m.rbImpossible) return setDifficulty(1);
+    if (setting() === 4) return setImpossible(m, true);
+    setDifficulty(setting() + 1);
   }
   function toggleRealism() {
     var m = master();
     if (!m) return;
+    // Turning Realism on steps down from IMPOSSIBLE to Heisman.
+    m.rbImpossible = false;
     store(m, setting(), !realismOn());
   }
   // The button's label (Options page 1, instance 100303) comes from
@@ -179,6 +204,7 @@
     difficultyName = function (inst, other, n) { return String(previous.call(root, inst, other, n)).toUpperCase(); };
     return function (inst, other, requested) {
       if (requested === 0 || requested == null || inst && requested === inst.undefined) requested = setting();
+      if (Number(requested) === 4 && impossible()) return LABEL;
       return previous.call(this, inst, other, requested);
     };
   });
@@ -230,10 +256,11 @@
     save: function (io) {
       io.real('rb_realism', realismOn() ? 1 : 0);
       io.real('rb_realism_base', setting());
+      io.real('rb_impossible', master() && master().rbImpossible ? 1 : 0);
     },
     fresh: function () {
       var m = master();
-      if (m) store(m, setting(), true);
+      if (m) { m.rbImpossible = false; store(m, setting(), true); }
     }
   });
   RBC27.saveFields.filter('op_difficulty', function (value, io) {
@@ -242,7 +269,9 @@
     var n = Number(value);
     // The old REALISM picker slot saved op_difficulty 3 and no base.
     if (![1, 2, 3, 4].includes(base)) base = on ? 3 : ([1, 2, 3, 4].includes(n) ? n : 2);
-    if (m) store(m, base, on);
+    var hard = Number(io.real('rb_impossible', 0)) === 1;
+    if (m) { m.rbImpossible = hard; store(m, hard ? 4 : base, on && !hard); }
+    if (hard) return 4;
     return on ? Math.min(base, REALISM_NATIVE_MAX) : base;
   });
 
@@ -252,7 +281,43 @@
     return function (cont) { return level(cont); };
   });
 
+  // ---- What IMPOSSIBLE changes --------------------------------------------
+  // Only against a CPU, and only the CPU side.
+  function vsCpu(c) {
+    return impossible() && !!c && !RBC27.bothHuman() && !(root.RBC27Online && root.RBC27Online.busy);
+  }
+  function cpuTeam(p, c) {
+    return !!p.gmloffense === (Number(c.gmlpossession) !== Number(c.gmlhuman_team));
+  }
+  // The CPU quarterback: misses far less and gets the ball out sooner.
+  RBC27.modifiers('pass.cpuAccuracy').add(OWNER, function (v) {
+    return vsCpu(RBC27.controller()) ? 1 - (1 - Number(v)) * 0.2 : v;
+  });
+  RBC27.modifiers('cpu.passDelay').add(OWNER, function (delay, ctx) {
+    return vsCpu(ctx && ctx.cont) ? delay * 0.65 : delay;
+  });
+  // CPU players are quicker off the mark and faster.
+  RBC27.modifiers('ratings.matchSetup').add(OWNER, function (_, ctx) {
+    var p = ctx.player, c = ctx.cont;
+    if (!p || !vsCpu(c) || !cpuTeam(p, c)) return;
+    p.gmlmy_accel *= 1.14;
+    if (p.rbOffenseSpeedCap) p.rbOffenseSpeedCap *= 1.1;
+  });
+  // Their defenders hit and hold harder, read your runs at once and blitz more.
+  RBC27.modifiers('tackle.strength').add(OWNER, function (v, ctx) {
+    if (!vsCpu(ctx.cont) || !ctx.attacker) return v;
+    return cpuTeam(ctx.attacker, ctx.cont) ? v * 1.3 : v * 0.8;
+  });
+  RBC27.modifiers('run.readDelay').add(OWNER, function (delay, ctx) {
+    var c = ctx && ctx.cont;
+    return vsCpu(c) && Number(c.gmlpossession) === Number(c.gmlhuman_team) ? Math.max(1, delay * 0.4) : delay;
+  });
+  RBC27.modifiers('defense.blitzChance').add(OWNER, function (chance, ctx) {
+    return vsCpu(ctx && ctx.cont) ? Math.min(1, Number(chance) + 0.15) : chance;
+  });
+
   root.RBC27Difficulty = {
+    impossible: impossible,
     owner: OWNER,
     setting: setting,
     set: setDifficulty,
