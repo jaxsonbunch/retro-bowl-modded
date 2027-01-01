@@ -30,26 +30,59 @@
     ({pose, frame, rise, turn, slide, flip, ball});
   const hold = (count, step) => Array(count).fill(step);
 
+  // Pieces the dances are built from. The ball is part of every frame: in his
+  // hands, or lying where he spiked it.
+  const SPOT = [6, 0, 0];
+  const spike = () => [...hold(2, n('stand_ball', 0)), ...hold(3, n('spike', 0)), n('spike', 1), ...hold(2, n('spike', 2))];
+  const down = (pose, frame, extra = {}) => n(pose, frame, {...extra, ball: SPOT});
+  const run = (count, move) => Array.from({length: count}, (_, i) => n('run_ball', i % 6, move(i)));
+  // A turn in the air: quarter turns with the height to go with them.
+  const flip = (heights, way = 1, slide = () => 0) => heights.map((rise, i) =>
+    n('jump', 1, {rise, turn: way * 90 * ((i + 1) % 4), slide: slide(i)}));
+  const land = () => [...hold(2, n('getup_ball', 0)), n('getup_ball', 1), n('jump_catch_ball', 1), n('jump_catch_ball', 2)];
+  const crouch = () => [n('stand_ball', 0), ...hold(2, n('stand_ball', 1))];
+  const raise = () => hold(4, n('firstdown_kneel', 1));
+
   const DANCES = {
-    'BIG SPIKE': () => [...hold(3, n('stand_ball', 0)), ...hold(4, n('spike', 0)), n('spike', 1),
-      n('spike', 2)],
-    'BACKFLIP': () => [n('stand_ball', 0), ...hold(2, n('stand_ball', 1)), n('jump', 1, {rise: 5}),
-      n('jump', 1, {rise: 9, turn: 90}), n('jump', 1, {rise: 14, turn: 180}), n('jump', 1, {rise: 11, turn: 270}),
-      n('jump', 1, {rise: 4}), ...hold(2, n('getup_ball', 0)), n('getup_ball', 1), n('jump_catch_ball', 1),
-      n('jump_catch_ball', 2)],
-    'PUNT IT AWAY': () => {
-      const kick = (frame, x, y, spin = 0) => n('kick2', frame, {slide: -8, ball: [x, y, spin]});
-      const flight = [[10, 12], [13, 17], [16, 20], [19, 18], [21, 12], [23, 5], [24, 0], [25, 2], [25, 0]];
-      return [kick(0, -2, 9), kick(0, -2, 9), kick(1, -1, 7), kick(2, 1, 5), kick(3, 7, 8, 1),
-        ...flight.map(([x, y], i) => kick(Math.min(4, 3 + (i > 1 ? 1 : 0)), x, y, i < 6 ? i % 4 : 0))];
-    },
+    'BIG SPIKE': () => [...spike()],
+    'SPIKE AND POINT': () => [...spike(), down('firstdown', 1), down('firstdown', 2), down('firstdown', 3),
+      ...hold(5, down('firstdown', 4))],
+    'SPIKE AND FLEX': () => [...spike(), ...[0, 1, 0, 1, 0, 1].flatMap(f => hold(2, down('celebrate', f))),
+      ...hold(2, down('celebrate', 0))],
+    'SPIKE AND HOP': () => [...spike(), ...[0, 1, 2].flatMap(() => [down('celebrate', 1), down('celebrate', 0, {rise: 3}),
+      down('celebrate', 0, {rise: 6}), down('celebrate', 0, {rise: 3})]), down('celebrate', 0)],
+    'BACKFLIP': () => [...crouch(), ...flip([7, 13, 11, 4]), ...land()],
+    'DOUBLE BACKFLIP': () => [...crouch(), ...flip([7, 13, 17, 19, 19, 17, 12, 4]), ...land()],
+    'FRONT FLIP': () => [...run(4, i => ({slide: -12 + i * 3})), ...flip([8, 14, 12, 4], -1), ...land()],
+    'CARTWHEELS': () => [n('stand_ball', 0, {slide: -14}), ...[1, 2, 3, 0, 1, 2, 3, 0].map((q, i) =>
+      n('jump', 1, {turn: q * 90, slide: -11 + i * 3, rise: q === 2 ? 3 : 1})), n('jump_catch_ball', 1, {slide: 11}),
+      n('jump_catch_ball', 2, {slide: 11})],
+    'SPIN MOVE': () => [...Array.from({length: 16}, (_, i) => n('stand_ball', i % 2 ? 2 : 0, {flip: i % 4 > 1,
+      rise: i % 4 === 2 ? 1 : 0})), ...raise()],
+    'HIGH STEP': () => [...run(20, i => ({slide: -12 + i, rise: i % 3 === 1 ? 3 : 0})), ...raise().map(step => ({...step, slide: 8}))],
+    'MOONWALK': () => [...run(18, i => ({slide: -10 + i, flip: true})), ...hold(4, n('stand_ball', 0, {slide: 8, flip: true}))],
+    'THE STRUT': () => [...Array.from({length: 10}, (_, i) => n('qb_walk', i >> 1 & 1, {slide: -8 + i * 2})),
+      ...Array.from({length: 10}, (_, i) => n('qb_walk', i >> 1 & 1, {slide: 10 - i * 2, flip: true})), n('stand_ball', 0, {slide: -8})],
+    'HEISMAN': () => [...run(6, i => ({slide: -8 + i})), ...hold(16, n('jump', 1, {rise: 1, slide: -2}))],
+    'SUPERMAN': () => [...run(5, i => ({slide: -14 + i * 3})), n('dive_ball', 0, {rise: 5, slide: -1}),
+      n('dive_ball', 0, {rise: 10, slide: 2}), ...hold(3, n('dive_ball', 0, {rise: 12, slide: 4})),
+      n('dive_ball', 0, {rise: 7, slide: 7}), n('dive_ball', 1, {rise: 2, slide: 9}), ...hold(2, n('dive_ball', 2, {slide: 10})),
+      ...land().map(step => ({...step, slide: 10}))],
     'BELLY SLIDE': () => [n('run_ball', 1, {slide: -10}), n('run_ball', 2, {slide: -8}), n('run_ball', 4, {slide: -6}),
       n('dive_ball', 0, {rise: 3, slide: -4}), n('dive_ball', 0, {rise: 4, slide: -1}), n('dive_ball', 1, {rise: 1, slide: 2}),
       n('dive_ball', 2, {slide: 5}), n('dive_ball', 2, {slide: 7}), ...hold(3, n('dive_ball', 2, {slide: 8})),
-      n('getup_ball', 0, {slide: 8}), n('getup_ball', 1, {slide: 8}), n('jump_catch_ball', 2, {slide: 8})],
-    'HYPE JUMP': () => [false, true, false].flatMap(flip => [n('stand_ball', 0, {flip}), n('stand_ball', 0, {flip}),
-      n('jump_catch_ball', 1, {rise: 2, flip}), n('jump_catch_ball', 2, {rise: 7, flip}),
-      n('jump_catch_ball', 3, {rise: 3, flip})]).concat(n('stand_ball', 0))
+      ...land().map(step => ({...step, slide: 8}))],
+    'THE WORM': () => [n('stand_ball', 1, {slide: -10}), ...Array.from({length: 15}, (_, i) =>
+      n('dive_ball', [0, 1, 2][i % 3], {slide: -9 + i, rise: [3, 1, 0][i % 3]})), ...land().map(step => ({...step, slide: 6}))],
+    'HEADSPIN': () => [...crouch(), ...Array.from({length: 14}, (_, i) =>
+      n('jump', 1, {turn: 180, rise: 1, flip: i % 2 === 1})), ...flip([6, 8, 6, 1]), ...land()],
+    'TIMBER': () => [...hold(5, n('stand_ball', 0)), n('stand_ball', 0, {turn: 90, rise: 4}),
+      ...hold(6, n('dive_ball', 2)), ...land()],
+    'HYPE JUMP': () => [false, true, false].flatMap(way => [n('stand_ball', 0, {flip: way}), n('stand_ball', 1, {flip: way}),
+      n('jump_catch_ball', 1, {rise: 3, flip: way}), n('jump_catch_ball', 2, {rise: 9, flip: way}),
+      n('jump_catch_ball', 3, {rise: 4, flip: way})]).concat(raise()),
+    'KING OF THE END ZONE': () => [...run(4, i => ({slide: -6 + i * 2})), ...hold(2, n('stand_ball', 1)),
+      ...hold(6, n('firstdown_kneel', 0)), ...hold(12, n('firstdown_kneel', 1))]
   };
 
   // The sheet names for this player: college balls have stripes ("2" sheets),
@@ -195,8 +228,8 @@
   // part of it.
   const FONT = {cw: 'RBCBounce', abc: 'RBCBounce', espn: 'RBCBounce', cbs: 'RBCBounce', fox: 'RBCRasterForge'};
   // Sizes are in the scorebug's own pixels, so the tab is exactly as chunky as
-  // the bug under it: one slim line, never wider than a team's panel.
-  const TAB_H = 29, SKIRT = 8, PAD = 8, HEAD = 32;
+  // the bug under it: one line, sized to be read at a glance.
+  const TAB_H = 44, SKIRT = 8, PAD = 11, HEAD = 48;
 
   const hex = value => {
     const m = /^#?([0-9a-f]{6})$/i.exec(String(value || ''));
@@ -223,13 +256,17 @@
     const bug = root.RBCScorebug, team = bug.sides()?.[s.side];
     const family = FONT[bug.style] || 'RBCPixelPurl';
     const words = s.scorer.name.split(' ');
-    const name = (words.length > 1 ? `${words[0][0]}. ${words.slice(1).join(' ')}` : words[0]).toUpperCase();
+    let name = (words.length > 1 ? `${words[0][0]}. ${words.slice(1).join(' ')}` : words[0]).toUpperCase();
     const stats = statLine(s), art = s.portrait?.width ? s.portrait : team?.logo;
-    let g = canvas.getContext('2d'), size = 22;
+    let g = canvas.getContext('2d'), size = 34;
     const measure = text => { g.font = bug.font(size, family); return Math.ceil(g.measureText(text).width); };
-    const head = art?.width ? HEAD + 3 : 0;
-    while (size > 9 && PAD + head + measure(name) + 12 + measure(stats) + PAD > most) size--;
-    const width = Math.min(most, PAD + head + measure(name) + 12 + measure(stats) + PAD);
+    const head = art?.width ? HEAD + 4 : 0;
+    const need = () => PAD + head + measure(name) + 16 + measure(stats) + PAD;
+    while (size > 24 && need() > most) size--;
+    // A narrow spot: his last name alone, rather than small print.
+    if (need() > most && words.length > 1) name = words.slice(1).join(' ').toUpperCase();
+    while (size > 12 && need() > most) size--;
+    const width = Math.min(most, need());
     canvas.width = width; canvas.height = TAB_H + SKIRT;
     g = canvas.getContext('2d');
     g.imageSmoothingEnabled = false;
@@ -261,7 +298,7 @@
     }
     const middle = TAB_H / 2 + 2;
     g.fillStyle = '#ffffff'; g.fillText(name, x, middle);
-    g.fillStyle = '#ffd54a'; g.fillText(stats, x + measure(name) + 12, middle);
+    g.fillStyle = '#ffd54a'; g.fillText(stats, x + measure(name) + 16, middle);
     return width;
   }
 
@@ -307,9 +344,9 @@
     const widest = runs => runs.slice().sort((p, q) => size(q) - size(p))[0];
     const halves = bug.runs.map(([a, b]) => side ? [Math.max(a, middle), b] : [a, Math.min(b, middle)]);
     const half = widest(halves.filter(run => size(run) > 0));
-    if (half && size(half) >= 170 * unit) return half;
+    if (half && size(half) >= 230 * unit) return half;
     const any = widest(bug.runs);
-    if (any && size(any) >= 170 * unit) return any;
+    if (any && size(any) >= 230 * unit) return any;
     return side ? [middle, bug.left + bug.width] : [bug.left, middle];
   }
 
@@ -326,7 +363,7 @@
     // times that density.
     const unit = bug.width / (live.width / Math.max(1, Math.round(live.width / 744)));
     const [from, to] = seat(bug, s.side, unit), gap = Math.round(4 * unit);
-    const wide = paintTab(s, canvas, Math.floor(Math.min(bug.width * .42, to - from - 2 * gap) / unit));
+    const wide = paintTab(s, canvas, Math.floor(Math.min(bug.width * .52, to - from - 2 * gap) / unit));
     const width = Math.round(wide * unit), height = Math.round(TAB_H * unit);
     canvas.style.width = width + 'px';
     canvas.style.height = Math.round((TAB_H + SKIRT) * unit) + 'px';
@@ -470,7 +507,7 @@
       // Let him carry it into the end zone first.
       if (!(p.x < 250 || p.x > 2350) && Date.now() - s.start < 1200) return;
       s.dancing = true; s.danceStart = Date.now();
-      s.sprite = p.sprite_index; s.image = p.image_index; s.imageSpeed = p.image_speed;
+      s.ballSeen = s.ball.visible; s.sprite = p.sprite_index; s.image = p.image_index; s.imageSpeed = p.image_speed;
       root.gml_Script_s_set_anim?.(p, p, 0);
     }
     p.speed = 0; p.gmljforce = 0;
@@ -479,7 +516,7 @@
   }
   function settle(s) {
     if (!s.dancing) return;
-    s.ball.visible = true;
+    s.ball.visible = s.ballSeen;
     if (s.holder.marked) return;
     s.holder.sprite_index = s.sprite;
     s.holder.image_index = s.image;
