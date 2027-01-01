@@ -1,34 +1,26 @@
 /*
- * Both teams' logos on the exhibition setup screen, drawn by the game's own
- * renderer in the empty corners under the Roster buttons.
+ * Exhibition setup layout. The two team logos are drawn by the same code as
+ * the coach mode matchup screen, in the same top corners, so the side buttons
+ * sit underneath them.
  */
 (function (root) {
   'use strict';
-  const name = 'gml_Object_obj_rm_exhibition_Draw_64', native = root?.[name];
-  if (typeof native !== 'function' || !root.JSON_game) return;
-
-  function logo(inst, team, centre) {
-    const uid = team != null && team !== -4 ? Number(root.ds_map_find_value(team, 'uid')) : 0;
-    // {sprite, width, height}, or null while it is still loading.
-    const art = uid > 0 ? root.RBC27TeamCards?.logoForUid(uid) : null;
-    if (!art) return;
-    const {sprite, width: w, height: h} = art;
-    const gw = root.display_get_gui_width(), gh = root.display_get_gui_height();
-    const scale = Math.min(gw * .09 / w, gh * .15 / h);
-    root.draw_sprite_ext(inst, sprite, 0, gw * centre - w * scale / 2, gh * .765 - h * scale / 2,
-      scale, scale, 0, 16777215, 1);
-  }
-
-  const wrapped = function (inst, other) {
-    const result = native.apply(this, arguments);
-    try {
-      logo(inst, inst.gmlteam0, .067);
-      logo(inst, inst.gmlteam1, .933);
-    } catch (error) { console.warn('exhibition logos', error); }
-    return result;
-  };
-  root[name] = wrapped;
-  (root.JSON_game.GMObjects || []).forEach(object => {
-    if (object?.pName === 'obj_rm_exhibition' && object.DrawGUI === native) object.DrawGUI = wrapped;
+  const room = (root?.JSON_game?.GMRooms || []).find(r => r && r.pName === 'rm_exhibition');
+  if (!room) return;
+  // Room units (480x270). Rows: HUMAN/CPU, CHANGE TEAM, ROSTER.
+  const rows = {100797: 98, 100798: 98, 100793: 121, 100794: 121, 100803: 144, 100804: 144};
+  (room.pInstances || []).forEach(item => {
+    if (rows[item.id] != null) { item.y = rows[item.id]; item.scaleY = .68; }
+    if (item.id === 100793 || item.id === 100794) {
+      // Two lines don't fit the shorter button.
+      const native = item.pPreCreateCode;
+      item.pPreCreateCode = function (inst) {
+        const result = typeof native === 'function' ? native.apply(this, arguments) : undefined;
+        inst.gmltext = 'TEAM';
+        return result;
+      };
+    }
+    // The P1 / P2 captions sat where the logos now are.
+    if (item.id === 100800 || item.id === 100801) item.y = -100;
   });
 })(typeof window !== 'undefined' ? window : null);

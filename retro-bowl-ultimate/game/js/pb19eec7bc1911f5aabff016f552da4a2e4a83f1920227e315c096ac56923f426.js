@@ -354,7 +354,10 @@
       warmPrematchLogos(inst,other);
       try {
         var side = inst?.rbFranchiseSide ?? (Number(inst && inst.id) === 100393 ? 0 :
-          Number(inst && inst.id) === 100394 ? 1 : -1);
+          Number(inst && inst.id) === 100394 ? 1 :
+          // The exhibition setup screen's two uniforms get the same logos.
+          Number(inst && inst.id) === 100786 ? 0 :
+          Number(inst && inst.id) === 100787 ? 1 : -1);
         if (side >= 0 && typeof root.display_get_gui_width === "function" &&
             typeof root.draw_sprite_ext === "function") {
           var master = manager(inst, other);
