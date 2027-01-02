@@ -5,8 +5,8 @@
  *   s_throw_ball   Layers, in the order they run:
  *     1. count the throw (RBC27Passing.throwCount(), used by once-per-pass
  *        rolls such as the wet ball and crowd-noise drops)
- *     2. accuracy: release skill x0.92 (lob x0.75 more), the 8% / 31% (lob)
- *        manual misthrow, reset the tipped-ball budget for the new pass
+ *     2. accuracy: release skill x0.92 (lob x0.75 more), a manual misthrow
+ *        chance from the QB's rating (double for lobs), reset the tipped-ball budget for the new pass
  *     3. 'pass.prepare' modifiers, before the native launch (gameplay-ratings:
  *        rated throw range, lob arc, locked aim point)
  *     4. native s_throw_ball
@@ -44,6 +44,14 @@
   function controller() { return RBC27.controller(); }
   function playerIsCPU(p, c) { return ratings.playerIsCPU(p, c || controller()); }
 
+  // 0.5% for a 10 QB, 4% for a 5, 6.8% for a 1; double for a lob.
+  function misthrowChance(skill, lob) {
+    var s = Number.isFinite(skill) ? Math.max(1, Math.min(10, skill)) : 5;
+    return (0.005 + (10 - s) * 0.007) * (lob ? 2 : 1);
+  }
+  // Your own bullets get there a little sooner, on a flatter line.
+  var BULLET_PACE = 1.08;
+
   // From gameplay-balance-2026.js, unchanged except for the inner call.
   function accuracy(previous) {
     return function (b,other) {
@@ -70,14 +78,14 @@
       }
       // The native manual pass already chooses a fixed drag direction before
       // throw_ball, so reducing skill here alone would not change accuracy.
-      // Normal passes retain their 8% error chance. Lob accuracy is a
-      // relative 25% reduction, so the error chance rises to 31%.
+      // The error chance follows the QB's rating, so a good aim with a good
+      // arm is rarely wasted; lobs are twice as risky as bullets.
       // A remote human's lob is also manual even if roster ownership
       // classifies their QB as CPU on the authoritative host.
       // CPU passes still use the 0.92 passAccuracyTarget multiplier.
       if ((lob || !playerIsCPU(qb,controller())) && b &&
           Number(b.gmlstate)===3 && Number.isFinite(Number(b.gmldirec)) &&
-          Math.random()<(lob?0.31:0.08))
+          Math.random()<misthrowChance(nativeSkill,lob))
         b.gmldirec=Number(b.gmldirec)+
           (Math.random()<0.5?-1:1)*(1.2+Math.random()*1.6);
       return result;
@@ -114,11 +122,12 @@
       try { qb = b && root.GetWithArray(b.gmlholder)[0]; } catch (_) {}
 
       var cont = controller();
+      var bullet = !!(qb && b && !b.rbLobMode && Number(qb.gmlposition) === 1 && !playerIsCPU(qb, cont));
       var result = launch.apply(this, arguments);
       result = released.apply(result, {ball: b, other: other});
       if (qb && b && Number(b.gmlstate) === 3) {
         var ctx = {qb:qb, ball:b, cont:cont};
-        var pace = RBC27.modifiers('pass.flightPace').apply(1, ctx);
+        var pace = RBC27.modifiers('pass.flightPace').apply(bullet ? BULLET_PACE : 1, ctx);
         if (quickenFlight(b, pace)) RBC27.modifiers('pass.flightPaced').apply(false, ctx);
       }
       return result;
