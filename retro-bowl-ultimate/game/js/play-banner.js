@@ -1,6 +1,6 @@
 /*
- * The match's calls (TOUCHDOWN, INCOMPLETE, SACKED and the rest) as a
- * broadcast banner in the mod's own style, in place of the game's plain text.
+ * The match's calls (TOUCHDOWN, INCOMPLETE, SACKED and the rest) in a
+ * box like the game's own messages, in place of the game's plain text.
  * It only reads the game's message and hides its drawing: the message still
  * lives and dies on the game's own timer, and nothing here takes a tap.
  */
@@ -8,38 +8,30 @@
   'use strict';
   const doc = root?.document;
   if (!doc || root.RBC27PlayBanner) return;
-  const GOLD = '#ffd54a', RED = '#ff4b4b', WHITE = '#ffffff';
+  const GOLD = '#ffd54a', WHITE = '#ffffff';
   let shown = null;
 
   const style = doc.createElement('style');
+  // Drawn like the game's own message boxes: one flat colour, a one-pixel
+  // darker edge, notched corners and the pixel font. --p is one game pixel.
   style.textContent = `
-#rbc-play-banner{position:fixed;z-index:2147483646;pointer-events:none;display:flex;align-items:center;justify-content:center;
-  animation:rbc-band .28s cubic-bezier(.2,.9,.3,1) both}
-#rbc-play-banner .plate{display:flex;align-items:center;gap:.28em;padding:.16em .55em .2em;white-space:nowrap;
-  border-top:.07em solid var(--edge);border-bottom:.07em solid var(--edge);box-shadow:0 .12em .3em rgba(0,0,0,.45);
-  clip-path:polygon(.3em 0,100% 0,calc(100% - .3em) 100%,0 100%);
-  background:linear-gradient(90deg,var(--team) 0%,#12141c 45%,#080910 70%,var(--team) 100%)}
-#rbc-play-banner .words{display:flex;flex-direction:column;align-items:center;line-height:1.05;
-  animation:rbc-words .34s .08s cubic-bezier(.2,.9,.3,1.25) both}
-#rbc-play-banner b{font:1em RBCBounce,sans-serif;color:var(--ink);text-shadow:.06em .06em 0 rgba(0,0,0,.7)}
-#rbc-play-banner small{font:.38em RBCBounce,sans-serif;color:#fff;margin-top:.25em;letter-spacing:.08em}
-#rbc-play-banner canvas{height:1.15em;width:auto;image-rendering:pixelated}
-#rbc-play-banner.out{animation:rbc-out .18s ease-in forwards}
-@keyframes rbc-band{from{opacity:0;transform:scaleX(.2)}to{opacity:1;transform:scaleX(1)}}
-@keyframes rbc-words{from{opacity:0;transform:scale(1.7)}to{opacity:1;transform:scale(1)}}
-@keyframes rbc-out{to{opacity:0;transform:translateX(12%)}}`;
+#rbc-play-banner{position:fixed;z-index:2147483646;pointer-events:none;display:flex;justify-content:center}
+#rbc-play-banner .plate{display:flex;align-items:center;gap:calc(var(--p)*5);padding:calc(var(--p)*4) calc(var(--p)*8);white-space:nowrap;
+  background:var(--fill);border:var(--p) solid rgba(0,0,0,.35);
+  clip-path:polygon(0 var(--p),var(--p) var(--p),var(--p) 0,calc(100% - var(--p)) 0,calc(100% - var(--p)) var(--p),100% var(--p),
+    100% calc(100% - var(--p)),calc(100% - var(--p)) calc(100% - var(--p)),calc(100% - var(--p)) 100%,var(--p) 100%,var(--p) calc(100% - var(--p)),0 calc(100% - var(--p)))}
+#rbc-play-banner .words{display:flex;flex-direction:column;align-items:center;gap:calc(var(--p)*2);line-height:1}
+#rbc-play-banner b{font:1em RBCOperator8,monospace;color:var(--ink)}
+#rbc-play-banner small{font:.55em RBCOperator8,monospace;color:#fff}
+#rbc-play-banner canvas{height:1.4em;width:auto;image-rendering:pixelated}`;
   doc.head.appendChild(style);
 
   const hex = value => (/^#?[0-9a-f]{6}$/i.test(String(value || '')) ? '#' + String(value).replace('#', '') : '#26315c');
 
   function hide() {
     if (!shown) return;
-    const el = shown.el;
+    shown.el.remove();
     shown = null;
-    el.removeAttribute('id');
-    el.className = 'out';
-    el.style.cssText += ';animation:rbc-out .18s ease-in forwards';
-    root.setTimeout(() => el.remove(), 200);
   }
 
   function build(text, sub, col, c) {
@@ -49,10 +41,8 @@
     const plate = el.appendChild(doc.createElement('div'));
     plate.className = 'plate';
     // The game's own colour code for the call: yellow is good news, red bad.
-    const ink = col === 65535 ? GOLD : col === 255 ? RED : WHITE;
-    plate.style.setProperty('--ink', ink);
-    plate.style.setProperty('--edge', col === 255 ? RED : GOLD);
-    plate.style.setProperty('--team', col === 255 ? '#5c1118' : hex(team?.color));
+    plate.style.setProperty('--ink', col === 65535 ? GOLD : WHITE);
+    plate.style.setProperty('--fill', col === 255 ? '#8c1c24' : hex(team?.color));
     const logo = () => {
       const source = team?.logo;
       if (!source?.width) return;
@@ -66,7 +56,6 @@
     words.className = 'words';
     words.appendChild(doc.createElement('b')).textContent = text;
     if (sub) words.appendChild(doc.createElement('small')).textContent = sub;
-    logo();
     doc.body.appendChild(el);
     return el;
   }
@@ -75,9 +64,10 @@
   function place(el) {
     const view = doc.getElementById('canvas')?.getBoundingClientRect();
     if (!view?.width) return;
-    let size = Math.max(22, Math.round(Math.min(view.height * .105, view.width * .075)));
+    let size = Math.max(16, Math.round(Math.min(view.height * .06, view.width * .05)));
     Object.assign(el.style, {left: view.left + 'px', width: view.width + 'px',
-      top: Math.round(view.top + view.height * .13) + 'px', fontSize: size + 'px'});
+      top: Math.round(view.top + view.height * .16) + 'px', fontSize: size + 'px'});
+    el.style.setProperty('--p', Math.max(2, Math.round(view.width / 480)) + 'px');
     const plate = el.firstChild;
     while (size > 14 && plate.offsetWidth > view.width - 8) el.style.fontSize = --size + 'px';
   }
