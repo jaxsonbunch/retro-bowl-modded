@@ -34,28 +34,33 @@
     shown = null;
   }
 
-  function build(text, sub, col, c) {
-    const bug = root.RBCScorebug, team = bug?.sides?.()?.[Number(c.gmlpossession)];
+  // `who` is the player behind a touchdown, pick or sack: the box then wears
+  // his team's colour and shows his face and numbers.
+  function build(text, sub, col, c, who) {
+    const bug = root.RBCScorebug, team = bug?.sides?.()?.[who ? who.side : Number(c.gmlpossession)];
     const el = doc.createElement('div');
     el.id = 'rbc-play-banner';
     const plate = el.appendChild(doc.createElement('div'));
     plate.className = 'plate';
     // The game's own colour code for the call: yellow is good news, red bad.
     plate.style.setProperty('--ink', col === 65535 ? GOLD : WHITE);
-    plate.style.setProperty('--fill', col === 255 ? '#8c1c24' : hex(team?.color));
+    plate.style.setProperty('--fill', col === 255 && !who ? '#8c1c24' : hex(team?.color));
     const logo = () => {
-      const source = team?.logo;
+      const source = who?.face || team?.logo;
       if (!source?.width) return;
       const canvas = doc.createElement('canvas');
       canvas.width = source.width; canvas.height = source.height;
       canvas.getContext('2d').drawImage(source, 0, 0);
+      if (who?.face) canvas.style.height = '2.4em';
       plate.appendChild(canvas);
     };
     logo();
     const words = plate.appendChild(doc.createElement('div'));
     words.className = 'words';
     words.appendChild(doc.createElement('b')).textContent = text;
-    if (sub) words.appendChild(doc.createElement('small')).textContent = sub;
+    for (const line of [who?.detail, sub]) {
+      if (line) words.appendChild(doc.createElement('small')).textContent = line;
+    }
     doc.body.appendChild(el);
     return el;
   }
@@ -79,14 +84,17 @@
     const on = c && !root.RBC27Online?.busy && typeof root.GetWithArray === 'function' &&
       root.room_get_name(root.g_pBuiltIn.get_current_room()) === 'rm_match';
     const messages = on ? (root.GetWithArray(root.YYASSET_REF(0x71)) || []).filter(m => m?.gmltext) : [];
-    const msg = messages[messages.length - 1];
     messages.forEach(m => { m.visible = false; });
+    const who = on ? root.RBC27TouchdownCard?.info?.() || null : null;
+    // A pick or a sack stays up long enough to read, message or not.
+    const msg = messages[messages.length - 1] ||
+      (who && {id: 'play', gmltext: who.kind === 'SACK' ? 'SACK!' : who.kind + '!', gmlcol: who.kind === 'TOUCHDOWN' ? 65535 : 16777215});
     if (!msg || Number(c.gmlstate) === 10) return hide(); // 10: paused
     const text = String(msg.gmltext), sub = String(msg.gmlsub_text || '');
-    const key = `${msg.id}|${text}|${sub}`;
+    const key = `${msg.id}|${text}|${sub}|${who?.detail || ''}|${!!who?.face}`;
     if (shown?.key !== key) {
       hide();
-      shown = {key, el: build(text, sub, Number(msg.gmlcol), c)};
+      shown = {key, el: build(text, sub, Number(msg.gmlcol), c, who)};
     }
     place(shown.el);
   }

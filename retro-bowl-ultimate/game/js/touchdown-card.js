@@ -1,6 +1,6 @@
 /*
- * Big plays: a tab with the player's face and numbers slides up out of the
- * scorebug for touchdowns, interceptions and sacks. A scorer also does a
+ * Big plays: who made the touchdown, interception or sack, with his face and
+ * numbers, for the call box (play-banner.js) to show. A scorer also does a
  * celebration made from the game's own sprites while the picture zooms in on
  * him. It only reads the match and never takes a tap, so tapping still skips.
  */
@@ -200,6 +200,7 @@
       if (to) { p[i] = to[0]; p[i + 1] = to[1]; p[i + 2] = to[2]; }
     }
     g.putImageData(data, 0, 0);
+    canvas.dataset.ready = '1';
     return true;
   }
 
@@ -223,22 +224,6 @@
       team: String(c.gmlteam_name?.[side] || '')};
   }
 
-  /* ---------- the tab ---------- */
-  // A tab that slides up out of the scorebug: the player's face and numbers,
-  // drawn like the call boxes (play-banner.js) and the game's own messages:
-  // one flat team colour, a darker edge, notched corners and the pixel font.
-  const FAMILY = 'RBCOperator8';
-  // Sizes are in the scorebug's own pixels, so the tab is exactly as chunky as
-  // the bug under it. Play is stopped while it is up, so it is big: the face,
-  // then his name over what he did.
-  const TAB_H = 116, SKIRT = 8, PAD = 18, HEAD = 112, PX = 6; // PX: one game pixel
-
-  const hex = value => {
-    const m = /^#?([0-9a-f]{6})$/i.exec(String(value || ''));
-    return m ? [0, 2, 4].map(i => parseInt(m[1].slice(i, i + 2), 16)) : null;
-  };
-  const css = c => `rgb(${c.map(Math.round).join(',')})`;
-
   // What happened, next to his name.
   function statLine(s) {
     const map = s.scorer.map;
@@ -249,157 +234,6 @@
     const yards = stat(s.thrown ? 'yards' : 'rush_yards');
     const scores = stat(s.thrown ? 'touchdowns' : 'rush_touchdowns');
     return `${yards} YDS  ${Math.max(1, scores)} TD`;
-  }
-
-  // Draws the tab `tall` pixels high (plus the part hidden behind the bug) and
-  // returns how wide it came out.
-  function paintTab(s, canvas, most) {
-    const bug = root.RBCScorebug, team = bug.sides()?.[s.side];
-    const words = s.scorer.name.split(' ');
-    let name = (words.length > 1 ? `${words[0][0]}. ${words.slice(1).join(' ')}` : words[0]).toUpperCase();
-    const stats = statLine(s), art = s.portrait?.width ? s.portrait : team?.logo;
-    let g = canvas.getContext('2d');
-    const font = size => `${size}px ${FAMILY}, monospace`;
-    const measure = (text, size) => { g.font = font(size); return Math.ceil(g.measureText(text).width); };
-    const head = art?.width ? HEAD + 16 : 0;
-    const room = most - PAD * 2 - head;
-    const fit = (text, size) => { while (size > 16 && measure(text, size) > room) size--; return size; };
-    // A narrow spot: his last name alone, rather than small print.
-    if (measure(name, 38) > room && words.length > 1) name = words.slice(1).join(' ').toUpperCase();
-    const nameSize = fit(name, 48), statSize = fit(stats, 40);
-    const width = Math.min(most, PAD * 2 + head +
-      Math.max(measure(name, nameSize), measure(stats, statSize), 190));
-    canvas.width = width; canvas.height = TAB_H + SKIRT;
-    g = canvas.getContext('2d');
-    g.imageSmoothingEnabled = false;
-    const color = hex(team?.color) || [40, 60, 120];
-    // Notched top corners; the bottom is hidden inside the scorebug.
-    const shape = (inset, colour) => {
-      g.fillStyle = colour;
-      g.fillRect(inset + PX, inset, width - 2 * (inset + PX), PX);
-      g.fillRect(inset, inset + PX, width - 2 * inset, TAB_H + SKIRT - inset - PX);
-    };
-    shape(0, css(color.map(v => v * .65)));
-    shape(PX, css(color));
-    g.textBaseline = 'middle'; g.textAlign = 'left';
-    let x = PAD;
-    if (art?.width) {
-      // Head and shoulders only.
-      const scale = HEAD / art.width;
-      const rows = Math.min(art.height, (TAB_H - 2 * PX) / scale);
-      g.drawImage(art, 0, 0, art.width, rows, x, TAB_H - rows * scale, art.width * scale, rows * scale);
-      x += head;
-    }
-    const line = (text, size, y, colour) => {
-      g.font = font(size);
-      g.fillStyle = colour; g.fillText(text, x, y);
-    };
-    line(name, nameSize, TAB_H * .36, '#ffffff');
-    line(stats, statSize, TAB_H * .75, '#ffd54a');
-    return width;
-  }
-
-  // Where the bug's art is, column by column, and the flat stretches of its top
-  // edge. Logos and pop-ups stick up above that edge and rounded ends drop below
-  // it; a tab only sits on the flat.
-  function bugShape(box) {
-    const live = doc.getElementById('rbc-scorebug');
-    const {width, height} = live, data = live.getContext('2d').getImageData(0, 0, width, height).data;
-    const top = new Array(width).fill(-1);
-    for (let x = 0; x < width; x++) for (let y = 0; y < height; y++) {
-      if (data[(y * width + x) * 4 + 3] >= 128) { top[x] = y; break; }
-    }
-    // The bar itself: the widest unbroken stretch, so stray pixels don't count.
-    let x0 = 0, x1 = 0;
-    for (let x = 0, from = null; x <= width; x++) {
-      if (x < width && top[x] >= 0) { if (from === null) from = x; continue; }
-      if (from !== null && x - from > x1 - x0) { x0 = from; x1 = x; }
-      from = null;
-    }
-    if (x1 <= x0) return null;
-    // The edge height most of the bar shares.
-    const near = Math.max(2, Math.round(height * .04));
-    const tops = top.slice(x0, x1);
-    const count = level => tops.filter(y => Math.abs(y - level) <= near).length;
-    const base = [...new Set(tops)].reduce((best, y) => count(y) > count(best) ? y : best, tops[0]);
-    // Room for a tab: not where a logo or pop-up stands tall, nor where the
-    // bar has curved away underneath.
-    const rise = height * .07, drop = height * .2, runs = [];
-    for (let x = x0, from = null; x <= x1; x++) {
-      const open = x < x1 && base - top[x] <= rise && top[x] - base <= drop;
-      if (open && from === null) from = x;
-      if (!open && from !== null) { runs.push([from, x]); from = null; }
-    }
-    const sx = box.width / width, sy = box.height / height;
-    return {left: box.left + x0 * sx, width: (x1 - x0) * sx, tuck: box.top + base * sy + 3,
-      runs: runs.map(([a, b]) => [box.left + a * sx, box.left + b * sx])};
-  }
-
-  // The open stretch on his team's half, as far out toward its side as it goes.
-  function seat(bug, side, unit) {
-    const middle = bug.left + bug.width / 2, size = ([a, b]) => b - a;
-    const widest = runs => runs.slice().sort((p, q) => size(q) - size(p))[0];
-    const halves = bug.runs.map(([a, b]) => side ? [Math.max(a, middle), b] : [a, Math.min(b, middle)]);
-    const half = widest(halves.filter(run => size(run) > 0));
-    if (half && size(half) >= 230 * unit) return half;
-    const any = widest(bug.runs);
-    if (any && size(any) >= 230 * unit) return any;
-    return side ? [middle, bug.left + bug.width] : [bug.left, middle];
-  }
-
-  // Repainted now and then, because logos, the face and the art can arrive late.
-  function placeTab(s) {
-    const box = root.RBCScorebug?.box?.();
-    if (!box) { s.el.hidden = true; return false; }
-    if (Date.now() - s.painted_at < 250) return !s.el.hidden;
-    s.painted_at = Date.now();
-    const bug = bugShape(box);
-    if (!bug) { s.el.hidden = true; return false; }
-    const live = doc.getElementById('rbc-scorebug'), canvas = s.el.firstChild;
-    // Screen size of one scorebug pixel. Some bugs are drawn at two or more
-    // times that density.
-    const unit = bug.width / (live.width / Math.max(1, Math.round(live.width / 744)));
-    const [from, to] = seat(bug, s.side, unit), gap = Math.round(4 * unit);
-    // Never squeezed small by a narrow gap between logos: it may overlap them.
-    const wide = paintTab(s, canvas, Math.max(500, Math.floor(Math.min(bug.width * .6, to - from - 2 * gap) / unit)));
-    const width = Math.round(wide * unit), height = Math.round(TAB_H * unit);
-    canvas.style.width = width + 'px';
-    canvas.style.height = Math.round((TAB_H + SKIRT) * unit) + 'px';
-    const left = Math.round(Math.max(bug.left, Math.min(bug.left + bug.width - width, s.side ? to - width - gap : from + gap)));
-    s.el.hidden = false;
-    Object.assign(s.el.style, {left: left + 'px', top: bug.tuck - height + 'px', width: width + 'px', height: height + 1 + 'px'});
-    return true;
-  }
-
-  function makeTab(s) {
-    doc.fonts?.load?.(`48px ${FAMILY}`).catch?.(() => {});
-    const el = doc.createElement('div');
-    el.id = 'rbc-touchdown-card';
-    el.hidden = true;
-    // Over the scorebug, so a logo never covers it; it stops at the bar's top
-    // edge, which is what it slides out of.
-    el.style.cssText = 'position:fixed;z-index:2147483647;pointer-events:none;overflow:hidden';
-    const canvas = doc.createElement('canvas');
-    canvas.style.cssText = 'display:block;image-rendering:pixelated;transform:translateY(100%);transition:transform .42s cubic-bezier(.2,.85,.3,1.18)';
-    el.appendChild(canvas);
-    doc.body.appendChild(el);
-    return el;
-  }
-  function raiseTab(s) {
-    if (s.up || s.el.hidden) return;
-    s.up = true;
-    void s.el.firstChild.offsetWidth; // start the slide from below
-    s.el.firstChild.style.transform = 'translateY(0)';
-    // A flash as it lands, and a second one, so it is seen.
-    s.el.firstChild.animate?.([{filter: 'brightness(1)'}, {filter: 'brightness(2.3)', offset: .12},
-      {filter: 'brightness(1)', offset: .35}, {filter: 'brightness(1.9)', offset: .55}, {filter: 'brightness(1)'}],
-      {duration: 950, delay: 340});
-  }
-  function dropTab(el) {
-    el.removeAttribute('id');
-    el.firstChild.style.transition = 'transform .22s ease-in';
-    el.firstChild.style.transform = 'translateY(100%)';
-    root.setTimeout(() => el.remove(), 260);
   }
 
   // Zoom with the game's own camera, so it stays sharp pixel art and the other
@@ -469,19 +303,19 @@
     hide();
     const scorer = describe(c, holder);
     const portrait = doc.createElement('canvas');
-    const s = {c, ball, holder, kind, thrown, scorer, painted_at: 0,
+    const s = {c, ball, holder, kind, thrown, scorer,
       defense: !holder.gmloffense,
       side: holder.gmloffense ? Number(c.gmlpossession) : 1 - Number(c.gmlpossession),
       start: Date.now(), play: c.gmlplaystart_time};
-    const paint = () => { s.painted_at = 0; return face(portrait, scorer, paint); };
-    s.portrait = paint() ? portrait : null;
+    const paint = () => face(portrait, scorer, paint);
+    paint();
+    s.portrait = portrait;
     // Only a touchdown gets a dance: after a pick or a sack the game goes on.
     if (kind === 'TOUCHDOWN') {
       const names = Object.keys(DANCES).filter(key => key !== lastDance);
       s.dance = lastDance = names[Math.floor(Math.random() * names.length)];
       s.look = lookOf(holder, ball);
     }
-    s.el = makeTab(s);
     shown = s;
     tick();
   }
@@ -532,7 +366,6 @@
     if (!shown) return;
     settle(shown);
     unzoom();
-    dropTab(shown.el);
     shown = null;
   }
 
@@ -540,8 +373,6 @@
     const s = shown;
     if (!s) return;
     if (!live(s)) return hide();
-    const tabbed = placeTab(s);
-    if (tabbed) raiseTab(s);
     if (s.kind !== 'TOUCHDOWN') return;
     const moves = bake(s.dance, s.look);
     if (moves) { perform(s, moves); zoom(s); }
@@ -598,5 +429,15 @@
       shown.dance = lastDance = name; shown.danceStart = shown.dancing ? Date.now() : 0;
     },
     active: () => !!shown,
+    // What the call box prints about him.
+    info: () => {
+      if (!shown) return null;
+      const s = shown, words = s.scorer.name.split(' ');
+      const name = (words.length > 1 ? `${words[0][0]}. ${words.slice(1).join(' ')}` : words[0]).toUpperCase();
+      const stats = statLine(s);
+      // The headline already says what happened.
+      const detail = stats === s.kind ? name : `${name}  ${stats}`;
+      return {kind: s.kind, side: s.side, detail, face: s.portrait.dataset.ready ? s.portrait : null};
+    },
     state: () => shown && {dance: shown.dance, dancing: !!shown.dancing, look: shown.look}};
 })(typeof window !== 'undefined' ? window : null);

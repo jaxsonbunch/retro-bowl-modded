@@ -1,6 +1,6 @@
 # Retro Bowl Ultimate
 
-every level of football in one mod. its a fork of the original Retro Bowl Ultimate by TFM, continued by Jaxson Bunch with Nepeta as a contributor.
+every level of football in one mod. its a fork of the original Retro Bowl Ultimate by TFM, continued by Jaxson Bunch.
 
 **Play it here: https://rbmod.tech**
 
