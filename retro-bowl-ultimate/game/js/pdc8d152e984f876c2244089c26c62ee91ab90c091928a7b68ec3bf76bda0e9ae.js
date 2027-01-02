@@ -511,6 +511,20 @@
     } else {
       hide(wBtn); hide(wLabel);
     }
+    // UPDATES (the changelog): page 1, right of CREDITS, under Kickoff Returns. Where MAIN
+    // MENU has taken that spot (phones), it goes one row up.
+    var notesOn = page === 0 && !!(root.RBC27Notes && credits && menu && page1Slots);
+    var notes = holder.Notes || (notesOn ? make(holder, "Notes", MENU_OBJ) : null);
+    if (notes && notesOn) {
+      notes.gmltext = "UPDATES";
+      notes.gmlonClickAction = function () { root.RBC27Notes.open(); };
+      notes.image_xscale = credits.image_xscale;
+      notes.image_yscale = credits.image_yscale;
+      notes.x = page1Slots.wb[0];
+      notes.y = menu.y === credits.y ? credits.y - 40 : credits.y;
+      notes.visible = true; notes.gmlactive = true;
+    } else hide(notes);
+
     // REALISM switch: page 1, right of Difficulty, above Kickoff Returns
     // (Keegan, Dec 5). The setting and its save live in gameplay/difficulty.js.
     var diff = root.RBC27Difficulty, dBtn = inst(DIFF_BTN);

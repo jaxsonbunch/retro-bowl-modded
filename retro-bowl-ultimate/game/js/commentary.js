@@ -111,14 +111,15 @@ function stop(){
   var a=ctx();
   c.srcs.forEach(function(v){ v.src.onended=null; try{ v.g.gain.setTargetAtTime(0,a.currentTime,0.02); v.src.stop(a.currentTime+0.08); }catch(e){} });   /* a short fade, never a click */
 }
-/* pri 1 = chatter, 2 = action, 3 = result. A higher call cuts a lower one off; results wait their turn. */
+/* pri 1 = chatter, 2 = action, 3 = result. Only a result (or anything, over filler) cuts him off
+   mid-sentence; the rest wait their turn. */
 function say(keys,pri){
   keys=[].concat(keys).filter(Boolean).filter(function(k){ return has(k)||/^td\d$/.test(k); });
   if(!keys.length) return;
   if(!enabled()) return;
   var a=ctx(); if(!a||a.state!=='running') return;
   if(S.cur){
-    if(pri>S.cur.pri) stop();
+    if(pri>S.cur.pri&&(pri>=3||S.cur.pri<1)) stop();
     else { if(pri>=2&&(!S.next||pri>=S.next.pri)) S.next={keys:keys,pri:pri,t:performance.now()}; return; }
   }
   if(keys.length===1&&QUIET[keys[0]]&&Math.random()<QUIET[keys[0]]) return;
@@ -343,12 +344,19 @@ function downCall(m,dn,togo){
   if(dn===2&&Math.random()<0.55){ var a=size==='long'?'long2':size==='short'?'short2':null; return say(a&&Math.random()<0.6?[a]:['seconddown'],2); }
   if(dn===3&&Math.random()<0.7) say(size==='long'?pick('long3','third'):size==='short'?pick('short3','third'):'third',2);
 }
-/* the welcome, once a match, when it starts scoreless */
+/* the welcome, once a match, when it starts scoreless: never the same opening two games running */
+var OPENERS=[['welcome','setkick'],['packed','setkick'],['listen','setkick'],['energy','setkick'],['setkick']];
+function opener(){
+  var last=-1; try{ last=Number(root.localStorage.getItem('rbu_opener')||-1); }catch(e){}
+  var i=Math.floor(Math.random()*OPENERS.length); if(i===last) i=(i+1)%OPENERS.length;
+  try{ root.localStorage.setItem('rbu_opener',i); }catch(e){}
+  return OPENERS[i];
+}
 function welcome(m){
   var a=ctx(), sc=m.gmlteam_score; if(S.welcomed||!a||a.state!=='running'||!enabled()||!sc) return;
   S.welcomed=true;
   if(num(m.gmlquarter)!==1||num(sc[0])||num(sc[1])) return;
-  say(['welcome','setkick'],2);
+  say(opener(),2);
 }
 function finish(){
   var m=match(); if(!m||S.final) return; S.final=true;
