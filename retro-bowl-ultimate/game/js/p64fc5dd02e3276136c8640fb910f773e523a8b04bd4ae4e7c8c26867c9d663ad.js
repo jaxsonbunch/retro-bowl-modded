@@ -527,6 +527,9 @@
     restoreCareerDirection();
     if (root.global.rbCollegeExhibition) root.rb_college_exh_exit(m, m);
     m = C.master();
+    // Leaving the exhibition lands on Options. The senior-year pages belong to
+    // the career room (the board hides itself anywhere else), so go there.
+    root.room_goto(root.YYASSET_REF(0x03000000 + ROOM_DETAILS));
     if (board()) {
       // A week you played: back to the page with its result.
       h.stage = 'senior';
@@ -879,7 +882,10 @@
       if (h.stage === 'game' && !root.global.rbCollegeExhibition) {
         // Quit the game: back to the page, the week unplayed.
         restoreCareerDirection();
-        if (board()) { h.stage = 'senior'; root.RBC27CareerRecruit.reopen(); }
+        if (board()) {
+          h.stage = 'senior'; root.RBC27CareerRecruit.reopen();
+          if (C.room() !== ROOM_DETAILS) root.room_goto(root.YYASSET_REF(0x03000000 + ROOM_DETAILS));
+        }
         else root.global.rbCareerHS = null;
       }
       else if (h.stage === 'graded' && C.room() !== ROOM_MATCH) showOffers();

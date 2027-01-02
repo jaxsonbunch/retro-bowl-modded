@@ -146,6 +146,7 @@
     } else if (msg && /^TOUCHDOWN/i.test(String(msg.gmltext))) {
       msg = {id: 'play', gmltext: 'TOUCHDOWN!', gmlsub_text: msg.gmlsub_text, gmlcol: msg.gmlcol};
     }
+    if (!msg || Number(c.gmlstate) === 10) { tell('', null); return hide(); } // 10: paused
     const d = describe(msg, c, who);
     const key = `${msg.id}|${d.text}|${d.sub}|${d.detail}|${d.face}`;
     show(key, d, doc.getElementById('canvas')?.getBoundingClientRect());

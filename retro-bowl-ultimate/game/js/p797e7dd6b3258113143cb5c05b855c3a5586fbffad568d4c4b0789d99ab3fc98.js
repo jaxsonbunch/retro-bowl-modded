@@ -67905,7 +67905,7 @@ function gml_Script_s_set_anim(_inst, _other, argument0) {
         _inst.sprite_index = gml_Script_s_spr_from_bt(_inst, _other, YYASSET_REF(0x0100003e), _inst.gmlbody_type);
         if (yyGetBool(yyfequal(yyInst(_inst, _other, gmlball).gmlholder, _inst.id)) && yyGetBool(!yyGetBool(yyInst(_inst, _other, gmlball).gmlis_dead))) {
           {
-            var gmlfumble_chance = 10;
+            var gmlfumble_chance = 25; // was 10: 1 hit in 26 can now strip the ball, not 1 in 11
             if (yyfgreater(yyInst(_inst, _other, YYASSET_REF(0x00000062)).gmlop_difficulty, 2)) {
               gmlfumble_chance = yyfminus(gmlfumble_chance, 1);
             }
