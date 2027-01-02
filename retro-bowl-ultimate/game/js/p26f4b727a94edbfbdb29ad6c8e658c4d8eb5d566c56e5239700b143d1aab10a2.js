@@ -75,7 +75,7 @@
           ["STEER", "Left stick: run any way you push."],
           ["JUKE", "Flick the right stick up or down, or press BACK."],
           ["DIVE", "Flick the right stick toward the goal, or press A."],
-          ["TRUCK", "Dive into a defender right in front of you to run him over."],
+          ["TRUCK", "Swipe forward just before you hit a defender, squared up and at full speed."],
           ["STUTTER", "Flick the right stick back."],
         ];
         if (i === "keys") return [
@@ -85,7 +85,7 @@
         ] : []).concat([
           ["JUKE", "W or S (or the up and down arrows)."],
           ["DIVE", "The key that points at the goal (A/D or left/right)."],
-          ["TRUCK", "Dive into a defender right in front of you to run him over."],
+          ["TRUCK", "Swipe forward just before you hit a defender, squared up and at full speed."],
           ["STUTTER", "The key that points away from the goal."],
         ]);
         const drag = setting("touchStick");
@@ -96,7 +96,7 @@
         ]).concat([
           ["JUKE", "Quick flick up or down."],
           ["DIVE", drag ? "Quick flick toward the goal, or double tap." : "Quick flick toward the goal."],
-          ["TRUCK", "Dive into a defender right in front of you to run him over."],
+          ["TRUCK", "Swipe forward just before you hit a defender, squared up and at full speed."],
           ["STUTTER", "Quick flick back."],
         ]);
       },

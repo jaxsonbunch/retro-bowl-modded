@@ -243,6 +243,8 @@
         {x:carrierBefore.hspeed, y:carrierBefore.vspeed} : null;
       var runMotion = carrierBefore ? {x:carrierBefore.hspeed, y:carrierBefore.vspeed} : null;
       var arms = showGem ? Number(p && p.gmlstiff_arm) || 0 : 0;
+      // A diver arriving at a lowered shoulder is decided first (trucking).
+      if (root.RBC27Trucking) root.RBC27Trucking.meetDiver(p);
       var result=previous.apply(this,arguments);
       if(watch&&Number(root.ds_map_find_value(map,'stat_tackles'))>old) {
         var actualCarrier=holderId!=null&&holderId!==-4&&holderId!==0&&

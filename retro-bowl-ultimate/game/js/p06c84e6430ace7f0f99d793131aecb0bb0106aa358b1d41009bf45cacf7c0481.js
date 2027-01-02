@@ -1,37 +1,40 @@
-/* RBC27 trucking: a power move for YOUR ball carrier.
+/* RBC27 trucking: a skill move for YOUR ball carrier.
  *
  * Control: the forward swipe (keyboard: the key toward the goal; gamepad:
  * the dive button, A on web, or a right-stick flick toward the goal) is
- * still a dive, unless a defender is right in front of
- * the carrier. Then it is a truck: the back lowers his shoulder for
- * WINDOW_MS. The first defender he meets in that window decides it:
- *  - win:  the defender is knocked down (native anim 4, pushed aside) and the
- *          back keeps running at KEEP of his speed;
- *  - lose: the back is wrapped up and goes down;
- *  - whiff (nobody met in the window): he stumbles and loses a step.
+ * still a dive, unless a defender is right in front of the carrier. Then it
+ * is a truck: the back drops his shoulder and the first defender he meets
+ * decides it. There are no dice. The hit is scored from what you did:
+ *   timing (60%):   swipe just before contact. Too late or too early is weak;
+ *   angle (25%):    be squared up on him, not clipping his edge;
+ *   momentum (15%): be at full speed, not coming out of a cut.
+ * The score has to beat what the tackler needs, which goes up with his
+ * strength and the difficulty and down with yours.
+ *  - win:  he is knocked down and you keep running (faster for a clean hit);
+ *  - lose: you are wrapped up, and the field says why;
+ *  - whiff (nobody met): you stumble and lose half your speed.
  * Only head-on hits count. A tackler from the side or behind, or a second
- * defender close to the hit, means the truck fails (a normal tackle).
+ * defender close to the hit, is a normal tackle.
  * One truck per carry, two for a back with strength 8+.
  *
- * Win chance = BASE by difficulty + 0.05 x (back strength - tackler
- * strength), clamped 10-85%. Strength is the 1-10 roster attribute (team
- * rating when a player has no roster entry).
- *
- * Offline only. Shipped; its debug switch was retired Dec 7.
+ * Offline only.
  */
 (function (root) {
   'use strict';
   if (!root || root.__rbc27Trucking) return;
   root.__rbc27Trucking = true;
 
-  var BASE = [0.55, 0.65, 0.55, 0.40, 0.30]; // index = difficulty 1-4
-  var WINDOW_MS = 330;
-  var KEEP = 0.6;          // speed kept after a successful truck
-  var FRONT_PX = 30;       // "right in front": how far ahead a defender may be
+  var NEED = [0.62, 0.52, 0.62, 0.72, 0.80]; // score to beat, index = difficulty 1-4
+  var WINDOW_MS = 420;     // how long the shoulder stays down
+  var SWEET_FROM = 60;     // best swipe: this many ms ...
+  var SWEET_TO = 170;      // ... to this many ms before contact
+  var IMPACT_MS = 320;     // drive through the hit, then rise back into the run
+  var RISE_MS = 130;       // the half-upright frames, on the way down and up
+  var FRONT_PX = 40;       // "right in front": how far ahead a defender may be
   var HEAD_ON_Y = 14;      // and how far to the side
   var CONTACT_PX = 15;     // a defender this close counts as the hit
   var CROWD_PX = 24;       // a second free defender this close to the back spoils it
-  var stats = {chanceSum: 0, started: 0, wins: 0, losses: 0, whiffs: 0, fails: 0, failBehind: 0, failSide: 0, failCrowd: 0, dives: 0};
+  var stats = {last: null, started: 0, wins: 0, losses: 0, whiffs: 0, fails: 0, failBehind: 0, failSide: 0, failCrowd: 0, dives: 0};
 
   function overrides() {
     var o = root.__rbOverrides;            // headless measurement only
@@ -42,7 +45,12 @@
     if (o && typeof o.trucking === 'boolean') return o.trucking;
     return true;
   }
-  function online() { return root.RBC27.online(); }
+  // Online, the host judges the friend's swipe. It reached the host late, so
+  // that delay is given back to his timing (0 for the host and offline).
+  function lag() {
+    var h = root.RBC27H2HGameplay;
+    return h && h.active && typeof h.inputLag === 'function' ? Number(h.inputLag()) || 0 : 0;
+  }
   function list(asset) {
     try { return root.GetWithArray(root.YYASSET_REF(asset)) || []; } catch (_) { return []; }
   }
@@ -71,17 +79,93 @@
     }
     return Math.max(1, Math.min(10, Number.isFinite(v) ? v : 5));
   }
-  function winChance(carrier, tackler, cont) {
-    var o = overrides(), base = (o && o.truckBase) || BASE;
-    var c = Number(base[level(cont)]) + 0.05 * (strength(carrier, cont) - strength(tackler, cont));
-    return Math.max(0.10, Math.min(0.85, c));
+  function clamp01(v) { return Math.max(0, Math.min(1, v)); }
+  // The whole result of a head-on hit, from what the player did. No chance.
+  function judge(ms, side, speed, carrierStrength, tacklerStrength, difficulty) {
+    var timing = ms < SWEET_FROM ? ms / SWEET_FROM
+      : ms <= SWEET_TO ? 1 : 1 - (ms - SWEET_TO) / (WINDOW_MS - SWEET_TO);
+    var square = 1 - (side - 4) / (HEAD_ON_Y - 4);
+    var momentum = (speed - 0.5) / 0.4;
+    timing = clamp01(timing); square = clamp01(square); momentum = clamp01(momentum);
+    var score = 0.6 * timing + 0.25 * square + 0.15 * momentum;
+    var o = overrides(), base = (o && o.truckNeed) || NEED;
+    var need = Number(base[difficulty]) + 0.05 * (tacklerStrength - carrierStrength);
+    need = Math.max(0.35, Math.min(0.95, need));
+    var why = null;
+    if (score < need) {
+      why = timing < 0.75 ? (ms < SWEET_FROM ? 'TOO LATE' : 'TOO EARLY')
+        : square < 0.6 ? 'NOT SQUARE' : momentum < 0.6 ? 'NO MOMENTUM' : 'STUFFED';
+    }
+    return {win: !why, why: why, score: score, need: need, ms: ms, timing: timing,
+      square: square, momentum: momentum,
+      keep: 0.55 + 0.35 * clamp01((score - need) / 0.3)};
   }
+  function speedOf(p) { return Math.hypot(Number(p.hspeed) || 0, Number(p.vspeed) || 0); }
+
+  /* ---- animation: lowered-shoulder frames made from the run cycle, in the
+     same paint-by-team colours, on their own small sheet ---- */
+  var SHEET = 'RetroBowl_truck.png', CELL = 18;
+  var RUN_SPRITES = ['spr_run_ball', 'spr_run_ball_thin', 'spr_run_ball_bulky',
+    'spr_run_ball2', 'spr_run_ball2_thin', 'spr_run_ball2_bulky'];
+  var art = {}; // run sprite index -> [low, drive, half] sprites
+  function addSprites() {
+    var game = root.JSON_game;
+    if (!game || !game.Sprites || !game.TPageEntries || !game.Textures) return;
+    var page = game.Textures.length;
+    game.Textures.push(SHEET);
+    if (game.TexturesBlocks) game.TexturesBlocks.push({MipsToGenerate: 0});
+    (game.TextureGroupInfo || []).forEach(function (group) {
+      if (group.pName === 'Default') group.TextureIDs.push(page);
+    });
+    RUN_SPRITES.forEach(function (name, n) {
+      var from = -1;
+      for (var i = 0; i < game.Sprites.length; i++)
+        if (game.Sprites[i] && game.Sprites[i].pName === name) { from = i; break; }
+      if (from < 0) return;
+      art[from] = [0, 1, 2].map(function (pose) {
+        var sprite = JSON.parse(JSON.stringify(game.Sprites[from]));
+        sprite.pName = 'spr_truck' + pose + '_' + name.slice(4);
+        sprite.TPEntryIndex = [0, 1, 2, 3, 4, 5].map(function (frame) {
+          game.TPageEntries.push({x: frame * CELL + 1, y: (n * 3 + pose) * CELL + 1,
+            w: 16, h: 16, XOffset: 0, YOffset: 0, CropWidth: 16, CropHeight: 16,
+            ow: 16, oh: 16, tp: page});
+          return game.TPageEntries.length - 1;
+        });
+        game.Sprites.push(sprite);
+        return game.Sprites.length - 1;
+      });
+    });
+  }
+  function spriteNumber(v) {
+    try { return root.yyGetInt32(v) & 0xffffff; } catch (_) { return Number(v) & 0xffffff; }
+  }
+  // Put the truck pose on (or take it off) without touching the native anim
+  // state, so tackles, jukes and the whistle behave exactly as before.
+  function pose(p, which) {
+    var run = p.rbTruckRun;
+    var mine = run && art[run.n] && art[run.n].some(function (i) {
+      return spriteNumber(p.sprite_index) === i;
+    });
+    if (which === null) {
+      if (mine) p.sprite_index = run.ref;
+      p.rbTruckRun = null;
+      return;
+    }
+    if (!mine) {
+      var n = spriteNumber(p.sprite_index);
+      if (!art[n]) return; // not running with the ball right now
+      p.rbTruckRun = run = {n: n, ref: p.sprite_index};
+    }
+    p.sprite_index = root.YYASSET_REF(0x01000000 | art[run.n][which]);
+  }
+
   // Your carrier, on a live scrimmage play.
   function humanCarrier(p, cont, b) {
     if (!p || !p.gmloffense || p.gmldead || !cont || !b) return false;
     if (Number(cont.gmlstate) !== 2 || Number(cont.gmlkicking) !== 0) return false;
     if (Number(cont.gmlpossession) !== Number(cont.gmlhuman_team)) return false;
-    if (Number(b.gmlstate) !== 5 || b.gmlis_dead || b.gmlholder != p.id) return false;
+    // Caught pass, QB keeper, or handoff.
+    if ([5, 18, 19].indexOf(Number(b.gmlstate)) < 0 || b.gmlis_dead || b.gmlholder != p.id) return false;
     return true;
   }
   function attackDir(p, cont) {
@@ -143,11 +227,11 @@
     var dive = root.gml_Script_s_do_dive;
     if (typeof dive !== 'function' || dive.rbTrucking) return;
     var wrapped = function (p) {
-      if (on() && !online() && p && p.gmloffense) {
+      if (on() && p && p.gmloffense) {
         var cont = controller(), b = ball();
         if (humanCarrier(p, cont, b)) {
           var dir = attackDir(p, cont), key = carryKey(p, cont);
-          if (p.rbTruckKey !== key) { p.rbTruckKey = key; p.rbTrucksUsed = 0; p.rbTruckUntil = 0; p.rbTruckPadHold = false; }
+          if (p.rbTruckKey !== key) { p.rbTruckKey = key; p.rbTrucksUsed = 0; p.rbTruckUntil = 0; p.rbTruckPoseUntil = 0; p.rbTruckPadHold = false; }
           var held = padDiveHeld();
           if (!held) p.rbTruckPadHold = false;
           if (held && p.rbTruckPadHold) return; // same press that started the truck
@@ -157,6 +241,8 @@
             p.rbTruckUntil = now() + WINDOW_MS;
             p.rbTruckDir = dir;
             p.rbTruckPadHold = held;
+            p.rbTruckStart = now();
+            p.rbTruckPoseUntil = 0;
             stats.started++;
             return; // no dive animation: he keeps running, shoulder down
           }
@@ -174,12 +260,15 @@
 
   // Per-frame: resolve the hit while the window is open. RBDefense calls
   // applyCarrierCutBraking for every player each step, after drag.
-  function resolve(p, cont, b) {
+  function resolve(p, cont, b, diver) {
     if (!(p.rbTruckUntil > 0)) return;
-    if (!humanCarrier(p, cont, b)) { p.rbTruckUntil = 0; return; }
+    // A juke, dive, hurdle or stiff arm takes over from the truck.
+    var anim = Number(p.gmlanim);
+    if (!humanCarrier(p, cont, b) || anim === 4 || anim === 5 || anim === 7 ||
+        anim === 8 || anim === 9 || anim === 10) { p.rbTruckUntil = 0; return; }
     var dir = p.rbTruckDir || attackDir(p, cont);
     var engaged = p.gmltackling && p.gmltackling !== -4 ? root.GetWithArray(p.gmltackling)[0] : null;
-    var hit = engaged && !engaged.gmloffense ? engaged : null;
+    var hit = diver || (engaged && !engaged.gmloffense ? engaged : null);
     if (!hit) {
       var near = null, nd = 1e9;
       defenders().forEach(function (d) {
@@ -193,6 +282,7 @@
         // Whiff: braced for a hit that never came.
         p.rbTruckUntil = 0;
         p.hspeed = Number(p.hspeed) * 0.5;
+        p.rbTruckPoseUntil = now() + RISE_MS;
         stats.whiffs++;
       }
       return;
@@ -216,22 +306,36 @@
       stats.fails++;
       return;
     }
-    var chance = winChance(p, hit, cont);
-    stats.chanceSum += chance;
-    if (Math.random() < chance) {
+    var top = Number(p.rbTopSpeed) || speedOf(p) || 1;
+    var result = judge(now() - p.rbTruckStart + lag(), side, speedOf(p) / top,
+      strength(p, cont), strength(hit, cont), level(cont));
+    stats.last = result;
+    if (result.win) {
       if (engaged) { p.gmltackling = -4; try { root.gml_Script_s_set_anim(p, hit, 2); } catch (_) {} }
       p.gmltacklecount = 0;
       knockDown(hit, p, dir);
-      p.hspeed = Number(p.hspeed) * KEEP;
-      p.vspeed = Number(p.vspeed) * KEEP;
+      p.hspeed = Number(p.hspeed) * result.keep;
+      p.vspeed = Number(p.vspeed) * result.keep;
+      p.rbTruckPoseUntil = now() + IMPACT_MS;
       fieldText(p, 'TRUCKED!');
       try { root.gml_Script_s_sound_tackle(p, p); root.gml_Script_s_sound_audience_catch(p, p); } catch (_) {}
       stats.wins++;
     } else {
-      wrapUp(p, hit);
+      // A diver is brought home by the game's own dive tackle; no free
+      // hurdle or stiff arm out of a lost truck.
+      if (diver) { p.gmlstiff_arm = 0; p.gmljumps = 0; }
+      else wrapUp(p, hit);
+      fieldText(p, result.why);
       try { root.gml_Script_s_sound_tackle(p, p); } catch (_) {}
       stats.losses++;
     }
+  }
+  // run -> half -> low -> drive -> half -> run
+  function animate(p) {
+    var left = (p.rbTruckPoseUntil || 0) - now();
+    if (p.rbTruckUntil > 0) pose(p, now() - p.rbTruckStart < RISE_MS / 2 ? 2 : 0);
+    else if (left > 0 && Number(p.gmlanim) === 2) pose(p, left > RISE_MS ? 1 : 2);
+    else if (p.rbTruckRun) pose(p, null);
   }
   function installStep() {
     var defense = root.RBDefense;
@@ -240,21 +344,46 @@
     var step = defense.applyCarrierCutBraking;
     var wrapped = function (p, cont, b) {
       if (p && p.rbTruckPadHold && !padDiveHeld()) p.rbTruckPadHold = false;
+      // Top speed of this carry, for the momentum part of a truck.
+      if (p && p.gmloffense && b && b.gmlholder == p.id) {
+        var key = cont ? carryKey(p, cont) : '';
+        if (p.rbTopKey !== key) { p.rbTopKey = key; p.rbTopSpeed = 0; }
+        p.rbTopSpeed = Math.max(p.rbTopSpeed, speedOf(p));
+      }
       if (p && p.rbTruckUntil > 0) {
         try { resolve(p, cont, b); } catch (_) { p.rbTruckUntil = 0; }
       }
-      return step.apply(this, arguments);
+      var out = step.apply(this, arguments);
+      if (p && (p.rbTruckUntil > 0 || p.rbTruckRun)) {
+        try { animate(p); } catch (_) {}
+      }
+      return out;
     };
     wrapped.rbTrucking = true;
     defense.applyCarrierCutBraking = wrapped;
     return true;
   }
 
+  // A defender diving at a lowered shoulder is a truck hit too. The game
+  // lands dive tackles from the diver's own check, so the owner of that
+  // check (run-defense) asks here just before it runs.
+  function meetDiver(d) {
+    if (!d || d.gmloffense || Number(d.gmlanim) !== 5 || !on()) return;
+    var b = ball(), p = null;
+    try { p = b && b.gmlholder !== -4 ? root.GetWithArray(b.gmlholder)[0] : null; } catch (_) {}
+    // The game's own dive-contact test, so both agree on the moment.
+    if (p && p.rbTruckUntil > 0 && Math.abs(Number(d.y) - Number(p.y)) < 10 &&
+        root.place_meeting(p, p.x, p.y, d)) {
+      try { resolve(p, controller(), b, d); } catch (_) { p.rbTruckUntil = 0; }
+    }
+  }
+
+  addSprites();
   installSwipe();
   if (!installStep()) {
     var tries = 0, timer = root.setInterval(function () {
       if (installStep() || ++tries > 100) root.clearInterval(timer);
     }, 100);
   }
-  root.RBC27Trucking = {on: on, stats: stats, base: BASE};
+  root.RBC27Trucking = {on: on, stats: stats, need: NEED, judge: judge, art: art, meetDiver: meetDiver};
 })(typeof window !== 'undefined' ? window : null);
