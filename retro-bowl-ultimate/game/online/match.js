@@ -716,6 +716,7 @@
       if (signal.aborted) return;
       input = root.RBURemote.receiver(canvas());
       link.onmessage = fromGuest;
+      root.RBC27PlayBanner?.share((d) => link?.send({ type: "banner", d }));
       tick();
       live();
     },
@@ -749,7 +750,8 @@
               a.length === ({ a: 7, d: 6, l: 8 })[a[0]] && a.slice(1).every(Number.isFinite) &&
               (a[0] === "l" ? a[5] : a[3]) >= 0))
             drawArt(msg.d, root.RBURemote.videoBox(video));
-        } else if (msg.type === "score" && Array.isArray(msg.points) && msg.points.length === 2 &&
+        } else if (msg.type === "banner") root.RBC27PlayBanner?.remote(msg.d, video);
+        else if (msg.type === "score" && Array.isArray(msg.points) && msg.points.length === 2 &&
             msg.points.every(Number.isSafeInteger)) lastScore = msg.points;
         else if (msg.type === "note") say(String(msg.text).slice(0, 60));
         else if (msg.type === "wait") {
@@ -761,6 +763,8 @@
     stop() {
       if (!link) return;
       link.onmessage = null;
+      root.RBC27PlayBanner?.share(null);
+      root.RBC27PlayBanner?.remote(null);
       cancelAnimationFrame(frame);
       clearTimeout(resetQuit);
       root.removeEventListener("blur", release);

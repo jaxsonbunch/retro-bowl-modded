@@ -34,31 +34,44 @@
     shown = null;
   }
 
-  // `who` is the player behind a touchdown, pick or sack: the box then wears
-  // his team's colour and shows his face and numbers.
-  function build(text, sub, col, c, who) {
-    const bug = root.RBCScorebug, team = bug?.sides?.()?.[who ? who.side : Number(c.gmlpossession)];
+  // What one box shows. `who` is the player behind a touchdown, pick or sack:
+  // the box then wears his team's colour and shows his face and numbers.
+  function describe(msg, c, who) {
+    const team = root.RBCScorebug?.sides?.()?.[who ? who.side : Number(c.gmlpossession)];
+    const col = Number(msg.gmlcol), source = who?.face || team?.logo;
+    return {text: String(msg.gmltext), sub: String(msg.gmlsub_text || ''), detail: who?.detail || '',
+      // The game's own colour code for the call: yellow is good news, red bad.
+      gold: col === 65535, fill: col === 255 && !who ? '#8c1c24' : hex(team?.color),
+      face: !!who?.face, img: source?.width ? source : null};
+  }
+
+  // img is a canvas from this game, or a picture sent by the online host.
+  function build(d) {
     const el = doc.createElement('div');
     el.id = 'rbc-play-banner';
     const plate = el.appendChild(doc.createElement('div'));
     plate.className = 'plate';
-    // The game's own colour code for the call: yellow is good news, red bad.
-    plate.style.setProperty('--ink', col === 65535 ? GOLD : WHITE);
-    plate.style.setProperty('--fill', col === 255 && !who ? '#8c1c24' : hex(team?.color));
-    const logo = () => {
-      const source = who?.face || team?.logo;
-      if (!source?.width) return;
+    plate.style.setProperty('--ink', d.gold ? GOLD : WHITE);
+    plate.style.setProperty('--fill', d.fill);
+    if (d.img) {
       const canvas = doc.createElement('canvas');
-      canvas.width = source.width; canvas.height = source.height;
-      canvas.getContext('2d').drawImage(source, 0, 0);
-      if (who?.face) canvas.style.height = '2.4em';
+      const draw = source => {
+        canvas.width = source.width; canvas.height = source.height;
+        canvas.getContext('2d').drawImage(source, 0, 0);
+      };
+      if (typeof d.img === 'string') {
+        const picture = new root.Image();
+        picture.onload = () => draw(picture);
+        picture.src = d.img;
+        canvas.width = canvas.height = 1;
+      } else draw(d.img);
+      if (d.face) canvas.style.height = '2.4em';
       plate.appendChild(canvas);
-    };
-    logo();
+    }
     const words = plate.appendChild(doc.createElement('div'));
     words.className = 'words';
-    words.appendChild(doc.createElement('b')).textContent = text;
-    for (const line of [who?.detail, sub]) {
+    words.appendChild(doc.createElement('b')).textContent = d.text;
+    for (const line of [d.detail, d.sub]) {
       if (line) words.appendChild(doc.createElement('small')).textContent = line;
     }
     doc.body.appendChild(el);
@@ -66,8 +79,7 @@
   }
 
   // Across the game picture, above the play, and never wider than it.
-  function place(el) {
-    const view = doc.getElementById('canvas')?.getBoundingClientRect();
+  function place(el, view) {
     if (!view?.width) return;
     let size = Math.max(16, Math.round(Math.min(view.height * .06, view.width * .05)));
     Object.assign(el.style, {left: view.left + 'px', width: view.width + 'px',
@@ -77,11 +89,44 @@
     while (size > 14 && plate.offsetWidth > view.width - 8) el.style.fontSize = --size + 'px';
   }
 
+  // Online, the friend only receives the host's game picture, which has no
+  // page elements in it. The host sends what the box says; the friend draws it.
+  let share = null, shared = null, remote = null;
+  function tell(key, d) {
+    if (!share || key === shared) return;
+    shared = key;
+    let img = null;
+    // A team logo is a picture and a face is a canvas: both go as a PNG.
+    if (d?.img) try {
+      const copy = doc.createElement('canvas');
+      copy.width = d.img.width; copy.height = d.img.height;
+      copy.getContext('2d').drawImage(d.img, 0, 0);
+      img = copy.toDataURL('image/png');
+    } catch (error) { img = null; }
+    share(d ? Object.assign({}, d, {img}) : null);
+  }
+  function receive(d) {
+    const word = (v, n) => String(v || '').slice(0, n);
+    return d && {text: word(d.text, 60), sub: word(d.sub, 80), detail: word(d.detail, 80), gold: d.gold === true,
+      fill: hex(d.fill), face: d.face === true,
+      img: typeof d.img === 'string' && d.img.startsWith('data:image/png;base64,') && d.img.length < 200000 ? d.img : null};
+  }
+
+  function show(key, d, view) {
+    if (shown?.key !== key) {
+      hide();
+      shown = {key, el: build(d)};
+    }
+    place(shown.el, view);
+  }
+
   function watch() {
+    if (remote) {
+      const view = root.RBURemote?.videoBox(remote.video);
+      return view ? show(remote.key, remote.d, view) : hide();
+    }
     const c = root.RBC27?.controller?.();
-    // Online the other player only receives the game picture, so the game's
-    // own text stays for both.
-    const on = c && !root.RBC27Online?.busy && typeof root.GetWithArray === 'function' &&
+    const on = c && typeof root.GetWithArray === 'function' &&
       root.room_get_name(root.g_pBuiltIn.get_current_room()) === 'rm_match';
     const messages = on ? (root.GetWithArray(root.YYASSET_REF(0x71)) || []).filter(m => m?.gmltext) : [];
     messages.forEach(m => { m.visible = false; });
@@ -89,14 +134,11 @@
     // A pick or a sack stays up long enough to read, message or not.
     const msg = messages[messages.length - 1] ||
       (who && {id: 'play', gmltext: who.kind === 'SACK' ? 'SACK!' : who.kind + '!', gmlcol: who.kind === 'TOUCHDOWN' ? 65535 : 16777215});
-    if (!msg || Number(c.gmlstate) === 10) return hide(); // 10: paused
-    const text = String(msg.gmltext), sub = String(msg.gmlsub_text || '');
-    const key = `${msg.id}|${text}|${sub}|${who?.detail || ''}|${!!who?.face}`;
-    if (shown?.key !== key) {
-      hide();
-      shown = {key, el: build(text, sub, Number(msg.gmlcol), c, who)};
-    }
-    place(shown.el);
+    if (!msg || Number(c.gmlstate) === 10) { tell('', null); return hide(); } // 10: paused
+    const d = describe(msg, c, who);
+    const key = `${msg.id}|${d.text}|${d.sub}|${d.detail}|${d.face}`;
+    show(key, d, doc.getElementById('canvas')?.getBoundingClientRect());
+    tell(key, d);
   }
 
   // Hidden the moment the game makes a message, so its plain text never gets
@@ -106,7 +148,7 @@
     root.instance_create_layer = function () {
       const made = create.apply(this, arguments);
       try {
-        if (!root.RBC27Online?.busy && root.yyGetInt32(arguments[3]) === 0x71 &&
+        if (root.yyGetInt32(arguments[3]) === 0x71 &&
             root.room_get_name(root.g_pBuiltIn.get_current_room()) === 'rm_match')
           (root.GetWithArray(made) || []).forEach(message => { message.visible = false; });
       } catch (error) { console.warn('play banner', error); }
@@ -119,5 +161,14 @@
     root.requestAnimationFrame(loop);
   };
   root.requestAnimationFrame(loop);
-  root.RBC27PlayBanner = {active: () => !!shown, text: () => shown?.key || null};
+  let sent = 0;
+  root.RBC27PlayBanner = {active: () => !!shown, text: () => shown?.key || null,
+    // Host: send(box or null) is called whenever the box changes.
+    share(send) { share = send; shared = null; },
+    // Friend: draw the host's box over the video.
+    remote(d, video) {
+      const box = receive(d);
+      remote = box && video ? {d: box, video, key: 'remote' + ++sent} : null;
+      if (!remote) hide();
+    }};
 })(typeof window !== 'undefined' ? window : null);
