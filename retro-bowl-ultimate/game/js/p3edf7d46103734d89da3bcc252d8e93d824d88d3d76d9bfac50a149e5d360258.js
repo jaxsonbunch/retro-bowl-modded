@@ -142,7 +142,9 @@
   // dragging before the catch, so his carry always steers that way too. With
   // the native swipes, letting go of a forward drag made him dive.
   function enabled(p, c) {
-    return !gamepad() && (headToHead() || root.RBC27.on('touchStick') || !!(p && c && receiver(p, c)));
+    // A defender with an interception was just being dragged around: that
+    // keeps working, or he can only run straight.
+    return !gamepad() && (headToHead() || root.RBC27.on('touchStick') || !!(p && !p.gmloffense) || !!(p && c && receiver(p, c)));
   }
   function onlineHost() { return root.RBC27.onlineHost(); }
   // Head to Head: whoever is on offense always has the man with the ball.
@@ -160,7 +162,13 @@
   function receiver(p,c){return root.RBC27.modifiers('control.receiver').apply(false,{player:p,cont:c});}
   function steerer(p) {
     var cont = root.RBC27.controller(), b = ball();
-    if (!p || !p.gmloffense || p.gmldead || !cont || !b || !allowed(p,cont)) return null;
+    if (!p || p.gmldead || !cont || !b || !allowed(p,cont)) return null;
+    // Offense, or (offline) a defender returning a takeaway. The defense's
+    // own test says whether a person is playing that side (coach mode,
+    // exhibition and career alike).
+    var takeaway = !p.gmloffense;
+    if (takeaway && (root.RBC27.online() || Number(b.gmlstate) !== 9 ||
+        !root.RBDefense || root.RBDefense.returner(cont) !== p)) return null;
     var returns = root.RBC27.on('runControls');
     if (Number(cont.gmlstate) !== 2 || Number(cont.gmlkicking) !== 0 || (cont.rbLivePunt && !returns)) return null;
     var s = Number(b.gmlstate);
@@ -171,7 +179,7 @@
       if (!onlineHost()) return null;        // the host runs the match
       return poss === 1 ? 'local' : 'remote'; // native slot 1 is the host
     }
-    return poss === Number(cont.gmlhuman_team) ? 'local' : null;
+    return takeaway || poss === Number(cont.gmlhuman_team) ? 'local' : null;
   }
   function carryKey(p) {
     return (Number(root.RBC27.controller().rbDefensePlanSerial) || 0) + ':' + p.id;
@@ -225,9 +233,34 @@
         var r = remoteFor(p);
         if (r && r.dive) { r.dive = false; stats.remoteDives++; try { root.gml_Script_s_do_dive(p, p); } catch (_) {} }
       }
-      return native.apply(this, arguments);
+      var out = native.apply(this, arguments);
+      if (who === 'local' && !p.gmloffense) steerReturn(p, c);
+      return out;
     };
   });
+
+  // The man with an interception: IJKL, the keys or stick that were moving him
+  // on defense, or a drag. With none held the native return AI runs him.
+  function steerReturn(p, c) {
+    var heading = keyHeading();
+    if (heading == null) {
+      try {
+        if (gamepad()) {
+          var gp = root.GetWithArray(root.global.gmlgp)[0];
+          var x = Number(gp.gmlaxisl_h) || 0, y = Number(gp.gmlaxisl_v) || 0;
+          if (Math.hypot(x, y) > 0.22) heading = root.point_direction(0, 0, x, y);
+        } else {
+          // Up and down bend his run; forward and back stay dive and stutter.
+          var held = root.keyboard_check;
+          var dy = (held(40) || held(83) ? 1 : 0) - (held(38) || held(87) ? 1 : 0);
+          var facing = Number(p.gmlfacing);
+          if (dy && (facing === 1 || facing === -1)) heading = root.point_direction(0, 0, facing, dy);
+        }
+      } catch (_) {}
+    }
+    if (heading == null && enabled(p, c) && carryKey(p) === localKey) heading = local.heading;
+    apply(p, heading);
+  }
 
   // After the native destination (straight downfield on touch), point him
   // where you steered.

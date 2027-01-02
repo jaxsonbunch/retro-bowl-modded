@@ -9,10 +9,15 @@
   // [date, changes]. Plain words, and only what the game really does.
   const NOTES = [
     ['JANUARY 2, 2027', [
-      'Jump over a diving tackler: swipe forward just before he reaches you. A defender still on his feet gets trucked instead. Timing decides both, and your back no longer hurdles at random.',
-      'The announcer opens games differently, so you do not hear the same welcome every time.',
-      'The announcer cuts himself off less.',
-      'Online matches now show the same call boxes as the rest of the game, for both players.',
+      'Skill-based trucking: swipe forward (or press forward on the keyboard) as a defender closes in. Your runner lowers his shoulder and timing decides who wins. Works online too.',
+      'Jump over a diving tackler with the same move. Your back no longer hurdles at random.',
+      'Far fewer fumbles when your ball carrier gets hit.',
+      'My Career quarterbacks can now change the play.',
+      'New commentary with a two-voice booth. It opens games differently and cuts itself off less.',
+      'Online: your friend can run with the keyboard, and after a takeaway his stick moves the player who has the ball.',
+      'You can now steer your defender after an interception.',
+      'Fixed high school careers landing on Options after a game instead of your season.',
+      'One box per touchdown, and online matches show the same call boxes to both players.',
       'Added this update notes screen. Find it in Settings under UPDATES.']],
     ['JANUARY 1, 2027', [
       'New call boxes for touchdowns, incompletions, sacks and the rest, with the player, his face and his numbers.',

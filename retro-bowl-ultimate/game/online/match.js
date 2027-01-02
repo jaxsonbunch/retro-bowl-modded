@@ -51,6 +51,39 @@
   const finger = () => !!root.matchMedia?.("(pointer: coarse)").matches;
   const MOVES = { KeyW: [0, -1], ArrowUp: [0, -1], KeyS: [0, 1], ArrowDown: [0, 1], KeyA: [-1, 0], ArrowLeft: [-1, 0],
     KeyD: [1, 0], ArrowRight: [1, 0] };
+  // The friend's ball-carrier keys (juke, stutter, dive or truck). His game is
+  // only a picture, so they are pressed again on the host, marked as his.
+  const CARRY = { KeyW: 87, KeyA: 65, KeyS: 83, KeyD: 68, ArrowUp: 38, ArrowLeft: 37, ArrowDown: 40, ArrowRight: 39 };
+  const guestHeld = new Set();
+  function guestKey(code, down) {
+    if (!Object.hasOwn(CARRY, code) || guestHeld.has(code) === down) return false;
+    guestHeld[down ? "add" : "delete"](code);
+    const e = new KeyboardEvent(down ? "keydown" : "keyup", { code, key: code.replace("Key", "").toLowerCase(),
+      keyCode: CARRY[code], which: CARRY[code], bubbles: true, cancelable: true });
+    e.rbuGuest = true;
+    canvas().dispatchEvent(e);
+    return true;
+  }
+  const dropGuestKeys = () => { for (const code of [...guestHeld]) guestKey(code, false); };
+  function carryKeys(onKey) {
+    const held = new Set();
+    const key = (e) => {
+      const down = e.type === "keydown";
+      if (!Object.hasOwn(CARRY, e.code)) return;
+      e.stopImmediatePropagation();
+      e.preventDefault();
+      if (e.repeat || held.has(e.code) === down || (down && screen)) return;
+      held[down ? "add" : "delete"](e.code);
+      onKey(e.code, down);
+    };
+    const drop = () => { for (const code of held) onKey(code, false); held.clear(); };
+    root.addEventListener("keydown", key, true);
+    root.addEventListener("keyup", key, true);
+    return { reset: drop, remove() {
+      root.removeEventListener("keydown", key, true);
+      root.removeEventListener("keyup", key, true);
+    } };
+  }
   function keys(onStick, onSwitch) {
     const held = new Set();
     const hint = el("rbo-hint", "WASD OR ARROWS MOVE - CLICK A DEFENDER OR SPACE TO SWITCH");
@@ -59,7 +92,7 @@
     button.addEventListener("pointerdown", onSwitch);
     const key = (e) => {
       const down = e.type === "keydown";
-      if (e.code !== "Space" && !MOVES[e.code]) return;
+      if (e.rbuGuest || (e.code !== "Space" && !MOVES[e.code])) return;
       e.stopImmediatePropagation();
       e.preventDefault();
       if (e.code === "Space") return void (down && !e.repeat && onSwitch());
@@ -264,6 +297,8 @@
   function steer(p) {
     if (!link || !hosting || !match || p.gmloffense) return;
     defenders.add(p);
+    // After an interception the friend's stick takes the man with the ball.
+    if (root.RBDefense.returner(controller()) === p) defender = p;
     if (!defender || !root.instance_exists(defender.id) || defender.gmloffense || defender.gmldead) defender = pick();
     if (wantSwitch) { wantSwitch = false; defender = pick(true); }
     if (p !== defender || (p.gmltackling && p.gmltackling !== -4)) return;
@@ -281,6 +316,7 @@
   function release() {
     input?.reset();
     pad?.reset();
+    dropGuestKeys();
     stick.x = stick.y = 0;
     localPointer = null;
   }
@@ -351,7 +387,7 @@
       for (const part of kind === "touch" ? ["start", "move", "end", "cancel"] : ["down", "move", "up", "over", "out", "cancel"])
         root.addEventListener(kind + part, guard, { capture: true, passive: false });
     root.addEventListener("keydown", (e) => {
-      if (link && hosting && role === "defense" && e.code !== "Space" && !MOVES[e.code])
+      if (link && hosting && role === "defense" && !e.rbuGuest && e.code !== "Space" && !MOVES[e.code])
         e.stopImmediatePropagation();
     }, true);
   }
@@ -536,6 +572,8 @@
           link?.send({ type: "pad", x, y, turn, seq: ++lastPad }, replace);
         }, () => link?.send({ type: "switch", turn }));
       }
+    } else if (role === "offense" && !hosting) {
+      pad = carryKeys((code, down) => link?.send({ type: "key", code, down, turn }));
     }
   }
   function tick() {
@@ -697,7 +735,7 @@
     }
     if (msg.turn !== turn || hold || paused() || !inMatch()) return;
     if (role === "defense" && Number(controller().gmlpossession) === 1) {
-      if (input.play(msg)) touched("defense");
+      if (msg.type === "key" ? guestKey(msg.code, msg.down === true) : input.play(msg)) touched("defense");
     } else if (role === "offense" && Number(controller().gmlpossession) === 0) {
       if (msg.type === "pad" && Number.isSafeInteger(msg.seq) && msg.seq > lastPad &&
           Number.isFinite(msg.x) && Number.isFinite(msg.y)) {

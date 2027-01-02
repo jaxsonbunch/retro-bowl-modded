@@ -524,7 +524,10 @@
     if(Number(b.gmlstate)===5&&b.gmlholder==p.id)cpu.steerCarrier(p,ctx.cont,b);
     return result;
   });
-  function canAudible(){return !careerMatch();}
+  // A career quarterback checks out of the coach's call with Change Play,
+  // with the usual allowance for his level. Other positions don't call the
+  // play, and a practice drill's play is set by the drill.
+  function canAudible(){return !careerMatch()||(!practice()&&position()==='QB');}
   RBC27.modifiers('control.audible').add(OWNER,function(allowed){
     return allowed&&canAudible();
   });
