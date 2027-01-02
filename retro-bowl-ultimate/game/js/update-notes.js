@@ -9,6 +9,7 @@
   // [date, changes]. Plain words, and only what the game really does.
   const NOTES = [
     ['JANUARY 2, 2027', [
+      'Jump over a diving tackler: swipe forward just before he reaches you. A defender still on his feet gets trucked instead. Timing decides both, and your back no longer hurdles at random.',
       'The announcer opens games differently, so you do not hear the same welcome every time.',
       'The announcer cuts himself off less.',
       'Online matches now show the same call boxes as the rest of the game, for both players.',

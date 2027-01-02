@@ -1,4 +1,4 @@
-/* RBC27 trucking: a skill move for YOUR ball carrier.
+/* RBC27 trucking and hurdling: skill moves for YOUR ball carrier.
  *
  * Control: the forward swipe (keyboard: the key toward the goal; gamepad:
  * the dive button, A on web, or a right-stick flick toward the goal) is
@@ -15,9 +15,13 @@
  *  - whiff (nobody met): you stumble and lose half your speed.
  * Only head-on hits count. A tackler from the side or behind, or a second
  * defender close to the hit, is a normal tackle.
- * One truck per carry, two for a back with strength 8+.
+ * One power move (truck or hurdle) per carry, two for a back with strength 8+.
  *
- * Offline only.
+ * Hurdle: the same swipe. If the man he meets has left his feet to dive,
+ * there is nobody to run over, so the back jumps him. Only the timing
+ * counts: swipe shortly before the dive arrives. Too early and he lands
+ * into the tackler, too late and he never leaves the ground. The game's
+ * random automatic hurdle is switched off for your carrier.
  */
 (function (root) {
   'use strict';
@@ -34,7 +38,11 @@
   var HEAD_ON_Y = 14;      // and how far to the side
   var CONTACT_PX = 15;     // a defender this close counts as the hit
   var CROWD_PX = 24;       // a second free defender this close to the back spoils it
-  var stats = {last: null, started: 0, wins: 0, losses: 0, whiffs: 0, fails: 0, failBehind: 0, failSide: 0, failCrowd: 0, dives: 0};
+  var HURDLE_FROM = 30;    // swipe at least this long before the dive arrives
+  var HURDLE_TO = [330, 360, 320, 290, 260]; // and at most this long, per difficulty
+  var HURDLE_MS = 500;     // time in the air, the length of the native hurdle
+  var HURDLE_Z = 10;       // how high, in field pixels
+  var stats = {last: null, hurdles: 0, hurdleFails: 0, started: 0, wins: 0, losses: 0, whiffs: 0, fails: 0, failBehind: 0, failSide: 0, failCrowd: 0, dives: 0};
 
   function overrides() {
     var o = root.__rbOverrides;            // headless measurement only
@@ -99,6 +107,11 @@
     return {win: !why, why: why, score: score, need: need, ms: ms, timing: timing,
       square: square, momentum: momentum,
       keep: 0.55 + 0.35 * clamp01((score - need) / 0.3)};
+  }
+  function judgeHurdle(ms, difficulty) {
+    var to = Number(HURDLE_TO[difficulty]) || HURDLE_TO[2];
+    var why = ms < HURDLE_FROM ? 'TOO LATE' : ms > to ? 'TOO EARLY' : null;
+    return {move: 'hurdle', win: !why, why: why, ms: ms, from: HURDLE_FROM, to: to, keep: 0.9};
   }
   function speedOf(p) { return Math.hypot(Number(p.hspeed) || 0, Number(p.vspeed) || 0); }
 
@@ -272,6 +285,8 @@
     if (!hit) {
       var near = null, nd = 1e9;
       defenders().forEach(function (d) {
+        // A man in the air is decided when his dive really lands (meetDiver).
+        if (Number(d.gmlanim) === 5) return;
         var dist = Math.hypot(Number(d.x) - Number(p.x), Number(d.y) - Number(p.y));
         if (dist <= CONTACT_PX && dist < nd) { nd = dist; near = d; }
       });
@@ -290,6 +305,11 @@
     p.rbTruckUntil = 0;
     var ahead = (Number(hit.x) - Number(p.x)) * dir;
     var side = Math.abs(Number(hit.y) - Number(p.y));
+    if (Number(hit.gmlanim) === 5) {
+      if (ahead < 0 || side > HEAD_ON_Y) { stats.fails++; return; }
+      hurdle(p, cont, hit);
+      return;
+    }
     // A second tackler arriving at the same time: free (not held by a
     // blocker) and as close to the back as the hit is.
     var crowded = defenders().some(function (d) {
@@ -330,6 +350,40 @@
       stats.losses++;
     }
   }
+  // Over a diving tackler. The pose and the untouchable moment are the
+  // game's own hurdle; the jump arc is added on top of it.
+  function hurdle(p, cont, diver) {
+    var result = judgeHurdle(now() - p.rbTruckStart + lag(), level(cont));
+    stats.last = result;
+    if (result.win) {
+      pose(p, null);
+      p.gmljumps = 1; // the native hurdle spends it
+      root.gml_Script_s_set_anim(p, diver, 8);
+      diver.gmldead = now();
+      diver.speed = Number(diver.speed) * 0.9;
+      p.hspeed = Number(p.hspeed) * result.keep;
+      p.vspeed = Number(p.vspeed) * result.keep;
+      p.rbHurdleStart = now();
+      fieldText(p, 'HURDLED!');
+      try { root.gml_Script_s_sound_tackle(p, p); } catch (_) {}
+      stats.hurdles++;
+    } else {
+      p.gmlstiff_arm = 0;
+      p.gmljumps = 0;
+      fieldText(p, result.why);
+      stats.hurdleFails++;
+    }
+  }
+  function lift(p) {
+    var t = (now() - p.rbHurdleStart) / HURDLE_MS;
+    if (Number(p.gmlanim) !== 8 || t >= 1) { p.gmlz = 0; p.rbHurdleStart = 0; return; }
+    p.gmlz = Math.round(HURDLE_Z * Math.pow(Math.sin(Math.PI * Math.max(0, t)), 0.7)); // hangs at the top
+  }
+  // The native game rolls dice for an automatic hurdle. Yours is earned.
+  function noFreeHurdle(p, cont, b) {
+    if (on() && Number(p.gmlanim) !== 8 && Number(p.gmljumps) > 0 && humanCarrier(p, cont, b)) p.gmljumps = 0;
+  }
+
   // run -> half -> low -> drive -> half -> run
   function animate(p) {
     var left = (p.rbTruckPoseUntil || 0) - now();
@@ -344,6 +398,7 @@
     var step = defense.applyCarrierCutBraking;
     var wrapped = function (p, cont, b) {
       if (p && p.rbTruckPadHold && !padDiveHeld()) p.rbTruckPadHold = false;
+      if (p && p.gmloffense && b && b.gmlholder == p.id) noFreeHurdle(p, cont, b);
       // Top speed of this carry, for the momentum part of a truck.
       if (p && p.gmloffense && b && b.gmlholder == p.id) {
         var key = cont ? carryKey(p, cont) : '';
@@ -357,6 +412,7 @@
       if (p && (p.rbTruckUntil > 0 || p.rbTruckRun)) {
         try { animate(p); } catch (_) {}
       }
+      if (p && p.rbHurdleStart) lift(p);
       return out;
     };
     wrapped.rbTrucking = true;
@@ -371,6 +427,7 @@
     if (!d || d.gmloffense || Number(d.gmlanim) !== 5 || !on()) return;
     var b = ball(), p = null;
     try { p = b && b.gmlholder !== -4 ? root.GetWithArray(b.gmlholder)[0] : null; } catch (_) {}
+    if (p) noFreeHurdle(p, controller(), b);
     // The game's own dive-contact test, so both agree on the moment.
     if (p && p.rbTruckUntil > 0 && Math.abs(Number(d.y) - Number(p.y)) < 10 &&
         root.place_meeting(p, p.x, p.y, d)) {
@@ -385,5 +442,5 @@
       if (installStep() || ++tries > 100) root.clearInterval(timer);
     }, 100);
   }
-  root.RBC27Trucking = {on: on, stats: stats, need: NEED, judge: judge, art: art, meetDiver: meetDiver};
+  root.RBC27Trucking = {on: on, stats: stats, need: NEED, judge: judge, judgeHurdle: judgeHurdle, art: art, meetDiver: meetDiver};
 })(typeof window !== 'undefined' ? window : null);

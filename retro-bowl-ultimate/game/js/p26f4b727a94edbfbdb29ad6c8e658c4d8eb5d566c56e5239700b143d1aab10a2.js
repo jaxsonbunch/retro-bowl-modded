@@ -75,7 +75,6 @@
           ["STEER", "Left stick: run any way you push."],
           ["JUKE", "Flick the right stick up or down, or press BACK."],
           ["DIVE", "Flick the right stick toward the goal, or press A."],
-          ["TRUCK", "Swipe forward just before you hit a defender, squared up and at full speed."],
           ["STUTTER", "Flick the right stick back."],
         ];
         if (i === "keys") return [
@@ -85,7 +84,6 @@
         ] : []).concat([
           ["JUKE", "W or S (or the up and down arrows)."],
           ["DIVE", "The key that points at the goal (A/D or left/right)."],
-          ["TRUCK", "Swipe forward just before you hit a defender, squared up and at full speed."],
           ["STUTTER", "The key that points away from the goal."],
         ]);
         const drag = setting("touchStick");
@@ -96,13 +94,24 @@
         ]).concat([
           ["JUKE", "Quick flick up or down."],
           ["DIVE", drag ? "Quick flick toward the goal, or double tap." : "Quick flick toward the goal."],
-          ["TRUCK", "Swipe forward just before you hit a defender, squared up and at full speed."],
           ["STUTTER", "Quick flick back."],
         ]);
       },
       note: (i) => i === "touch"
         ? (setting("touchStick") ? (featureOn("runControls") ? "DRAG TO RUN is ON, kick and punt returns too." : "DRAG TO RUN is ON (OPTIONS > GAMEPLAY).") : "Want to steer? Turn on DRAG TO RUN in OPTIONS > GAMEPLAY.")
         : i === "keys" && featureOn("runControls") ? "I J K L steer kick and punt returns too." : "Jukes in a row get weaker. Save them for a close defender.",
+    },
+    {
+      topic: "offense", title: "POWER MOVES",
+      rows: (i) => [
+        ["HOW", "With a defender right in front of you, " + (i === "pad" ? "press A or flick the right stick toward the goal."
+          : i === "keys" ? "press the key that points at the goal." : "flick toward the goal.")],
+        ["TRUCK", "He is on his feet: time it just before contact, squared up, at full speed."],
+        ["HURDLE", "He dives at you: time it just before he reaches you and jump him."],
+        ["LIMIT", "Once a carry. Twice for a back with 8+ strength."],
+        ["MISS", "Bad timing gets you tackled. Hit nobody and you stumble."],
+      ],
+      note: "No luck involved. It is all timing.",
     },
   ];
 
