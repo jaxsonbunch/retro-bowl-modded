@@ -51,9 +51,18 @@
     let channel, motion, done, fail, closed = false, chain = Promise.resolve(), lost;
     const ready = new Promise((resolve, reject) => { done = resolve; fail = reject; });
     const signal = (msg) => { if (socket.readyState === 1) socket.send(JSON.stringify(msg)); };
+    // The round trip to the other player, in ms, for timing moves fairly.
+    const ping = setInterval(async () => {
+      try {
+        for (const s of (await peer.getStats()).values())
+          if (s.type === "candidate-pair" && s.nominated && s.currentRoundTripTime >= 0)
+            link.rtt = s.currentRoundTripTime * 1000;
+      } catch (_) {}
+    }, 2000);
     function end(reason) {
       if (closed) return;
       closed = true;
+      clearInterval(ping);
       clearTimeout(timer);
       clearTimeout(lost);
       root.removeEventListener("pagehide", leave);

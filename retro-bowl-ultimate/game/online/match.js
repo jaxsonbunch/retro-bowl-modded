@@ -267,6 +267,7 @@
     if (!defender || !root.instance_exists(defender.id) || defender.gmloffense || defender.gmldead) defender = pick();
     if (wantSwitch) { wantSwitch = false; defender = pick(true); }
     if (p !== defender || (p.gmltackling && p.gmltackling !== -4)) return;
+    if (Number(p.gmlanim) === 4) return; // knocked down
     if (!liveBall(controller(), root.RBDefense.ball())) return;
     const force = Math.min(1, Math.hypot(stick.x, stick.y));
     if (force < 0.2) return;
@@ -646,6 +647,9 @@
     match = root.RBC27H2HGameplay = {
       active: true, authority: true, nflVenue, nflScorebug: nflVenue ? "nflespn" : null,
       localPuntKicker: true,
+      // How late the friend's touches are while he has the ball (host's role
+      // is then defense): the round trip plus picture encoding, capped.
+      inputLag: () => link && role === "defense" ? Math.min(220, (link.rtt || 0) + 60) : 0,
     };
     root.rb_college_exh_begin(m, m);
     if (!g.rbCollegeExhibition || !g.gmlexh_fix) throw Error("Exhibition unavailable");
