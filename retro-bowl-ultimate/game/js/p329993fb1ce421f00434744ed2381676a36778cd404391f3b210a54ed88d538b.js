@@ -2,8 +2,8 @@
  * RBC27 credits page.
  *
  * Options page 1 gets a native CREDITS button under DRIVE DIRECTION. It
- * opens two pages listing the RBC27 team and the original New Star Games
- * credits, with a Discord button at the bottom of each page.
+ * opens pages listing the RBC27 team, the supporters and the original New
+ * Star Games credits, with a Discord button at the bottom of each page.
  *
  * Why the button is made here and not placed in the room: the options room
  * is compiled, so a new button has to be created at runtime. It is created
@@ -42,6 +42,10 @@
     ["TROPHIES", ["NIKEMCSIKE"]],
     ["LOGOS", ["THOMAS EDWARD BRADY JR.", "OSCAR"]],
   ];
+  // People who support the project: [name, Discord username].
+  const SUPPORTERS = [
+    ["OOFER", "OOFERGUY_2"],
+  ];
   const namesFor = role => TEAM.find(([label]) => label === role)[1].join(", ");
   const tickerCredits = "Retro Bowl Ultimate by Jaxson Bunch - Original Ultimate by TFM";
   // Tapping this name 7 times toggles the debug overlay. The toggle itself
@@ -62,8 +66,8 @@
   const SLOTS = [[241, 128], [241, 168]];
 
   // ---------------------------------------------------------------- styles
-  // Native layout on the ui-kit stage: two framed pages (RBC 27, then the
-  // original game) flipped with the edge triangles, like the League pages.
+  // Native layout on the ui-kit stage: framed pages (RBC 27, supporters, then
+  // the original game) flipped with the edge triangles, like the League pages.
   const UI = window.RBC27UI;
   const at = UI.at, gp = UI.gp;
   const css = document.createElement("style");
@@ -98,6 +102,9 @@
     }).join("");
     pages = [
       { title: window.RBC27Ultimate?.enabled("brand") ? esc(window.RBC27Ultimate.title.toUpperCase()) : "RBC 27", body: team },
+      { title: "SUPPORTERS", body: SUPPORTERS.map(([name, handle]) =>
+        '<div class="rbc-role">' + esc(name) + "</div><div>" + esc(handle) + " ON DISCORD</div>").join("") +
+        '<div class="rbc-wide">THANK YOU FOR SUPPORTING THE GAME.</div>' },
       { title: "ORIGINAL GAME", body: '<div class="rbc-role">ORIGINAL</div><div>RETRO BOWL COLLEGE BY NEW STAR GAMES</div>' + nsg },
     ];
   }
