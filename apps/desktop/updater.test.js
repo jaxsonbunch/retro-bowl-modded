@@ -51,3 +51,43 @@ test("no network keeps the old game", async () => {
   await assert.rejects(u.update(s.bundled, s.dir, async () => { throw new Error("offline"); }));
   assert.strictEqual(read(s, "index.html"), "old");
 });
+test("a partial download left under its final name is fetched again", async () => {
+  const s = setup();
+  // An interrupted write left truncated bytes wearing the right blob id.
+  fs.mkdirSync(path.join(s.dir, "files"), { recursive: true });
+  fs.writeFileSync(path.join(s.dir, "files", u.blobId(Buffer.from("new"))), "ne");
+  assert.strictEqual(await u.update(s.bundled, s.dir, github({ "index.html": "new" })), 1);
+  assert.strictEqual(read(s, "index.html"), "new");
+});
+test("files fetched by an earlier failed update still count as changed", async () => {
+  const s = setup();
+  await assert.rejects(u.update(s.bundled, s.dir, github({ "index.html": "new", "b.js": "y" }, "b.js")));
+  // The retry only downloads b.js, but both files change the game, so the
+  // restart dialog in main.js must still be offered.
+  assert.strictEqual(await u.update(s.bundled, s.dir, github({ "index.html": "new", "b.js": "y" })), 2);
+  assert.strictEqual(read(s, "index.html"), "new");
+  assert.strictEqual(read(s, "b.js"), "y");
+});
+test("a damaged index reads as empty instead of crashing or escaping", async () => {
+  const s = setup();
+  fs.mkdirSync(s.dir, { recursive: true });
+  for (const raw of ["null", "[]", "\"x\"", "{\"index.html\":\"../../etc/passwd\"}"]) {
+    fs.writeFileSync(path.join(s.dir, "index.json"), raw);
+    assert.deepStrictEqual(u.readIndex(s.dir), {});
+    assert.strictEqual(read(s, "index.html"), "old");
+  }
+  assert.strictEqual(await u.update(s.bundled, s.dir, github({ "index.html": "new" })), 1);
+  assert.strictEqual(read(s, "index.html"), "new");
+});
+test("identical files download once but both count as changed", async () => {
+  const s = setup();
+  let downloads = 0;
+  const fetcher = github({ "index.html": "same", "copy.js": "same" });
+  const counting = async url => {
+    if (!url.endsWith("/commits/main") && !url.includes("/git/trees/")) downloads++;
+    return fetcher(url);
+  };
+  assert.strictEqual(await u.update(s.bundled, s.dir, counting), 2);
+  assert.strictEqual(downloads, 1);
+  assert.strictEqual(read(s, "copy.js"), "same");
+});
