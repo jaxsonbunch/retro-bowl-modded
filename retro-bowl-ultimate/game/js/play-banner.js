@@ -91,7 +91,7 @@
 
   // Online, the friend only receives the host's game picture, which has no
   // page elements in it. The host sends what the box says; the friend draws it.
-  let share = null, shared = null, remote = null;
+  let share = null, shared = null, remote = null, spent = null;
   function tell(key, d) {
     if (!share || key === shared) return;
     shared = key;
@@ -130,11 +130,22 @@
       root.room_get_name(root.g_pBuiltIn.get_current_room()) === 'rm_match';
     const messages = on ? (root.GetWithArray(root.YYASSET_REF(0x71)) || []).filter(m => m?.gmltext) : [];
     messages.forEach(m => { m.visible = false; });
-    const who = on ? root.RBC27TouchdownCard?.info?.() || null : null;
-    // A pick or a sack stays up long enough to read, message or not.
-    const msg = messages[messages.length - 1] ||
-      (who && {id: 'play', gmltext: who.kind === 'SACK' ? 'SACK!' : who.kind + '!', gmlcol: who.kind === 'TOUCHDOWN' ? 65535 : 16777215});
-    if (!msg || Number(c.gmlstate) === 10) { tell('', null); return hide(); } // 10: paused
+    let who = on ? root.RBC27TouchdownCard?.info?.() || null : null;
+    let msg = messages[messages.length - 1];
+    // One box per play. The game's "TOUCHDOWN!!!" and the player card are the
+    // same news, so they share one title and one box from start to finish.
+    if (who) {
+      const same = !msg || who.kind === 'TOUCHDOWN' ||
+        (who.kind === 'SACK' ? /SACK/i : /INTERCEPT|PICK/i).test(String(msg.gmltext));
+      const play = who.kind + who.detail;
+      if (!same) spent = play;
+      if (same && spent !== play) {
+        msg = {id: 'play', gmltext: who.kind + '!', gmlsub_text: '',
+          gmlcol: who.kind === 'TOUCHDOWN' ? 65535 : 16777215};
+      } else who = null; // a later call has replaced it: do not bring it back
+    } else if (msg && /^TOUCHDOWN/i.test(String(msg.gmltext))) {
+      msg = {id: 'play', gmltext: 'TOUCHDOWN!', gmlsub_text: msg.gmlsub_text, gmlcol: msg.gmlcol};
+    }
     const d = describe(msg, c, who);
     const key = `${msg.id}|${d.text}|${d.sub}|${d.detail}|${d.face}`;
     show(key, d, doc.getElementById('canvas')?.getBoundingClientRect());
