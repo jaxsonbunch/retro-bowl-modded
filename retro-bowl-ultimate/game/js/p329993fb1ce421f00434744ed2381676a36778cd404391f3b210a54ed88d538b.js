@@ -76,6 +76,8 @@
     "#rbc-credits .rbc-rows{display:grid;grid-template-columns:" + gp(118) + " 1fr;column-gap:" + gp(8) + ";row-gap:" + gp(4) + ";line-height:" + gp(11) + ";align-content:start;overflow-y:auto;overflow-x:hidden}",
     "#rbc-credits .rbc-team{grid-template-columns:" + gp(102) + " 1fr;column-gap:" + gp(6) + ";line-height:" + gp(10) + "}",
     "#rbc-credits .rbc-role{color:var(--rbu-gold,#e8c86a)}",
+    "#rbc-credits .rbc-sup{text-align:center;line-height:" + gp(14) + "}",
+    "#rbc-credits .rbc-thanks{color:var(--rbu-gold,#e8c86a)}",
     "#rbc-credits .rbc-wide{grid-column:1/-1;color:#969aa2}",
     "#rbc-credits [data-rbc-debug-tap]{display:inline-block;padding:12px 18px;margin:-12px -18px;touch-action:manipulation;cursor:default}",
   ].join("");
@@ -102,18 +104,32 @@
     }).join("");
     pages = [
       { title: window.RBC27Ultimate?.enabled("brand") ? esc(window.RBC27Ultimate.title.toUpperCase()) : "RBC 27", body: team },
-      { title: "SUPPORTERS", body: SUPPORTERS.map(([name, handle]) =>
-        '<div class="rbc-role">' + esc(name) + "</div><div>" + esc(handle) + " ON DISCORD</div>").join("") +
-        '<div class="rbc-wide">THANK YOU FOR SUPPORTING THE GAME.</div>' },
+      { title: "SUPPORTERS", body: "", cards: true },
       { title: "ORIGINAL GAME", body: '<div class="rbc-role">ORIGINAL</div><div>RETRO BOWL COLLEGE BY NEW STAR GAMES</div>' + nsg },
     ];
+  }
+  // One titled box per supporter, centred three to a row, like the stat
+  // boxes on the Coach Mode hub.
+  function supporterCards() {
+    const W = 140, H = 40, GAP = 8, PER = 3;
+    const rows = Math.ceil(SUPPORTERS.length / PER);
+    const top = 44 + Math.round((178 - (rows * H + (rows - 1) * GAP + 24)) / 2) + 2;
+    const cards = SUPPORTERS.map(([name, handle], i) => {
+      const row = Math.floor(i / PER), inRow = Math.min(PER, SUPPORTERS.length - row * PER);
+      const x = 240 - (inRow * W + (inRow - 1) * GAP) / 2 + (i % PER) * (W + GAP);
+      const y = top + row * (H + GAP);
+      return '<div class="rbc-ui-frame" style="' + at(x, y, W, H) + '"><div class="rbc-ui-ft"><span>' + esc(name) + "</span></div></div>" +
+        '<div class="rbc-sup" style="' + at(x, y + 13, W, 14) + '">' + esc(handle) + "</div>";
+    }).join("");
+    return cards + '<div class="rbc-sup rbc-thanks" style="' + at(14, top + rows * (H + GAP) + 6, 452, 14) + '">THANK YOU FOR THE SUPPORT</div>';
   }
   function render() {
     const p = pages[page];
     root.innerHTML =
       '<div class="rbc-ui-stage">' + UI.header("CREDITS") +
         '<div class="rbc-ui-frame" style="' + at(14, 44, 452, 178) + '"><div class="rbc-ui-ft"><span>' + p.title + " (" + (page + 1) + "/" + pages.length + ")</span></div></div>" +
-        '<div class="rbc-rows' + (page === 0 ? ' rbc-team' : '') + '" style="' + (page === 0 ? at(21, 56, 438, 160) : at(26, 56, 428, 160)) + '">' + p.body + "</div>" +
+        (p.cards ? supporterCards() :
+        '<div class="rbc-rows' + (page === 0 ? ' rbc-team' : '') + '" style="' + (page === 0 ? at(21, 56, 438, 160) : at(26, 56, 428, 160)) + '">' + p.body + "</div>") +
         '<button type="button" class="rbc-ui-tri rbc-ui-l" data-act="prev" aria-label="Previous page" style="' + at(0, 122) + '"' + (page > 0 ? "" : " disabled") + "></button>" +
         '<button type="button" class="rbc-ui-tri rbc-ui-r" data-act="next" aria-label="Next page" style="' + at(466, 122) + '"' + (page < pages.length - 1 ? "" : " disabled") + "></button>" +
         UI.icon("back", { label: "Back", attrs: { "data-act": "back", style: at(5, 230, 32, 31) } }) +
